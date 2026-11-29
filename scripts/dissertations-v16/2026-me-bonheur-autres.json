@@ -24,11 +24,11 @@
     "type_LA": "portée insuffisante",
     "LA": "La satisfaction de mes désirs ne permet donc pas encore d’établir que je puisse être heureux quand le malheur atteint ceux dont le bien est l’objet même de mes désirs.",
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 2 (la satisfaction dépend de l’objet) : quand l’objet est autrui, l’état d’autrui entre dans la satisfaction. Meilleur cas : le plus comblé des hommes est atteint par la maladie de son enfant. Absorption : FA dirait « il suffit de ne désirer que pour soi » ; c’est changer d’homme, non répondre. Non-lacune : oui. Calibration : oui.",
-    "T1": "Nous avons établi que mon bonheur ne dépend pas de l’état de tous ; mais cela ne vaut pas quand mes désirs portent sur autrui, parce que la satisfaction dépend de son objet ; il faut donc examiner le bonheur en tant qu’il inclut autrui (W).",
-    "B": "On ne peut être pleinement heureux quand ceux qui nous sont liés ne le sont pas : notre bonheur inclut leur bien. B conserve XA (tout bonheur n’en dépend pas).",
+    "T1": "Nous avons établi que la satisfaction de mes inclinations peut être indépendante de l’état de tous ; mais certaines inclinations portent sur autrui. Il faut donc examiner si le bonheur est une satisfaction strictement privée ou une vie qui se déploie aussi dans des relations (W).",
+    "B": "La vie heureuse ne se réduit pas à une satisfaction privée : le bien de ceux que nous aimons peut y compter. B conserve XA (notre bonheur comporte une dimension personnelle).",
     "FB": "Fin et nature (III.3). 1. L’homme ne choisit pas une vie heureuse entièrement solitaire : Aristote montre que l’activité heureuse se déploie aussi dans la relation et l’amitié (Éthique à Nicomaque IX, 9, 1169b–1170a). 2. Le passage établit que l’ami n’est pas un simple instrument extérieur : il est aussi celui avec qui l’on vit et agit. 3. Il autorise à soutenir que le bien des proches peut entrer dans notre vie heureuse ; il ne démontre pas que toute souffrance de tout être lié devient une composante nécessaire de notre bonheur. Cette dernière extension est une reconstruction, non la citation elle-même.",
     "XB": "Le bonheur humain ne se conçoit pas comme une satisfaction entièrement solitaire : les relations avec les proches peuvent entrer dans la vie heureuse.",
-    "YB": "Ce qu’il en est du malheur des autres que nous ne connaissons pas, mais que nous savons.",
+    "YB": "Ce que le malheur de personnes inconnues change à la possibilité et à la justification de notre bonheur.",
     "ZB": "FB établit la place constitutive de l’amitié et de la vie commune, non l’extension illimitée de cette place à toute personne ni l’équivalence entre le malheur d’un proche et l’impossibilité d’être heureux.",
     "type_LB": "portée insuffisante (le lien)",
     "LB": "L’amitié montre que le bonheur n’est pas une possession solitaire ; elle ne permet pas encore de déterminer ce que signifie être heureux en présence du malheur connu de personnes auxquelles aucun lien particulier ne nous unit.",
@@ -92,7 +92,8 @@
       "II": "Le bien d'un proche n'est pas seulement un événement que j'observe : parce que je l'aime, sa réussite ou sa souffrance entre dans ce qui peut me rendre heureux ou malheureux.",
       "III": "Distinguer le malheur que je ne peux empêcher de celui auquel je contribue ou auquel je peux réellement répondre permet de ne pas confondre responsabilité et toute-puissance. Je peux aider lorsque je le peux, sans me croire responsable de tout ; mais je dois aussi examiner si les conditions de mon bonheur reposent sur une injustice. Portée : responsabilité déterminée, sans exigence impossible de bonheur universel.",
       "statut": "Test V1.1 : possibilité construite, justification, coût et reste explicités."
-    }
+    },
+    "copy_note": "Aristote IX, 9 établit la nécessité de l’amitié pour une vie heureuse, pas que toute relation affective rend le bonheur impossible lorsque l’autre souffre. Camus met en scène une extension du lien : Rambert comprend que la peste concerne aussi ceux qui n’étaient pas ses proches."
   },
   "citations": [
     {
@@ -139,7 +140,7 @@
           "Introduction · la scène : le renoncement"
         ],
         [
-          "Au moment où la fuite devient possible, il y renonce et reste avec ceux qui combattent la maladie. Il explique qu’il pourrait avoir honte d’être heureux tout seul.",
+          "La peste n’abolit pas son désir de retrouver celle qu’il aime ; elle lui fait comprendre que son bonheur ne peut se penser comme une affaire entièrement privée.",
           "Introduction · ce que la scène fait voir : la force de la première réponse et ce qui lui résiste"
         ],
         [
@@ -164,7 +165,7 @@
       "I. MON BONHEUR EST À MOI",
       [
         [
-          "On peut être heureux quand les autres ne le sont pas, car le bonheur de chacun tient à ce qu’il désire, non à l’état du monde entier.",
+          "La vie heureuse ne se réduit pas à une satisfaction privée : le bien de ceux que nous aimons peut y compter.",
           "I.1 Ouvrir une première manière de penser"
         ],
         [
@@ -205,7 +206,7 @@
       "II. NOTRE BONHEUR INCLUT CEUX QUE NOUS AIMONS",
       [
         [
-          "Quand ceux qui nous sont liés sont malheureux, nous ne pouvons pas être pleinement heureux, car leur bien fait partie du nôtre.",
+          "L’homme vit avec d’autres, et Aristote rappelle qu’il serait étrange de concevoir le bonheur comme une vie solitaire : « personne ne choisirait de posséder tous les biens en étant seul » (Éthique à Nicomaque, IX, 9, 1169b).",
           "II.1 Ouvrir une autre manière de penser"
         ],
         [
@@ -214,7 +215,7 @@
         ],
         [
           "L’homme vit avec d’autres, et Aristote rappelle qu’il serait étrange de concevoir le bonheur comme une vie solitaire : « personne ne choisirait de posséder tous les biens en étant seul » (Éthique à Nicomaque, IX, 9, 1169b).",
-          "II.2 La fonder par la nature du bien humain ; citation qui en donne la prémisse"
+          "II.2 La fonder par la nature relationnelle du bien humain ; citation qui en donne la prémisse"
         ],
         [
           "L’amitié n’est pas seulement un moyen d’obtenir ce qui nous manque : elle est une manière de vivre et d’agir avec quelqu’un. Le bonheur humain ne se réduit donc pas à une possession privée. Aristote établit ici la place de la vie commune et de l’amitié ; il ne démontre pas que toute souffrance de toute personne entre nécessairement dans notre bonheur.",
@@ -229,7 +230,7 @@
           "II.3 Ce qu’elle ne permet pas encore, et pourquoi : le fondement poussé à l’absurde"
         ],
         [
-          "Les pestiférés d’Oran ne sont ni les amis ni les proches de Rambert ; la raison qui lie notre bonheur au leur ne dit rien de lui.",
+          "Les pestiférés d’Oran ne sont pas les proches de Rambert ; pourtant, il comprend peu à peu que la peste les concerne aussi. Le lien qui l’unit désormais à eux n’est pas seulement affectif : c’est la découverte d’un destin commun.",
           "II.3 Sur la scène"
         ],
         [
@@ -243,7 +244,7 @@
       ]
     ],
     [
-      "III. CE QUE JE PEUX POUR EUX",
+      "III. BONHEUR POSSIBLE, BONHEUR JUSTIFIABLE",
       [
         [
           "On peut être heureux en sachant que d’autres souffrent : leur malheur ne rend pas, par sa seule présence, toute joie impossible. Mais la possibilité d’être heureux ne suffit pas à justifier les conditions de ce bonheur.",
