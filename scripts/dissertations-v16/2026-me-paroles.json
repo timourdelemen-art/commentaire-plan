@@ -8,7 +8,7 @@
     "substitutions_interdites": "maîtrise ≠ éloquence ; paroles ≠ langage en général ; ne pas maîtriser ≠ ne pas être l’auteur.",
     "verrou": "Oui : établir une maîtrise réelle, en un sens déterminé. Non : établir qu’elle nous échappe. Glissements interdits : de « certaines paroles nous échappent » à « toutes » ; de « le sens dépend aussi d’autrui » à « il ne dépend plus de nous ».",
     "trois_reponses": "Spontanée : oui, je choisis mes mots. Contraire : non, mes paroles sont comprises au-delà de ce que je veux. Conciliation : je maîtrise ce que je dis, non ce qu’on en comprend.",
-    "conciliation_1_8bis": "Partage émission / réception. Elle hésite sur l’aveu de Phèdre : elle n’a pas prononcé le nom, et pourtant elle a tout dit ; est-ce elle ou Œnone qui l’a dit ? elle tranche sans raison.",
+    "conciliation_1_8bis": "Distinction émission / réception à reprendre : Phèdre ne prononce pas le nom d’Hippolyte, mais le désigne assez clairement pour qu’Œnone le prononce. « C’est toi qui l’as nommé » déplace la responsabilité de l’aveu. La scène ne prouve donc ni une maîtrise totale de l’émission ni une dépossession complète : elle met en jeu l’énoncé indirect, l’inférence de l’auditrice et le refus d’assumer le nom.",
     "brouillon": {
       "a": "Oui : une parole est un acte volontaire ; je peux me taire, choisir, reformuler.",
       "b": "Ce pouvoir s’arrête au moment où je parle ; ensuite, la parole vit dans l’esprit d’un autre.",
@@ -16,48 +16,48 @@
       "d": "Son sens et ses effets dépendent d’autrui et du contexte ; mais cela ne dit pas si nous pouvons en répondre.",
       "e": "Les deux s’affrontent sur l’aveu ; il reste à savoir en quel sens on peut être maître d’une parole qui échappe."
     },
-    "A": "Nous avons la maîtrise de nos paroles : parler est un acte volontaire.",
-    "FA": "Imputabilité (III.3). 1. Une parole est un acte que je peux retenir, différer ou reformuler (E : fait). 2. Ce qu’on peut retenir ou corriger avant de le faire, on le maîtrise (E : définition du contrôle). Donc j’ai la maîtrise de mes paroles.",
-    "XA": "Nous maîtrisons le choix et l’émission de nos paroles : dire ou taire, tel mot plutôt qu’un autre.",
+    "A": "Nous choisissons et formulons nos paroles : nous pouvons parler, nous taire, différer ou reformuler.",
+    "FA": "Contrôle pratique (I.3). 1. Avant de parler, le locuteur peut choisir une formulation, la retenir ou la corriger. 2. Ce pouvoir est un contrôle réel sur la production de l’énoncé. Donc nous avons une maîtrise partielle de nos paroles, celle de leur formulation et de leur émission ; elle ne garantit pas le sens reçu ni les effets.",
+    "XA": "Nous maîtrisons partiellement la formulation et l’émission de nos paroles : nous pouvons dire, taire, différer ou reformuler.",
     "YA": "Le sens et les effets de ce qui est dit.",
-    "ZA": "FA établit la maîtrise par le pouvoir de retenir avant d’énoncer ; ce pouvoir s’arrête à l’émission.",
+    "ZA": "FA établit un contrôle sur la formulation avant l’émission, non une souveraineté sur le sens que l’autre en infère.",
     "type_LA": "portée insuffisante",
-    "LA": "Le pouvoir de choisir ses mots ne permet donc pas encore d’établir que l’on maîtrise ce qu’ils disent, parce qu’il cesse au moment où la parole est entendue.",
+    "LA": "Le contrôle de la formulation ne permet donc pas encore d’établir que nous maîtrisons le sens et les effets de nos paroles : l’énoncé entre dans une langue commune et une situation que nous ne déterminons pas seuls.",
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 2 (contrôle avant l’acte). Meilleur cas : Phèdre, qui retient le nom, a tout dit. Absorption : FA dirait « il suffit de choisir mieux » ; aucun choix ne fixe d’avance ce que l’autre comprend. Non-lacune : oui. Calibration : oui.",
-    "T1": "Nous avons établi que nous choisissons ce que nous disons ; mais ce pouvoir ne s’étend pas à ce que nos mots disent, parce qu’il cesse au moment où ils sont entendus ; il faut donc examiner ce que devient la parole une fois dite (W).",
-    "B": "Nos paroles nous échappent : leur sens et leurs effets ne dépendent pas de nous seuls. B conserve XA.",
-    "FB": "Condition (III.3). 1. Le sens d’un énoncé dépend d’une langue commune et d’une situation que le locuteur ne fixe pas seul (E). 2. Un énoncé est compris par un autre, avec ce qu’il sait et ce qu’il attend (E). Donc le sens reçu n’est pas sous le contrôle du locuteur. Indépendance : vaut sans LA. Principe propre : le sens comme fait partagé.",
-    "XB": "Le sens et les effets de nos paroles ne dépendent pas de nous seuls.",
+    "T1": "Nous avons établi que nous pouvons choisir et retenir une formulation ; mais ce pouvoir ne fixe pas à lui seul ce que l’autre comprend, car le sens se construit aussi dans une langue commune et une situation partagée. Il faut donc examiner ce qui échappe au locuteur dans la réception de ses paroles (W).",
+    "B": "Le sens et les effets de nos paroles ne dépendent pas de nous seuls.",
+    "FB": "Condition (II.2). 1. Le sens d’un énoncé dépend des conventions d’une langue et d’une situation que le locuteur ne fixe pas seul. 2. L’interlocuteur interprète l’énoncé à partir de ce qu’il sait et attend. Donc le locuteur ne contrôle pas entièrement le sens reçu. Ce constat ne supprime ni son rôle dans l’énoncé ni sa responsabilité éventuelle.",
+    "XB": "Le locuteur ne contrôle pas entièrement le sens reçu ni les effets produits par ses paroles.",
     "YB": "Que nous ne soyons pas maîtres de nos paroles au sens où nous en répondons.",
-    "ZB": "FB mesure la maîtrise au contrôle du sens reçu ; or celui qui parle répond de ce que d’autres ont compris, et c’est là une autre forme de pouvoir.",
+    "ZB": "FB mesure la maîtrise au contrôle de la réception ; mais l’absence de contrôle total n’équivaut pas à l’absence d’auteur ni à l’absence de responsabilité.",
     "type_LB": "distinction indispensable (contrôler / répondre de)",
-    "LB": "Que le sens de nos paroles nous échappe ne permet donc pas encore d’établir que nous n’en soyons pas maîtres, parce qu’on peut répondre de ce qu’on ne contrôle pas.",
+    "LB": "Que le sens et les effets échappent en partie au locuteur ne permet donc pas de conclure qu’il n’a plus aucune prise sur ses paroles : il demeure l’auteur d’un énoncé et peut répondre de ce qu’il a fait en parlant.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 2 (le contrôle comme mesure) ; la limite tient à la mesure choisie par FB. Meilleur cas : même la parole la plus mal comprise peut être reprise par son auteur. Absorption : FB dirait « répondre n’est pas maîtriser » ; c’est trancher par définition, sans preuve. Non-lacune : oui. Calibration : oui. Geste : distinction requise, différent de la mesure de portée en I.3.",
-    "T2": "Bilan : XA, XB. ρ : conflit sur un cas (l’aveu de Phèdre : A dit qu’elle a choisi de taire le nom ; B que tout a été compris). Preuve : les deux fondements s’appliquent au même acte et concluent en sens contraire. D : établir en quel sens on peut être maître d’une parole dont le sens échappe. Cumul : « maître de l’émission, non de la réception » échoue sur l’aveu, où le même acte est l’un et l’autre (les deux réponses se disputent le même objet). Classe : décision.",
-    "epreuves": "1. Contre-exemple : la formule juridique, dont le sens est fixé ; elle déplace le contrôle vers une institution. 2. Meilleur cas : survit. 3. Cumul : échec écrit. 4. Antériorité : la distinction entre contrôle et responsabilité est disponible, mais son application à la parole (reprendre, expliquer, tenir) demande un travail : candidat de III.",
+    "T2": "Bilan : XA, XB. ρ : les deux réponses se rencontrent dans la parole indirecte de Phèdre. Elle ne prononce pas le nom, mais fournit les éléments qui permettent à Œnone de le prononcer ; elle tente ensuite de lui attribuer l’énonciation du nom. Le contrôle de la formulation et la part de l’interprétation sont donc mêlés dans un même acte. D : distinguer le contrôle de l’énoncé, la force de l’acte accompli en parlant et les effets produits, puis déterminer ce qui reste imputable au locuteur. Classe : distinction et responsabilité.",
+    "epreuves": "1. Contre-exemple : formule juridique interprétée selon des conventions stabilisées ; elle montre que le sens peut être encadré, non qu’il soit toujours sous le contrôle individuel. 2. Meilleur cas : une parole ambiguë est comprise autrement que prévu. 3. Cumul : dire « maîtrise de l’émission, pas de la réception » ne résout pas le cas de Phèdre, dont la formulation indirecte provoque l’inférence. 4. Antériorité : la distinction entre locution, force illocutoire et effets perlocutoires aide à décrire l’acte ; elle ne fonde pas à elle seule une théorie morale de la responsabilité.",
     "soupcon_aporie": "aucun indice ; régime ordinaire.",
     "chemins_echoues": "Chemin aporétique de l’ancienne copie (maîtriser = ne dire que ce qu’on pensait / ne pas maîtriser = ne plus répondre) : forme P2 imposée sans module ; écarté.",
     "dictionnaire": "non consulté.",
-    "phrase_mouvement": "A, parce que je peux retenir ou corriger ma parole, établit que j’en maîtrise l’émission ; mais non ce qu’elle dit, parce que ce pouvoir cesse quand elle est entendue ; il faut donc examiner la parole dite. B, parce que le sens est un fait partagé, établit qu’il ne dépend pas de moi seul ; mais non que je ne sois pas maître de ma parole, parce qu’on répond de ce qu’on ne contrôle pas. Or ils s’affrontent sur l’aveu ; il reste le sens de cette maîtrise.",
-    "probleme_directeur": "Avons-nous la maîtrise de nos paroles, si nous choisissons ce que nous disons sans contrôler ce que nos mots disent ?",
-    "problematique": "Si nous choisissons les mots que nous disons, mais que leur sens se fait aussi dans l’esprit des autres, avons-nous la maîtrise de nos paroles, quand une parole retenue peut tout dire et qu’on doit pourtant répondre de ce qu’on n’a pas dit ?",
+    "phrase_mouvement": "A établit un contrôle réel mais partiel sur la formulation ; il ne fixe pas ce que l’autre comprend. B établit que le sens reçu et les effets ne dépendent pas du locuteur seul ; mais cette dépendance ne supprime ni son rôle ni sa responsabilité. Phèdre rend le rapport visible : elle ne prononce pas le nom, mais rend son identification possible, puis refuse d’en assumer la nomination. Il faut distinguer ce que le locuteur contrôle, ce qu’il accomplit en parlant et les effets dont il peut répondre.",
+    "probleme_directeur": "Avons-nous la maîtrise de nos paroles, si nous choisissons leur formulation sans contrôler entièrement ce qu’elles font comprendre ni les effets qu’elles produisent ?",
+    "problematique": "Si nous pouvons choisir, retenir ou reformuler nos paroles, mais que leur sens reçu et leurs effets dépendent aussi d’autrui et de la situation, en quel sens en avons-nous la maîtrise et de quoi devons-nous répondre ?",
     "forme_problematique": "G3 (deux acquis en protases, interrogation sur le cas de conflit ; « avons-nous la maîtrise » conservé). Reconstruction : on part du choix des mots, on bute sur ce qu’ils disent, on examine la parole reçue, on bute sur la responsabilité ; la III doit dire en quel sens on est maître. Relecture : aucune radicalisation.",
-    "critere": "Sur l’aveu de Phèdre, une solution devra dire si elle a la maîtrise de ses paroles, conserver qu’elle choisit de taire le nom et que tout est compris, expliquer pourquoi le choix ne réglait pas le sens et pourquoi le sens échappé n’ôtait pas toute maîtrise, et dire en quel sens elle est maîtresse.",
-    "contrainte_scene": "montrer une parole choisie, retenue, et ce qu’elle dit malgré son auteur.",
+    "critere": "Une solution devra distinguer le contrôle de la formulation, la force de l’acte accompli en parlant et les effets produits ; expliquer le cas de Phèdre sans prétendre qu’elle n’a rien dit ni qu’elle contrôle toute interprétation ; enfin, établir ce qui demeure imputable au locuteur et ce qu’il peut encore reprendre.",
+    "contrainte_scene": "montrer une parole indirecte, dont le locuteur choisit la formulation mais dont l’auditeur complète le sens, puis un aveu ultérieur trop tardif pour réparer les effets.",
     "III": {
-      "operation": "distinction (III.7 a, ρ : conflit) : maîtriser une parole, c’est pouvoir en répondre.",
-      "III1": "Distinguer deux maîtrises : le contrôle (avant la parole) et la reprise (après) — expliquer, rectifier, tenir ce qu’on a dit.",
-      "III2": "Conserve XA (le choix) et XB (le sens partagé) ; explique LA (le contrôle cessait à l’émission, la reprise commence là) et LB (on mesurait la maîtrise au seul contrôle). La parole est un acte qui se continue dans ses reprises.",
-      "III3": "La responsabilité des paroles subsiste sans contrôle entier de leur interprétation ; rectifier et réparer sont possibles sans annuler les effets irréversibles.",
-      "tests": "Cas témoin : Phèdre, qui n’a pu empêcher que son aveu soit entendu, se rend maîtresse de ses paroles en reconnaissant devant Thésée la calomnie qu’elle a laissé dire ; ni A, ni B, ni leur partage ne le disaient. Second cas : la promesse, dont le sens appartient à celui qui la reçoit et que l’on tient pourtant. Restitution : oui. Rechute : le reste (ce que la parole a fait) ne redit pas LB. Test propre : la distinction vaut sur un second cas. Report : non. Acquis nouveau : prémisse nouvelle — la maîtrise d’un acte qui se continue est la capacité de le reprendre ; nécessaire à la décision. Contrôle renforcé : Comparer « contrôle de l'énoncé », « contrôle des interprétations » et « responsabilité après énonciation » ; refuser d'assimiler rectification et annulation du dommage. Révision éditoriale : gestes O3, F17, R10, N12. Chemins en concurrence : Maîtrise de l'émission seule (ne garantit pas le sens) / absence de maîtrise totale (efface responsabilité) / maîtrise limitée par rectification et réparation (retenu)."
+      "operation": "distinction conceptuelle puis examen de l’imputabilité : séparer formulation, acte accompli en parlant et effets ; établir ensuite ce dont le locuteur peut répondre sans lui attribuer un contrôle total.",
+      "III1": "La maîtrise n’est ni la souveraineté sur tout ce que l’autre comprend, ni une simple responsabilité sans prise sur l’acte. Il faut distinguer trois dimensions : la formulation que le locuteur choisit ; l’acte qu’il accomplit en parlant, avec une force déterminée par des conventions et une situation ; les effets que ses paroles produisent chez autrui, qui ne sont pas entièrement prévisibles ni contrôlables.",
+      "III2": "Austin aide à décrire cette différence : l’acte locutoire consiste à dire quelque chose avec un sens et une référence ; l’acte illocutoire est ce que l’on accomplit en le disant — avertir, promettre, ordonner ; l’acte perlocutoire désigne les effets produits — convaincre, effrayer, détourner. Cette distinction ne prouve pas à elle seule une obligation morale de répondre des effets : elle empêche seulement de les confondre. La responsabilité se fonde ici sur le fait que le locuteur a choisi et accompli un acte de parole, et se mesure selon ce qu’il pouvait prévoir, vouloir et reprendre.",
+      "III3": "Nous avons donc une maîtrise réelle mais limitée de nos paroles : nous contrôlons en partie leur formulation et accomplissons des actes dont nous devons répondre ; nous ne contrôlons pas entièrement les interprétations ni les effets. Répondre d’une parole peut conduire à l’expliquer, la rectifier ou reconnaître le tort causé, mais ne signifie pas que l’on puisse annuler ce qu’elle a produit.",
+      "tests": "Cas témoin : Phèdre fournit une formulation indirecte qui permet à Œnone d’inférer le nom ; elle ne peut donc prétendre n’avoir rien dit, mais elle n’est pas non plus l’énonciatrice du nom. Second cas : une promesse ; le locuteur accomplit un acte conventionnel dont il doit répondre, même si les effets ultérieurs lui échappent. Contre-épreuve : une parole mal comprise malgré une formulation raisonnable ; la responsabilité ne peut être assimilée à la maîtrise de toutes les interprétations. Cas limite : Phèdre avoue la vérité après la mort d’Hippolyte ; l’aveu est un acte dont elle répond, mais il ne répare pas le dommage. Restitution : la distinction tient. Rechute : ne pas appeler « maîtrise retrouvée » une responsabilité exercée trop tard."
     },
     "candidats_III": [
       {
         "id": "retenue",
         "operation": "Distinction",
-        "proposition": "Maîtriser une parole, ce n’est pas en contrôler le sens, c’est pouvoir en répondre : l’expliquer, la rectifier, la tenir.",
+        "proposition": "Nous maîtrisons partiellement la formulation et la force de nos paroles, mais non tous leurs effets ; nous en répondons dans la mesure de ce que nous pouvions prévoir et reprendre.",
         "verdict": "retenue",
-        "raison": "Décide le cas de Phèdre, conserve les deux acquis, explique les deux arrêts."
+        "raison": "Distingue les dimensions de l’acte de parole, évite de confondre responsabilité et contrôle total, et explique l’aveu tardif de Phèdre sans prétendre qu’il répare."
       },
       {
         "id": "frontiere",
@@ -82,15 +82,15 @@
       }
     ],
     "generateur": "figure : le conflit ; registre opératoire : dialectique ; registre de lecture : dialogué ; branches B4 ; annonce N1.",
-    "scene": "Racine, Phèdre (1677), I, 3 : Phèdre refuse de prononcer le nom d’Hippolyte ; Œnone le prononce. Puis V, 7 : elle avoue à Thésée l’innocence d’Hippolyte. Verdict : homologue. Retour : l’aveu final est la maîtrise retrouvée.",
+    "scene": "Racine, Phèdre (1677), I, 3 et V, 7. En I, 3, Phèdre ne prononce pas le nom d’Hippolyte : elle le désigne par une périphrase, Œnone l’identifie et le nomme, puis Phèdre répond « C’est toi qui l’as nommé ». La formule déplace la responsabilité de l’énonciation alors que l’identification a été rendue possible par Phèdre. En V, 7, elle avoue la vérité à Thésée après la mort d’Hippolyte : l’aveu reconnaît sa responsabilité, mais ne répare pas le dommage. Verdict : cas homologue pour la différence entre formulation, interprétation et reprise ; non pour une maîtrise retrouvée.",
     "statut": {
       "problematique": "suffisamment justifiée",
-      "copie": "renforcement argumentatif I-II-III, relecture contradictoire encore requise"
+      "copie": "révision argumentative I-II-III ; audit contradictoire requis"
     },
     "ouvertures_de_pensee": {
-      "I": "Phèdre retient le nom qu'elle ne veut pas prononcer : choisir ses mots et décider de se taire sont bien des pouvoirs du locuteur, même s'ils ne règlent pas tout ce qui sera entendu.",
-      "II": "Œnone comprend ce que Phèdre cherchait à taire : le sens d'une parole dépend aussi de la langue partagée, de la situation et de celui qui interprète, non de la seule intention du locuteur.",
-      "III": "Lorsque ma phrase a été comprise autrement que je ne l'avais prévu, une possibilité nouvelle demeure : écouter ce que l'autre a entendu, préciser mon intention, reconnaître l'effet produit. Je ne reviens pas avant les mots prononcés ; je transforme ce que je fais maintenant de la parole qui m'échappe. Portée de la nouveauté : responsabilité après émission, possibilité conditionnelle de réparation, irréversibilité reconnue.",
+      "I": "Phèdre ne prononce pas le nom d’Hippolyte, mais elle le désigne par une périphrase assez précise pour qu’Œnone le reconnaisse. Elle contrôle sa formulation sans pouvoir empêcher l’inférence, et tente ensuite de faire porter à l’autre la responsabilité du nom prononcé.",
+      "II": "Œnone ne reçoit pas un sens entièrement fabriqué par Phèdre : elle interprète la périphrase dans une langue commune et une situation précise. Pourtant, cette interprétation n’est pas indépendante de la formulation que Phèdre a choisie.",
+      "III": "La distinction d’Austin entre acte locutoire, force illocutoire et effets perlocutoires permet de ne pas confondre ce qui est dit, ce que l’on accomplit en le disant et ce que cela produit. Elle ne suffit pas à établir une responsabilité morale : celle-ci doit être argumentée à partir de l’auteur de l’acte, de sa prévisibilité et des possibilités de reprise. L’aveu final de Phèdre montre enfin qu’assumer une parole ne signifie pas pouvoir réparer ses effets.",
       "statut": "Test V1.1 : distinguer possibilité construite, justification, coût et reste ; voir rapport individuel."
     }
   },
@@ -103,15 +103,15 @@
       "edition": "Jean Racine, Phèdre, acte I, scène 3, dans Théâtre complet, éd. Gallimard, coll. Folio classique, 1982, t. I, p. 290 ; texte de l’édition 1697 également consulté dans Théâtre Classique.",
       "verification": "Passage retrouvé dans le texte de la pièce : Œnone nomme Hippolyte, puis Phèdre répond « C’est toi qui l’as nommé ». La ponctuation varie selon les éditions ; les mots sont identiques.",
       "regime": "citation exacte",
-      "fonction": "Introduction : faire voir la parole retenue qui a pourtant tout dit."
+      "fonction": "Introduction : faire voir la parole indirecte qui rend l’identification possible, puis le déplacement de la responsabilité vers celle qui prononce le nom."
     },
     {
       "texte": "Austin distingue l’acte de dire quelque chose, la force de l’acte accompli en le disant",
       "auteur": "J. L. Austin",
       "oeuvre": "How to Do Things with Words: The William James Lectures delivered at Harvard University in 1955",
-      "lieu": "lectures VIII-IX, pp. 94-108",
+      "lieu": "lectures VIII–IX, pp. 94–120",
       "edition": "Oxford, Clarendon Press, 1962",
-      "verification": "texte anglais de l’édition originale contrôlé ; les trois actes sont distingués par Austin, notamment dire quelque chose, accomplir un acte en le disant, et produire des effets par la parole",
+      "verification": "Texte anglais de l’édition originale contrôlé ; Austin distingue l’acte locutoire (dire quelque chose avec un sens et une référence), l’acte illocutoire (accomplir un acte en le disant) et l’acte perlocutoire (produire des effets par la parole). Lectures VIII–IX, pp. 94–120, édition Clarendon Press, 1962. Cette distinction est descriptive et ne suffit pas à établir une obligation morale de répondre des effets.",
       "regime": "paraphrase fidèle, non citation littérale",
       "fonction": "III.2 : distinguer l’acte de parole de ses effets ; préciser la responsabilité sans attribuer au locuteur la maîtrise de toutes les conséquences."
     }
@@ -121,15 +121,15 @@
       "INTRODUCTION",
       [
         [
-          "Dans la Phèdre de Racine, l’héroïne se laisse arracher son secret par sa nourrice, mais refuse jusqu’au bout de prononcer le nom de celui qu’elle aime.",
+          "Dans Phèdre de Racine, l’héroïne cherche à taire le nom de celui qu’elle aime, mais le désigne par une périphrase qui permet à sa nourrice de le reconnaître.",
           "Introduction · la scène"
         ],
         [
-          "Quand Œnone s’écrie enfin « Hippolyte ? », Phèdre répond : « C’est toi qui l’as nommé ! »",
+          "Quand Œnone s’écrie « Hippolyte ! », Phèdre répond : « C’est toi qui l’as nommé. »",
           "Introduction · la scène : la parole retenue"
         ],
         [
-          "Elle a choisi chacun de ses mots, et retenu le seul qui l’aurait trahie ; pourtant tout est dit, et ce qu’elle a dit ne lui appartient déjà plus.",
+          "Elle n’a pas prononcé le nom, mais elle a fourni les éléments qui permettent de l’identifier. Sa réponse semble alors déplacer vers Œnone la responsabilité d’un aveu que sa propre parole a rendu possible.",
           "Introduction · ce que la scène fait voir : la force de la première réponse et ce qui lui résiste"
         ],
         [
@@ -137,11 +137,11 @@
           "Introduction · les mots du sujet"
         ],
         [
-          "Nous choisissons nos mots, mais nous ne maîtrisons pas toujours ce que les autres y entendent. Cette puissance limitée n'efface pourtant pas notre responsabilité envers ce que nos paroles font comprendre.",
+          "Nous choisissons nos mots, mais nous ne contrôlons pas entièrement ce que les autres y comprennent ni les effets qu’ils produisent. Cela ne nous rend pas étrangers à nos paroles : il faut déterminer ce que nous en maîtrisons et ce dont nous devons répondre.",
           "Introduction · les deux réponses, portées par la scène, et ce qu’elles ne permettent pas encore"
         ],
         [
-          "Si nous choisissons les mots que nous disons, mais que leur sens se fait aussi dans l’esprit des autres, avons-nous la maîtrise de nos paroles, quand une parole retenue peut tout dire et qu’on doit pourtant répondre de ce qu’on n’a pas dit ?",
+          "Si nous pouvons choisir, retenir ou reformuler nos paroles, mais que leur sens reçu et leurs effets dépendent aussi d’autrui et de la situation, en quel sens en avons-nous la maîtrise et de quoi devons-nous répondre ?",
           "Introduction · la problématique : une seule question, qui garde « avons-nous la maîtrise »"
         ],
         [
@@ -154,7 +154,7 @@
       "I. NOUS CHOISISSONS NOS MOTS",
       [
         [
-          "Nous avons la maîtrise de nos paroles, car parler est un acte que nous pouvons retenir, différer ou reformuler.",
+          "Nous avons une maîtrise réelle mais partielle de nos paroles : nous pouvons choisir leur formulation, les retenir ou les reformuler.",
           "I.1 Ouvrir une première manière de penser"
         ],
         [
@@ -162,11 +162,11 @@
           "I.1 Ce qu’elle sauve"
         ],
         [
-          "Maîtriser un acte, c’est pouvoir le retenir ou le corriger avant qu’il soit fait ; or c’est exactement ce que nous faisons de nos phrases avant de les prononcer.",
+          "Maîtriser un acte, c’est pouvoir en orienter la réalisation ; or, avant de parler, nous pouvons choisir une formulation, la retenir ou la corriger. Ce contrôle est réel, mais il ne garantit pas le sens reçu.",
           "I.2 La fonder : l’acte de parole nous est imputable"
         ],
         [
-          "Le locuteur peut choisir de prononcer une phrase, d'en changer un mot ou de se taire : ce contrôle est réel. Mais il porte d'abord sur ce qu'il émet. Savoir quels mots on a choisis ne suffit pas à prévoir tout ce qu'ils feront entendre.",
+          "Le locuteur peut choisir de prononcer une phrase, d’en changer un mot ou de se taire. Mais ce contrôle porte d’abord sur la formulation et l’émission ; il ne suffit pas à prévoir tout ce que l’autre en comprendra.",
           "I.2 Établir le pouvoir de retenir ses paroles"
         ],
         [
@@ -174,15 +174,15 @@
           "I.3 L’éprouver : ce qu’il établit"
         ],
         [
-          "Mais il fonde la maîtrise sur le pouvoir de retenir avant de dire, et ce pouvoir cesse au moment où la parole est prononcée : ce qu’elle dit ensuite se fait dans l’esprit de celui qui l’entend.",
+          "Le contrôle de la formulation ne permet donc pas encore d’établir que nous maîtrisons le sens et les effets de nos paroles : l’énoncé entre dans une langue commune et une situation que nous ne déterminons pas seuls.",
           "I.3 Ce qu’il ne permet pas encore, et pourquoi"
         ],
         [
-          "Phèdre n’a pas dit le nom ; Œnone l’a entendu.",
+          "Phèdre ne prononce pas le nom d’Hippolyte, mais elle le désigne par une périphrase qui permet à Œnone de l’identifier.",
           "I.3 Sur la scène"
         ],
         [
-          "Le pouvoir de choisir ses mots ne permet donc pas encore d’établir que l’on maîtrise ce qu’ils disent, parce qu’il cesse au moment où la parole est entendue.",
+          "Nous contrôlons la formulation de nos paroles ; nous ne fixons pas seuls ce qu’elles font comprendre. Que reste-t-il alors de notre maîtrise ?",
           "I.3 La portée et le manque du premier fondement"
         ],
         [
@@ -195,7 +195,7 @@
       "II. NOS PAROLES SONT ENTENDUES",
       [
         [
-          "Ce que dit une parole appartient aussi à ceux qui l’entendent, et en ce sens nos paroles nous échappent.",
+          "Le sens reçu et les effets de nos paroles ne dépendent pas de nous seuls.",
           "II.1 Ouvrir une autre manière de penser"
         ],
         [
@@ -203,11 +203,11 @@
           "II.1 Ce qu’elle conserve"
         ],
         [
-          "Le sens d’une phrase dépend d’une langue commune et d’une situation que le locuteur ne fixe pas seul, et il est compris par un autre avec ce qu’il sait et ce qu’il attend.",
+          "Le sens d’un énoncé dépend des conventions d’une langue et d’une situation que le locuteur ne fixe pas seul ; l’interlocuteur l’interprète à partir de ce qu’il sait et attend.",
           "II.2 La fonder : le sens est un fait partagé"
         ],
         [
-          "La même phrase prend une autre portée selon qui l'entend et ce qui s'est déjà passé. Celui qui parle n'invente ni la langue commune ni les attentes d'autrui : le sens se forme aussi dans une relation qu'il ne commande pas seul.",
+          "La même phrase peut prendre une autre portée selon qui l’entend et ce qui s’est déjà passé. Le locuteur ne décide donc pas seul du sens reçu, même si sa formulation contribue à le rendre possible.",
           "II.2 Montrer la part de l'interprète dans le sens"
         ],
         [
@@ -215,28 +215,28 @@
           "II.3 L’éprouver : ce qu’elle établit"
         ],
         [
-          "Mais elle mesure la maîtrise au contrôle du sens, et ce n’est pas la seule mesure : celui qui a parlé répond de ce que d’autres ont compris, au point qu’on lui demande de s’expliquer, de rectifier, de tenir parole.",
+          "Mais l’absence de contrôle total ne signifie pas que le locuteur n’a plus aucun rôle : il demeure l’auteur d’un énoncé et peut être appelé à répondre de ce qu’il a fait en parlant.",
           "II.3 Ce qu’elle ne permet pas encore, et pourquoi : une distinction manque"
         ],
         [
-          "Si nos paroles nous échappaient entièrement, nul ne serait tenu par une promesse ni comptable d’une calomnie.",
+          "Phèdre n’a pas prononcé le nom, mais elle a construit la périphrase qui permet à Œnone de le reconnaître. Elle ne peut donc soutenir que sa parole n’a joué aucun rôle dans l’aveu.",
           "II.3 L’inférence"
         ],
         [
-          "Que le sens de nos paroles nous échappe ne permet donc pas encore d’établir que nous n’en soyons pas maîtres, parce qu’on peut répondre de ce qu’on ne contrôle pas.",
+          "Que le sens et les effets échappent en partie au locuteur ne permet donc pas de conclure qu’il n’a plus aucune prise sur ses paroles : il demeure l’auteur d’un énoncé et peut répondre de ce qu’il a fait en parlant.",
           "II.3 La portée et le manque du second fondement"
         ],
         [
-          "Nous choisissons ce que nous disons, mais non tout ce qui est compris. Comment rester responsables d’une parole dont le sens nous échappe en partie ?",
+          "Nous choisissons la formulation, mais nous ne contrôlons pas tout ce qu’elle fait comprendre. En quel sens pouvons-nous encore répondre de nos paroles ?",
           "Transition · Le nouveau travail que la difficulté rend nécessaire"
         ]
       ]
     ],
     [
-      "III. RÉPONDRE DE CE QU’ON DIT",
+      "III. UNE MAÎTRISE PARTIELLE, UNE RESPONSABILITÉ À ÉTABLIR",
       [
         [
-          "On peut être maître d’une parole dont tous les effets échappent si l’on distingue deux maîtrises : contrôler ce que l’on décide de dire, puis répondre de l’acte accompli et de ses conséquences.",
+          "La maîtrise n’est ni la souveraineté sur tout ce que l’autre comprend, ni une simple responsabilité sans prise sur l’acte. Il faut distinguer trois dimensions : la formulation que le locuteur choisit ; l’acte qu’il accomplit en parlant, avec une force déterminée par des conventions et une situation ; les effets que ses paroles produisent chez autrui, qui ne sont pas entièrement prévisibles ni contrôlables.",
           "III.1 Effectuer le déplacement nécessaire"
         ],
         [
@@ -244,7 +244,7 @@
           "III.1 Ce que la distinction sépare"
         ],
         [
-          "Il faut ici distinguer ce que la parole accomplit en étant prononcée et ce qu’elle produit chez celui qui l’entend. Austin distingue l’acte de dire quelque chose, la force de l’acte accompli en le disant — promettre, avertir, ordonner — et les effets qui en résultent — convaincre, effrayer, détourner. Une parole peut donc accomplir l’acte qu’on voulait sans produire l’effet attendu ; inversement, elle peut blesser au-delà de l’intention de celui qui l’a prononcée.",
+          "Austin distingue l’acte locutoire — dire quelque chose avec un sens et une référence —, l’acte illocutoire — accomplir quelque chose en le disant, comme promettre ou avertir —, et l’acte perlocutoire — produire des effets, comme convaincre ou effrayer. Cette distinction décrit les dimensions de la parole ; elle ne constitue pas à elle seule une théorie morale de la responsabilité.",
           "III.2 La démontrer : la prémisse nouvelle"
         ],
         [
@@ -252,23 +252,23 @@
           "III.2 Ce qu’elle conserve"
         ],
         [
-          "Lorsque ma phrase a été comprise autrement que je ne l'avais prévu, une possibilité nouvelle demeure : écouter ce que l'autre a entendu, préciser la force de ce que je voulais dire, reconnaître l'effet produit. Je ne reviens pas avant les mots prononcés ; je transforme ce que je fais maintenant de la parole qui m'échappe.",
+          "Le locuteur doit répondre de l’acte qu’il a choisi et accompli, mais la portée de cette responsabilité dépend de ce qu’il pouvait prévoir et des possibilités de reprise. Il peut expliquer, rectifier ou reconnaître le tort causé ; il ne peut pas toujours annuler les effets.",
           "III.2 Définir la responsabilité après la parole prononcée"
         ],
         [
-          "Mais expliquer ne suffit pas toujours à réparer. Si une rumeur a détruit une réputation, reconnaître le tort peut ouvrir une enquête et une rectification publique ; cela ne garantit pas que tous oublieront. Répondre de sa parole est une action encore possible, non le pouvoir de défaire le passé. La distinction d’Austin permet de ne pas confondre l’acte accompli et ses effets : elle éclaire ce dont le locuteur répond, sans prétendre que tous les effets lui obéissent.",
+          "Phèdre ne peut être dite maîtresse de tous les effets de ses paroles. En V, 7, elle avoue la vérité à Thésée après la mort d’Hippolyte : elle assume enfin sa responsabilité, mais trop tard pour réparer le dommage.",
           "III.2 Éprouver l'objection décisive et consolider la preuve"
         ],
         [
-          "Nous n'avons donc pas la maîtrise entière du sens et des effets de nos paroles, mais nous pouvons répondre de ce que nous avons dit, rectifier et tenter de réparer : notre maîtrise est limitée, non supprimée.",
+          "Nous avons donc une maîtrise réelle mais limitée de nos paroles : nous contrôlons en partie leur formulation et accomplissons des actes dont nous devons répondre ; nous ne contrôlons pas entièrement les interprétations ni les effets. Répondre d’une parole peut conduire à l’expliquer, la rectifier ou reconnaître le tort causé, mais ne signifie pas que l’on puisse annuler ce qu’elle a produit.",
           "III.3 La réponse au sujet, avec son opérateur"
         ],
         [
-          "Phèdre n’a pu empêcher que son aveu soit entendu, ni que la calomnie lancée par Œnone se répande ; elle se rend pourtant maîtresse de ses paroles à la fin, lorsqu’elle avoue à Thésée l’innocence d’Hippolyte.",
+          "Phèdre ne prononce pas le nom d’Hippolyte, mais elle le désigne assez clairement pour qu’Œnone l’identifie. En V, 7, son aveu à Thésée reconnaît la vérité, mais Hippolyte est déjà mort : la responsabilité assumée ne répare pas le dommage.",
           "III.3 La réponse vérifiée sur le cas"
         ],
         [
-          "Reste la parole qui a déjà blessé ou tué, et qu’aucune reprise ne peut défaire.",
+          "Reste la parole dont les effets sont irréversibles : on peut en répondre sans pouvoir les défaire.",
           "III.3 Le reste : ce qui demande encore à être pensé"
         ]
       ]
@@ -277,15 +277,15 @@
       "CONCLUSION",
       [
         [
-          "Nous choisissons des mots sans maîtriser toutes leurs interprétations. Nous pouvons pourtant répondre de nos paroles en les expliquant, en reconnaissant leurs effets et, lorsque cela reste possible, en réparant le tort causé.",
+          "Nous maîtrisons partiellement la formulation de nos paroles et les actes que nous accomplissons en parlant ; nous ne contrôlons pas toutes leurs interprétations ni leurs effets. Nous devons répondre de ce que nous avons fait en parlant, dans la mesure de ce que nous pouvions prévoir et reprendre.",
           "Conclusion · la réponse, avec l’opérateur"
         ],
         [
-          "Phèdre perd sa parole en se taisant ; elle la retrouve en avouant.",
+          "Phèdre ne retrouve pas une maîtrise perdue : elle assume trop tard la responsabilité d’une parole qui a contribué à perdre Hippolyte.",
           "Conclusion · retour à la scène"
         ],
         [
-          "Mais que vaut cette maîtrise quand l’aveu vient trop tard pour sauver celui que la parole a perdu ?",
+          "Mais répondre de ses paroles ne signifie pas pouvoir réparer tout ce qu’elles ont produit.",
           "Conclusion · le reste en question"
         ]
       ]
