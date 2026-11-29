@@ -10,21 +10,21 @@
     "trois_reponses": "Spontanée : oui, elle doit servir ceux qui la financent. Contraire : non, elle ne doit que le vrai. Conciliation : la science cherche le vrai, la société en tire les usages (partage des rôles).",
     "conciliation_1_8bis": "Partage des rôles entre savants (vérité) et société (usages). Elle hésite sur la demande de Szilard en 1939 : le seul à savoir ce que la découverte rend possible est le savant, avant toute société ; le partage doit trancher sans raison qui décide de la publication.",
     "brouillon": {
-      "a": "Oui : la science vit du travail de tous ; ce que tous entretiennent doit leur servir.",
-      "b": "Ce droit est réel, mais on ne peut exiger un service qu’en sachant lequel, et l’utilité d’une vérité dépend de vérités encore inconnues.",
+      "a": "Oui : la science mobilise des ressources communes ; la société peut demander pourquoi elle choisit telle recherche plutôt qu’une autre.",
+      "b": "Ce droit de regard est réel, mais il ne permet pas d’exiger un résultat déterminé : l’utilité d’une vérité dépend souvent de vérités encore inconnues.",
       "c": "Il faut examiner ce qui, dans la science elle-même, produit les vérités qui serviront : sa norme propre, la vérité.",
       "d": "La fidélité au vrai est la condition même de l’utilité (Lyssenko) ; mais une norme propre ne règle que la recherche, non l’usage de ce qu’elle trouve.",
       "e": "L’une porte sur ce que la science rend, l’autre sur ce qu’elle cherche ; il reste à trouver jusqu’où l’utilité peut lui être imposée."
     },
-    "A": "La science doit être utile : la société peut exiger d’elle un service.",
-    "FA": "Conséquence ou fin (III.3), avec prémisse normative. 1. La recherche est prise sur le travail commun (E : fait). 2. Qui reçoit d’une communauté les moyens de son activité lui doit un retour, comme tout échange (E : réciprocité de l’échange, prémisse normative établie par la justice commutative). 3. Une recherche qui ne servirait jamais prélèverait sans rendre (E). Donc la communauté peut exiger qu’elle serve.",
-    "XA": "La société peut légitimement attendre de la science qu’elle serve, et c’est une raison de la soutenir.",
-    "YA": "Quelle recherche servira, condition pour exiger un service déterminé.",
-    "ZA": "FA juge la recherche par ce qu’elle doit rendre ; exiger un service suppose de le connaître d’avance, or l’utilité d’une vérité dépend de vérités à venir.",
+    "A": "La science doit être utile : la société peut demander des comptes sur les priorités et les moyens de la recherche.",
+    "FA": "Conséquence ou fin (III.3), avec prémisse normative. 1. Les moyens de la recherche sont en partie communs et limités (E : fait). 2. L’allocation de ressources communes doit pouvoir être justifiée devant ceux qui les rendent possibles et devant les autres besoins auxquels on renonce (E : principe de responsabilité dans l’emploi des ressources). 3. La collectivité peut donc demander pourquoi telle priorité mérite d’être soutenue. Cette exigence porte sur les orientations, non sur les conclusions scientifiques.",
+    "XA": "La société peut légitimement demander des comptes sur les priorités et les moyens de la recherche ; c’est une raison de la soutenir.",
+    "YA": "Quels résultats serviront effectivement, alors que leur utilité peut dépendre de vérités encore inconnues.",
+    "ZA": "FA établit un droit de regard sur les orientations ; il ne permet pas de prescrire un service déterminé, puisque l’utilité des découvertes dépend de ce qu’on ignore encore.",
     "type_LA": "condition non établie (la prévisibilité du service)",
-    "LA": "Le droit d’exiger un service ne permet donc pas encore d’établir quelle recherche servira, parce que ce qui servira dépend de ce qu’on ignore encore.",
-    "six_LA": "Mesure : XA écrit. Filiation : prémisse 2 (une dette se règle par un retour déterminé). Meilleur cas : même une recherche appliquée (vaccin) ne sait pas d’avance si elle aboutira. Absorption : FA répondrait « exigeons l’utilité probable » ; Hardy montre que la probabilité même échappe. Non-lacune : FA démontré, la limite reste. Calibration : « ne permet pas encore ».",
-    "T1": "Nous avons établi le droit de la société ; mais il ne permet pas encore de savoir ce qui servira, parce que l’utilité dépend de vérités à venir ; il faut donc examiner ce qui, dans la science, produit ces vérités (W). W déterminé par ZA : la condition manquante (la production de vérités futures) est interne à la science.",
+    "LA": "Le droit de demander des comptes sur les priorités ne permet donc pas encore d’établir quelle recherche servira, parce que ce qui servira dépend de ce qu’on ignore encore.",
+    "six_LA": "Mesure : XA écrit. Filiation : prémisse 2 (l’allocation de ressources communes doit être justifiée). Meilleur cas : même une recherche appliquée (vaccin) ne sait pas d’avance si elle aboutira. Absorption : FA répondrait « exigeons l’utilité probable » ; Hardy montre que l’utilité future ne se laisse pas fixer à l’avance. Non-lacune : FA démontré, la limite reste. Calibration : « ne permet pas encore ».",
+    "T1": "Nous avons établi le droit de la société de demander des comptes sur les priorités et les moyens ; mais ce droit ne permet pas de savoir quelles recherches serviront, parce que l’utilité dépend de vérités à venir ; il faut donc examiner ce qui, dans la science, produit ces vérités (W). W déterminé par ZA : la condition manquante (la production de vérités futures) est interne à la science.",
     "B": "La science ne doit, en tant que science, que le vrai ; c’est même ce qui la rend utile par surcroît. B conserve XA : le droit de la société n’est pas nié, il ne peut porter sur ce qu’elle découvre.",
     "FB": "Fonction propre (III.3, « Tirer le critère de la fonction propre »). 1. Une activité se juge à sa fonction propre, non au profit qu’on en tire (E : le médecin et le salaire). 2. La fonction propre de la science est d’établir ce qui est (E : définition fixée à l’étape 1). 3. Subordonner la réponse à une attente détruit l’établissement de ce qui est (E : Lyssenko). Indépendance : vaut sans la limite de A. Principe propre : la fonction propre.",
     "XB": "La vérité est la norme propre de la science, et la fidélité au vrai est la condition même de son utilité.",
@@ -38,26 +38,26 @@
     "soupcon_aporie": "aucun indice écrit ; régime ordinaire.",
     "chemins_echoues": "Chemin aporétique de l’ancienne copie (l’utilité détourne des vérités sans usage / les vérités deviennent pouvoirs) : soupçon sans indice ; écarté.",
     "dictionnaire": "non consulté.",
-    "phrase_mouvement": "A, parce que ce que tous financent doit servir, établit le droit d’exiger un service ; mais il ne permet pas de savoir ce qui servira, parce que l’utilité dépend de vérités à venir ; il faut donc examiner la science elle-même. B, parce que la fonction propre de la science est le vrai, établit que la vérité est sa norme et la condition de son utilité ; mais non ce qu’elle doit aux usages, parce qu’une fonction ne règle que l’activité. Or aucun ne dit où passe la frontière ; il reste donc le critère.",
-    "probleme_directeur": "Jusqu’où la science doit-elle être utile, si l’utilité peut lui être exigée et si sa seule norme interne est le vrai ?",
-    "problematique": "S’il est légitime d’attendre de la science qu’elle serve ceux qui la font vivre, et si elle n’est science qu’en disant ce qui est, doit-elle être utile, quand l’utilité lui demande de taire ce qu’elle sait ou de trouver ce qu’on espère ?",
-    "forme_problematique": "G3 (deux protases d’acquis, interrogation sur le cas où ils divergent ; « doit-elle » conservé). Reconstruction : on part du droit de la société, on bute sur l’imprévisible, on examine la norme du vrai, on bute sur les usages ; la III doit tracer la frontière. Relecture : aucune modalité ajoutée.",
-    "critere": "Sur la demande de Szilard, une solution devra dire si la science doit servir, conserver le droit de la société et la norme du vrai, expliquer pourquoi l’un ne pouvait désigner d’avance le service et l’autre ne disait rien des usages, et fournir le critère de la frontière.",
+    "phrase_mouvement": "A, parce que la recherche mobilise des ressources communes, établit le droit de demander des comptes sur ses priorités ; mais ce droit ne permet pas de savoir quelles recherches serviront, parce que l’utilité dépend de vérités à venir ; il faut donc examiner la science elle-même. B, parce que la fonction propre de la science est le vrai, établit que la vérité est sa norme et la condition de son utilité ; mais non ce qu’elle doit aux usages, parce qu’une fonction ne règle que l’activité. Or aucun ne dit comment articuler priorités, conclusions et diffusion ; il reste donc le critère.",
+    "probleme_directeur": "Jusqu’où la science doit-elle être utile, si la société peut demander des comptes sur les priorités et si la vérité est sa norme propre ?",
+    "problematique": "La science doit-elle répondre aux besoins humains, et jusqu’où cette exigence peut-elle aller sans commander ses résultats ni le silence sur ses découvertes ?",
+    "forme_problematique": "Question unique qui conserve « doit-elle » et fait apparaître la tension entre service rendu aux besoins humains, autonomie des conclusions et responsabilité de la diffusion. Reconstruction : le désaccord de Szilard et Joliot montre que la vérité d’un résultat et la décision de le publier n’obéissent pas au même critère.",
+    "critere": "Sur la demande de Szilard, une solution devra préserver le droit collectif de débattre des priorités, l’autonomie des conclusions scientifiques et la responsabilité concernant la diffusion ; elle expliquera pourquoi le premier ne peut désigner d’avance les résultats utiles et pourquoi la seconde ne décide pas seule des usages.",
     "contrainte_scene": "montrer une découverte exacte et une demande de la soumettre à son usage.",
     "III": {
       "operation": "critère de frontière (III.7 a).",
-      "III1": "Distinguer, dans une recherche, ce qu’elle demande (question, moyens, diffusion) et ce qu’elle trouve (la réponse) : l’utilité peut régler le premier, jamais le second.",
-      "III2": "Le choix des priorités engage des ressources communes et relève d’une délibération sur les fins ; la conclusion doit répondre aux faits et aux preuves. Un essai clinique peut décevoir ceux qui l’ont financé : le résultat ne se décide pas à l’avance. Explique LA (l’utilité ne peut fixer les résultats inconnus) et LB (la fidélité au vrai ne décide pas des priorités ni de la diffusion).",
-      "III3": "La science doit être utile en ce que les priorités et la diffusion peuvent être débattues au regard du bien commun, non en ce que l’utilité dicterait le vrai. Le désaccord entre Szilard et Joliot montre que la diffusion engage une responsabilité distincte du jugement scientifique. Reste : la connaissance elle-même comme danger.",
-      "tests": "Cas témoin : la III distingue la proposition de Szilard et le refus de Joliot du jugement sur la vérité (le désaccord porte sur la faisabilité et les conséquences du secret), ce que ni A, ni B, ni le partage ne faisaient. Second cas : Lyssenko (l’utilité commande la réponse : illégitime). Restitution : oui. Rechute : le reste ne redit ni LA ni LB. Test propre : frontière définie indépendamment des deux thèses (par la différence entre décider et constater). Report : la question ne se repose pas pour la diffusion, réglée par le bien commun. Acquis nouveau : la distinction question / réponse, prémisse qu’aucune partie n’établissait ; nécessaire à la décision. Contrôle renforcé : Comparer « utilité exigée des résultats », « liberté sans responsabilité » et « choix public des orientations sans censure des conclusions » ; préserver la recherche fondamentale. Audit : gestes C6, O5, N7, O15, E5. Alternatives : Science au service immédiat (peut falsifier) / liberté scientifique sans dette (nie choix collectifs) / débat sur questions, moyens et usages sans commander les résultats (retenu)."
+      "III1": "Pour savoir jusqu’où l’utilité peut être exigée, il faut distinguer trois décisions : quelles questions une société choisit de financer, quelles réponses l’enquête établit, et comment les résultats sont diffusés ou employés. Ces décisions n’obéissent pas au même critère : le choix des priorités engage des fins communes ; la conclusion dépend des faits et des preuves ; la diffusion engage une responsabilité envers ceux qu’un savoir peut affecter.",
+      "III2": "La frontière se justifie par la nature des décisions. Choisir une priorité engage des ressources communes et relève d’une délibération sur les fins ; établir un résultat oblige à répondre des faits et des preuves. Un essai clinique peut décevoir ceux qui l’ont financé : déclarer un traitement efficace ne relève pas de la volonté collective. Diffuser le résultat soulève encore une autre question : qui peut en faire usage, avec quels risques et sous quelles garanties ? Cette distinction conserve le droit collectif d’orienter la recherche sans lui donner le pouvoir de commander ses conclusions. Elle corrige aussi la seconde thèse : protéger l’autonomie du jugement scientifique ne dispense pas de répondre des conditions dans lesquelles les découvertes sont rendues publiques et deviennent des moyens d’action. Mais le choix des questions ne doit pas être limité à ce qui promet un résultat prochain. Une recherche apparemment inutile peut révéler une possibilité que personne ne savait demander. Et le danger d’un résultat ne suffit pas, à lui seul, à justifier son secret : il faut encore établir que la restriction est possible, efficace et proportionnée. La responsabilité porte donc sur des décisions précises, non sur une condamnation générale du savoir.",
+      "III3": "La science doit être utile en ce que la collectivité peut discuter ses priorités et les conditions de diffusion de ses résultats ; elle ne doit pas l’être au sens où l’utilité dicterait ses conclusions. Le vrai règle ce qui peut être affirmé ; la responsabilité règle, avec d’autres raisons, ce qu’il convient de faire de ce savoir. Le cas de Szilard et Joliot montre que la vérité d’un résultat ne règle pas sa diffusion. Au printemps 1939, Szilard proposa de retarder la publication des résultats sur les neutrons secondaires ; Joliot refusa notamment parce qu’un accord entre quelques équipes ne garantissait pas que les autres laboratoires garderaient le silence. Leur désaccord portait sur la faisabilité et les conséquences du secret, non sur l’exactitude des résultats : la décision de publier ne se déduit donc pas de la seule norme de vérité. Reste le cas où la connaissance elle-même donne à certains un pouvoir dangereux. Il faut alors juger non seulement la liberté de chercher et la responsabilité de diffuser, mais aussi les conditions politiques qui rendent un usage incontrôlable.",
+      "tests": "Cas témoin : la III distingue le choix des priorités, l’établissement des résultats et la décision de diffusion ; elle explique ainsi le désaccord de Szilard et Joliot sans le réduire à un conflit sur la vérité. Second cas : Lyssenko (l’utilité politique commande la conclusion : illégitime). Restitution : oui. Rechute : le reste ne redit ni LA ni LB. Test propre : chaque décision reçoit son critère propre — délibération sur les fins, preuve pour les conclusions, responsabilité proportionnée pour la diffusion. Report : le cas de la connaissance dangereuse demeure ouvert, sans justifier d’avance le secret. Acquis nouveau : la distinction entre priorité, conclusion et diffusion, nécessaire à la décision. Alternatives : science au service immédiat (peut falsifier) / liberté scientifique sans responsabilité (ignore les usages) / choix public des priorités, autonomie des conclusions et examen responsable de la diffusion (retenu)."
     },
     "candidats_III": [
       {
         "id": "retenue",
         "operation": "Critère de frontière",
-        "proposition": "L’utilité peut régler les questions et la diffusion d’une recherche, jamais ses réponses.",
+        "proposition": "La collectivité peut débattre des priorités et des moyens ; les résultats doivent être établis par les preuves ; la diffusion et les usages appellent une responsabilité distincte, proportionnée aux risques.",
         "verdict": "retenue",
-        "raison": "Conserve le droit de la société et la norme du vrai, décide le cas de Szilard."
+        "raison": "Cette distinction conserve le droit collectif d’orienter la recherche, protège l’autonomie du jugement scientifique et traite le cas de Szilard sans déduire la décision de publier de la seule vérité du résultat."
       },
       {
         "id": "ordre",
@@ -81,7 +81,7 @@
         "raison": "Retombe sur l’imprévisibilité de la première partie."
       }
     ],
-    "generateur": "figure : la frontière ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B2 ; annonce N4.",
+    "generateur": "figure : la frontière entre priorité, conclusion et diffusion ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B2 ; annonce N4.",
     "scene": "Szilard demande en 1939 à Joliot de ne pas publier la multiplication des neutrons dans la fission ; l’équipe de Joliot publie (Nature, mars-avril 1939). Verdict : homologue. Retour : la III décide la demande.",
     "statut": {
       "problematique": "suffisamment justifiée",
@@ -90,20 +90,20 @@
     "ouvertures_de_pensee": {
       "I": "La recherche utilise des moyens communs ; la société peut donc demander compte de leur emploi et des conséquences de l'activité scientifique, sans être déjà autorisée à décider de ses résultats.",
       "II": "L'affaire Lyssenko distingue alors deux services possibles : répondre à une attente politique et établir ce qui est. Une science soumise à la première exigence peut perdre la capacité de remplir la seconde.",
-      "III": "En distinguant les questions qu'on décide d'étudier des réponses qu'on découvre, on rend compatibles deux exigences qu'on croyait opposées. Une société peut financer la recherche d'un vaccin ; elle ne peut pas décider à l'avance s'il fonctionne. Cette frontière ouvre une discussion publique sur les priorités sans faire voter la vérité. Portée : Priorités discutables et résultats libres, avenir inconnu de la recherche préservé.",
+      "III": "En distinguant les priorités qu’une société peut débattre, les résultats que seules les preuves établissent et les conditions de diffusion qui engagent une responsabilité, on rend compatibles plusieurs exigences sans les confondre. Une société peut financer la recherche d’un vaccin ; elle ne peut pas décider à l’avance s’il fonctionne. Elle doit cependant examiner les risques que sa diffusion rend possibles. Portée : priorités discutables, conclusions libres, usages responsables et avenir inconnu de la recherche préservé.",
       "statut": "Test V1.1 : possibilité construite, justification, coût et reste explicités."
     }
   },
   "citations": [
     {
-      "texte": "Tous les humains ont par nature le désir de savoir.",
-      "auteur": "Aristote",
-      "oeuvre": "Métaphysique",
-      "lieu": "livre A, 1, 980a21",
-      "edition": "Œuvres complètes, dir. Pierre Pellegrin, Flammarion, 2014",
-      "verification": "œuvre fournie, phrase retrouvée mot pour mot",
+      "texte": "En désignant les objets par leur utilité, elle s’interdit de les connaître.",
+      "auteur": "Gaston Bachelard",
+      "oeuvre": "La Formation de l’esprit scientifique",
+      "lieu": "Chapitre I, « La notion d’obstacle épistémologique »",
+      "edition": "Gaston Bachelard, La Formation de l’esprit scientifique, Vrin, 1938, chap. I, p. 14.",
+      "verification": "Citation exacte, vérifiée dans le texte intégral de l’édition Vrin de 1938, au chapitre I, p. 14.",
       "regime": "citation exacte",
-      "fonction": "II.2 : faire voir que savoir est une fin désirée pour elle-même ; la preuve (fonction propre) tient sans elle."
+      "fonction": "II.2 : montrer que la réduction de la connaissance à l’utilité immédiate constitue un obstacle épistémologique."
     }
   ],
   "copy": [
@@ -131,7 +131,7 @@
           "Introduction · les deux réponses, leur raison, ce qu’elles ne permettent pas encore"
         ],
         [
-          "S’il est légitime d’attendre de la science qu’elle serve ceux qui la font vivre, et si elle n’est science qu’en disant ce qui est, doit-elle être utile, quand l’utilité lui demande de taire ce qu’elle sait ou de trouver ce qu’on espère ?",
+          "La science doit-elle répondre aux besoins humains, et jusqu’où cette exigence peut-elle aller sans commander ses résultats ni le silence sur ses découvertes ?",
           "Introduction · la problématique : une seule question, qui garde « doit-elle »"
         ],
         [
@@ -144,7 +144,7 @@
       "I. LE SAVOIR VIT DU TRAVAIL DE TOUS",
       [
         [
-          "La science doit être utile, car elle n’est pas l’affaire d’un esprit solitaire : laboratoires, instruments, années de formation, tout cela est pris sur le travail commun.",
+          "La science doit être utile, car elle mobilise des ressources communes dont elle doit pouvoir justifier l’emploi.",
           "I.1 Ouvrir une première manière de penser"
         ],
         [
@@ -152,19 +152,19 @@
           "I.1 Ce qu’elle sauve"
         ],
         [
-          "Celui qui reçoit d’une communauté les moyens de son activité contracte envers elle une dette, comme tout échange en crée une.",
-          "I.2 La fonder : une prémisse normative, la réciprocité"
+          "Les moyens d’une société sont limités. Soutenir une recherche, c’est choisir de ne pas consacrer ces mêmes ressources à d’autres besoins. La collectivité peut donc demander pourquoi une priorité mérite d’être financée et quel bien elle vise. Ce droit porte sur les orientations et les moyens, non sur la vérité des résultats.",
+          "I.2 La fonder : la responsabilité dans l’emploi des ressources communes"
         ],
         [
-          "Une communauté finance des laboratoires et assume parfois les risques des découvertes. Il est donc juste qu'elle puisse demander pourquoi telle recherche mérite des moyens. Mais de ce droit de questionner une priorité ne suit pas le pouvoir de fixer le résultat souhaité.",
-          "I.2 Fonder la responsabilité envers la communauté"
+          "Une communauté peut demander aux chercheurs d’expliquer pourquoi ils consacrent des moyens à telle question plutôt qu’à telle autre. Elle ne peut pas exiger que l’expérience confirme le résultat qu’elle espère : ce serait déjà décider à la place de l’enquête.",
+          "I.2 Délimiter le droit de regard collectif"
         ],
         [
-          "Ce fondement établit un droit réel : la société peut attendre de la science qu’elle serve, et c’est une raison de la soutenir.",
+          "Ce fondement établit que la société peut demander des comptes sur les priorités de la recherche et les moyens qu’elle mobilise.",
           "I.3 L’éprouver : ce qu’il établit"
         ],
         [
-          "Mais il juge la recherche par ce qu’elle doit rendre, et l’on n’exige un service qu’en sachant lequel : or l’utilité d’une vérité dépend de vérités qui ne sont pas encore connues.",
+          "Mais il ne permet pas encore de savoir quelles recherches serviront effectivement : l’utilité d’une vérité dépend souvent de vérités qui ne sont pas encore connues.",
           "I.3 Ce qu’il ne permet pas encore, et pourquoi"
         ],
         [
@@ -172,7 +172,7 @@
           "I.3 Le cas qui le montre"
         ],
         [
-          "Le droit d’exiger un service ne permet donc pas encore d’établir quelle recherche servira, parce que ce qui servira dépend de ce qu’on ignore encore.",
+          "Le droit de demander des comptes sur les priorités ne permet donc pas encore d’établir quelle recherche servira, parce que ce qui servira dépend de ce qu’on ignore encore.",
           "I.3 La portée et le manque du premier fondement"
         ],
         [
@@ -193,16 +193,20 @@
           "II.1 Ce qu’elle conserve de la première"
         ],
         [
-          "Une activité se juge à sa fonction propre, comme le médecin à la guérison et non au salaire ; celle de la science est d’établir ce qui est, quel qu’en soit l’usage, et Aristote ouvre la Métaphysique par ce constat : « Tous les humains ont par nature le désir de savoir. »",
-          "II.2 La fonder par la fonction propre ; citation qui fait voir que savoir est une fin"
+          "Une activité se juge à sa fonction propre, non au profit qu’on en tire : le médecin soigne selon ce que son art exige, même si le malade espère autre chose. La science, elle, doit établir ce qui est. Sa recherche ne peut donc tenir une conclusion pour vraie parce qu’elle serait utile ; elle doit la soumettre aux faits et aux raisons qui la justifient.",
+          "II.2 La fonder par la fonction propre de la recherche"
         ],
         [
-          "Lorsque l’Union soviétique exigea de la biologie qu’elle promette des récoltes, Lyssenko lui fournit des théories conformes à cette attente, et les récoltes ne vinrent pas.",
-          "II.2 Le cas qui éprouve le principe"
+          "L’affaire Lyssenko montre ce qui arrive lorsque cette exigence est renversée : en Union soviétique, la doctrine biologique soutenue par le pouvoir fut imposée comme vérité officielle, tandis que la génétique concurrente était disqualifiée et ses défenseurs persécutés. La recherche ne servait plus à éprouver une thèse ; elle devait confirmer une décision politique.",
+          "II.2 Le cas qui éprouve le renversement de la norme"
         ],
         [
-          "Si une théorie doit confirmer d'avance ce qu'un pouvoir veut entendre, on ne recherche plus une vérité : on cherche une approbation. La science peut rendre service précisément parce qu'elle accepte de découvrir des faits décevants.",
-          "II.2 Distinguer vérité recherchée et attente politique"
+          "Lorsque l’attente politique décide d’avance de la conclusion, l’enquête perd sa fonction : elle ne cherche plus ce qui est, mais l’approbation de ce qu’on a décidé. La fidélité au vrai n’est donc pas un luxe désintéressé ; elle est la condition pour que la science puisse corriger les attentes, y compris celles de la société qui la finance.",
+          "II.2 L’inférence : la vérité comme condition de correction"
+        ],
+        [
+          "Bachelard formule précisément le danger : « En désignant les objets par leur utilité, elle s’interdit de les connaître. » L’opinion substitue alors le besoin à la question ; l’exigence d’un résultat utile peut déformer de l’intérieur l’acte même de connaître, avant même qu’un pouvoir impose une conclusion.",
+          "II.2 Bachelard : l’utilité immédiate comme obstacle à la connaissance"
         ],
         [
           "Cette raison établit que la vérité est la norme propre de la science, et même la condition de son utilité.",
@@ -223,38 +227,38 @@
       ]
     ],
     [
-      "III. L’UTILITÉ PEUT CHOISIR LES QUESTIONS, NON LES RÉPONSES",
+      "III. PRIORITÉS, VÉRITÉ ET RESPONSABILITÉ DE LA DIFFUSION",
       [
         [
-          "Pour savoir jusqu’où l’utilité peut être exigée, il faut distinguer dans une recherche ce qu’elle demande et ce qu’elle trouve : la question qu’on pose, les moyens qu’on y consacre, la diffusion des résultats d’un côté, la réponse obtenue de l’autre.",
+          "Pour savoir jusqu’où l’utilité peut être exigée, il faut distinguer trois décisions : quelles questions une société choisit de financer, quelles réponses l’enquête établit, et comment les résultats sont diffusés ou employés. Ces décisions n’obéissent pas au même critère : le choix des priorités engage des fins communes ; la conclusion dépend des faits et des preuves ; la diffusion engage une responsabilité envers ceux qu’un savoir peut affecter.",
           "III.1 Effectuer le déplacement nécessaire"
         ],
         [
-          "L’utilité peut légitimement commander les premiers, jamais la seconde : on peut choisir de chercher un vaccin plutôt qu’autre chose, non décider de ce que l’expérience montrera.",
+          "L’utilité peut donc orienter les priorités, sans dicter les réponses ; quant à la diffusion, elle ne relève ni d’une liberté sans limite ni d’une censure automatique : elle demande un jugement distinct sur les risques, les destinataires et les possibilités réelles de contrôle.",
           "III.1 Le critère énoncé"
         ],
         [
-          "La frontière se justifie par la nature des deux décisions. Choisir une priorité engage des ressources communes et relève d’une délibération sur les fins ; établir un résultat oblige à répondre des faits et des preuves. Un essai clinique peut décevoir ceux qui l’ont financé : déclarer un traitement efficace ne relève pas de la volonté collective, mais des résultats de l’enquête.",
+          "La frontière se justifie par la nature des décisions. Choisir une priorité engage des ressources communes et relève d’une délibération sur les fins ; établir un résultat oblige à répondre des faits et des preuves. Un essai clinique peut décevoir ceux qui l’ont financé : déclarer un traitement efficace ne relève pas de la volonté collective. Diffuser le résultat soulève encore une autre question : qui peut en faire usage, avec quels risques et sous quelles garanties ?",
           "III.2 La démontrer : pourquoi la frontière passe là"
         ],
         [
-          "Cette frontière conserve le droit collectif d’orienter la recherche sans lui donner le pouvoir de commander ses conclusions. Elle corrige la première thèse, qui confondait responsabilité publique et contrôle du vrai, et la seconde, qui protégeait la conclusion sans répondre des priorités ni de la diffusion.",
+          "Cette distinction conserve le droit collectif d’orienter la recherche sans lui donner le pouvoir de commander ses conclusions. Elle corrige aussi la seconde thèse : protéger l’autonomie du jugement scientifique ne dispense pas de répondre des conditions dans lesquelles les découvertes sont rendues publiques et deviennent des moyens d’action.",
           "III.2 Ce qu’il conserve et ce qu’il explique"
         ],
         [
-          "Mais le choix des questions ne doit pas être limité à ce qui promet un résultat prochain. Une recherche apparemment inutile peut révéler une possibilité que personne ne savait demander. Préserver de telles enquêtes n'annule pas la responsabilité publique ; cela évite que l'utilité connue aujourd'hui ferme les découvertes de demain.",
+          "Mais le choix des questions ne doit pas être limité à ce qui promet un résultat prochain. Une recherche apparemment inutile peut révéler une possibilité que personne ne savait demander. Et le danger d’un résultat ne suffit pas, à lui seul, à justifier son secret : il faut encore établir que la restriction est possible, efficace et proportionnée. La responsabilité porte donc sur des décisions précises, non sur une condamnation générale du savoir.",
           "III.2 Objection forte et détermination de la portée"
         ],
         [
-          "La science doit donc être utile, en ce que ses questions et la diffusion de ses résultats peuvent être réglées par le bien de ceux qui la font vivre, mais non en ce que l’utilité dirait ce qui est vrai.",
+          "La science doit être utile en ce que la collectivité peut discuter ses priorités et les conditions de diffusion de ses résultats ; elle ne doit pas l’être au sens où l’utilité dicterait ses conclusions. Le vrai règle ce qui peut être affirmé ; la responsabilité règle, avec d’autres raisons, ce qu’il convient de faire de ce savoir.",
           "III.3 La réponse au sujet, avec son opérateur"
         ],
         [
-          "Le cas de Szilard et Joliot montre que la vérité d’un résultat ne règle pas sa diffusion. Au printemps 1939, Szilard proposa de retarder la publication des résultats sur les neutrons secondaires ; Joliot refusa notamment parce qu’un accord entre quelques équipes ne garantissait pas que les autres laboratoires garderaient le silence. Leur désaccord portait sur la faisabilité et les conséquences du secret, non sur l’exactitude des résultats.",
+          "Le cas de Szilard et Joliot montre que la vérité d’un résultat ne règle pas sa diffusion. Au printemps 1939, Szilard proposa de retarder la publication des résultats sur les neutrons secondaires ; Joliot refusa notamment parce qu’un accord entre quelques équipes ne garantissait pas que les autres laboratoires garderaient le silence. Leur désaccord portait sur la faisabilité et les conséquences du secret, non sur l’exactitude des résultats : la décision de publier ne se déduit donc pas de la seule norme de vérité.",
           "III.3 La réponse vérifiée sur le cas"
         ],
         [
-          "Reste le cas où c’est la connaissance elle-même, et non sa diffusion, qui est un danger, parce que celui qui la possède peut en user seul.",
+          "Reste le cas où la connaissance elle-même donne à certains un pouvoir dangereux. Il faut alors juger non seulement la liberté de chercher et la responsabilité de diffuser, mais aussi les conditions politiques qui rendent un usage incontrôlable.",
           "III.3 Le reste : ce qui demande encore à être pensé"
         ]
       ]
@@ -287,6 +291,16 @@
       "claim": "En 1940, Hardy estimait très improbable que la théorie des nombres serve à des fins militaires avant de nombreuses années ; la cryptographie a ensuite donné à cette théorie des usages militaires importants.",
       "source": "G. H. Hardy, A Mathematician’s Apology (1940), Cambridge University Press, chapitre 28, pp. 139–143 ; Philip N. Klein, A Cryptography Primer, Cambridge University Press, préface.",
       "verification": "Le texte de Hardy formule explicitement cette prévision limitée dans le temps ; Cambridge University Press rappelle que la cryptographie a ensuite fait de la théorie des nombres une technologie importante."
+    },
+    {
+      "claim": "Bachelard argues that opinion prevents knowledge by designating objects according to their utility.",
+      "source": "Gaston Bachelard, La Formation de l’esprit scientifique (1938), chapter I, 'La notion d’obstacle épistémologique'.",
+      "verification": "La phrase exacte est vérifiée dans le texte intégral ; elle se trouve au chapitre I, p. 14 de l’édition Vrin de 1938."
+    },
+    {
+      "claim": "En août 1948, la session de l’Académie soviétique des sciences agricoles imposa la doctrine de Lyssenko, entraînant l'interdiction de la génétique et la répression de chercheurs.",
+      "source": "Svetlana A. Borinskaya, Andrei I. Ermolaev et Eduard I. Kolchinsky, “Lysenkoism Against Genetics: The Meeting of the Lenin All-Union Academy of Agricultural Sciences of August 1948, Its Background, Causes, and Aftermath”, Genetics, vol. 212, no 1, 2019, pp. 1–12, DOI 10.1534/genetics.118.301413.",
+      "verification": "L’article historique décrit l’imposition politique de la doctrine, l’interdiction de la recherche génétique après la session d’août 1948 et les conséquences pour les chercheurs. Il ne réduit pas l’épisode à un simple échec de rendement agricole."
     }
   ]
 }
