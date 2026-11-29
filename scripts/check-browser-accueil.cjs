@@ -8,7 +8,7 @@ const root=path.resolve(process.argv[2]||'.');const server=http.createServer((re
  await page.goto(base+'index.html');assert.equal(await page.locator('main h1').count(),1);assert.equal(await page.locator('main>p').count(),1);assert.equal(await page.locator('main>p').evaluate(e=>getComputedStyle(e).textAlign),'justify');
  assert.match(await page.locator('main>p').innerText(),/vraies annales.*progression guidée.*rédaction autonome/);assert.match(await page.locator('main>p').innerText(),/excellence/);
  assert.equal(await page.locator('main a,main button,main input,main select,main textarea,main details').count(),0,'Le contenu principal présente le site sans ajouter un autre parcours');
- assert((await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth))<=1);await page.screenshot({path:path.join(captures,'accueil-minimal-'+width+'.png'),fullPage:true});
+ assert((await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth))<=1);if(width>=761){const clips=await page.locator('.nav-portals .portal>span').evaluateAll(es=>es.filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.textContent));assert.deepEqual(clips,[],'Intitulé de rubrique tronqué');}await page.screenshot({path:path.join(captures,'accueil-minimal-'+width+'.png'),fullPage:true});
  for(const href of ['/bac.html','/brevet.html','/methodes.html','/enseignants.html','/bibliotheque.html']){
   await page.goto(base+'index.html');let link;
   if(width<761){await page.getByRole('button',{name:'Menu',exact:true}).click();link=page.locator('#mobile-nav a[href$="'+href.slice(1)+'"]');}
