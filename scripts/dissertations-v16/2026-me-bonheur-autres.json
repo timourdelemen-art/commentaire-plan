@@ -104,27 +104,17 @@
       "edition": "trad. Alain Renaut, GF-Flammarion",
       "verification": "œuvre fournie, passage retrouvé mot pour mot",
       "regime": "citation exacte",
-      "fonction": "I.2 : fixer la définition sur laquelle repose la première réponse ; la preuve est écrite ensuite."
+      "fonction": "I.2 : fixer la définition du bonheur ; III.2 : distinguer la règle de prudence orientée vers le bonheur et la loi morale qui concerne la dignité d’en être heureux."
     },
     {
-      "texte": "« personne ne choisirait de posséder tous les biens en étant seul »",
+      "texte": "Aristote juge étrange d’attribuer tous les biens à l’homme heureux sans lui reconnaître des amis ; nul ne choisirait de posséder tous les biens à condition de vivre seul.",
       "auteur": "Aristote",
       "oeuvre": "Éthique à Nicomaque",
       "lieu": "IX, 9, 1169b",
-      "edition": "Œuvres complètes, dir. Pierre Pellegrin, Flammarion, 2014",
-      "verification": "Passage d’Aristote, Éthique à Nicomaque IX, 9, 1169b17–19 : le texte soutient que même l’homme heureux ne choisirait pas une possession solitaire des biens. La citation est traduite ici au plus près du sens ; vérifier la formulation littérale dans l’édition Pellegrin avant de la présenter comme citation mot à mot.",
-      "regime": "traduction de travail, non citation littérale certifiée",
+      "edition": "Œuvres complètes, dir. Pierre Pellegrin, Flammarion, 2014 ; référence Bekker 1169b17–19",
+      "verification": "Paraphrase contrôlée du passage IX, 9, 1169b17–19. La formulation française n’est pas présentée comme une citation littérale ; la référence Bekker permet de retrouver le texte.",
+      "regime": "paraphrase référencée",
       "fonction": "II.2 : établir que le bonheur humain n’est pas une possession solitaire et que la vie commune compte parmi les biens naturels ; ne pas lui faire prouver que toute souffrance d’autrui entre dans notre bonheur."
-    },
-    {
-      "texte": "« La loi pratique qui prend pour mobile le bonheur, je l'appelle pragmatique (règle de prudence) ; en revanche, celle qui [...] ne prend pour mobile que le fait d'être digne du bonheur, je l'appelle morale (loi morale). »",
-      "auteur": "Kant",
-      "oeuvre": "Critique de la raison pure",
-      "lieu": "Canon de la raison pure, A 806 / B 834",
-      "edition": "trad. Alain Renaut, GF-Flammarion, 2021",
-      "verification": "Texte retrouvé dans l’édition fournie par l’utilisateur ; citation exacte selon cette traduction.",
-      "regime": "citation exacte",
-      "fonction": "III.2 : distinguer la recherche du bonheur et la question morale de la dignité d’en être heureux ; ne pas confondre possibilité psychologique et justification."
     }
   ],
   "copy": [
@@ -214,7 +204,7 @@
           "II.1 Ce qu’elle conserve"
         ],
         [
-          "L’homme vit avec d’autres, et Aristote rappelle qu’il serait étrange de concevoir le bonheur comme une vie solitaire : « personne ne choisirait de posséder tous les biens en étant seul » (Éthique à Nicomaque, IX, 9, 1169b).",
+          "Aristote juge étrange d’attribuer tous les biens à l’homme heureux sans lui reconnaître des amis : nul ne choisirait de posséder tous les biens à condition de vivre seul (Éthique à Nicomaque, IX, 9, 1169b).",
           "II.2 La fonder par la nature relationnelle du bien humain ; citation qui en donne la prémisse"
         ],
         [
