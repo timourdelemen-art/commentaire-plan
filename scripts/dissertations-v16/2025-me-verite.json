@@ -114,6 +114,16 @@
       "verification": "œuvre fournie, passage retrouvé mot pour mot",
       "regime": "citation exacte, reprise en III dans un autre emploi, signalé",
       "fonction": "III.1 : la formule est reprise pour dire que la vérité agit comme norme ; l’emploi diffère de Spinoza, qui l’entend de l’idée possédée, et la copie le signale."
+    },
+    {
+      "texte": "l’amitié, la haine ou l’intérêt personnel",
+      "auteur": "Aristote",
+      "oeuvre": "Rhétorique",
+      "lieu": "I, 1, 1354b10-15",
+      "edition": "Œuvres complètes, dir. Pierre Pellegrin, Flammarion, 2014",
+      "verification": "Passage contrôlé dans le texte intégral des Œuvres complètes : Aristote explique que l’amitié, la haine ou l’intérêt personnel peuvent intervenir dans le jugement du juré ; son plaisir ou son déplaisir personnels obscurcissent alors son discernement de ce qui est vrai. Le fragment cité est littéral.",
+      "regime": "citation littérale, fragment bref",
+      "fonction": "II.2 : montrer que la vérité d’une preuve ne garantit pas à elle seule les conditions de son accueil ; les intérêts et affects du juge peuvent troubler son jugement."
     }
   ],
   "copy": [
@@ -207,11 +217,11 @@
           "II.2 La fonder par les faits : vrai et prouvé divergent"
         ],
         [
-          "L'accueil d'une proposition dépend des preuves qu'on possède alors. On peut avoir raison trop tôt et disposer de mauvais arguments ; on peut aussi convaincre avec des raisons séduisantes mais fausses. L'adhésion ne mesure donc pas directement la vérité.",
+          "L'accueil d'une proposition dépend des preuves qu'on possède alors. On peut avoir raison trop tôt et disposer de mauvais arguments ; on peut aussi convaincre avec des raisons séduisantes mais fausses. Aristote remarque que, chez le juré, « l’amitié, la haine ou l’intérêt personnel » peuvent obscurcir le discernement de ce qui est vrai. La valeur d'une preuve ne suffit donc pas à garantir qu'elle sera reçue sans préjugé : il faut aussi examiner les conditions dans lesquelles elle est entendue. L'adhésion ne mesure donc pas directement la vérité.",
           "II.2 Distinguer la vérité de la persuasion effective"
         ],
         [
-          "Cette raison établit qu’une vérité sans preuve ne convainc pas, et qu’une erreur bien argumentée convainc.",
+          "Cette raison établit qu’une vérité sans preuve ne convainc pas, et qu’une erreur bien argumentée convainc ; elle montre aussi qu’une preuve exacte peut échouer faute d’être reçue.",
           "II.3 L’éprouver : ce qu’elle établit"
         ],
         [
