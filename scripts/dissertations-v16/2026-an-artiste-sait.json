@@ -25,53 +25,53 @@
     "LA": "La connaissance des moyens ne permet donc pas encore d’expliquer ce qui fait réussir l’œuvre, parce qu’aucune règle connue d’avance ne la contient.",
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 1 (moyen → effet connu). Meilleur cas : le plus savant des harmonistes n’en déduit pas la phrase qui tient la salle. Absorption : FA dirait « la réussite est un effet de plus » ; alors tout technicien appliqué réussirait. Non-lacune : oui. Calibration : « ne permet pas encore d’expliquer ».",
     "T1": "Nous avons établi que l’artiste connaît ses moyens ; mais cela n’explique pas la réussite, parce que ce savoir ne contient que des règles connues d’avance ; il faut donc examiner d’où vient ce qui fait l’œuvre (W : cause ou genèse de l’inexpliqué, III.5).",
-    "B": "Ce qui fait l’œuvre, l’artiste ne le sait pas d’avance : il le découvre en faisant. B conserve XA (le métier n’est pas nié).",
-    "FB": "Condition de possibilité (III.3). 1. Une œuvre nouvelle n’est pas l’application d’une règle connue, sinon elle ne serait pas nouvelle (E : définition de l’originalité). 2. Ce qui n’est pas déduit d’une règle connue ne peut être su avant d’être produit (E). Donc ce qui fait l’œuvre ne peut être su d’avance. Indépendance : vaut sans la limite de A. Principe propre : l’originalité.",
-    "XB": "L’originalité de l’œuvre ne sort d’aucun savoir préalable.",
+    "B": "Ce qui fait la singularité d’une œuvre de beaux-arts ne se déduit pas d’une règle déterminée connue d’avance : l’artiste découvre en faisant la forme qui convient. B conserve XA (le métier n’est pas nié).",
+    "FB": "Condition de possibilité (III.3). 1. Pour Kant, le jugement sur la beauté d’une œuvre de beaux-arts ne se déduit pas d’une règle déterminée fondée sur un concept. 2. Le génie donne sa règle à l’art : l’originalité est nécessaire, mais elle ne suffit pas, car une production peut être originale sans être exemplaire ; le goût doit encore la juger et la discipliner. 3. La forme singulière de l’œuvre ne peut donc être entièrement déduite d’un savoir formulé avant sa production. Indépendance : vaut sans la limite de A. Principe propre : l’originalité réglée par le jugement.",
+    "XB": "La forme singulière de l’œuvre ne se déduit pas entièrement d’une règle déterminée connue d’avance.",
     "YB": "Le jugement par lequel l’artiste reconnaît, en faisant, ce qui convient.",
-    "ZB": "FB oppose la production nouvelle au savoir qui la précède et place l’essentiel dans ce qui échappe au savoir ; il n’a pas de quoi expliquer un savoir qui trie pendant la production.",
+    "ZB": "FB établit la non-déductibilité de la forme singulière à partir d’une règle déterminée ; il ne nie ni le savoir technique ni le jugement exercé pendant la production.",
     "type_LB": "insuffisance explicative",
-    "LB": "L’originalité de l’œuvre ne permet donc pas encore d’expliquer le jugement par lequel l’artiste reconnaît, en le faisant, ce qui convient.",
+    "LB": "La non-déductibilité de la forme singulière ne permet donc pas encore d’expliquer le jugement par lequel l’artiste reconnaît, en faisant, ce qui convient.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 2 (non déduit, donc non su). Meilleur cas : même l’improvisation la plus libre trie ses figures. Absorption : FB dirait « le tri est encore inspiré » ; il faudrait alors expliquer pourquoi il est constant et corrigible. Non-lacune : oui. Calibration : oui. Geste : cas exemplaire (Cologne), différent de I.3 (mesure de portée).",
-    "T2": "Bilan : XA, XB. ρ : dépendance non expliquée (FA met le savoir avant l’œuvre, FB l’œuvre avant le savoir ; aucun n’établit le sens de la dépendance pendant la production). D : expliquer le savoir qui naît en faisant et qui reconnaît ce qui convient sans règle préalable. Cumul : « il sait jouer, il ne sait pas ce qu’il jouera » ; échoue parce que les deux réponses se disputent le même objet, le choix de chaque figure. Classe : intelligibilité et décision.",
+    "T2": "Bilan : XA, XB. ρ : dépendance non expliquée (FA établit le savoir des moyens ; FB, la non-déductibilité de la forme singulière à partir d’une règle déterminée ; aucun n’explique encore le jugement qui intervient pendant la production). D : expliquer le savoir qui naît en faisant et qui reconnaît ce qui convient sans règle déterminée préalable. Cumul : « il sait jouer, il ne sait pas ce qu’il jouera » ; échoue parce que les deux réponses ne rendent pas compte du jugement porté sur chaque figure en train de se former. Classe : intelligibilité et décision.",
     "epreuves": "1. Contre-exemple : Poe prétend avoir composé Le Corbeau comme un problème de mathématiques ; même s’il dit vrai, il ne montre pas que la réussite du poème suit de la méthode. 2. Meilleur cas : survit. 3. Cumul : échec écrit. 4. Antériorité : la distinction kantienne génie / goût porte une solution (le goût juge) ; elle demande un travail : candidat de III, transposé sans la doctrine du génie.",
     "soupcon_aporie": "aucun indice écrit ; régime ordinaire.",
     "chemins_echoues": "Chemin aporétique de l’ancienne copie (le jugement conduit la création / la création transforme le jugement) : cercle affirmé sans module ; écarté.",
     "dictionnaire": "non consulté.",
     "phrase_mouvement": "A, parce que l’art est un faire réglé et corrigé, établit que l’artiste connaît ses moyens ; mais non ce qui fait réussir l’œuvre, parce qu’aucune règle d’avance ne la contient ; il faut donc examiner d’où vient l’œuvre. B, parce que l’original ne se déduit d’aucune règle, établit que l’œuvre ne sort d’aucun savoir préalable ; mais n’explique pas le tri que fait l’artiste. Or l’une met le savoir avant, l’autre après ; il reste le savoir qui naît en faisant.",
-    "probleme_directeur": "L’artiste sait-il ce qu’il fait, si ni son métier ni l’originalité de l’œuvre n’expliquent le savoir qui choisit en faisant ?",
-    "problematique": "L’artiste connaît son métier ; son œuvre, pourtant, ne s’en déduit pas. Sait-il ce qu’il fait, tant qu’on ignore comment un savoir peut choisir, à chaque instant, ce qu’aucun savoir ne prévoyait ?",
+    "probleme_directeur": "L’artiste sait-il ce qu’il fait, si son métier ne suffit pas à expliquer la forme singulière de l’œuvre et si cette forme ne se déduit pas d’une règle déterminée ?",
+    "problematique": "L’artiste connaît son métier ; pourtant, la forme singulière de son œuvre ne se déduit pas d’une règle déterminée. Sait-il ce qu’il fait, si l’on ne comprend pas encore comment son jugement découvre, pendant la création, ce qui convient ?",
     "forme_problematique": "G4 (acquis et contre-acquis, puis « sait-il » avec ce qui reste inexpliqué ; la seconde phrase reprend « savoir »). Reconstruction : on part du métier, on bute sur la réussite, on examine l’originalité, on bute sur le choix ; la III doit expliquer le savoir qui choisit. Relecture : opérateur conservé.",
     "critere": "Sur le concert de Cologne, une solution devra dire si Jarrett savait ce qu’il faisait, conserver son métier et l’originalité de ce qu’il jouait, expliquer pourquoi le métier n’expliquait pas la réussite et l’originalité pas les choix, et rendre compte du savoir qui choisit.",
     "contrainte_scene": "montrer un artiste qui sait son métier et produit pourtant ce qu’il n’avait pas prévu, en choisissant.",
     "III": {
       "operation": "sens de la dépendance (III.7 a) : le savoir suit pas à pas l’œuvre en train de se faire.",
-      "III1": "Le savoir qui choisit ne précède pas l’œuvre : c’est un jugement qui reconnaît, dans ce qui vient d’être fait, ce qui convient à ce qui se fait.",
-      "III2": "Ce jugement n’est ni une règle appliquée ni un aveuglement ; il conserve le métier (XA) et l’invention (XB), explique LA (on cherchait avant l’œuvre une règle qui se forme avec elle) et LB (on confondait « pas su d’avance » et « pas su du tout »).",
-      "III3": "L’artiste sait ce qu’il fait pendant qu’il le fait, non avant ; vérifié à Cologne. Reste : ce que l’œuvre fera aux autres.",
+      "III1": "Le savoir qui choisit ne précède pas entièrement l’œuvre : c’est un jugement qui reconnaît, dans ce qui vient d’être fait, ce qui convient à ce qui se fait.",
+      "III2": "Ce jugement n’est ni l’application mécanique d’une règle déterminée ni un aveuglement ; il conserve le métier (XA) et l’invention (XB), explique LA (on cherchait dans les règles du métier une déduction complète de l’œuvre) et LB (on confondait l’absence de règle déterminée préalable avec l’absence de tout savoir).",
+      "III3": "L’artiste sait ce qu’il fait pendant qu’il le fait, non comme l’exécution d’un plan complet établi avant l’œuvre ; vérifié à Cologne. Reste : ce que l’œuvre fera aux autres.",
       "tests": "Cas témoin : la III dit en quel sens Jarrett savait ce qu’il faisait, ce que le cumul ne disait pas. Second cas : les repentirs d’un peintre, visibles sous la couche finale. Restitution : oui. Rechute : le reste (l’effet sur autrui) ne redit ni LA ni LB. Test propre : l’inversion explique ce que l’ordre initial n’expliquait pas (le tri). Report : non. Acquis nouveau : prémisse nouvelle — un jugement peut porter sur un cas singulier sans règle préalable et commander la suite ; nécessaire à la décision. Contrôle renforcé : Comparer « règle antérieure », « intuition aveugle » et « comparaison critique des essais au cours de l'œuvre » ; l'auto-approbation ne suffit pas à constituer un savoir. Audit des opérations : gestes E4, F19, O9, X4, C7. Candidats en concurrence : Technique déductive (ne donne pas l'inédit) / inspiration aveugle (n'explique pas les reprises) / jugement après achèvement (trop tard) / connaissance expérimentée dans le travail (retenue)."
     },
     "candidats_III": [
       {
         "id": "retenue",
         "operation": "Sens de la dépendance",
-        "proposition": "Le savoir de l’artiste suit l’œuvre pas à pas : il reconnaît, dans ce qui vient d’être fait, ce qui convient.",
+        "proposition": "Le savoir de l’artiste accompagne l’œuvre pas à pas : il reconnaît, dans ce qui vient d’être fait, ce qui convient.",
         "verdict": "retenue",
-        "raison": "Conserve métier et invention, explique le tri sur le cas de Cologne."
+        "raison": "Conserve le métier et la part d’invention qui ne se déduit pas d’une règle déterminée ; explique le jugement exercé sur le cas de Cologne."
       },
       {
         "id": "frontiere",
         "operation": "Critère de frontière",
         "proposition": "L’artiste sait ce qui relève de la technique et ignore ce qui relève de l’inspiration.",
         "verdict": "écartée",
-        "raison": "C’est le cumul : le choix d’une figure tombe des deux côtés à la fois."
+        "raison": "C’est un partage trop simple : les choix singuliers mobilisent à la fois des moyens appris et un jugement qui se forme dans l’essai."
       },
       {
         "id": "explication",
         "operation": "Explication commune",
         "proposition": "L’inconscient de l’artiste produit à la fois la règle et l’invention.",
         "verdict": "écartée",
-        "raison": "Hypothèse de secours, ni établie ni vérifiable sur le cas."
+        "raison": "Hypothèse de secours, ni établie ni nécessaire pour expliquer le jugement attentif et corrigible."
       },
       {
         "id": "mediateur",
@@ -82,7 +82,7 @@
       }
     ],
     "generateur": "figure : la dépendance ; registre opératoire : critique ; registre de lecture : progressif ; branches B1 ; annonce N1.",
-    "scene": "Keith Jarrett, concert de Cologne, 24 janvier 1975, sur un piano de répétition défectueux. Verdict : homologue. Retour : la III fait de chaque figure reprise ou quittée le signe du savoir qui choisit.",
+    "scene": "Keith Jarrett, concert de Cologne, 24 janvier 1975, sur un Bösendorfer trop petit et au son inadéquat selon le musicien ; l’instrument avait été préparé et ajusté pour le rendre jouable. Verdict : homologue. Retour : la III fait de chaque figure reprise ou quittée le signe du jugement qui choisit.",
     "statut": {
       "problematique": "suffisamment justifiée",
       "copie": "révision argumentée I-II-III ; audit indépendant de fond nécessaire"
@@ -92,7 +92,20 @@
       "II": "Les contraintes imprévues du piano de Cologne n'étaient contenues dans aucune recette ; en les travaillant, Jarrett a trouvé des formes qu'il n'aurait pu connaître avant de jouer.",
       "III": "Le premier essai n'est pas seulement une réalisation imparfaite : il donne à l'artiste quelque chose qu'il ne pouvait pas encore comparer. Une phrase jouée à Cologne fait entendre un rythme ; ce rythme permet d'en essayer un autre, puis de reconnaître ce qui convient. Le travail invente ainsi les possibilités sur lesquelles le jugement suivant pourra porter. Portée : Possibilités produites par l'essai puis éprouvées, sans garantie de réussite esthétique.",
       "statut": "Test V1.1 : possibilité construite, justification, coût et reste explicités."
-    }
+    },
+    "citations": [
+      {
+        "texte": "un talent consistant à produire ce pour quoi aucune règle déterminée ne se peut indiquer",
+        "auteur": "Kant",
+        "oeuvre": "Critique de la faculté de juger",
+        "lieu": "§ 46",
+        "edition": "trad. Alain Renaut, GF-Flammarion",
+        "verification": "Citation exacte dans la traduction Alain Renaut, Critique de la faculté de juger, § 46. Le contexte immédiat précise que l’originalité ne suffit pas : une production peut être originale sans être exemplaire ; le goût juge et discipline le génie (notamment §§ 46 et 50).",
+        "regime": "citation exacte",
+        "fonction": "II.2 : préciser ce que Kant entend par génie et par absence de règle déterminée ; la citation n’autorise pas à conclure que l’artiste ne sait rien de son travail. La preuve porte sur la non-déductibilité complète de la forme singulière, non sur l’absence de tout savoir.",
+        "contexte": "Kant, Critique de la faculté de juger, §§ 46–50 : le génie donne la règle à l’art ; l’originalité est nécessaire mais non suffisante ; le goût discipline la production."
+      }
+    ]
   },
   "citations": [
     {
@@ -101,9 +114,10 @@
       "oeuvre": "Critique de la faculté de juger",
       "lieu": "§ 46",
       "edition": "trad. Alain Renaut, GF-Flammarion",
-      "verification": "œuvre fournie, passage retrouvé mot pour mot",
+      "verification": "Citation exacte dans la traduction Alain Renaut, Critique de la faculté de juger, § 46. Le contexte immédiat précise que l’originalité ne suffit pas : une production peut être originale sans être exemplaire ; le goût juge et discipline le génie (notamment §§ 46 et 50).",
       "regime": "citation exacte",
-      "fonction": "II.2 : donner la formule exacte de l’originalité ; la preuve (ce qui est nouveau ne se déduit pas d’une règle connue) tient sans elle."
+      "fonction": "II.2 : préciser ce que Kant entend par génie et par absence de règle déterminée ; la citation n’autorise pas à conclure que l’artiste ne sait rien de son travail. La preuve porte sur la non-déductibilité complète de la forme singulière, non sur l’absence de tout savoir.",
+      "contexte": "Kant, Critique de la faculté de juger, §§ 46–50 : le génie donne la règle à l’art ; l’originalité est nécessaire mais non suffisante ; le goût discipline la production."
     }
   ],
   "copy": [
@@ -111,7 +125,7 @@
       "INTRODUCTION",
       [
         [
-          "Le 24 janvier 1975, à l’Opéra de Cologne, Keith Jarrett doit improviser seul sur un piano de répétition désaccordé, dont les aigus sont grêles et les basses sourdes.",
+          "Le 24 janvier 1975, à l’Opéra de Cologne, Keith Jarrett découvre que le Bösendorfer prévu n’est pas celui qui l’attend : le piano disponible est trop petit et sonne, selon lui, comme un clavecin électrique modifié.",
           "Introduction · la scène"
         ],
         [
@@ -193,19 +207,19 @@
           "II.1 Ce qu’elle conserve"
         ],
         [
-          "Une œuvre nouvelle ne peut être l’application d’une règle déjà connue, sinon elle n’aurait rien de nouveau ; c’est pourquoi Kant définit le génie comme « un talent consistant à produire ce pour quoi aucune règle déterminée ne se peut indiquer ».",
+          "Dans les beaux-arts, la forme singulière d’une œuvre ne se déduit pas d’une règle déterminée : Kant définit ainsi le génie comme « un talent consistant à produire ce pour quoi aucune règle déterminée ne se peut indiquer ». Cela ne signifie pas que l’artiste ne sait rien : l’originalité doit encore être jugée, et le goût discipline le génie.",
           "II.2 La fonder par une condition de possibilité ; citation qui donne la formule exacte"
         ],
         [
-          "À Cologne, le piano imposait à Jarrett des contraintes imprévues. Ce qu'il a joué n'était pas simplement contenu dans son entraînement : une difficulté a fait surgir des possibilités nouvelles. On ne peut déduire l'œuvre achevée du savoir qui précédait le concert.",
+          "À Cologne, Jarrett doit faire avec un instrument qui n’est pas celui qu’il avait demandé. Il explique avoir été conduit à jouer autrement et à faire ressortir les qualités propres de ce piano. L’épisode montre que le travail artistique répond à une situation imprévue ; il ne prouve pas que le musicien aurait agi sans savoir-faire ni jugement.",
           "II.2 Montrer comment l'imprévu contribue à la création"
         ],
         [
-          "Cette raison établit que l’originalité d’une œuvre ne sort d’aucun savoir préalable.",
+          "Cette raison établit que la forme singulière d’une œuvre ne se déduit pas entièrement d’une règle déterminée connue d’avance.",
           "II.3 L’éprouver : ce qu’elle établit"
         ],
         [
-          "Pourtant, aucune note nouvelle ne se conserve d'elle-même. Jarrett répète certaines figures, en abandonne d'autres ; ce tri suppose qu'il entende une différence entre ce qui mérite d'être poursuivi et ce qui doit être quitté. L'invention n'est donc pas l'absence de tout jugement.",
+          "Pourtant, aucune note nouvelle ne se conserve d'elle-même. Jarrett reprend certaines figures, en abandonne d'autres ; ce tri suppose qu'il entende une différence entre ce qui mérite d'être poursuivi et ce qui doit être quitté. L'invention n'est donc pas l'absence de tout savoir ni de tout jugement.",
           "II.3 Le cas qui éprouve le fondement : un autre geste qu’en I.3"
         ],
         [
@@ -213,11 +227,11 @@
           "II.3 L’inférence"
         ],
         [
-          "L’originalité de l’œuvre ne permet donc pas encore d’expliquer le jugement par lequel l’artiste reconnaît, en le faisant, ce qui convient.",
+          "La non-déductibilité de la forme singulière ne permet donc pas encore d’expliquer le jugement par lequel l’artiste reconnaît, en faisant, ce qui convient.",
           "II.3 La portée et le manque du second fondement"
         ],
         [
-          "L’œuvre n’est ni l’application d’une règle ni un geste aveugle. Quel savoir naît de l’acte même qui la fait ?",
+          "L’œuvre ne se déduit pas d’une règle déterminée, mais sa création n’est pas aveugle. Quel savoir se forme dans l’acte même qui la fait ?",
           "Transition · Le nouveau travail que la difficulté rend nécessaire"
         ]
       ]
@@ -230,7 +244,7 @@
           "III.1 Effectuer le déplacement nécessaire"
         ],
         [
-          "L’artiste ne sait pas d’abord pour faire ensuite ; il fait, juge ce qu’il a fait, et ce jugement commande le pas suivant.",
+          "L’artiste ne possède pas d’abord la règle complète de l’œuvre pour l’exécuter ensuite ; il fait, juge ce qu’il a fait, et ce jugement commande le pas suivant.",
           "III.1 L’ordre réel"
         ],
         [
@@ -250,7 +264,7 @@
           "III.2 Contre-épreuve de la solution choisie"
         ],
         [
-          "L’artiste sait donc ce qu’il fait, non comme un plan qu’il exécute, mais comme une œuvre qu’il reconnaît en la faisant : il le sait pendant, non avant.",
+          "L’artiste sait donc ce qu’il fait, non comme un plan complet qu’il exécuterait, mais comme une œuvre dont il reconnaît progressivement ce qui convient : il le sait aussi pendant qu’il la fait.",
           "III.3 La réponse au sujet, avec son opérateur"
         ],
         [
@@ -267,7 +281,7 @@
       "CONCLUSION",
       [
         [
-          "L’artiste sait ce qu’il fait, si savoir veut dire reconnaître, en faisant, ce qui convient à l’œuvre, et non disposer d’avance de sa règle.",
+          "L’artiste sait ce qu’il fait, si savoir veut dire reconnaître, en faisant, ce qui convient à l’œuvre, et non posséder d’avance la règle complète de sa forme singulière.",
           "Conclusion · la réponse, avec l’opérateur"
         ],
         [
