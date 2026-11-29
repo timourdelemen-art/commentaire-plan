@@ -8,7 +8,7 @@
     "substitutions_interdites": "nécessairement ≠ exclusivement ; détruire ≠ changer ; temps ≠ cause de tout changement ; être durable ≠ demeurer matériellement identique.",
     "verrou": "Oui : établir que le temps, par lui-même, produit nécessairement la corruption. Non : montrer seulement que toute corruption se déroule dans le temps, ou que le temps est lié au mouvement et à l’altération. Glissements interdits : de l’attribution ordinaire à la causalité efficiente ; de la condition temporelle à la cause ; de la continuité d’une forme à l’identité matérielle.",
     "trois_reponses": "Spontanée : oui, tout s’use et tout passe. Contraire : non, toute formation demande du temps. Décision : le temps accompagne nécessairement les changements, mais la durée ne suffit pas à produire la corruption ; il faut identifier les causes des processus.",
-    "conciliation_1_8bis": "Partage des choses qui croissent et des choses qui s’usent. Elle hésite sur le sanctuaire d’Ise, en bois qui pourrit, et qui dure depuis treize siècles : est-il de ce que le temps détruit ou de ce qu’il construit ? elle se tait.",
+    "conciliation_1_8bis": "Partage des choses qui croissent et de celles qui s’usent. Elle hésite sur le sanctuaire d’Ise : les bâtiments de bois sont reconstruits périodiquement selon un rite transmis depuis plus de treize siècles. Ce qui dure est-il le même édifice, ou la forme, le rite et l’institution qui se transmettent ? Elle se tait.",
     "brouillon": {
       "a": "Nous attribuons au temps l’usure, le vieillissement et l’oubli ; Aristote explique cette attribution en liant temps, mouvement et corruption.",
       "b": "Mais en IV, 13, il précise que même la corruption attribuée au temps se produit dans le temps sans être produite par lui.",
@@ -82,10 +82,10 @@
       }
     ],
     "generateur": "figure : le présupposé ; registre opératoire : causal ; registre de lecture : progressif ; branches G2 en problématique, B2 ; annonce N1.",
-    "scene": "Sanctuaire d’Ise (Japon) : les bâtiments sont reconstruits selon un cycle rituel d’environ vingt ans, sur un site voisin. La continuité concerne une forme architecturale, une pratique et une institution ; elle ne signifie pas que le même matériau ni le même bâtiment matériel ait traversé les siècles. Verdict : la durée accompagne à la fois la décomposition du bois et la transmission par reconstruction.",
+    "scene": "Sanctuaire d’Ise (Japon) : selon le Shikinen Sengū, les bâtiments principaux sont reconstruits sur deux sites adjacents utilisés alternativement, selon un cycle rituel de vingt ans ; les divinités sont transférées dans le nouveau sanctuaire avant le démontage de l’ancien. La tradition remonte à 690 ; le 62e cycle a été célébré en 2013. La continuité concerne une forme architecturale, un rite et une institution, non le même matériau ni le même bâtiment matériel.",
     "statut": {
       "problematique": "suffisamment justifiée",
-      "copie": "renforcement argumentatif I-II-III, relecture contradictoire encore requise"
+      "copie": "Révision argumentative et contrôle documentaire externe effectués ; les références philosophiques et le cas historique d’Ise sont vérifiés."
     },
     "ouvertures_de_pensee": {
       "I": "Le temps accompagne tout changement et nous attribuons spontanément au temps ce qui s’use ; cette attribution n’établit pas encore que la durée soit la cause efficiente de la corruption.",
@@ -93,7 +93,7 @@
       "III": "En distinguant la durée des causes, on comprend pourquoi nous disons que le temps détruit sans lui attribuer une puissance causale uniforme. À Ise, la matière se renouvelle, tandis qu’une forme, un rite et une institution se transmettent ; cette continuité n’est pas l’identité matérielle du bâtiment. Elle montre ce qui peut demeurer à travers le changement, sans promettre une conservation universelle.",
       "statut": "Test V1.1 : distinguer possibilité construite, justification, coût et reste ; voir rapport individuel."
     },
-    "copy_status": "Révision argumentative et vérification des citations effectuées ; vérification documentaire externe de la périodicité historique d’Ise encore à compléter avant publication définitive."
+    "copy_status": "Vérification documentaire achevée : source officielle d’Ise pour le cycle, les sites alternés, le transfert rituel et les dates ; source de l’Agence japonaise du tourisme pour le démontage de l’ancien bâtiment après le transfert. La formulation « tous les vingt ans environ » tient compte des interruptions historiques."
   },
   "citations": [
     {
@@ -115,6 +115,16 @@
       "verification": "œuvre fournie, passage retrouvé mot pour mot (repère de ligne « [25] » omis)",
       "regime": "citation exacte",
       "fonction": "III.1 : la précision décisive d’Aristote : même la corruption attribuée au temps se produit dans le temps, sans être produite par lui. Elle interdit de transformer la durée en cause efficiente universelle."
+    },
+    {
+      "texte": "Le Shikinen Sengū reconstruit les bâtiments du sanctuaire sur deux sites adjacents utilisés alternativement ; le rite, attesté depuis 690, a connu des interruptions historiques.",
+      "auteur": "Ise Jingū ; Japan Tourism Agency",
+      "oeuvre": "Rituals and Ceremonies — Shikinen Sengū ; Ise Jingu (long version)",
+      "lieu": "Site officiel d’Ise Jingū ; notice de l’Agence japonaise du tourisme",
+      "edition": "Sources institutionnelles en ligne, consultées le 29 novembre 2026",
+      "verification": "Le site officiel d’Ise indique la reconstruction tous les vingt ans sur un site alternatif adjacent, le transfert du miroir sacré, et le premier Shikinen Sengū en 690 ; l’Agence japonaise du tourisme confirme que l’ancien sanctuaire est démonté pièce par pièce après le transfert. La notice touristique régionale précise que la périodicité a connu une courte interruption pendant les guerres médiévales.",
+      "regime": "référence factuelle vérifiée, paraphrase",
+      "fonction": "Introduction et scène : établir le fait historique sans suggérer la permanence du même édifice matériel ; la périodicité est formulée comme un cycle rituel, avec réserve sur les interruptions."
     }
   ],
   "copy": [
@@ -122,11 +132,11 @@
       "INTRODUCTION",
       [
         [
-          "Au Japon, le grand sanctuaire d’Ise est fait d’un bois de cyprès qui pourrit en quelques décennies.",
+          "Au Japon, les bâtiments de bois du grand sanctuaire d’Ise sont reconstruits selon un rite périodique qui remonte à la fin du VIIe siècle.",
           "Introduction · la scène"
         ],
         [
-          "Tous les vingt ans environ, les bâtiments sont reconstruits sur un site voisin ; l’ancien édifice est démonté.",
+          "En principe, tous les vingt ans, les bâtiments sont reconstruits sur un site voisin, utilisé alternativement avec le premier ; après le transfert rituel des divinités, l’ancien sanctuaire est démonté.",
           "Introduction · la scène : la reconstruction"
         ],
         [
