@@ -9,7 +9,7 @@
     "substitutions_interdites": "douter ≠ nier ; douter de pouvoirs ≠ douter de la raison tout entière ; peut-on ≠ doit-on.",
     "verrou": "Oui : établir un doute légitime sur des pouvoirs de la raison. Non : établir que tout doute sur eux se détruit ou est sans raison. Glissements interdits : de « la raison se trompe parfois » à « elle ne peut rien » ; du doute sur l’étendue au doute sur l’usage.",
     "trois_reponses": "Spontanée : oui, la raison se trompe. Contraire : non, douter de la raison, c’est encore raisonner. Conciliation : on peut douter de ses résultats, non de la raison elle-même.",
-    "conciliation_1_8bis": "Partage des résultats et de la faculté. Elle hésite sur Gödel : le théorème de 1931 ne met en doute aucun résultat, il établit une borne d’un pouvoir de démontrer ; est-ce un doute sur un résultat ou sur la raison ? elle ne sait.",
+    "conciliation_1_8bis": "Partage des résultats et de la faculté. Elle hésite sur Gödel : le théorème d’incomplétude ne met en doute aucun résultat mathématique déjà établi ; il établit une limite interne à ce qu’un système formel peut démontrer ou réfuter. Est-ce une limite de la raison ou d’un système de preuve déterminé ? elle ne sait.",
     "brouillon": {
       "a": "Oui : la raison se trompe, et elle se heurte à des questions qu’elle ne peut résoudre.",
       "b": "Ce doute s’appuie sur des raisonnements ; il ne peut porter sur tous les pouvoirs de la raison, puisqu’il en use.",
@@ -32,7 +32,7 @@
     "YB": "Que les pouvoirs de la raison soient pour autant garantis.",
     "ZB": "La rétorsion montre que tout doute use de la raison ; elle ne montre pas que cet usage soit valide partout où il s’exerce.",
     "type_LB": "distinction indispensable (usage inévitable / pouvoir garanti)",
-    "LB": "Que tout doute se serve de la raison ne permet donc pas encore d’établir que ses pouvoirs soient hors de doute, parce qu’un instrument dont on ne peut se passer n’en est pas pour autant sûr.",
+    "LB": "Que toute réfutation argumentée se serve de la raison ne permet donc pas encore d’établir que ses pouvoirs soient hors de doute, parce qu’un instrument dont on ne peut se passer n’en est pas pour autant sûr.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 3 (se fier à ce qu’on récuse : se fier à l’usage, non à la portée). Meilleur cas : la raison inévitable a pourtant produit des antinomies. Absorption : FB dirait « ce qu’on ne peut récuser est certain » ; c’est confondre l’inévitable et le vrai. Non-lacune : oui. Calibration : oui. Mécanisme : distinction requise, différent de I.3.",
     "T2": "Bilan : XA, XB. ρ : hétérogénéité de niveaux — XA porte sur l’étendue de pouvoirs particuliers, XB sur l’usage de la faculté ; aucun ne dit quel doute porte sur les pouvoirs sans se détruire. D : établir un doute légitime sur les pouvoirs de la raison qui ne ruine pas la raison qui doute. Cumul : « douter des résultats, non de la faculté » échoue sur Gödel, qui ne doute d’aucun résultat mais borne un pouvoir (le cumul ne répond pas avec l’opérateur sur le cas). Classe : décision.",
     "epreuves": "1. Contre-exemple : le malin génie de Descartes ; doute total levé par le cogito, qui confirme XB. 2. Meilleur cas : survit. 3. Cumul : échec écrit. 4. Antériorité : la critique kantienne (la raison qui examine ses propres pouvoirs) est une solution connue ; transposée, elle exige un travail (dire en quoi ce doute ne se détruit pas) : candidat de III.",
@@ -116,11 +116,11 @@
           "Introduction · la scène"
         ],
         [
-          "La veille, dans la même ville, un jeune logicien, Kurt Gödel, a annoncé un théorème qui démontre qu’un système mathématique assez riche contient des vérités qu’il ne peut pas démontrer.",
+          "La veille, dans la même ville, un jeune logicien, Kurt Gödel, a présenté un résultat d’incomplétude : ses théorèmes, renforcés ensuite par Rosser, montrent qu’un système formel cohérent, effectivement axiomatisé et assez puissant pour formaliser l’arithmétique laisse des énoncés qu’il ne peut décider en son sein.",
           "Introduction · la scène : le théorème"
         ],
         [
-          "La confiance de Hilbert dans le pouvoir de la raison était entière ; c’est pourtant la raison, et non le scepticisme, qui en a démontré la borne.",
+          "La confiance de Hilbert dans la formalisation complète des mathématiques rencontre une limite interne aux systèmes formels ; le résultat de Gödel porte sur ces systèmes, non sur toute activité rationnelle.",
           "Introduction · ce que la scène fait voir : la force de la première réponse et ce qui lui résiste"
         ],
         [
@@ -183,30 +183,26 @@
       ]
     ],
     [
-      "II. UN DOUTE TOTAL SE DÉTRUIT",
+      "II. UNE RÉCUSATION TOTALE SE CONTREDIT",
       [
         [
-          "On ne peut plus douter quand on doute de ce qui fait douter, car un doute total sur la raison se détruit en s’énonçant.",
+          "Une affirmation qui récuse toute raison se contredit lorsqu’elle prétend établir sa propre vérité : elle doit encore donner des raisons de la croire.",
           "II.1 Ouvrir une autre manière de penser"
         ],
         [
-          "Elle ne nie pas qu’on puisse douter de certains usages de la raison ; elle montre qu’on ne peut la récuser en bloc.",
+          "La contradiction ne vise pas la suspension du jugement, qui ne prétend rien établir ; elle vise la thèse selon laquelle aucune raison ne mérite confiance.",
           "II.1 Ce qu’elle conserve"
         ],
         [
-          "Douter, c’est avoir des raisons de suspendre son accord ; douter de toute la raison, ce serait donc avoir des raisons de ne se fier à aucune raison.",
-          "II.2 La fonder : le doute retourné contre lui-même"
-        ],
-        [
-          "Celui qui prétend qu'aucune raison ne mérite confiance doit pourtant donner des raisons de le penser. Il utilise ainsi ce qu'il veut détruire. Ce défaut interdit le doute de toute justification, non l'examen critique d'un raisonnement particulier.",
+          "Celui qui défend cette thèse doit pourtant en donner des raisons : il utilise ainsi ce qu’il met en cause. Il ne s’ensuit pas qu’on doive cesser de douter ; seulement qu’on ne peut présenter le rejet universel de la raison comme une vérité démontrée.",
           "II.2 Établir la limite d'un doute absolument général"
         ],
         [
-          "Cette raison établit qu’on ne peut douter de toute la raison sans se servir d’elle.",
+          "Cette objection établit qu’une récusation démontrée de toute raison ne peut se passer de l’instrument qu’elle récuse.",
           "II.3 L’éprouver : ce qu’elle établit"
         ],
         [
-          "Mais elle montre que tout doute use de la raison, non que cet usage soit valide partout où il s’exerce : qu’un instrument soit inévitable ne prouve pas qu’il soit sûr.",
+          "Mais cela montre seulement que toute réfutation argumentée use de la raison, non que cet usage soit valide partout où il s’exerce : qu’un instrument soit inévitable ne prouve pas qu’il soit sûr.",
           "II.3 Ce qu’elle ne permet pas encore, et pourquoi : une distinction manque"
         ],
         [
@@ -214,7 +210,7 @@
           "II.3 Le cas qui l’éprouve : un autre moyen qu’en I.3"
         ],
         [
-          "Que tout doute se serve de la raison ne permet donc pas encore d’établir que ses pouvoirs soient hors de doute, parce qu’un instrument dont on ne peut se passer n’en est pas pour autant sûr.",
+          "Que toute réfutation argumentée se serve de la raison ne permet donc pas encore d’établir que ses pouvoirs soient hors de doute, parce qu’un instrument dont on ne peut se passer n’en est pas pour autant sûr.",
           "II.3 La portée et le manque du second fondement"
         ],
         [
@@ -251,7 +247,7 @@
           "III.3 La réponse au sujet, avec son opérateur"
         ],
         [
-          "Gödel n’a pas renoncé aux mathématiques pour douter d’elles : il a démontré, avec toute leur rigueur, qu’un système assez riche contient des vérités qu’il ne peut établir, et la raison en est sortie mieux connue, non vaincue.",
+          "Gödel n’a pas renoncé aux mathématiques : avec les précisions apportées ensuite par Rosser, son résultat montre qu’un système formel cohérent, effectivement axiomatisé et assez puissant pour formaliser l’arithmétique laisse des énoncés qu’il ne peut décider en son sein. La limite concerne le système de preuve, non la raison tout entière.",
           "III.3 La réponse vérifiée sur le cas"
         ],
         [
@@ -264,11 +260,11 @@
       "CONCLUSION",
       [
         [
-          "On peut douter des pouvoirs de la raison, non en la récusant, ce qui se détruit, mais en mesurant par elle jusqu’où ils vont.",
+          "On peut douter des pouvoirs de la raison, non en affirmant que toute raison est sans valeur — une telle thèse ne pourrait se justifier sans raison —, mais en mesurant par elle jusqu’où ils vont.",
           "Conclusion · la réponse, avec l’opérateur"
         ],
         [
-          "La devise de Hilbert n’a pas été réfutée par le doute, mais par une démonstration : nous savons désormais ce que nous ne pourrons pas démontrer.",
+          "Le résultat de Gödel, renforcé par Rosser, ne réfute pas le désir de savoir de Hilbert : il montre qu’aucun système formel cohérent, effectivement axiomatisé et assez puissant ne peut décider, à lui seul, tous les énoncés arithmétiques qu’il permet de formuler.",
           "Conclusion · retour à la scène"
         ],
         [
