@@ -125,7 +125,7 @@ ESSAI = {
     'Prendre position et annoncer le chemin.')],
   [('La littérature peut d’abord témoigner, et Simone Weil elle-même place la servitude à côté de la guerre.', 'Premier moment : le témoignage, relié au texte.'),
    ('Dans la préface de Si c’est un homme, Primo Levi dit vouloir fournir des documents pour une « étude dépassionnée de certains aspects de l’âme humaine ». Il remonte de l’idée que « l’étranger, c’est l’ennemi » jusqu’au système concentrationnaire, produit d’un préjugé poussé à ses conséquences extrêmes.',
-    'Preuve : une œuvre précise et son trait d’écriture.'),
+    'Appuyer le témoignage sur la préface de Levi et son analyse de la logique qui conduit au Lager.'),
    ('Cette analyse ne diminue pas l’accusation : elle en fait comprendre le mécanisme, depuis une conviction latente jusqu’à sa transformation en système meurtrier.',
     'Montrer comment le témoignage articule compréhension du mécanisme et accusation.'),
    ('Dire, ici, c’est empêcher l’oubli et la négation.', 'Conclure le moment.')],
