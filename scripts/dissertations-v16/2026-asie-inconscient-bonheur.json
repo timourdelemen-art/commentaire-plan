@@ -24,8 +24,8 @@
     "type_LA": "portée insuffisante (le contentement, non le bonheur qui dure)",
     "LA": "L’inattention ne permet donc pas encore d’établir un bonheur durable, parce que ce qu’elle procure dépend d’une ignorance que le premier malheur suffit à lever.",
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3 (la pensée fait cesser le contentement : son absence est requise). Meilleur cas : la vie la mieux protégée (Ivan Ilitch) ne résiste pas à un mal au côté. Absorption : FA dirait « on peut se distraire toujours » ; le mal présent rend la distraction impossible. Non-lacune : oui. Calibration : oui.",
-    "T1": "Nous avons établi que l’inattention rend content ; mais ce contentement ne dure pas, parce qu’il tient à une ignorance que la réalité peut lever ; il faut donc examiner si le bonheur peut reposer sur ce qu’on sait (W : le niveau que le fondement n’atteint pas, III.5).",
-    "B": "Le bonheur durable demande la conscience plutôt que son absence. B conserve XA : la pensée du malheur gâte bien le contentement.",
+    "T1": "Nous avons établi que l’inattention rend parfois content ; mais ce contentement ne dure pas, parce qu’il tient à une ignorance que la réalité peut lever ; il faut donc examiner si une conscience plus adéquate peut transformer le rapport au malheur.",
+    "B": "Une conscience plus adéquate peut transformer le rapport au malheur, sans garantir à elle seule un bonheur durable. B conserve XA : la pensée anticipée du malheur peut bien troubler le contentement.",
     "FB": "Cause (III.3). 1. Ce qui dépend d’une ignorance peut être déstabilisé par ce qu’on apprend (E). 2. Une connaissance plus adéquate peut rendre l’esprit moins passif à l’égard de ses affects (Spinoza, Éthique, V, prop. 3, dans les limites de sa doctrine). 3. Donc la connaissance peut contribuer à une stabilité qui ne repose pas sur l’ignorance ; elle ne garantit pas à elle seule le bonheur ni la disparition de la douleur. Indépendance : vaut sans LA. Principe propre : la possibilité de transformer le rapport à un affect par une compréhension plus adéquate.",
     "XB": "Un bonheur stable peut reposer sur une conscience qui transforme le rapport au malheur, plutôt que sur son absence.",
     "YB": "Qu’on puisse être heureux en sachant les maux présents.",
@@ -34,7 +34,7 @@
     "LB": "La connaissance qui pourrait rendre le bonheur moins dépendant de l’ignorance ne permet donc pas encore d’établir qu’on puisse être heureux en sachant les maux présents : leur connaissance peut demeurer une expérience de peur et de souffrance.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 2 (la compréhension peut transformer le rapport à l’affect). Meilleur cas : savoir qu’on va mourir n’est pas encore pouvoir vivre ce savoir autrement. Absorption : FB dirait « il suffit de savoir davantage » ; c’est reconnaître que l’information ne transforme pas nécessairement le rapport au mal. Non-lacune : oui. Calibration : oui. Geste : mesure de portée, différent de I.3.",
     "T2": "Bilan : XA, XB. ρ : conflit sur un cas (le malheur présent : A demande de ne pas y penser, ce qui n’est plus possible ; B suppose qu’une conscience plus adéquate puisse transformer le rapport au mal, ce qui n’est pas acquis par la seule connaissance du diagnostic). D : déterminer ce qui, dans la manière de se rapporter au malheur, peut rendre la paix compatible avec la lucidité. Cumul : « oublier ce qu’on ne peut changer, connaître ce qu’on peut changer » échoue sur le mal présent, qui ne peut être ni changé ni oublié. Classe : décision.",
-    "epreuves": "1. Contre-exemple : le sage lucide ; il confirme XB sans combler LB pour nous. 2. Meilleur cas : survit. 3. Cumul : échec écrit. 4. Antériorité : la distinction entre imagination et entendement d’un même objet (Spinoza) est une opération réelle : candidat de III, transposé sans la doctrine.",
+    "epreuves": "1. Contre-exemple : le sage lucide ; il confirme la possibilité d’une vie plus active sans prouver que tout sujet puisse l’atteindre. 2. Meilleur cas : survit. 3. Cumul : échec écrit. 4. Antériorité : Spinoza, V, proposition 3, établit dans son système qu’une idée claire et distincte transforme le statut d’un affect passionnel ; le transfert exige de ne pas généraliser cette thèse à toute souffrance.",
     "soupcon_aporie": "aucun indice écrit ; régime ordinaire.",
     "chemins_echoues": "Chemin aporétique de l’ancienne copie (savoir prévient les dangers / entretient l’angoisse) : soupçon sans indice ; écarté.",
     "dictionnaire": "non consulté.",
@@ -202,14 +202,14 @@
       ]
     ],
     [
-      "II. SAVOIR POUR ÊTRE HEUREUX",
+      "II. COMPRENDRE POUR NE PAS SUBIR PASSIVEMENT",
       [
         [
-          "Un bonheur qui repose sur ce qu’on sait est à l’abri de ce qu’on apprend, et c’est pourquoi le bonheur durable demande la conscience plutôt que son absence.",
+          "Une conscience plus adéquate peut transformer notre rapport au malheur, et rendre le bonheur moins dépendant de ce que nous ignorons.",
           "II.1 Ouvrir une autre manière de penser"
         ],
         [
-          "Elle ne nie pas que la pensée du malheur gâte le contentement : elle cherche un bonheur que cette pensée ne puisse pas gâter.",
+          "Elle ne nie pas que l’anticipation du malheur puisse gâter le contentement : elle cherche une manière de ne pas rester entièrement passif devant ce que l’on sait.",
           "II.1 Ce qu’elle conserve"
         ],
         [
@@ -221,7 +221,7 @@
           "II.2 Citation qui fait voir l’inconscience comme fragilité ; la preuve tient sans elle"
         ],
         [
-          "Comprendre ce qui nous arrive peut au contraire écarter des peurs vagues : une maladie expliquée cesse de paraître un mal mystérieux. Cette lucidité peut rendre le bonheur moins fragile, sans garantir que l'événement lui-même devienne supportable.",
+          "Comprendre les causes d’un danger peut parfois réduire les peurs que nourrit l’incertitude ; mais savoir qu’on va mourir peut laisser intacte l’épouvante. La connaissance n’apaise donc pas par elle-même : encore faut-il qu’elle transforme le rapport à ce qui arrive.",
           "II.2 Établir le rôle stabilisateur de la connaissance"
         ],
         [
@@ -241,7 +241,7 @@
           "II.3 La portée et le manque du second fondement"
         ],
         [
-          "L’ignorance fuit le malheur, tandis que le savoir ne suffit pas à l’apaiser. Comment être heureux devant un mal qu’on ne peut ni ignorer ni changer ?",
+          "L’ignorance fuit le malheur, tandis que le seul savoir ne suffit pas à l’apaiser. Comment transformer son rapport à un mal qu’on ne peut ni ignorer ni changer ?",
           "Transition · Le nouveau travail que la difficulté rend nécessaire"
         ]
       ]
