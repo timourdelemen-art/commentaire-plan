@@ -1362,9 +1362,16 @@ main.wrap{overflow:hidden}
   .nav-portals{
     grid-column:1 !important;
     grid-row:2 !important;
-    grid-template-columns:repeat(4,minmax(135px,1fr)) !important;
+    grid-template-columns:repeat(5,minmax(0,1fr)) !important;
     overflow:visible !important;
     border-top:1px solid var(--rule);
+  }
+  .portal{
+    padding:12px 6px !important;
+  }
+  .portal span{
+    font-size:17px !important;
+    letter-spacing:-.3px;
   }
   .portal-wrap{
     min-width:0 !important;
