@@ -132,7 +132,7 @@ ESSAI = {
    ('Je soutiendrai que la littérature et les arts peuvent se passer de l’abandon de l’artiste, non de la sensibilité : par le travail de l’artiste, puis par un art qui tient l’émotion à distance, enfin par la forme qu’ils donnent à ce qu’ils font sentir.',
     'Prendre position et annoncer le chemin.')],
   [('L’art peut d’abord se passer de l’effusion de l’artiste au moment où il fait.', 'Premier moment : reconnaître ce que suggère le texte.'),
-   ('Diderot le soutient lui-même dans le Paradoxe sur le comédien : l’acteur qui s’abandonne à sa passion est inégal d’un soir à l’autre, alors que le grand acteur reproduit par l’étude les signes de la passion.',
+   ('Dans le Paradoxe sur le comédien, le Premier interlocuteur soutient que l’acteur sensible joue de façon inégale, tandis que le jeu du comédien réfléchi se construit par l’étude, la mémoire et l’imitation des signes du sentiment.',
     'Preuve : une thèse de l’auteur, qui prolonge le texte.'),
    ('Flaubert, dans la scène des comices de Madame Bovary, alterne la déclaration de Rodolphe et les discours officiels sans jamais dire ce qu’il en pense.',
     'Preuve : situer une scène et décrire son procédé, le montage.'),
