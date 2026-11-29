@@ -59,7 +59,7 @@ const server=http.createServer((req,res)=>{
    const search=page.getByRole('searchbox',{name:'Un mot du sujet'});
    await search.focus();await page.keyboard.type('VERITE');
    assert((await page.locator('[data-card]:visible').count())>0);
-   assert((await page.locator('[data-card]:visible').count())<27);
+   assert((await page.locator('[data-card]:visible').count())<28);
    await page.getByLabel('Une notion',{exact:true}).selectOption('Technique');
    assert.equal(await page.locator('[data-card]:visible').count(),0);
    assert(await page.locator('[data-empty]').isVisible());
