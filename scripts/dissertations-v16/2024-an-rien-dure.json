@@ -9,7 +9,7 @@
     "substitutions_interdites": "rien ne dure ≠ tout est vain ; heureux ≠ joyeux ; comment ≠ pourquoi.",
     "verrou": "Il faut établir une manière d’être heureux compatible avec l’hypothèse, ou montrer qu’il n’y en a pas. Glissements interdits : affaiblir l’hypothèse (« presque rien ne dure ») ; la radicaliser (« rien n’a de valeur »).",
     "trois_reponses": "Spontanée : en profitant de l’instant. Contraire : en s’attachant à ce qui dure le plus. Conciliation : profiter de l’instant sans s’y attacher.",
-    "conciliation_1_8bis": "Jouir sans s’attacher. Elle hésite sur le hanami : ceux qui viennent voir les cerisiers en fleurs aiment justement ces fleurs-là, et leur mélancolie est le signe qu’ils s’y attachent ; la conciliation leur demande de ne pas aimer ce qu’ils aiment ; elle doit se taire.",
+    "conciliation_1_8bis": "Jouir sans s’attacher. Elle échoue : l’attachement n’est pas une simple erreur de possession ; on peut aimer ces fleurs précisément parce qu’elles sont là. La réponse demande de retrancher l’amour au lieu d’expliquer comment sa valeur survit à la disparition.",
     "brouillon": {
       "a": "En profitant de l’instant : si rien ne dure, seul le présent est à nous.",
       "b": "On peut jouir d’un instant sans exiger qu’il demeure ; mais une joie isolée ne suffit pas à faire le bonheur d’une vie.",
@@ -17,7 +17,7 @@
       "d": "Mais l’hypothèse n’excepte pas nos dispositions : rien ne dure.",
       "e": "Les deux réponses cherchent encore à conserver quelque chose ; il faut distinguer la valeur de ce qui a été vécu de la permanence de son objet, sans présumer que toute perte puisse être approuvée."
     },
-    "A": "On peut être heureux si rien ne dure en jouissant de l’instant présent.",
+    "A": "On est heureux, si rien ne dure, en jouissant de l’instant présent.",
     "FA": "Élimination (III.3). 1. Le passé n’est plus, l’avenir n’est pas encore (E). 2. Si rien ne dure, rien de ce qu’on aura ne sera gardé (E : hypothèse). 3. Seul le présent est donc à nous, et le bonheur ne peut être que la jouissance de ce qui est là.",
     "XA": "On peut jouir de ce qui est présent sans exiger qu’il dure.",
     "YA": "Le bonheur, qui est la satisfaction d’une vie prise comme un tout.",
@@ -31,13 +31,13 @@
     "XB": "La valeur d’un moment vécu n’exige pas que ce qui l’a rendu possible demeure.",
     "YB": "Qu’une vie entière puisse être approuvée sans réserve, jusque dans toutes ses pertes.",
     "ZB": "Le passage de la valeur d’un moment à l’affirmation d’une vie entière n’est pas automatique. L’éternel retour de Nietzsche radicalise précisément l’épreuve : il ne demande pas seulement si l’on aime un instant, mais si l’on voudrait revivre toute sa vie, avec chaque douleur et chaque perte, dans le même ordre.",
-    "type_LB": "condition non établie (une stabilité que l’hypothèse refuse)",
+    "type_LB": "portée non établie (valeur d’un moment / affirmation de toute une vie)",
     "LB": "La valeur réelle de moments périssables ne permet donc pas encore d’établir qu’une vie entière puisse être affirmée sans réserve : il faut éprouver la portée et le coût d’une telle affirmation.",
     "six_LB": "Mesure : XB écrit. Filiation : le passage de la valeur d’un moment à celle d’une vie entière. Meilleur cas : une joie réelle peut coexister avec un deuil irréparable. Absorption : prétendre que la beauté des cerisiers oblige à approuver toute perte confond la valeur d’un moment avec l’approbation totale d’une existence. Non-lacune : oui. Calibration : oui.",
     "T2": "Bilan : XA, XB. ρ : présupposé commun — les deux réponses tendent à faire dépendre le bonheur de la conservation d’un bien, extérieur ou intérieur. D : distinguer la valeur d’un vécu de la possession durable de son objet, puis éprouver si cette distinction suffit à l’échelle d’une vie entière. Cumul : « jouir sans s’attacher » demande de renoncer à aimer ce qui est aimé ; il ne résout pas le rapport à la perte. Classe : transformation et délimitation.",
-    "epreuves": "1. Contre-exemple : celui qui est heureux de ses souvenirs ; il possède encore quelque chose : confirme le présupposé. 2. Meilleur cas : survit. 3. Cumul : échec écrit. 4. Antériorité : l’épreuve nietzschéenne de l’éternel retour (vouloir à nouveau ce qui passe) transforme le rapport au passage ; transposée, elle exige un travail : candidat de III.",
+    "epreuves": "1. Contre-exemple : un souvenir heureux conserve une valeur sans que l’événement soit encore présent ; il réfute l’idée que la valeur exige la présence de son objet. 2. Meilleur cas : la joie du hanami coexiste avec la conscience de la chute des fleurs. 3. Cumul : « jouir sans s’attacher » échoue, car il demande de réduire l’attachement au lieu d’en penser la portée. 4. Antériorité : Nietzsche, Gai Savoir, §341, radicalise l’épreuve en demandant si l’on voudrait revivre la totalité de sa vie, chaque joie et chaque douleur comprises ; cette épreuve doit être délimitée, non simplifiée.",
     "soupcon_aporie": "aucun indice ; régime ordinaire.",
-    "chemins_echoues": "Chemin de l’ancienne copie (le bonheur dans l’activité, la III comme art de vivre le changement) : intuition reprise, mais sans le présupposé dégagé.",
+    "chemins_echoues": "L’ancienne copie faisait de l’éternel retour une solution : vouloir à nouveau ce qui passe. Elle ne distinguait pas assez la valeur d’un moment, l’affirmation d’une vie entière et l’épreuve radicale de vouloir chaque douleur à nouveau. La révision conserve Nietzsche comme épreuve et non comme preuve automatique.",
     "dictionnaire": "non consulté.",
     "phrase_mouvement": "A, parce que l’instant présent peut être joui sans exiger sa permanence, établit une joie réelle ; mais non le bonheur d’une vie entière. B, parce que certaines dispositions sont plus stables que les biens extérieurs, propose une continuité ; mais l’hypothèse n’excepte rien. Les deux réponses supposent encore qu’il faille conserver quelque chose. Il faut distinguer la valeur de ce qui a été vécu de la permanence de son objet, puis éprouver jusqu’où cette distinction porte.",
     "probleme_directeur": "Comment être heureux si rien ne dure, lorsque ni la jouissance d’un instant ni l’appui sur ce qui dure le plus ne suffisent, et que l’affirmation d’une vie entière doit encore affronter ses pertes ?",
@@ -49,7 +49,7 @@
       "operation": "Transformation d’un présupposé, puis délimitation : le bonheur ne dépend pas nécessairement de la conservation de son objet ; mais la valeur de moments vécus ne prouve pas à elle seule qu’une vie entière, avec toutes ses pertes, puisse être affirmée sans réserve.",
       "III1": "Il faut distinguer aimer ce qui passe et vouloir le retenir. La disparition d’une chose n’annule pas rétroactivement la valeur de l’expérience qu’elle a rendue possible. Un printemps peut avoir été heureux sans que les fleurs aient à demeurer.",
       "III2": "Conserve XA : l’instant peut être réellement joui. Conserve XB : le bonheur concerne une vie et non un moment isolé. Explique LA : la première réponse confondait valeur du présent et possession durable. Explique LB : la seconde cherchait une stabilité intérieure que l’hypothèse n’accorde pas. Mais le passage de moments qui valent à une vie entière affirmable doit être éprouvé, non présupposé.",
-      "III3": "Le bonheur peut donc comporter des biens qui passent : leur valeur ne dépend pas de leur permanence. Nietzsche radicalise l’épreuve en demandant si l’on voudrait revivre toute sa vie, chaque joie et chaque douleur comprises. Cette question mesure la force d’une affirmation, mais elle ne démontre ni que chacun puisse affirmer toute perte, ni qu’il le doive. Le bonheur reste possible sans garantie universelle et sans devoir d’approuver toute souffrance.",
+      "III3": "Le bonheur peut comporter des biens qui passent : leur valeur ne dépend pas de leur permanence. Nietzsche radicalise l’épreuve en demandant si l’on voudrait revivre toute sa vie, chaque joie et chaque douleur comprises. Cette question mesure la force d’une affirmation, mais elle ne démontre ni que chacun puisse affirmer toute perte, ni qu’il le doive. Le bonheur reste possible sans garantie universelle et sans devoir d’approuver toute souffrance.",
       "tests": "Cas témoin : sous les cerisiers, la joie et la mélancolie coexistent ; la disparition des fleurs n’annule pas la valeur de la floraison. Second cas : une amitié de jeunesse achevée peut avoir compté réellement, même si l’on ne souhaite pas nécessairement revivre les circonstances de sa fin. Épreuve de portée : Nietzsche, Gai Savoir, §341, demande si l’on voudrait revivre toute sa vie, chaque douleur et chaque joie dans le même ordre ; ce n’est pas une simple invitation à savourer les bons moments. Restitution : oui. Test propre : distinction entre valeur du vécu et permanence de l’objet. Limite : l’affirmation intégrale de l’existence demeure une épreuve, non une conclusion acquise pour tous. Acquis nouveau : le bonheur n’exige pas la possession durable de ce qui lui donne valeur."
     },
     "candidats_III": [
@@ -65,14 +65,14 @@
         "operation": "Partage",
         "proposition": "Jouir sans s’attacher.",
         "verdict": "écartée",
-        "raison": "Garde l’idée de possession, et demande de ne pas aimer ce qu’on aime."
+        "raison": "Elle demande de ne pas aimer ce qui passe au lieu d’expliquer comment un vécu peut garder sa valeur sans permanence."
       },
       {
         "id": "eternel",
         "operation": "Déplacement",
         "proposition": "Chercher le bonheur dans ce qui ne passe pas (le divin, les Idées).",
         "verdict": "écartée",
-        "raison": "Nie l’hypothèse du sujet au lieu de la prendre au sérieux."
+        "raison": "Elle nie l’hypothèse du sujet en cherchant un être ou un monde qui ne passe pas."
       },
       {
         "id": "activite",
@@ -89,8 +89,8 @@
       "copie": "révision argumentée I-II-III — audit contradictoire encore requis"
     },
     "ouvertures_de_pensee": {
-      "I": "Il reste possible de jouir de ce qui est présent sans prétendre le conserver : la disparition prochaine d'un instant n'en supprime pas la valeur actuelle.",
-      "II": "Le courage, la patience et les liens qu'on entretient peuvent donner à une vie une continuité qui ne dépend pas de la permanence des biens extérieurs.",
+      "I": "On peut jouir de ce qui est présent sans prétendre le conserver : la disparition prochaine d’un instant n’en supprime pas la valeur actuelle.",
+      "II": "Le courage, la patience et les liens entretenus peuvent donner à une vie une continuité relative ; ils ne constituent pas un refuge hors du temps.",
       "III": "La valeur d’un moment ne dépend pas de sa permanence : on peut être heureux d’avoir vécu une rencontre sans pouvoir la garder. Mais passer de cette reconnaissance à l’affirmation de toute une existence est une exigence plus forte. L’éternel retour de Nietzsche en fait une épreuve, non une obligation ni une preuve que toute souffrance puisse être approuvée.",
       "statut": "Test V1.1 : possibilité construite, justification, coût et reste explicités ; l’épreuve nietzschéenne est délimitée comme exigence, non comme solution automatique."
     },
