@@ -333,8 +333,8 @@
     },
     {
       "claim": "Searle’s Chinese Room argues that executing a program and manipulating symbols do not by themselves establish understanding or intentionality.",
-      "source": "John R. Searle, “Minds, Brains, and Programs”, Behavioral and Brain Sciences 3, no. 3 (1980), pp. 417–457; original article reproduced in the Yale Computer Science course archive.",
-      "verification": "The original abstract and argument state that instantiating a computer program is not by itself sufficient for intentionality; the Chinese Room is the central thought experiment."
+      "source": "John R. Searle, “Minds, Brains, and Programs”, Behavioral and Brain Sciences 3, no. 3 (1980), target article, pp. 417–424, DOI 10.1017/S0140525X00005756; Cambridge University Press. The Yale course archive reproduces the complete journal issue, whose pagination extends to p. 457.",
+      "verification": "Cambridge University Press identifies Searle’s target article itself as pp. 417–424. The Yale PDF is a reproduction of the larger issue/article-and-commentary sequence (pp. 417–457), not the pagination of Searle’s target article alone."
     },
     {
       "claim": "Butlin and colleagues derive indicator properties from scientific theories of consciousness and assess current AI systems against them.",
