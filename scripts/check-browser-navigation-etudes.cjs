@@ -54,7 +54,7 @@ const server=http.createServer((req,res)=>{
    await page.goto(base+'philosophie-dissertation-parcours.html');
    assert.deepEqual(await page.locator('main nav.annales-jump a').allTextContents(),['Commencer pas à pas','Choisir un sujet corrigé']);
    await page.getByRole('link',{name:'Choisir un sujet corrigé',exact:true}).click();
-   assert.equal(await page.locator('[data-card]').count(),27);
+   assert.equal(await page.locator('[data-card]').count(),28);
    assert(!/Copies supplémentaires|Dissertation extraordinaire|· Notions/.test(await page.locator('main').innerText()));
    const search=page.getByRole('searchbox',{name:'Un mot du sujet'});
    await search.focus();await page.keyboard.type('VERITE');
@@ -64,7 +64,7 @@ const server=http.createServer((req,res)=>{
    assert.equal(await page.locator('[data-card]:visible').count(),0);
    assert(await page.locator('[data-empty]').isVisible());
    await page.getByRole('button',{name:'Tout afficher',exact:true}).click();
-   assert.equal(await page.locator('[data-card]:visible').count(),27);
+   assert.equal(await page.locator('[data-card]:visible').count(),28);
    await page.getByLabel('Une notion',{exact:true}).selectOption('Travail');
    assert.equal(await page.locator('[data-card]:visible').count(),1);
    await page.reload();assert.equal(await page.locator('[data-card]:visible').count(),1);
