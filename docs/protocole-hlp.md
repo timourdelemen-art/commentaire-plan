@@ -15,6 +15,7 @@ Document interne, non publié (`clean-publish.js` retire les `.md`). Version 3.1
 
 ## 1. Règles communes
 
+- **Gestion du temps (conseil pédagogique, non prescription officielle)** : sur les quatre heures, s’entraîner à consacrer environ deux heures à chaque réponse. Ajuster légèrement selon le sujet, sans sacrifier la relecture ; le texte officiel fixe la durée totale, la notation et l’ampleur comparable, mais n’impose pas un partage minute par minute.
 - **Deux réponses autonomes.** Chacune situe le texte pour son correcteur ; l’essai ne renvoie jamais à l’interprétation (« comme on l’a vu »). Elles ne se répètent pas : l’interprétation explique le texte, l’essai pense la question qu’il soulève.
 - **Ampleur comparable** : viser environ 400 à 550 mots par réponse terminale dans les modèles, avec un écart inférieur à 15 %. C’est un repère de rédaction, pas un quota officiel : une réponse plus courte reste préférable si elle est complète ; ne jamais ajouter de remplissage pour atteindre un nombre. Introduction et conclusion restent proportionnées au travail réellement accompli.
 - **Une fonction par phrase**, affichée à côté d’elle ; une phrase sans fonction est supprimée.
