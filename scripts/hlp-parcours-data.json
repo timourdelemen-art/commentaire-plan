@@ -3840,9 +3840,9 @@
               "Il dépend de la volonté plus que du savoir : il faut détourner les yeux de ce qui nous distrait."
             ],
             [
-              "Relevez en une phrase ce qui limite ce retour à soi.",
-              "Relisez ce que fait l’insecte quand on déchire sa toile, et le verbe « commençons ».",
-              "L’homme vain refait sa toile « à l’instant », et « commençons » dit un début : il faut persévérer à fixer le regard sur soi."
+              "Distinguez en deux phrases le retour à soi et la connaissance du « moi humain ».",
+              "Le texte passe du « nous » qui doit se rassembler à celui qui sait en quoi consiste le moi humain.",
+              "Le retour commence par une expérience de rassemblement intérieur, mais vise une connaissance plus générale de ce qui constitue l’être humain."
             ],
             [
               "Écrivez en deux phrases la réponse à « dans quelle mesure ».",
@@ -3852,23 +3852,23 @@
           ],
           "criteria": [
             "Je réponds par un degré et une condition, comme le demande « dans quelle mesure ».",
-            "J’explique « redevenir » : une perte, puis un retour dans les bornes de la nature.",
+            "Je relie le retour à soi à la connaissance du « moi humain » et aux limites naturelles de notre être.",
             "Je reconstruis l’argument et ses images, sans ajouter d’autre auteur."
           ],
           "model": [
             {
               "sentences": [
                 {
-                  "text": "Dans la sixième des Lettres morales (1758), Rousseau explique à une amie comment se connaître soi-même.",
-                  "function": "Situer : l’œuvre et le thème."
+                  "text": "Dans la sixième des Lettres morales (1758), Rousseau adresse à Sophie une réflexion sur le retour à soi.",
+                  "function": "Situer le texte sans réduire la lettre morale à une simple confidence privée."
                 },
                 {
                   "text": "Le verbe « redevenir » suppose que nous avons été nous-mêmes et que nous avons cessé de l’être ; « Dans quelle mesure » demande à quelle condition, et jusqu’où, ce retour est possible.",
                   "function": "Préciser les mots décisifs de la question."
                 },
                 {
-                  "text": "Pour Rousseau, nous le pouvons, et plus aisément qu’on ne croit, parce que ce retour dépend de la volonté plus que du savoir ; mais il n’est qu’un commencement.",
-                  "function": "Énoncer la thèse du texte rapportée à la question."
+                  "text": "Pour Rousseau, ce retour dépend de la volonté plus que du savoir ; il commence par un effort de rassemblement et ouvre vers la connaissance du « moi humain ».",
+                  "function": "Présenter à la fois la condition du retour et sa portée de connaissance."
                 },
                 {
                   "text": "Le texte montre d’abord ce qui nous a fait nous perdre, puis comment nous rassembler, enfin où se trouve la vraie difficulté.",
@@ -3907,16 +3907,16 @@
                   "function": "Deuxième moment : citer la réponse et sa construction."
                 },
                 {
-                  "text": "Redevenir soi, c’est rentrer dans ses limites naturelles, comme le dessin qui naît des « lignes qui le terminent » : le moi se connaît en se séparant « de tout ce qui n’est pas lui ».",
+                  "text": "Redevenir soi, c’est rentrer dans les limites naturelles de notre être, comme le dessin qui naît des « lignes qui le terminent » : le moi se connaît en se séparant « de tout ce qui n’est pas lui ».",
                   "function": "Expliquer l’analogie du dessin et l’opération de séparation."
                 },
                 {
-                  "text": "Celui qui sait le mieux « en quoi consiste le moi humain » « est le plus près de la sagesse » : la connaissance de soi est un degré vers elle, non une somme de savoirs.",
-                  "function": "Expliquer le rapport entre moi et sagesse, et le degré qu’il indique."
+                  "text": "Le passage du « nous » au « moi humain » élargit cet effort singulier : se rassembler en soi doit permettre de saisir ce qui constitue l’être humain.",
+                  "function": "Expliquer le lien entre l’expérience subjective de soi et la connaissance générale du moi humain."
                 },
                 {
-                  "text": "D’où le conseil : « Recueillez-vous, cherchez la solitude », car « par celui-là seul on découvre bientôt les vôtres », c’est-à-dire ses propres secrets.",
-                  "function": "Préciser le moyen et l’optimisme du texte."
+                  "text": "Celui qui sait le mieux « en quoi consiste le moi humain » « est le plus près de la sagesse » : la connaissance de soi en est un chemin, non un simple savoir accumulé.",
+                  "function": "Dégager la portée de cette connaissance pour la sagesse."
                 }
               ]
             },
@@ -4113,14 +4113,19 @@
       ],
       "source_checks": [
         {
-          "claim": "La formule « le propre lecteur de soi-même » est tirée du Temps retrouvé.",
-          "source": "Marcel Proust, Le Temps retrouvé, passage final sur la lecture ; texte de l’édition originale de 1927 reproduit par la Société des Amis de Marcel Proust et sur Wikisource ; repère Pléiade IV, p. 489–490.",
-          "verification": "Le texte de Proust donne exactement « chaque lecteur est, quand il lit, le propre lecteur de soi-même »."
+          "claim": "Les Lettres morales, adressées à Sophie, sont un projet littéraire et philosophique élaboré en 1757–1758 ; l'édition critique précise qu'elles semblent n'avoir jamais été remises à leur destinataire.",
+          "source": "Jean-Jacques Rousseau, Lettres morales [ou Lettres à Sophie], Œuvres complètes, Édition thématique du tricentenaire, vol. XVII, éd. Frédéric S. Eigeldinger et al., Slatkine / Champion, 2012, pp. 328–329.",
+          "verification": "L'introduction critique décrit le contexte de rédaction, la destinataire et le statut littéraire des lettres."
         },
         {
-          "claim": "La formule « qui lui avaient paru si beaux dans les livres » appartient à Madame Bovary.",
-          "source": "Gustave Flaubert, Madame Bovary, première partie, chapitre V ; fac-similé de l’édition Conard (1910) sur Wikisource, page 72.",
-          "verification": "La phrase apparaît exactement dans le passage où Emma cherche le sens de « félicité », « passion » et « ivresse »."
+          "claim": "La sixième lettre lie le retour en soi, la volonté, l'image du miroir et le commencement de la philosophie.",
+          "source": "Jean-Jacques Rousseau, Lettres morales [ou Lettres à Sophie], éd. critique citée, pp. 366–367 ; extrait repris dans le sujet officiel HLP, métropole, jour 2, session 2022.",
+          "verification": "Le passage va de « Commençons par redevenir nous » à « il faut commencer par rentrer en soi pour apprendre à philosopher » ; le sujet officiel s'arrête à cette dernière phrase."
+        },
+        {
+          "claim": "Le raisonnement articule une expérience subjective du retour à soi et une connaissance du « moi humain ».",
+          "source": "Éléments d'évaluation officiels, HLP 2022, métropole, jour 2, interprétation philosophique, pp. 1–2 du corrigé.",
+          "verification": "Le corrigé officiel valorise explicitement l'articulation entre l'approche subjective de soi-même et un savoir du « moi humain », ainsi que les rapports entre « soi » et « nous »."
         }
       ]
     }
