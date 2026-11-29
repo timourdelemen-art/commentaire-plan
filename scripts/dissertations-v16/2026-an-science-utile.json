@@ -104,6 +104,36 @@
       "verification": "Citation exacte, vérifiée dans le texte intégral de l’édition Vrin de 1938, au chapitre I, p. 14.",
       "regime": "citation exacte",
       "fonction": "II.2 : montrer que la réduction de la connaissance à la satisfaction immédiate des besoins constitue un obstacle épistémologique. Ne pas confondre cette critique de l’utilitarisme spontané avec le droit collectif de débattre des priorités de recherche."
+    },
+    {
+      "texte": "En février 1939, Szilard proposa de suspendre les publications relatives à la fission ; au laboratoire de Joliot, la faisabilité d’un accord général de secret fut discutée.",
+      "auteur": "Bertrand Goldschmidt",
+      "oeuvre": "France’s Contribution to the Discovery of the Chain Reaction",
+      "lieu": "International Atomic Energy Agency Bulletin, 4(0), 1962, p. 22",
+      "edition": "IAEA Bulletin, 4(0), p. 21–24, 1962",
+      "verification": "Témoignage rétrospectif d’un membre de l’équipe française ; le texte rapporte la discussion au laboratoire et la difficulté d’obtenir un accord général.",
+      "regime": "paraphrase référencée",
+      "fonction": "Introduction et III.3 : établir la proposition de Szilard et la réaction collective du laboratoire, sans attribuer à Joliot un motif personnel simplifié."
+    },
+    {
+      "texte": "Liberation of Neutrons in the Nuclear Explosion of Uranium",
+      "auteur": "H. von Halban, F. Joliot et L. Kowarski",
+      "oeuvre": "Nature",
+      "lieu": "vol. 143, p. 470–471, 18 mars 1939",
+      "edition": "Nature 143 (1939), DOI: 10.1038/143470a0",
+      "verification": "Article original publié le 18 mars 1939 ; titre, auteurs, pagination et date vérifiés dans l’archive de Nature.",
+      "regime": "référence primaire",
+      "fonction": "III.3 : dater la première publication de l’équipe française sur la libération de neutrons dans la fission de l’uranium."
+    },
+    {
+      "texte": "Number of Neutrons Liberated in the Nuclear Fission of Uranium",
+      "auteur": "H. von Halban, F. Joliot et L. Kowarski",
+      "oeuvre": "Nature",
+      "lieu": "vol. 143, p. 680, 22 avril 1939",
+      "edition": "Nature 143 (1939), DOI: 10.1038/143680a0",
+      "verification": "Article original publié le 22 avril 1939 ; titre, auteurs, pagination et date vérifiés dans l’archive de Nature.",
+      "regime": "référence primaire",
+      "fonction": "III.3 : attester la poursuite des publications et la précision des résultats sur les neutrons secondaires."
     }
   ],
   "copy": [
