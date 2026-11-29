@@ -718,14 +718,14 @@
               "Le personnage habituel peut devenir factice lorsque les ressources intérieures qui le soutiennent font défaut."
             ],
             [
-              "Rédigez un paragraphe de six à dix phrases sur le dernier mouvement de la lettre.",
-              "Ne vous arrêtez pas à l'intermittence : lisez aussi ce que Rivière dit de la clairvoyance, de la distance et de la santé.",
-              "Rivière ne célèbre pas la souffrance : il lui reconnaît, sous certaines conditions, une portée de connaissance, tout en maintenant que la santé reste l'idéal."
+              "Rédigez un paragraphe de six à dix phrases sur la progression finale de la lettre.",
+              "Le texte s’achève sur une question. Ne lui donnez pas une réponse que Rivière ne formule pas.",
+              "La fin élargit le cas à toute une catégorie d’hommes, puis laisse ouverte l’origine et le retour de l’être."
             ]
           ],
           "criteria": [
             "Je précise les deux aspects du moi qui se déchirent.",
-            "J’analyse les images, l’adresse, l’élargissement de la réflexion et sa conclusion.",
+            "J’analyse les images, l’adresse, l’élargissement de la réflexion et la question finale.",
             "Je distingue une expérience personnelle et son élargissement réfléchi."
           ],
           "model": [
@@ -820,55 +820,47 @@
             {
               "sentences": [
                 {
-                  "text": "Enfin, une attitude psychologique familière peut soudain dépasser celui qui l’adopte.",
+                  "text": "Enfin, l’attitude psychologique familière peut soudain dépasser celui qui l’adopte.",
                   "function": "Introduire l’écart entre une attitude familière et les ressources intérieures."
                 },
                 {
-                  "text": "Le « personnage » habituel paraît alors factice, voire fictif, faute des ressources intérieures qui devaient l’alimenter.",
+                  "text": "Le « personnage » habituel paraît alors factice, voire fictif, faute des ressources spirituelles ou « essentielles » qui devaient l’alimenter.",
                   "function": "Analyser la comparaison du personnage habituel avec une figure factice."
                 },
                 {
-                  "text": "En rapprochant cette expérience des « intermittences du cœur », puis en parlant des « oscillations du niveau de l’être », Rivière élargit la confidence à toute une catégorie d’hommes.",
-                  "function": "Suivre l’élargissement de la confidence à une interrogation générale sur l'être."
-                },
-                {
-                  "text": "Il laisse pourtant ouverte la question de l'origine et du retour de cet être, qu'une explication religieuse pourrait seule résoudre par un dogme tel que la Grâce.",
-                  "function": "Préciser le problème que Rivière laisse explicitement ouvert."
+                  "text": "Cette image prolonge le déchirement : la personne ne se reconnaît plus dans la figure qu’elle tenait pour la plus habituelle.",
+                  "function": "Expliquer comment le personnage familier devient étranger à celui qui l’éprouve."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "La fin de la lettre ne s'arrête pourtant pas au constat d'une division.",
-                  "function": "Introduire le dernier mouvement, qui donne une portée positive mais limitée à l'expérience."
+                  "text": "En élargissant le cas singulier à toute une catégorie d’hommes, Rivière fait des intermittences du moi un problème général.",
+                  "function": "Montrer le passage de l’expérience personnelle à une interrogation plus générale."
                 },
                 {
-                  "text": "Rivière voit dans l'expérience de la souffrance une possible « clairvoyance » : la privation momentanée de nos mécanismes habituels peut révéler comment la vie et la pensée fonctionnent.",
-                  "function": "Analyser la clairvoyance que Rivière associe à l'épreuve, sans en faire un éloge de la souffrance."
+                  "text": "La question finale — « Où passe, et d’où revient notre être ? » — interroge l’origine et le retour de ces variations.",
+                  "function": "Analyser la portée de la question finale."
                 },
                 {
-                  "text": "Il attribue aussi à la distance envers soi une fonction décisive : elle nous préserve du jugement d'autrui et, malgré les variations de notre réalité, nous assure un « degré supérieur d'identité à nous-mêmes ».",
-                  "function": "Expliquer le rôle de la distance dans une identité qui demeure malgré les variations."
-                },
-                {
-                  "text": "Il ne fait pas de la souffrance un idéal — la santé reste le seul idéal admissible — mais refuse de réduire cette expérience à une pure perte : elle peut ouvrir un accès à des vérités sur l'homme.",
-                  "function": "Tenir ensemble la primauté de la santé et la portée de connaissance que Rivière reconnaît à l'épreuve."
+                  "text": "Il ne lui apporte pas de réponse : il souligne au contraire que la psychologie a feint de traiter l’être comme une constante.",
+                  "function": "Préciser que le texte ouvre un problème au lieu de le résoudre."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "La lettre expose donc un moi variable, dont l'existence reste certaine mais dont l'accord à soi se défait et se retrouve par degrés.",
-                  "function": "Rassembler les divisions analysées et la persistance de l'existence."
+                  "text": "La lettre expose donc plusieurs déchirements : existence certaine et réalité vécue inégale, pensées présentes mais devenues étrangères, personnage habituel devenu factice.",
+                  "function": "Rassembler les divisions analysées dans le texte."
                 },
                 {
-                  "text": "Elle fait de la distance et de la clairvoyance des ressources fragiles d'une identité qui n'est pas fixité.",
-                  "function": "Formuler ce que le dernier mouvement ajoute à l'analyse du moi."
+                  "text": "L’adresse à Artaud permet à Rivière de reconnaître une expérience commune sans confondre leurs souffrances.",
+                  "function": "Rappeler la portée du dialogue et la différence entre les deux expériences."
                 },
                 {
-                  "text": "Rivière ne résout pas le mystère de l'être ; il montre comment l'épreuve peut aussi nous apprendre à mieux le voir.",
+                  "text": "La question finale laisse ouverte l’énigme du moi : la réflexion en fait un problème, elle ne le résout pas.",
                   "function": "Conclure sur la portée et la limite de la réflexion."
                 }
               ]
@@ -1062,14 +1054,14 @@
       ],
       "source_checks": [
         {
-          "claim": "Rivière reprend à Artaud l'idée qu'un homme ne se possède que par éclaircies, tout en distinguant leurs expériences et leurs souffrances.",
-          "source": "Jacques Rivière, lettre à Antonin Artaud, 8 juin 1924, dans Antonin Artaud, L’Ombilic des limbes [et autres textes], Gallimard, 1968 ; transcription du texte intégral sur Wikisource, lignes 358–375.",
-          "verification": "Rivière reprend la formule d'Artaud, précise qu'il ne connaît pas ses « tornades », puis décrit ses propres « degrés » de réalité et les « oscillations du niveau de l'être »."
+          "claim": "L'extrait proposé dans le sujet officiel commence par la reprise d'une formule d'Artaud et s'achève sur la question « Où passe, et d'où revient notre être ? ».",
+          "source": "Éduscol, HLP Terminale, sujet zéro n° 2 commenté, août 2020, PDF officiel, pp. 2–3.",
+          "verification": "Le PDF reproduit le passage de la lettre jusqu'à la question finale ; il ne comprend pas la suite de la lettre intégrale."
         },
         {
-          "claim": "La fin de la lettre associe la souffrance à une possible clairvoyance et la distance à un degré supérieur d'identité à soi.",
-          "source": "Jacques Rivière, lettre à Antonin Artaud, 8 juin 1924, dans Antonin Artaud, L’Ombilic des limbes [et autres textes], Gallimard, 1968 ; transcription du texte intégral sur Wikisource, lignes 376–382.",
-          "verification": "Rivière évoque la clairvoyance, la distance qui préserve du jugement d'autrui et le « degré supérieur d'identité à nous-mêmes », avant de rappeler que la santé demeure le seul idéal admissible."
+          "claim": "La fin de la lettre intégrale développe ensuite la clairvoyance, la distance envers le jugement d'autrui et le « degré supérieur d'identité à nous-mêmes ».",
+          "source": "Jacques Rivière, lettre à Antonin Artaud, 8 juin 1924, dans Antonin Artaud, L’Ombilic des limbes [et autres textes], Gallimard, 1968 ; transcription intégrale sur Wikisource.",
+          "verification": "Ces développements se trouvent après la question finale reproduite dans le sujet officiel ; ils ne doivent pas être importés dans l'interprétation de l'extrait."
         }
       ]
     },
