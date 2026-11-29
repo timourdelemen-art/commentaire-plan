@@ -140,7 +140,7 @@ ESSAI = {
     'Analyser l’effet, et dire exactement ce que l’exemple prouve.')],
   [('Mais un art peut-il vouloir priver le public lui-même de son émotion ?', 'Transition : l’objection la plus forte.'),
    ('Brecht oppose le spectateur du théâtre dramatique, qui « pleure avec celui qui pleure », à celui du théâtre épique, qui ne se confond plus avec le personnage et examine ce qui lui arrive.',
-    'Deuxième moment : examiner un art qui veut se passer de l’émotion du public.'),
+    'Distinguer la maîtrise de l’artiste de la sensibilité du public.'),
    ('L’émotion n’est pourtant pas supprimée : le spectateur épique peut être bouleversé par la douleur d’un personnage parce qu’il entrevoit une issue possible. Elle devient ainsi inséparable d’un jugement sur une situation que l’on pourrait transformer.',
     'Répondre à l’objection : la sensibilité est dominée, non abolie.'),
    ('Je retiens donc qu’un art peut tenir l’émotion à distance, mais qu’il ne se passe pas de la sensibilité : il la déplace de l’identification vers le jugement.',
