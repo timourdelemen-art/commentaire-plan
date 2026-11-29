@@ -13,7 +13,7 @@ if(!base||!/^[a-f0-9]{7,40}$/i.test(base)){
 const git=(...args)=>cp.execFileSync('git',args,{cwd:root,encoding:'utf8',maxBuffer:40*1024*1024});
 const files=git('ls-tree','-r','--name-only',base).split('\n').filter(p=>p.endsWith('.html'));
 const readOld=p=>git('show',base+':'+p);
-const getLinks=s=>[
+const getLinks=s=>{\n // Le bandeau global est injecté par site-nav.js : ses liens ne sont pas du contenu propre à la page.\n const main=s.match(/<main\\b[\\s\\S]*?<\\/main>/i)?.[0]||s;\n s=main;\n return [
  ...[...s.matchAll(/<details\b[^>]*\bid=["']([^"']+)["']/gi)].map(m=>'#'+m[1]),
  ...[...s.matchAll(/<a\b[^>]*\bhref\s*=\s*["']([^"']+)["'][^>]*>/gi)].map(m=>m[1]),
  // Un onglet reste un accès à une section, même quand il remplace un lien du bandeau.
