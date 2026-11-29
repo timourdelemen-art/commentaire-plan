@@ -9,7 +9,7 @@
     "substitutions_interdites": "douter ≠ nier ; douter de pouvoirs ≠ douter de la raison tout entière ; peut-on ≠ doit-on.",
     "verrou": "Oui : établir un doute légitime sur des pouvoirs de la raison. Non : établir que tout doute sur eux se détruit ou est sans raison. Glissements interdits : de « la raison se trompe parfois » à « elle ne peut rien » ; du doute sur l’étendue au doute sur l’usage.",
     "trois_reponses": "Spontanée : oui, la raison se trompe. Contraire : non, douter de la raison, c’est encore raisonner. Conciliation : on peut douter de ses résultats, non de la raison elle-même.",
-    "conciliation_1_8bis": "Partage des résultats et de la faculté. Elle hésite sur Gödel : le théorème de 1931 ne met en doute aucun résultat, il établit une borne d’un pouvoir de démontrer ; est-ce un doute sur un résultat ou sur la raison ? elle ne sait.",
+    "conciliation_1_8bis": "Partage des résultats et de la faculté. Elle hésite sur Gödel : le théorème d’incomplétude ne met en doute aucun résultat mathématique déjà établi ; il établit une limite interne à ce qu’un système formel peut démontrer ou réfuter. Est-ce une limite de la raison ou d’un système de preuve déterminé ? elle ne sait.",
     "brouillon": {
       "a": "Oui : la raison se trompe, et elle se heurte à des questions qu’elle ne peut résoudre.",
       "b": "Ce doute s’appuie sur des raisonnements ; il ne peut porter sur tous les pouvoirs de la raison, puisqu’il en use.",
@@ -116,11 +116,11 @@
           "Introduction · la scène"
         ],
         [
-          "La veille, dans la même ville, un jeune logicien, Kurt Gödel, a annoncé un théorème qui démontre qu’un système mathématique assez riche contient des vérités qu’il ne peut pas démontrer.",
+          "La veille, dans la même ville, un jeune logicien, Kurt Gödel, a présenté un résultat d’incomplétude : sous les hypothèses précises de son théorème, un système formel cohérent et assez puissant pour formaliser l’arithmétique ne peut démontrer toutes les propositions de son domaine.",
           "Introduction · la scène : le théorème"
         ],
         [
-          "La confiance de Hilbert dans le pouvoir de la raison était entière ; c’est pourtant la raison, et non le scepticisme, qui en a démontré la borne.",
+          "La confiance de Hilbert dans la formalisation complète des mathématiques rencontre une limite interne aux systèmes formels ; le résultat de Gödel porte sur ces systèmes, non sur toute activité rationnelle.",
           "Introduction · ce que la scène fait voir : la force de la première réponse et ce qui lui résiste"
         ],
         [
@@ -247,7 +247,7 @@
           "III.3 La réponse au sujet, avec son opérateur"
         ],
         [
-          "Gödel n’a pas renoncé aux mathématiques pour douter d’elles : il a démontré, avec toute leur rigueur, qu’un système assez riche contient des vérités qu’il ne peut établir, et la raison en est sortie mieux connue, non vaincue.",
+          "Gödel n’a pas renoncé aux mathématiques : il a montré qu’un système formel cohérent et assez puissant pour formaliser l’arithmétique laisse des énoncés qu’il ne peut décider en son sein. La limite concerne le système de preuve, non la raison tout entière.",
           "III.3 La réponse vérifiée sur le cas"
         ],
         [
@@ -264,7 +264,7 @@
           "Conclusion · la réponse, avec l’opérateur"
         ],
         [
-          "La devise de Hilbert n’a pas été réfutée par le doute, mais par une démonstration : nous savons désormais ce que nous ne pourrons pas démontrer.",
+          "Le résultat de Gödel ne réfute pas le désir de savoir de Hilbert : il montre qu’aucun système formel cohérent et assez puissant ne peut décider, à lui seul, tous les énoncés arithmétiques qu’il permet de formuler.",
           "Conclusion · retour à la scène"
         ],
         [
