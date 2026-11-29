@@ -44,7 +44,7 @@
     "problematique": "On peut jouir d’un instant, et s’appuyer sur des dispositions plus stables que les biens extérieurs ; mais rien ne dure, et ces réponses cherchent encore à conserver quelque chose. La valeur de ce qui a été vécu peut-elle fonder un bonheur sans exiger sa permanence, et jusqu’où cette affirmation résiste-t-elle aux pertes ?",
     "forme_problematique": "G4 (deux acquis et leur borne commune, puis « comment… si rien ne dure » conservé, avec le présupposé à examiner). Reconstruction : on part de l’instant, on bute sur la vie, on cherche ce qui dure, on bute sur l’hypothèse ; la III doit défaire le présupposé de possession. Relecture : hypothèse conservée telle quelle.",
     "critere": "Sur le hanami, une solution devra conserver la joie réelle de l’instant et la mélancolie de sa disparition, sans réduire le bonheur à un plaisir isolé ni inventer une stabilité que l’hypothèse exclut ; elle devra distinguer la valeur d’un vécu de la possession de son objet, puis examiner si cette distinction autorise ou non l’affirmation de toute une vie et de toutes ses pertes.",
-    "contrainte_scene": "montrer un bonheur lié à ce qui passe, et la mélancolie qui l’accompagne.",
+    "contrainte_scene": "Montrer une joie réelle liée à ce qui passe, la mélancolie qui peut l’accompagner, et la limite de ce que cette scène permet de conclure.",
     "III": {
       "operation": "Transformation d’un présupposé, puis délimitation : le bonheur ne dépend pas nécessairement de la conservation de son objet ; mais la valeur de moments vécus ne prouve pas à elle seule qu’une vie entière, avec toutes ses pertes, puisse être affirmée sans réserve.",
       "III1": "Il faut distinguer aimer ce qui passe et vouloir le retenir. La disparition d’une chose n’annule pas rétroactivement la valeur de l’expérience qu’elle a rendue possible. Un printemps peut avoir été heureux sans que les fleurs aient à demeurer.",
@@ -57,7 +57,7 @@
         "id": "retenue",
         "operation": "Transformation du présupposé",
         "proposition": "Le bonheur peut reconnaître la valeur de ce qui passe sans exiger que son objet demeure ; l’affirmation de toute une vie reste une épreuve distincte.",
-        "verdict": "retenue",
+        "verdict": "retenue, sous condition de portée",
         "raison": "Conserve la joie réelle de l’instant et l’exigence d’une vie entière, tout en distinguant la valeur d’un vécu de la possession durable et en délimitant l’épreuve nietzschéenne."
       },
       {
@@ -83,7 +83,7 @@
       }
     ],
     "generateur": "figure : le présupposé ; registre opératoire : généalogique ; registre de lecture : progressif ; branches en G4, B2 ; annonce N1.",
-    "scene": "Le hanami : la floraison des cerisiers est brève. La joie de la fête peut coexister avec la conscience de sa fin. Verdict : la disparition des fleurs n’annule pas la valeur de l’expérience, mais cette scène ne prouve pas qu’on puisse approuver toutes les pertes d’une vie.",
+    "scene": "Le hanami : la floraison des cerisiers est brève et donne lieu à des fêtes et à des retrouvailles. La joie peut coexister avec la conscience de sa fin. Verdict : la disparition des fleurs n’annule pas la valeur de l’expérience, mais cette scène ne prouve pas qu’on puisse approuver toutes les pertes d’une vie.",
     "statut": {
       "problematique": "suffisamment justifiée",
       "copie": "révision argumentée I-II-III — audit contradictoire encore requis"
@@ -123,11 +123,11 @@
       "INTRODUCTION",
       [
         [
-          "Chaque printemps, au Japon, des foules se rassemblent sous les cerisiers en fleurs pour le hanami : on mange, on boit, on chante sous des pétales qui tomberont dans une semaine.",
+          "Chaque printemps, au Japon, on se rassemble sous les cerisiers en fleurs pour le hanami : la floraison, brève, donne lieu à des fêtes et à des retrouvailles.",
           "Introduction · la scène"
         ],
         [
-          "La fête est joyeuse, et pourtant la tradition la lie à une mélancolie propre aux choses qui passent.",
+          "La joie de cette fête peut pourtant s’accompagner d’une mélancolie propre aux choses qui passent.",
           "Introduction · la scène : la mélancolie"
         ],
         [
@@ -235,7 +235,7 @@
       ]
     ],
     [
-      "III. VOULOIR ENCORE CE QUI PASSE",
+      "III. AIMER SANS CONSERVER",
       [
         [
           "Le bonheur ne consiste pas nécessairement à garder ce qui lui donne valeur. La disparition de son objet n’annule pas rétroactivement l’expérience vécue : une floraison peut avoir été belle sans avoir à demeurer.",
@@ -266,7 +266,7 @@
           "III.3 La réponse vérifiée sur le cas"
         ],
         [
-          "Reste qu’il est difficile de vouloir encore une vie qui contient la perte d’un être aimé.",
+          "Le deuil montre la limite de cette réponse : reconnaître la valeur d’une vie n’oblige pas à déclarer bonne la perte qui l’a traversée.",
           "III.3 Le reste : ce qui demande encore à être pensé"
         ]
       ]
