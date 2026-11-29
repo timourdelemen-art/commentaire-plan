@@ -133,7 +133,7 @@ ESSAI = {
     'Prendre position et annoncer le chemin.')],
   [('L’art peut d’abord se passer de l’effusion de l’artiste au moment où il fait.', 'Premier moment : reconnaître ce que suggère le texte.'),
    ('Dans le Paradoxe sur le comédien, le Premier interlocuteur soutient que l’acteur sensible joue de façon inégale, tandis que le jeu du comédien réfléchi se construit par l’étude, la mémoire et l’imitation des signes du sentiment.',
-    'Preuve : une thèse de l’auteur, qui prolonge le texte.'),
+    'Appuyer la distinction sur l’argument du Premier interlocuteur.'),
    ('Flaubert, dans la scène des comices de Madame Bovary, alterne la déclaration de Rodolphe et les discours officiels sans jamais dire ce qu’il en pense.',
     'Preuve : situer une scène et décrire son procédé, le montage.'),
    ('Ce montage ne prouve pas que Flaubert ne sent rien ; il prouve que l’œuvre peut produire l’ironie et le malaise sans les exprimer.',
