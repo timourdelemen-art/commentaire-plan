@@ -2879,7 +2879,7 @@ main :is(.actions,.funnel-actions,.atelier-nav,.chaine-nav){flex-wrap:wrap;row-g
  .portal-wrap>.portal small{display:none!important}
  .portal-wrap>.portal i{right:4px!important;font-size:12px!important}
 }
-@media(min-width:761px) and (max-width:1050px){.nav-portals{grid-template-columns:repeat(7,minmax(0,1fr))!important}}
+@media(min-width:761px) and (max-width:1050px){.nav-portals{grid-template-columns:repeat(5,minmax(0,1fr))!important}}
 
 /* Navigation unifiée : sept entrées cohérentes, une seule ligne sur grand écran. */
 @media(min-width:1051px){
@@ -2892,7 +2892,7 @@ main :is(.actions,.funnel-actions,.atelier-nav,.chaine-nav){flex-wrap:wrap;row-g
  .portal-wrap>.portal small{display:none!important}
  .portal-wrap>.portal i{right:4px!important;font-size:12px!important}
 }
-@media(min-width:761px) and (max-width:1050px){.nav-portals{grid-template-columns:repeat(7,minmax(0,1fr))!important}}
+@media(min-width:761px) and (max-width:1050px){.nav-portals{grid-template-columns:repeat(5,minmax(0,1fr))!important}}
 .teacher-hub .teacher-hub-note{margin-top:26px}
 .teacher-hub .teacher-hub-section>p{max-width:980px;font-size:18px;line-height:1.55}
 .teacher-hub .teacher-link-grid article{min-height:210px}
