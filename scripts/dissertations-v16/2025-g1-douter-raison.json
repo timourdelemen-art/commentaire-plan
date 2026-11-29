@@ -105,6 +105,36 @@
       "verification": "œuvre fournie, passage retrouvé mot pour mot (apostrophes typographiques)",
       "regime": "citation exacte",
       "fonction": "I.2 : donner l’énoncé exact du second fait sur lequel repose la première réponse."
+    },
+    {
+      "texte": "C’est la rétorsion qu’Aristote met en œuvre contre celui qui refuse le principe de non-contradiction : l’adversaire doit encore signifier quelque chose pour soutenir sa position (Métaphysique, Γ, 4, 1006a 11-18).",
+      "auteur": "Aristote",
+      "oeuvre": "Métaphysique",
+      "lieu": "Γ, 4, 1006a 11-18",
+      "edition": "Référence Bekker",
+      "verification": "Passage contrôlé : Aristote montre que celui qui nie le principe doit encore signifier quelque chose ; s'il refuse toute signification déterminée, il ne soutient plus aucune thèse.",
+      "regime": "référence conceptuelle précise",
+      "fonction": "II.2 : donner à la rétorsion son ancrage philosophique et distinguer la réfutation de l'adversaire d'une preuve générale de la fiabilité de la raison."
+    },
+    {
+      "texte": "dans son article « Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I » (1931, propositions VI et XI)",
+      "auteur": "Kurt Gödel",
+      "oeuvre": "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I",
+      "lieu": "Monatshefte für Mathematik und Physik, 38 (1931), p. 173-198, propositions VI et XI",
+      "edition": "Article original",
+      "verification": "Publication primaire vérifiée : volume 38, pages 173-198 ; les propositions VI et XI traitent des énoncés indécidables et de la cohérence.",
+      "regime": "référence à l'œuvre",
+      "fonction": "III.3 : relier le cas décisif à la source mathématique primaire, plutôt que de mobiliser Gödel comme simple exemple."
+    },
+    {
+      "texte": "Rosser étend en 1936 le résultat d’indécidabilité à des systèmes simplement cohérents.",
+      "auteur": "Barkley Rosser",
+      "oeuvre": "Extensions of Some Theorems of Gödel and Church",
+      "lieu": "The Journal of Symbolic Logic, 1(3), 1936, p. 87-91",
+      "edition": "Article original",
+      "verification": "Publication primaire et résumé de l'article vérifiés : Rosser modifie les preuves de Gödel pour obtenir l'indécidabilité sous la seule hypothèse de cohérence simple.",
+      "regime": "référence à l'œuvre",
+      "fonction": "III.3 : justifier la précision des conditions logiques mentionnées dans l'exposé du théorème."
     }
   ],
   "copy": [
@@ -194,7 +224,7 @@
           "II.1 Ce qu’elle conserve"
         ],
         [
-          "Celui qui défend cette thèse doit pourtant en donner des raisons : il utilise ainsi ce qu’il met en cause. Il ne s’ensuit pas qu’on doive cesser de douter ; seulement qu’on ne peut présenter le rejet universel de la raison comme une vérité démontrée.",
+          "Celui qui défend cette thèse doit pourtant en donner des raisons : il utilise ainsi ce qu’il met en cause. C’est la rétorsion qu’Aristote met en œuvre contre celui qui refuse le principe de non-contradiction : l’adversaire doit encore signifier quelque chose pour soutenir sa position (Métaphysique, Γ, 4, 1006a 11-18). Il ne s’ensuit pas qu’on doive cesser de douter ; seulement qu’on ne peut présenter le rejet universel de la raison comme une vérité démontrée.",
           "II.2 Établir la limite d'un doute absolument général"
         ],
         [
@@ -247,7 +277,7 @@
           "III.3 La réponse au sujet, avec son opérateur"
         ],
         [
-          "Gödel n’a pas renoncé aux mathématiques : avec les précisions apportées ensuite par Rosser, son résultat montre qu’un système formel cohérent, effectivement axiomatisé et assez puissant pour formaliser l’arithmétique laisse des énoncés qu’il ne peut décider en son sein. La limite concerne le système de preuve, non la raison tout entière.",
+          "Gödel n’a pas renoncé aux mathématiques : dans son article « Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I » (1931, propositions VI et XI), il établit des limites de démontrabilité pour des systèmes formels déterminés ; Rosser étend en 1936 le résultat d’indécidabilité à des systèmes simplement cohérents. Le résultat montre qu’un système formel cohérent, effectivement axiomatisé et assez puissant pour formaliser l’arithmétique laisse des énoncés qu’il ne peut décider en son sein. La limite concerne le système de preuve, non la raison tout entière.",
           "III.3 La réponse vérifiée sur le cas"
         ],
         [
