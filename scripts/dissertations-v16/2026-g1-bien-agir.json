@@ -112,6 +112,26 @@
       "verification": "œuvre fournie, passage retrouvé mot pour mot",
       "regime": "citation exacte",
       "fonction": "I.3 : faire voir que la conscience de soi rapporte ce que l’orgueil admet, non ce qui s’est passé ; la preuve tient sans elle (ZA)."
+    },
+    {
+      "texte": "la valeur morale de l’action de ses effets",
+      "auteur": "Kant",
+      "oeuvre": "Fondements de la métaphysique des mœurs",
+      "lieu": "première section, AA 4:397-400",
+      "edition": "Pagination de l’Akademie-Ausgabe ; texte original de 1785.",
+      "verification": "Référence vérifiée à partir de la pagination standard de l’Akademie-Ausgabe et des ressources académiques sur la première section des Fondements. La référence est une paraphrase de l'argument sur la bonne volonté et la valeur morale, non une citation littérale.",
+      "regime": "référence conceptuelle, paraphrase",
+      "fonction": "I.2 : fonder la distinction entre la valeur morale d’une décision et la réussite empirique de ses effets, sans réduire Kant à une simple morale de l’intention."
+    },
+    {
+      "texte": "l’ignorance des circonstances particulières, qui peut rendre l’acte involontaire",
+      "auteur": "Aristote",
+      "oeuvre": "Éthique à Nicomaque",
+      "lieu": "livre III, chapitre 1, 1110b-1111a",
+      "edition": "Référence selon la pagination Bekker.",
+      "verification": "Passage contrôlé dans le texte grec et la traduction de H. Rackham consultée sur Perseus, ainsi que dans une présentation universitaire d’Oxford de l'analyse aristotélicienne de l'action volontaire.",
+      "regime": "référence conceptuelle, paraphrase",
+      "fonction": "III.1 : donner un fondement antique à l’évaluation de l’acte selon la connaissance effective de ses circonstances ; la distinction permet de ne pas confondre ignorance des faits particuliers et ignorance de la règle morale."
     }
   ],
   "copy": [
@@ -168,7 +188,7 @@
           "I.2 La fonder par une définition : ce qui est jugé dans un acte"
         ],
         [
-          "Je peux examiner la règle qui a guidé ma décision : ai-je voulu aider autrui pour lui-même ou m'en servir ? L'épreuve d'une règle, que Kant aide à formuler, donne ainsi un contenu à mon jugement : il ne suffit pas que mon action me plaise.",
+          "Je peux examiner la règle qui a guidé ma décision : ai-je voulu aider autrui pour lui-même ou m'en servir ? L'épreuve d'une règle, que Kant aide à formuler, donne ainsi un contenu à mon jugement : il ne suffit pas que mon action me plaise. Kant distingue ainsi la valeur morale de l’action de ses effets et la rapporte au principe de la volonté (Fondements de la métaphysique des mœurs, première section, AA 4:397-400).",
           "I.2 L’inférence décisive : la règle est accessible à celui qui l’a formée"
         ],
         [
@@ -242,7 +262,7 @@
       "III. JUGER L’ACTE DANS SA SITUATION",
       [
         [
-          "Il faut donc juger une action depuis la situation de l'agent, et non depuis la seule conscience de sa bonne intention ni depuis l'avance du spectateur. Que pouvait-il savoir ? Quelles possibilités pouvait-il réellement reconnaître ? De combien de temps disposait-il pour choisir ?",
+          "Il faut donc juger une action depuis la situation de l'agent, et non depuis la seule conscience de sa bonne intention ni depuis l'avance du spectateur. Que pouvait-il savoir ? Quelles possibilités pouvait-il réellement reconnaître ? De combien de temps disposait-il pour choisir ? Aristote distingue l’ignorance des circonstances particulières, qui peut rendre l’acte involontaire, de l’ignorance de la règle générale, qui ne l’excuse pas (Éthique à Nicomaque, III, 1, 1110b-1111a).",
           "III.1 Effectuer le déplacement nécessaire"
         ],
         [
