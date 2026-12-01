@@ -23,6 +23,7 @@ jobs:
           node-version: '22'
       - name: Contrôler les banques intégrées
         run: |
+          node scripts/build-copies20-v16.js
           node scripts/test-copies20.js
           node scripts/test-hlp-parcours.js
           node scripts/test-explication-textes.js
