@@ -32,11 +32,13 @@ for (const key of keys) {
   const cands = d.fiche.candidats_III;
   const ep = enonces(d.fiche.epreuves);
   const requirements = old.requirements;
-  
+  const selectedId = cands.find(c => c.verdict === 'retenue')?.id;
+  if (!selectedId) throw new Error(key + ': opération retenue absente de la fiche');
+
   const iii = copy.find(([h]) => h.startsWith('III'))[1];
   const chosenSentence = (iii.find(([, f]) => /opérateur/u.test(f)) || [''])[0];
   const candidates = [...cands].sort((a, b) => (b.verdict === 'retenue') - (a.verdict === 'retenue')).map(c => {
-    const retained = c.verdict === 'retenue';
+    const retained = c.id === selectedId;
     return {
       id: c.id,
       proposal: retained ? chosenSentence : c.proposition,
@@ -45,8 +47,8 @@ for (const key of keys) {
       preserves: retained ? [...requirements] : [c.raison],
     };
   });
-  const chosen = candidates.find(c => c.id === 'retenue');
-  const others = cands.filter(c => c.verdict !== 'retenue');
+  const chosen = candidates.find(c => c.id === selectedId);
+  const others = cands.filter(c => c.id !== selectedId);
   const sceneSource = (copy[0][1].find(([, f]) => /scène/.test(f)) || [''])[0];
   const words = copy.reduce((n, [, rows]) => n + rows.reduce((m, [t]) => m + t.trim().split(/\s+/u).length, 0), 0);
   ledger.copies[key] = {
@@ -55,7 +57,7 @@ for (const key of keys) {
     requirements,
     scene: { source: sceneSource, analysis: d.fiche.scene, review: 'Scène reprise de la copie V16 ; vérifier les dates et les chiffres avant publication.' },
     candidates,
-    selected: 'retenue',
+    selected: selectedId,
     comparison: `Retenue : ${cands.find(c => c.verdict === 'retenue').raison} Écartées ou dominées : ${others.map(c => c.raison).join(' ')}`,
     strongestObjection: ep['1'] || '',
     responseToObjection: ep['2'] || '',
