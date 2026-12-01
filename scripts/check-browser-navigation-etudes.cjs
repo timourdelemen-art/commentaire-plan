@@ -138,7 +138,7 @@ const server=http.createServer((req,res)=>{
    await context.close();
   }
   const nojs=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:900}}),p=await nojs.newPage();
-  for(const [file,total] of [['philosophie-dissertations.html',27],['hlp-ecrire.html',12]]){
+  for(const [file,total] of [['philosophie-dissertations.html',28],['hlp-ecrire.html',12]]){
    await p.goto(base+file);assert.equal(await p.locator('[data-card]:visible').count(),total);assert(await p.locator('form').isHidden());
   }
   await p.goto(base+'philosophie-explication.html');await p.locator('#methode>summary').click();assert(await p.locator('#methode').evaluate(el=>el.open));

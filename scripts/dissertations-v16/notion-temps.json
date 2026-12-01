@@ -4,60 +4,60 @@
   "notion": "Le temps",
   "fiche": {
     "operateur": "nécessité (« nécessairement ») : le temps est-il destructeur par essence, en tout cas ; il ne s’agit pas de savoir s’il l’est souvent, ni s’il l’est exclusivement.",
-    "sens": "temps : (1) la succession irréversible des instants ; (2) la durée dans laquelle les choses se font et se défont. destructeur : (1) qui fait cesser d’être ; (2) qui fait seulement cesser un état (trop faible). nécessairement : par ce qu’il est, sans exception.",
-    "substitutions_interdites": "nécessairement ≠ exclusivement ; détruire ≠ changer ; temps ≠ vieillesse.",
-    "verrou": "Oui : établir que le temps, par ce qu’il est, fait cesser d’être. Non : établir que ce n’est pas par ce qu’il est. Glissements interdits : de « tout état passe » à « tout être périt » ; de « le temps est la condition d’une formation » à « le temps construit ».",
-    "trois_reponses": "Spontanée : oui, tout s’use et tout passe. Contraire : non, il faut du temps pour croître et apprendre. Conciliation : il détruit et construit à la fois, selon les choses.",
-    "conciliation_1_8bis": "Partage des choses qui croissent et des choses qui s’usent. Elle hésite sur le sanctuaire d’Ise, en bois qui pourrit, et qui dure depuis treize siècles : est-il de ce que le temps détruit ou de ce qu’il construit ? elle se tait.",
+    "sens": "temps : (1) nombre du mouvement selon l’antérieur et le postérieur ; (2) durée dans laquelle les changements se produisent. destructeur : ce qui cause la corruption ou la disparition, et non ce qui accompagne seulement un processus. nécessairement : par ce qu’il est, sans exception.",
+    "substitutions_interdites": "nécessairement ≠ exclusivement ; détruire ≠ changer ; temps ≠ cause de tout changement ; être durable ≠ demeurer matériellement identique.",
+    "verrou": "Oui : établir que le temps, par lui-même, produit nécessairement la corruption. Non : montrer seulement que toute corruption se déroule dans le temps, ou que le temps est lié au mouvement et à l’altération. Glissements interdits : de l’attribution ordinaire à la causalité efficiente ; de la condition temporelle à la cause ; de la continuité d’une forme à l’identité matérielle.",
+    "trois_reponses": "Spontanée : oui, tout s’use et tout passe. Contraire : non, toute formation demande du temps. Décision : le temps accompagne nécessairement les changements, mais la durée ne suffit pas à produire la corruption ; il faut identifier les causes des processus.",
+    "conciliation_1_8bis": "Partage des choses qui croissent et de celles qui s’usent. Elle hésite sur le sanctuaire d’Ise : les bâtiments de bois sont reconstruits périodiquement selon un rite transmis depuis plus de treize siècles. Ce qui dure est-il le même édifice, ou la forme, le rite et l’institution qui se transmettent ? Elle se tait.",
     "brouillon": {
-      "a": "Oui : le temps est succession irréversible ; aucun état présent ne demeure.",
-      "b": "Cela prouve que chaque état passe, non que chaque être soit détruit : passer d’un état à un autre, c’est aussi croître.",
-      "c": "Il faut examiner ce que le temps fait aux êtres qui se forment.",
-      "d": "Toute formation demande du temps ; mais le temps en est la condition, non l’auteur.",
-      "e": "Les deux font du temps un agent ; il reste à savoir ce qui détruit et ce qui construit, si ce n’est pas lui."
+      "a": "Nous attribuons au temps l’usure, le vieillissement et l’oubli ; Aristote explique cette attribution en liant temps, mouvement et corruption.",
+      "b": "Mais en IV, 13, il précise que même la corruption attribuée au temps se produit dans le temps sans être produite par lui.",
+      "c": "Il faut distinguer la durée qui mesure le changement des principes qui le produisent.",
+      "d": "Toute formation demande une durée, mais la durée ne suffit pas à la produire.",
+      "e": "La question devient : qu’est-ce qui cause la corruption, et qu’est-ce qui permet la formation ou la transmission ?"
     },
-    "A": "Le temps est nécessairement destructeur : il fait passer tout ce qui est.",
-    "FA": "Définition (III.3). 1. Le temps est la mesure d’un changement irréversible (E ; Aristote : il est « nombre d’un mouvement »). 2. Tout changement fait sortir d’un état (E). 3. Donc tout état présent est nécessairement perdu avec le temps.",
-    "XA": "Le temps fait nécessairement passer chaque état présent.",
-    "YA": "Que ce qui passe soit détruit, et non transformé ou accompli.",
-    "ZA": "FA prouve la perte nécessaire de chaque état ; sa prémisse porte sur les états, non sur les êtres, et la perte d’un état n’est pas la destruction d’un être.",
-    "type_LA": "distinction indispensable (état / être)",
-    "LA": "Le passage nécessaire de chaque état ne permet donc pas encore d’établir que le temps détruise nécessairement, parce que perdre un état n’est pas cesser d’être.",
-    "six_LA": "Mesure : XA écrit. Filiation : prémisse 2 (sortir d’un état). Meilleur cas : le gland qui devient chêne perd son état sans périr. Absorption : FA dirait « le gland a bien disparu » ; c’est confondre la forme et l’être. Non-lacune : oui. Calibration : oui.",
-    "T1": "Nous avons établi que chaque état passe ; mais non que le temps détruise, parce que perdre un état n’est pas cesser d’être ; il faut donc examiner ce que le temps fait aux êtres qui se forment (W : le sens que la distinction isole).",
-    "B": "Le temps n’est pas nécessairement destructeur : il est la condition de toute formation. B conserve XA.",
-    "FB": "Genèse (III.3). 1. Toute formation se fait par étapes successives (E : croissance, apprentissage, œuvre). 2. Ce qui se fait par étapes successives demande du temps (E). Donc le temps est la condition nécessaire de toute formation. Indépendance : vaut sans LA. Principe propre : la successivité de la genèse.",
-    "XB": "Le temps est la condition nécessaire de toute formation.",
-    "YB": "Que le temps construise, et ne soit donc pas destructeur par lui-même.",
-    "ZB": "FB établit que le temps est requis par la formation ; ce qui est requis n’est pas pour autant ce qui agit : ce qui forme, c’est l’activité d’un être, et la même durée laisse aussi les choses se défaire.",
-    "type_LB": "distinction indispensable (cause / condition)",
-    "LB": "Que toute formation demande du temps ne permet donc pas encore d’établir qu’il construise, parce que ce sans quoi une chose ne se fait pas n’est pas encore ce qui la fait.",
-    "six_LB": "Mesure : XB écrit. Filiation : prémisse 2 (demander du temps). Meilleur cas : l’apprentissage le plus long ne se fait pas tout seul. Absorption : FB dirait « le temps mûrit les choses » ; c’est prêter au temps ce que fait le vivant. Non-lacune : oui. Calibration : oui. Geste : « distinguer la cause de ce sans quoi elle ne serait pas cause », différent de I.3.",
-    "T2": "Bilan : XA, XB. ρ : présupposé commun — les deux réponses font du temps un agent, qui défait ou qui fait ; c’est ce qui produit les deux arrêts. D : établir ce qui détruit et ce qui construit, si ce n’est pas le temps, et dire si la destruction est alors nécessaire. Cumul : « il détruit les unes, construit les autres » garde le présupposé et échoue sur Ise (le cumul garde le présupposé, donc les deux arrêts). Classe : décision. Soupçon d’aporie : non.",
-    "epreuves": "1. Contre-exemple : la pierre qui dure sans entretien ; elle s’use pourtant, plus lentement : confirme que l’usure dépend de processus. 2. Meilleur cas : survit. 3. Cumul : échec écrit. 4. Antériorité : Aristote lui-même corrige sa formule (le temps n’accomplit pas la corruption, elle se produit dans le temps) ; l’opération est transposée, la preuve est refaite.",
+    "A": "Le temps paraît nécessairement destructeur : tout ce qui vieillit, s’use ou s’efface semble lui devoir sa disparition.",
+    "FA": "Définition (III.3). 1. Aristote définit le temps comme le nombre du mouvement selon l’antérieur et le postérieur (Physique, IV, 11, 219b–220a). 2. Il observe que nous attribuons volontiers au temps l’usure, le vieillissement et l’oubli, et écrit qu’il est « plutôt responsable de corruption », puisqu’il est nombre du mouvement et que le mouvement fait sortir de l’état présent (IV, 12, 221b). 3. Cette analyse rend intelligible l’attribution spontanée de la destruction au temps ; elle ne suffit pas à établir que la durée, à elle seule, soit la cause efficiente de toute destruction.",
+    "XA": "Le temps accompagne nécessairement les changements et paraît ainsi lié à la corruption.",
+    "YA": "Que la durée soit, à elle seule, la cause qui produit la corruption.",
+    "ZA": "Aristote établit une relation essentielle entre temps, mouvement et corruption ; il ne faut pourtant pas transformer cette relation en causalité efficiente simple. En IV, 13, 222b, il précise que même la corruption que nous attribuons au temps ne vient pas du temps comme agent : elle se produit dans le temps.",
+    "type_LA": "distinction indispensable (attribution / causalité)",
+    "LA": "Le lien essentiel entre temps et corruption ne permet donc pas encore d’affirmer que la durée produise à elle seule la destruction : il faut distinguer ce qui se passe dans le temps de ce qui en est la cause.",
+    "six_LA": "Mesure : XA écrit. Filiation : la prémisse aristotélicienne relie temps, mouvement et altération. Meilleur cas : le bois se décompose pendant que le charpentier apprend à le remplacer ; la durée commune ne suffit pas à expliquer les deux processus. Absorption : invoquer la formule d’Aristote comme preuve d’une causalité efficiente ferait disparaître la précision de IV, 13. Non-lacune : oui. Calibration : oui.",
+    "T1": "Nous avons établi que le temps accompagne le changement et que nous lui attribuons la corruption ; mais cette attribution ne prouve pas que la durée soit elle-même la cause efficiente de ce qui périt. Il faut donc examiner ce qui, dans les êtres, produit leur altération.",
+    "B": "Le temps n’est pas, à lui seul, une cause suffisante de destruction : toute formation demande aussi une durée. B conserve XA.",
+    "FB": "Genèse (III.3). 1. Toute formation comporte des étapes successives (E : croissance, apprentissage, œuvre). 2. Une succession d’étapes se déploie dans une durée. Donc aucune formation de ce type ne se fait sans temps. Indépendance : vaut sans LA. Principe propre : la temporalité de la genèse ; elle ne fait pas de la durée une cause.",
+    "XB": "Toute formation qui se déploie par étapes demande du temps.",
+    "YB": "Que la durée suffise à produire ce qui se forme.",
+    "ZB": "FB établit que la durée est nécessaire à la formation ; elle ne montre pas qu’elle en soit l’agent. Chez Aristote, ce qui vient à l’être suppose un principe de changement ou une activité, tandis que le temps mesure le mouvement.",
+    "type_LB": "distinction indispensable (condition temporelle / principe producteur)",
+    "LB": "Que toute formation demande du temps ne permet donc pas d’établir que le temps la produise : la condition temporelle ne se confond pas avec le principe qui fait advenir la chose.",
+    "six_LB": "Mesure : XB écrit. Filiation : prémisse 2 (la formation se déploie dans une durée). Meilleur cas : attendre dix ans ne rend personne savant. Absorption : dire que « le temps mûrit les choses » prête à la durée l’action du vivant ou de l’agent formateur. Non-lacune : oui. Calibration : oui.",
+    "T2": "Bilan : XA, XB. ρ : présupposé commun — les deux réponses tendent à attribuer à la durée ce qui relève des processus qui s’y déroulent. D : distinguer le temps qui mesure et les principes de changement qui produisent corruption ou génération. Cumul : « il détruit les unes, construit les autres » ne résout pas la question causale. Classe : décision.",
+    "epreuves": "1. Contre-exemple : le bois se décompose sans intervention visible ; cela ne prouve pas que le temps soit la cause, car des processus internes peuvent agir. 2. Meilleur cas : la formation d’un charpentier demande une activité, non la seule attente. 3. Cumul : échec écrit. 4. Antériorité : Aristote distingue en Physique IV, 12, 221b l’attribution de la corruption au temps, puis précise en IV, 13, 222b que même cette corruption ne se produit pas par l’action du temps, mais dans le temps.",
     "soupcon_aporie": "aucun indice ; régime ordinaire.",
     "chemins_echoues": "Chemin de la PR V7.4 (non fusionnée : « nécessairement » ≠ « exclusivement », état / être / cause) : ses distinctions sont reprises en I.3 et en III ; la III y restait une liste de distinctions sans opération unique.",
     "dictionnaire": "non consulté.",
-    "phrase_mouvement": "A, parce que le temps mesure un changement qui fait sortir de tout état, établit que chaque état passe ; mais non que tout être soit détruit ; il faut donc examiner les êtres qui se forment. B, parce que toute formation est successive, établit que le temps en est la condition ; mais non qu’il construise. Or les deux font du temps un agent ; il reste à dire ce qui détruit et ce qui construit.",
-    "probleme_directeur": "Le temps est-il nécessairement destructeur, s’il fait passer tous les états et conditionne toute formation, sans être l’auteur ni de l’une ni de l’autre ?",
-    "problematique": "Le temps est-il nécessairement destructeur parce qu’aucun état ne lui résiste, alors que perdre un état n’est pas périr, ou faut-il le croire bienfaisant parce que rien ne se forme sans lui, alors qu’il ne forme rien par lui-même ?",
+    "phrase_mouvement": "A, parce qu’Aristote lie le temps au mouvement et à la corruption, établit pourquoi nous attribuons au temps ce qui périt ; mais cette attribution ne suffit pas à faire de la durée la cause efficiente. B, parce que toute formation par étapes demande une durée, établit que le temps en est une condition ; mais non qu’il la produise. Il faut donc distinguer le temps des principes de changement qui agissent en lui.",
+    "probleme_directeur": "Le temps est-il nécessairement destructeur par lui-même, si nous lui attribuons la corruption alors que toute formation demande aussi une durée ?",
+    "problematique": "Le temps est-il nécessairement destructeur parce que nous lui attribuons l’usure, ou cette attribution confond-elle la durée qui mesure les changements avec les causes qui les produisent, alors même que toute formation demande du temps ?",
     "forme_problematique": "G2 (deux raisons, chacune avec sa borne ; « nécessairement destructeur » conservé). Reconstruction : on part du passage des états, on bute sur la différence état / être, on examine la formation, on bute sur la condition qui n’agit pas ; la III doit dire ce qui agit. Relecture : « nécessairement » non changé en « exclusivement ».",
-    "critere": "Sur le sanctuaire d’Ise, une solution devra dire si le temps le détruit nécessairement, conserver que chaque état passe et que toute formation demande du temps, expliquer les deux arrêts, et dire ce qui détruit et ce qui construit.",
+    "critere": "Sur le sanctuaire d’Ise, une solution devra distinguer la disparition de la matière ancienne et la continuité de la forme, du rite et de l’institution ; conserver que les changements se déroulent dans le temps ; expliquer pourquoi nous attribuons l’usure au temps sans en faire une cause efficiente universelle ; et préciser ce qui produit la destruction comme la formation.",
     "contrainte_scene": "montrer une chose qui se défait avec le temps, et qui dure pourtant.",
     "III": {
-      "operation": "transformation d’un présupposé (III.7 a) : le temps n’agit pas ; ce qui détruit, ce sont les processus laissés à eux-mêmes, ce qui construit, l’activité qui les contrarie.",
-      "III1": "Le temps n’est pas un agent : il est la mesure de changements dont les causes sont ailleurs — la pourriture du bois, l’oubli, l’usure, d’un côté ; la croissance, l’étude, la reconstruction, de l’autre.",
-      "III2": "Conserve XA (chaque état passe) et XB (rien ne se forme sans durée) ; explique LA (on prenait la perte d’un état pour l’œuvre du temps) et LB (on prenait la condition pour la cause). Ce qui est laissé à soi se défait, parce que les processus qui le défont n’ont besoin de personne, alors qu’une formation exige une activité.",
-      "III3": "La durée n'est pas une cause unique de destruction ; le changement peut conserver ou former, mais le vivant reste exposé à un vieillissement qui demande encore explication.",
-      "tests": "Cas témoin : à Ise, le bois pourrit en vingt ans et le sanctuaire dure depuis le VIIe siècle, parce qu’on le reconstruit ; ni A, ni B, ni le partage ne disaient pourquoi. Second cas : une langue, qui se perd si plus personne ne la parle. Restitution : oui. Rechute : le reste (le vieillissement du vivant) ne redit ni LA ni LB. Test propre : prémisse de transformation établie (les processus de destruction n’ont besoin d’aucun agent, la formation en exige un) ; illusion expliquée (on voit l’effet dans le temps sans voir sa cause). Report : non. Acquis nouveau : prémisse nouvelle — le temps mesure sans agir ; nécessaire à la décision. Contrôle renforcé : Comparer « activité contre usure » et « conservation de l'identité au cours du changement » ; la seconde nuance la première sans attribuer au temps une force causale. Révision éditoriale : gestes S5, N4, D2, X12. Chemins en concurrence : Le temps comme agent (confond mesure et cause) / la durée comme construction (confond condition et cause) / identité conservée par des opérations de transmission (retenu, sans promettre l'immortalité)."
+      "operation": "Transformation d’un présupposé : le temps n’est pas une cause suffisante qui agirait uniformément ; il mesure des changements dont les principes peuvent être internes ou externes aux choses.",
+      "III1": "Le temps n’explique pas à lui seul ce qui détruit ou ce qui forme : il mesure le changement selon l’antérieur et le postérieur. Aristote peut donc dire en IV, 12 qu’il est plutôt lié à la corruption, puis préciser en IV, 13 que même la corruption attribuée au temps ne vient pas de lui comme d’un agent ; elle se produit dans le temps.",
+      "III2": "Conserve XA : l’usure, le vieillissement et l’oubli sont bien des changements qui se déroulent dans le temps et que nous lui attribuons. Conserve XB : la croissance et l’apprentissage demandent une durée. Explique LA : on transforme l’attribution ordinaire « le temps détruit » en causalité efficiente. Explique LB : on transforme la condition temporelle de la formation en cause productrice. Les causes peuvent être internes — vieillissement, décomposition — ou externes — choc, entretien, reconstruction.",
+      "III3": "Le temps n’est donc pas nécessairement destructeur par lui-même : toute corruption se produit dans le temps, mais la durée n’en est pas la cause efficiente. Elle accompagne aussi des processus de formation ou de transmission, dont il faut identifier les principes.",
+      "tests": "Cas témoin : à Ise, la matière des bâtiments successifs disparaît, tandis qu’une forme architecturale, un rite et une institution se transmettent par reconstruction ; il ne s’agit pas de la permanence du même bois ni, sans précision, du même édifice matériel. Second cas : le vieillissement du vivant procède de processus internes ; il ne faut pas le décrire comme une simple absence d’entretien. Restitution : oui. Test propre : la distinction temps / cause explique l’attribution spontanée sans nier la réalité de la corruption. Report : les limites de la maîtrise du vieillissement restent ouvertes. Acquis nouveau : la continuité peut porter sur une forme ou une pratique sans être identité matérielle."
     },
     "candidats_III": [
       {
         "id": "retenue",
         "operation": "Transformation du présupposé",
-        "proposition": "Le temps n’agit pas : ce qui détruit, ce sont les processus laissés à eux-mêmes ; ce qui construit, l’activité qui les contrarie.",
+        "proposition": "Le temps n’est pas une cause suffisante : il mesure des changements dont les principes peuvent être internes ou externes aux choses.",
         "verdict": "retenue",
-        "raison": "Conserve les deux acquis, explique pourquoi on accusait le temps, décide le cas d’Ise."
+        "raison": "Conserve les deux acquis, explique l’attribution ordinaire de la destruction au temps et distingue durée, processus et continuité."
       },
       {
         "id": "partage",
@@ -82,17 +82,18 @@
       }
     ],
     "generateur": "figure : le présupposé ; registre opératoire : causal ; registre de lecture : progressif ; branches G2 en problématique, B2 ; annonce N1.",
-    "scene": "Sanctuaire d’Ise (Japon), reconstruit à l’identique tous les vingt ans depuis la fin du VIIe siècle (dernière reconstruction en 2013). Verdict : homologue. Retour : ce n’est pas le temps qui a détruit ni conservé, c’est la pourriture et la reconstruction.",
+    "scene": "Sanctuaire d’Ise (Japon) : selon le Shikinen Sengū, les bâtiments principaux sont reconstruits sur deux sites adjacents utilisés alternativement, selon un cycle rituel de vingt ans ; les divinités sont transférées dans le nouveau sanctuaire avant le démontage de l’ancien. La tradition remonte à 690 ; le 62e cycle a été célébré en 2013. La continuité concerne une forme architecturale, un rite et une institution, non le même matériau ni le même bâtiment matériel.",
     "statut": {
       "problematique": "suffisamment justifiée",
-      "copie": "renforcement argumentatif I-II-III, relecture contradictoire encore requise"
+      "copie": "Révision argumentative et contrôle documentaire externe effectués ; les références philosophiques et le cas historique d’Ise sont vérifiés."
     },
     "ouvertures_de_pensee": {
-      "I": "Tout changement fait perdre un état qui ne reviendra pas à l'identique : la succession mesurée par le temps rend cette perte inévitable, même si elle ne prouve pas encore que toute transformation soit une destruction.",
-      "II": "Apprendre, croître et construire demandent une succession d'étapes ; le temps est donc une condition de leur formation, non la cause qui l'accomplit à leur place.",
-      "III": "En distinguant la durée des causes, on peut enfin poser une question jusque-là masquée : qu'est-ce qui demeure dans une chose qui change ? À Ise, ce ne sont pas les poutres, mais une forme et une pratique de reconstruction. Ce critère permet de comprendre une continuité sans nier la disparition de la matière ancienne. Portée de la nouveauté : identité à travers le changement conditionnellement intelligible ; pas de conservation universelle.",
+      "I": "Le temps accompagne tout changement et nous attribuons spontanément au temps ce qui s’use ; cette attribution n’établit pas encore que la durée soit la cause efficiente de la corruption.",
+      "II": "Apprendre, croître et construire demandent une durée ; le temps est une condition de ces formations, non leur principe producteur.",
+      "III": "En distinguant la durée des causes, on comprend pourquoi nous disons que le temps détruit sans lui attribuer une puissance causale uniforme. À Ise, la matière se renouvelle, tandis qu’une forme, un rite et une institution se transmettent ; cette continuité n’est pas l’identité matérielle du bâtiment. Elle montre ce qui peut demeurer à travers le changement, sans promettre une conservation universelle.",
       "statut": "Test V1.1 : distinguer possibilité construite, justification, coût et reste ; voir rapport individuel."
-    }
+    },
+    "copy_status": "Vérification documentaire achevée : sources institutionnelles d’Ise et de l’Agence japonaise du tourisme contrôlées pour le cycle, les sites alternés, le transfert rituel, le démontage de l’ancien sanctuaire et les dates. La formulation « tous les vingt ans environ » tient compte des interruptions historiques."
   },
   "citations": [
     {
@@ -103,7 +104,7 @@
       "edition": "Œuvres complètes, dir. Pierre Pellegrin, Flammarion, 2014",
       "verification": "œuvre fournie, passage retrouvé mot pour mot",
       "regime": "citation exacte",
-      "fonction": "I.2 : donner l’énoncé exact du fondement ; l’inférence (perte nécessaire de tout état) est écrite à côté."
+      "fonction": "I.2 : Aristote formule l’attribution du temps à la corruption. Il faut lire cette proposition avec la précision de IV, 13, 222b : même la corruption ainsi attribuée ne vient pas du temps comme agent."
     },
     {
       "texte": "le temps n’accomplit même pas cette corruption, mais il se trouve que par accident ce changement se produit dans le temps",
@@ -113,7 +114,17 @@
       "edition": "Œuvres complètes, dir. Pierre Pellegrin, Flammarion, 2014",
       "verification": "œuvre fournie, passage retrouvé mot pour mot (repère de ligne « [25] » omis)",
       "regime": "citation exacte",
-      "fonction": "III.1 : faire voir que l’auteur même de la première raison distingue la mesure et la cause ; la III démontre la distinction sans son autorité."
+      "fonction": "III.1 : la précision décisive d’Aristote : même la corruption attribuée au temps se produit dans le temps, sans être produite par lui. Elle interdit de transformer la durée en cause efficiente universelle."
+    },
+    {
+      "texte": "En principe, tous les vingt ans, les bâtiments sont reconstruits sur un site voisin, utilisé alternativement avec le premier ; après le transfert rituel des divinités, l’ancien sanctuaire est démonté.",
+      "auteur": "Ise Jingū ; Japan Tourism Agency",
+      "oeuvre": "Rituals and Ceremonies — Shikinen Sengū ; Ise Jingu (long version)",
+      "lieu": "Site officiel d’Ise Jingū ; notice de l’Agence japonaise du tourisme",
+      "edition": "Sources institutionnelles en ligne, consultées le 29 novembre 2026",
+      "verification": "Le site officiel d’Ise indique la reconstruction tous les vingt ans sur un site alternatif adjacent, le transfert du miroir sacré, et le premier Shikinen Sengū en 690 ; l’Agence japonaise du tourisme confirme que l’ancien sanctuaire est démonté pièce par pièce après le transfert. La notice touristique régionale précise que la périodicité a connu une courte interruption pendant les guerres médiévales.",
+      "regime": "paraphrase factuelle vérifiée, non citation littérale",
+      "fonction": "Introduction et scène : établir le fait historique sans suggérer la permanence du même édifice matériel ; la périodicité est formulée comme un cycle rituel, avec réserve sur les interruptions."
     }
   ],
   "copy": [
@@ -121,15 +132,15 @@
       "INTRODUCTION",
       [
         [
-          "Au Japon, le grand sanctuaire d’Ise est fait d’un bois de cyprès qui pourrit en quelques décennies.",
+          "Au Japon, les bâtiments de bois du grand sanctuaire d’Ise sont reconstruits selon un rite périodique qui remonte à la fin du VIIe siècle.",
           "Introduction · la scène"
         ],
         [
-          "Tous les vingt ans pourtant, depuis la fin du VIIe siècle, on le rebâtit à l’identique sur un terrain voisin, et l’ancien est démonté.",
+          "En principe, tous les vingt ans, les bâtiments sont reconstruits sur un site voisin, utilisé alternativement avec le premier ; après le transfert rituel des divinités, l’ancien sanctuaire est démonté.",
           "Introduction · la scène : la reconstruction"
         ],
         [
-          "Aucune de ses poutres n’a résisté au temps ; le sanctuaire, lui, a traversé treize siècles.",
+          "Aucune poutre n’a traversé ces siècles : la continuité du sanctuaire tient à une forme, à un rite et à une institution transmis par la reconstruction.",
           "Introduction · ce que la scène fait voir : la force de la première réponse et ce qui lui résiste"
         ],
         [
@@ -137,15 +148,15 @@
           "Introduction · les mots du sujet : « nécessairement »"
         ],
         [
-          "Le temps semble détruire tout ce qui passe ; pourtant rien ne se forme sans durée. Il faut donc comprendre comment une même durée accompagne aussi bien l'usure que la formation des choses.",
+          "Le temps semble détruire ce qui passe ; pourtant toute formation demande une durée. Il faut comprendre si la durée produit ces changements ou si elle les mesure seulement.",
           "Introduction · les deux réponses, leur raison, ce qu’elles ne permettent pas encore"
         ],
         [
-          "Le temps est-il nécessairement destructeur parce qu’aucun état ne lui résiste, alors que perdre un état n’est pas périr, ou faut-il le croire bienfaisant parce que rien ne se forme sans lui, alors qu’il ne forme rien par lui-même ?",
+          "Le temps est-il nécessairement destructeur parce que nous lui attribuons l’usure, ou cette attribution confond-elle la durée qui mesure les changements avec les causes qui les produisent, alors même que toute formation demande du temps ?",
           "Introduction · la problématique : une seule question, qui garde « nécessairement destructeur »"
         ],
         [
-          "Nous considérerons d’abord l’usure des choses, puis ce qui se forme dans la durée, avant de distinguer le temps des causes du changement.",
+          "Nous examinerons d’abord pourquoi le temps paraît destructeur, puis pourquoi toute formation demande une durée, avant de distinguer le temps des causes du changement.",
           "Introduction · l’annonce"
         ]
       ]
@@ -154,7 +165,7 @@
       "I. RIEN NE DEMEURE",
       [
         [
-          "Le temps est nécessairement destructeur, car il fait passer tout ce qui est : les poutres d’Ise, les visages, les souvenirs.",
+          "Le temps paraît nécessairement destructeur : les poutres d’Ise pourrissent, les visages vieillissent et les souvenirs s’effacent.",
           "I.1 Ouvrir une première manière de penser"
         ],
         [
@@ -162,31 +173,31 @@
           "I.1 Ce qu’elle sauve"
         ],
         [
-          "Le temps n’existe pas sans un changement qu’il mesure, et Aristote en tire que « par lui-même le temps est plutôt responsable de corruption, car il est nombre d’un mouvement, et le mouvement renverse ce qui existe ».",
+          "Aristote observe que nous attribuons au temps l’usure, le vieillissement et l’oubli ; il écrit : « par lui-même le temps est plutôt responsable de corruption, car il est nombre d’un mouvement, et le mouvement renverse ce qui existe ».",
           "I.2 La fonder par une définition ; citation qui donne l’énoncé exact"
         ],
         [
-          "Tout changement fait perdre un état qui ne reviendra pas à l'identique : la succession mesurée par le temps rend cette perte inévitable, même si elle ne prouve pas encore que toute transformation soit une destruction.",
+          "Tout changement fait passer d’un état à un autre ; mais ce passage n’est pas toujours une destruction, et la mesure temporelle du mouvement ne suffit pas à identifier la cause de ce qui périt.",
           "I.2 Distinguer perte d'un état et destruction"
         ],
         [
-          "Ce fondement établit que le temps fait nécessairement passer chaque état présent.",
+          "Aristote établit que le temps est lié au mouvement et que nous lui attribuons la corruption ; il ne démontre pas pour autant que chaque état perdu soit une destruction de l’être.",
           "I.3 L’éprouver : ce qu’il établit"
         ],
         [
-          "Mais perdre un état n'est pas nécessairement détruire la chose qui le traversait. Le gland n'est plus un gland lorsqu'il devient chêne ; son changement n'est pas pour autant sa disparition. La preuve établit qu'aucun état ne demeure intact, non que tout être s'anéantisse.",
+          "Mais perdre un état n’est pas nécessairement détruire la chose qui le traversait. Le gland n’est plus un gland lorsqu’il devient chêne ; son changement n’est pas pour autant sa disparition. Le passage d’un état à un autre ne suffit donc pas à prouver que tout être périt.",
           "I.3 Ce qu’il ne permet pas encore, et pourquoi"
         ],
         [
-          "Le sanctuaire d’Ise a changé de bois plus de soixante fois ; il n’a jamais cessé d’être.",
+          "À Ise, le bois des bâtiments successifs a été remplacé ; ce qui se transmet est une forme architecturale, un rite et une institution, non la même matière.",
           "I.3 Sur la scène"
         ],
         [
-          "Le passage nécessaire de chaque état ne permet donc pas encore d’établir que le temps détruise nécessairement, parce que perdre un état n’est pas cesser d’être.",
+          "Le lien essentiel entre temps et corruption ne permet donc pas encore d’affirmer que la durée produise à elle seule la destruction : il faut distinguer ce qui se passe dans le temps de ce qui en est la cause.",
           "I.3 La portée et le manque du premier fondement"
         ],
         [
-          "Le temps fait passer chaque état, mais perdre un état n’est pas nécessairement disparaître. Ne faut-il pas aussi du temps pour croître ?",
+          "Le temps accompagne la corruption, mais la durée produit-elle ce qui périt ? Ne faut-il pas aussi du temps pour croître ?",
           "Transition · Le nouveau travail que la difficulté rend nécessaire"
         ]
       ]
@@ -195,39 +206,39 @@
       "II. RIEN NE SE FORME SANS DURÉE",
       [
         [
-          "Ce qui croît, apprend ou se bâtit doit au temps d’exister, et en ce sens le temps n’est pas nécessairement destructeur.",
+          "Ce qui croît, apprend ou se bâtit demande du temps ; cette nécessité empêche de réduire la durée à la seule destruction.",
           "II.1 Ouvrir une autre manière de penser"
         ],
         [
-          "Elle ne nie pas que chaque état passe ; elle fait voir que ce passage est aussi celui d’une formation.",
+          "Cette réponse ne nie pas que des choses se défont ; elle rappelle que la croissance, l’apprentissage et la construction se déroulent eux aussi dans une durée.",
           "II.1 Ce qu’elle conserve"
         ],
         [
-          "Toute formation se fait par étapes successives : on ne devient pas adulte, savant ou charpentier d’un seul coup ; or ce qui se fait par étapes successives demande du temps.",
+          "Toute formation qui se fait par étapes successives — devenir adulte, apprendre un métier, construire — demande une durée.",
           "II.2 La fonder par la genèse"
         ],
         [
-          "Apprendre exige du temps, mais attendre dix ans ne rend personne savant. Il faut distinguer ce sans quoi l'apprentissage est impossible de l'activité qui apprend réellement : la durée est une condition, non un artisan.",
+          "Apprendre exige du temps, mais attendre dix ans ne rend personne savant. La durée est une condition de l’apprentissage ; elle ne remplace ni l’exercice ni l’activité de celui qui apprend.",
           "II.2 Faire de la durée une condition de formation"
         ],
         [
-          "Cette raison établit que le temps est la condition nécessaire de toute formation.",
+          "Cette raison établit que toute formation qui se déploie par étapes demande du temps ; elle n’établit pas que la durée suffise à la produire.",
           "II.3 L’éprouver : ce qu’elle établit"
         ],
         [
-          "Mais ce qui est requis par une formation n’est pas ce qui l’accomplit : ce qui forme, c’est l’activité d’un être qui croît ou qui travaille, et la même durée laisse aussi les choses se défaire.",
+          "Mais ce qui est requis par une formation n’est pas ce qui l’accomplit : ce qui forme, c’est un principe de changement ou une activité, tandis que la même durée peut accompagner la décomposition.",
           "II.3 Ce qu’elle ne permet pas encore, et pourquoi : la condition n’est pas la cause"
         ],
         [
-          "Vingt ans suffisent à pourrir le bois d’Ise comme à former les charpentiers qui le remplaceront : la durée est la même, ce qui s’y passe ne l’est pas.",
+          "En vingt ans, le bois peut se décomposer et les charpentiers acquérir leur métier : la durée est commune, mais les processus et leurs causes diffèrent.",
           "II.3 Sur la scène"
         ],
         [
-          "Que toute formation demande du temps ne permet donc pas encore d’établir qu’il construise, parce que ce sans quoi une chose ne se fait pas n’est pas encore ce qui la fait.",
+          "Que toute formation demande du temps ne permet donc pas d’établir que le temps la produise : la condition temporelle ne se confond pas avec le principe qui fait advenir la chose.",
           "II.3 La portée et le manque du second fondement"
         ],
         [
-          "Rien ne demeure identique et rien ne se forme sans durée. Mais le temps agit-il lui-même, ou confondons-nous durée et causes du changement ?",
+          "Tout changement se déroule dans le temps, et toute formation demande une durée. Mais le temps agit-il lui-même, ou confondons-nous durée et causes du changement ?",
           "Transition · Le nouveau travail que la difficulté rend nécessaire"
         ]
       ]
@@ -236,35 +247,35 @@
       "III. CE QUI SE PASSE DANS LE TEMPS",
       [
         [
-          "Ce qui détruit et ce qui construit ne sont pas le temps, qui n’est pas un agent : il est la mesure de changements dont les causes sont ailleurs.",
+          "Le temps ne suffit pas à expliquer la destruction : il mesure les changements selon l’antérieur et le postérieur. Aristote le lie à la corruption en IV, 12, puis précise en IV, 13 : « le temps n’accomplit même pas cette corruption, mais il se trouve que par accident ce changement se produit dans le temps ».",
           "III.1 Effectuer le déplacement nécessaire"
         ],
         [
-          "Aristote, qui disait le temps plutôt responsable de corruption, corrigeait aussitôt : « le temps n’accomplit même pas cette corruption, mais il se trouve que par accident ce changement se produit dans le temps ».",
-          "III.1 Citation : l’auteur de la première raison distingue lui-même la mesure et la cause"
+          "Cette précision ne supprime pas les causes de la corruption : celles-ci peuvent être internes, comme dans le vieillissement ou la décomposition, ou externes. Elle interdit seulement de traiter la durée comme une cause efficiente universelle.",
+          "III.1 La portée exacte du passage d’Aristote"
         ],
         [
-          "La même durée peut voir une poutre se décomposer et un charpentier apprendre à la remplacer. Ce ne sont pas deux pouvoirs contraires du temps, mais deux séries de causes différentes. Ce que nous appelons destruction et construction dépend de ce qui change et de ce qui se transmet.",
+          "La même durée voit une poutre se décomposer et un charpentier apprendre à la remplacer. Ce ne sont pas deux pouvoirs contraires du temps, mais des processus différents : décomposition du bois, apprentissage du métier. Leurs principes peuvent être internes ou externes aux choses.",
           "III.2 La démontrer : ce qui agit de part et d’autre"
         ],
         [
-          "En distinguant la durée des causes, on peut enfin poser une question jusque-là masquée : qu'est-ce qui demeure dans une chose qui change ? À Ise, ce ne sont pas les poutres, mais une forme et une pratique de reconstruction. Ce critère permet de comprendre une continuité sans nier la disparition de la matière ancienne.",
+          "En distinguant la durée des causes, on peut poser une question jusque-là masquée : qu’est-ce qui demeure dans une chose qui change ? À Ise, ce ne sont pas les poutres, mais une forme architecturale, un rite et une institution. Cette continuité ne doit pas être confondue avec l’identité matérielle du bâtiment.",
           "III.2 Distinguer le temps des processus qui agissent"
         ],
         [
-          "Cette possibilité a un coût : tout ne survit pas à sa transformation. Une nouvelle maison à la même place n'est pas forcément la même maison, et une tradition peut se perdre malgré la reconstruction. Il faut donc établir ce qui a été transmis, au lieu de baptiser conservation n'importe quel remplacement.",
+          "Cette continuité a un coût : tout ne survit pas à sa transformation. Une maison neuve au même endroit n’est pas nécessairement la même maison, et une tradition peut se perdre malgré la reconstruction. Il faut donc établir ce qui a été transmis, au lieu de baptiser conservation n’importe quel remplacement.",
           "III.2 Éprouver l'objection décisive et consolider la preuve"
         ],
         [
-          "Le temps n'est donc pas nécessairement destructeur : tout état passe, mais une transformation peut conserver un être ou rendre possible une formation. Pour parler de destruction, il faut montrer ce qui périt, et non seulement qu'il y a eu du temps.",
+          "Le temps n’est donc pas nécessairement destructeur par lui-même : toute corruption se produit dans le temps, mais la durée n’en est pas la cause efficiente. Elle accompagne aussi des processus de formation ou de transmission, dont il faut identifier les principes.",
           "III.3 La réponse au sujet, avec son opérateur"
         ],
         [
-          "À Ise, le bois pourrit parce que le cyprès est vivant et humide ; le sanctuaire dure parce que des hommes le rebâtissent : aucun des deux n’est l’œuvre du temps.",
+          "À Ise, le bois se décompose et les hommes reconstruisent ; la durée accompagne ces deux processus sans en être, à elle seule, la cause.",
           "III.3 La réponse vérifiée sur le cas"
         ],
         [
-          "Reste ce qu’aucune activité ne peut entretenir indéfiniment : le vivant lui-même, qui vieillit quoi qu’il fasse.",
+          "Reste le vieillissement du vivant : il se produit dans le temps et relève de processus internes que l’activité humaine ne maîtrise pas entièrement.",
           "III.3 Le reste : ce qui demande encore à être pensé"
         ]
       ]
@@ -273,11 +284,11 @@
       "CONCLUSION",
       [
         [
-          "Le temps n'est donc pas nécessairement destructeur : il accompagne aussi des transformations qui conservent ou forment. La destruction doit être attribuée aux processus qui détruisent, non à la seule durée qui les mesure.",
+          "Le temps n’est donc pas nécessairement destructeur par lui-même : toute corruption se produit dans le temps, mais la durée n’en est pas la cause efficiente. Elle accompagne aussi des processus de formation ou de transmission, dont il faut identifier les principes.",
           "Conclusion · la réponse, avec l’opérateur"
         ],
         [
-          "Le sanctuaire d’Ise n’a pas vaincu le temps : il a vaincu la pourriture, vingt ans après vingt ans.",
+          "À Ise, la continuité du sanctuaire n’est pas la victoire du même bâtiment sur le temps : elle tient à la transmission d’une forme, d’un rite et d’une institution par la reconstruction.",
           "Conclusion · retour à la scène"
         ],
         [
