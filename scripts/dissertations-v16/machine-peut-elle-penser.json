@@ -148,8 +148,12 @@
           "Introduction · le mot en jeu"
         ],
         [
-          "La machine réussit des opérations intelligentes ; ce succès ne prouve pourtant pas qu'elle éprouve ce qu'elle fait. Refuser toute pensée aux machines pose inversement une limite qu'il faut justifier.",
+          "La machine réussit des opérations intelligentes ; ce succès ne prouve pourtant pas qu'elle éprouve ce qu'elle fait.",
           "Introduction · les deux réponses"
+        ],
+        [
+          "Refuser toute pensée aux machines pose inversement une limite qu'il faut justifier.",
+          "Introduction · Préciser les termes et l’enjeu"
         ],
         [
           "Une machine peut-elle penser si ses performances semblent témoigner d'un raisonnement, alors que rien ne prouve qu'elle en comprenne le sens, et comment juger cette compréhension sans exiger d'avance une conscience humaine ?",
@@ -173,16 +177,28 @@
           "I.1 Ce qu'elle sauve"
         ],
         [
-          "En 1950, Alan Turing propose de déplacer la question « les machines pensent-elles ? » vers une épreuve où l'on juge leurs réponses dans un échange, sans voir qui les produit.",
+          "En 1950, Alan Turing propose de déplacer la question « les machines pensent-elles ?",
           "I.2 Fonder : l'épreuve observable proposée par Turing"
+        ],
+        [
+          "» vers une épreuve où l'on juge leurs réponses dans un échange, sans voir qui les produit.",
+          "I.2 Préciser l’inférence"
         ],
         [
           "Cette proposition est forte : elle demande des critères contrôlables plutôt qu'une intuition sur ce qu'une machine éprouve intérieurement.",
           "I.2 L'inférence : pouvoir reconnaître des conduites intelligentes"
         ],
         [
-          "Les réponses d'un système peuvent révéler qu'il sait accomplir des tâches complexes. On peut mesurer sa capacité à résoudre un problème, à corriger une erreur et à réutiliser un résultat. Mais réussir une épreuve ne prouve pas encore ce que le système comprend de ce qu'il fait.",
+          "Les réponses d'un système peuvent révéler qu'il sait accomplir des tâches complexes.",
           "I.2 Éprouver des capacités sans présupposer leur support"
+        ],
+        [
+          "On peut mesurer sa capacité à résoudre un problème, à corriger une erreur et à réutiliser un résultat.",
+          "I.2 Préciser la conséquence du raisonnement"
+        ],
+        [
+          "Mais réussir une épreuve ne prouve pas encore ce que le système comprend de ce qu'il fait.",
+          "I.2 Éprouver la portée par l’objection"
         ],
         [
           "Deep Blue réussit aux échecs, mais une seule performance spécialisée ne suffit pas à satisfaire l'épreuve plus ouverte imaginée par Turing.",
@@ -193,8 +209,12 @@
           "I.3 La portée et le manque du premier fondement"
         ],
         [
-          "Une performance peut être intelligente sans nous apprendre comment elle est produite. Que nous apprend une réponse réussie sur la pensée de la machine ?",
+          "Une performance peut être intelligente sans nous apprendre comment elle est produite.",
           "Transition · Le nouveau travail que la difficulté rend nécessaire"
+        ],
+        [
+          "Que nous apprend une réponse réussie sur la pensée de la machine ?",
+          "Transition · Formuler la question qui ouvre la partie suivante"
         ]
       ]
     ],
@@ -218,8 +238,12 @@
           "II.2 L'inférence décisive"
         ],
         [
-          "Une réponse correcte peut être produite par des règles qui ne donnent aucun sens aux signes pour celui qui les applique. L'exemple de la chambre chinoise oblige donc à ne pas confondre réussite et compréhension ; il ne suffit pourtant pas à exclure toute autre manière artificielle de comprendre.",
+          "Une réponse correcte peut être produite par des règles qui ne donnent aucun sens aux signes pour celui qui les applique.",
           "II.2 Distinguer manipulation des signes et compréhension"
+        ],
+        [
+          "L'exemple de la chambre chinoise oblige donc à ne pas confondre réussite et compréhension ; il ne suffit pourtant pas à exclure toute autre manière artificielle de comprendre.",
+          "II.2 Tirer l’inférence"
         ],
         [
           "L'objection éclaire la limite du succès de Deep Blue : le calcul de coups ne démontre aucune compréhension vécue de la partie.",
@@ -230,8 +254,12 @@
           "II.3 La portée et le manque du second fondement"
         ],
         [
-          "La réussite n'est pas la compréhension ; le calcul formel ne suffit peut-être pas à l'expliquer. Comment déterminer ce qu'il faudrait à une machine pour penser réellement ?",
+          "La réussite n'est pas la compréhension ; le calcul formel ne suffit peut-être pas à l'expliquer.",
           "Transition · Le nouveau travail que la difficulté rend nécessaire"
+        ],
+        [
+          "Comment déterminer ce qu'il faudrait à une machine pour penser réellement ?",
+          "Transition · Formuler la question qui ouvre la partie suivante"
         ]
       ]
     ],
@@ -255,16 +283,32 @@
           "III.2 Ce qu'elle conserve et ce qu'elle explique"
         ],
         [
-          "Leur étude ne conclut pas que les systèmes examinés sont conscients, mais n'identifie pas non plus d'obstacle technique évident à des systèmes satisfaisant ces indicateurs. Des indicateurs ne constitueraient toutefois pas une preuve définitive de l'expérience vécue.",
+          "Leur étude ne conclut pas que les systèmes examinés sont conscients, mais n'identifie pas non plus d'obstacle technique évident à des systèmes satisfaisant ces indicateurs.",
           "III.2 Éprouver le critère et mesurer sa portée"
         ],
         [
-          "En séparant la réussite, la compréhension et l'expérience consciente, on peut enfin concevoir plusieurs enquêtes au lieu d'une réponse générale par oui ou non. Une machine qui résout un problème montre une capacité ; il reste à vérifier si elle adapte ses raisons à un cas nouveau et, plus difficilement, si quelque chose est vécu de l'intérieur.",
+          "Des indicateurs ne constitueraient toutefois pas une preuve définitive de l'expérience vécue.",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "En séparant la réussite, la compréhension et l'expérience consciente, on peut enfin concevoir plusieurs enquêtes au lieu d'une réponse générale par oui ou non.",
           "III.2 Séparer performance, compréhension et conscience"
         ],
         [
-          "Cette distinction ne fournit pas à elle seule un moyen de voir la conscience d'autrui. Varier les questions et examiner le fonctionnement d'un système peut renforcer certaines hypothèses, non prouver directement une expérience intime. La recherche est désormais mieux posée ; elle n'est pas achevée.",
+          "Une machine qui résout un problème montre une capacité ; il reste à vérifier si elle adapte ses raisons à un cas nouveau et, plus difficilement, si quelque chose est vécu de l'intérieur.",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "Cette distinction ne fournit pas à elle seule un moyen de voir la conscience d'autrui.",
           "III.2 Objection forte et détermination de la portée"
+        ],
+        [
+          "Varier les questions et examiner le fonctionnement d'un système peut renforcer certaines hypothèses, non prouver directement une expérience intime.",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "La recherche est désormais mieux posée ; elle n'est pas achevée.",
+          "III.2 Préciser l’inférence"
         ],
         [
           "Une machine peut accomplir des opérations de raisonnement ; une pensée artificielle plus complète n'est pas exclue par principe, mais ni la compréhension ni la conscience ne découlent de la seule performance.",
@@ -284,8 +328,12 @@
       "CONCLUSION",
       [
         [
-          "Une machine réalise déjà certaines opérations de raisonnement et rien, dans la seule notion de machine, ne suffit à interdire toute pensée artificielle. Cela ne démontre pourtant ni la compréhension ni l'expérience consciente d'un système donné.",
+          "Une machine réalise déjà certaines opérations de raisonnement et rien, dans la seule notion de machine, ne suffit à interdire toute pensée artificielle.",
           "Conclusion · la réponse"
+        ],
+        [
+          "Cela ne démontre pourtant ni la compréhension ni l'expérience consciente d'un système donné.",
+          "Conclusion · Justifier la réponse et sa portée"
         ],
         [
           "Turing fournit une manière d'éprouver ses capacités, Searle rappelle que l'imitation n'est pas la compréhension, et les travaux contemporains cherchent des indices plus précis de conscience.",
