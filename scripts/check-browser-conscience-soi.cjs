@@ -8,7 +8,7 @@ const root = path.resolve(process.argv[2] || '.');
 const mime = { '.html':'text/html; charset=utf-8', '.js':'text/javascript; charset=utf-8', '.css':'text/css', '.svg':'image/svg+xml', '.png':'image/png', '.jpg':'image/jpeg', '.woff2':'font/woff2' };
 const server = http.createServer((req,res) => {
   let relative;
-  try { relative = decodeURIComponent(new URL(req.url, 'http://localhost').pathname).replace(/^\\/+/, '') || 'index.html'; }
+  try { relative = decodeURIComponent(new URL(req.url, 'http://localhost').pathname).replace(/^[/]+/, '') || 'index.html'; }
   catch (e) { res.writeHead(400).end(); return; }
   const target = path.resolve(root, relative);
   if (target !== root && !target.startsWith(root + path.sep)) { res.writeHead(403).end(); return; }
