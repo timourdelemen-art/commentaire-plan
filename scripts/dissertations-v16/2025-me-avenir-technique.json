@@ -44,7 +44,13 @@
     "forme_problematique": "G1 (acquis en protase, « dépend-il » conservé, ce que l’acquis ne permet pas encore ; la seconde protase dit l’acquis de II). Reconstruction : on part de la condition, on bute sur la direction, on examine les décisions, on bute sur leur dépendance ; la III doit dire quand l’une l’emporte. Relecture : aucune radicalisation.",
     "critere": "Conserver causalité technique et pouvoir d'agir, mesurer les degrés de réversibilité sans poser une opposition binaire moyen/milieu.",
     "contrainte_scene": "montrer deux menaces techniques comparables, l’une écartée par une décision, l’autre non.",
-    "III": "Articuler dépendance matérielle et décision collective : les infrastructures rendent certains changements coûteux, mais elles distribuent aussi le pouvoir de les décider. Avec Winner, analyser la politique incorporée aux systèmes techniques.",
+    "III": {
+      "operation": "Analyse des degrés de réversibilité et des dépendances d'infrastructure : articuler décision collective, contraintes techniques et distribution politique du pouvoir de décider, comme le montre Winner.",
+      "III1": "Distinguer les techniques aisément substituables, les réseaux partiellement modifiables et les infrastructures dont la transformation demande une action collective prolongée.",
+      "III2": "Les techniques rendent certains avenirs plus accessibles et d'autres plus coûteux, sans abolir mécaniquement la décision ; les choix politiques façonnent à leur tour les réseaux techniques. Winner permet d’ajouter que certains systèmes incorporent des formes de pouvoir et d’autorité : l’infrastructure distribue donc aussi la capacité effective de décider de son avenir.",
+      "III3": "Notre avenir dépend de la technique dans la mesure où nos décisions s'exercent au sein de possibilités façonnées par les infrastructures ; il dépend aussi des institutions capables de les transformer. Reste la décision sous incertitude avant la diffusion d'un système.",
+      "tests": "Cas témoin : les CFC n’étaient qu’un composant remplaçable, et une décision a suffi ; les énergies fossiles sont devenues le milieu de toute activité, et les décisions déclarées n’ont pas suffi. Winner aide à comprendre que l’organisation du réseau distribue aussi le pouvoir de le transformer. Second cas : l’automobile, choisie comme moyen au début du XXe siècle, devenue la forme de nos villes. Restitution : oui. Rechute : le reste (décider à temps) ne redit ni LA ni LB. Test propre : la condition est nécessaire, non suffisante (il faut encore vouloir)."
+    },
     "candidats_III": [
       {
         "id": "retenue",
