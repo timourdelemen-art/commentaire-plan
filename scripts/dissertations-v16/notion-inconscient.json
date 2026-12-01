@@ -44,7 +44,13 @@
     "forme_problematique": "G3 (deux acquis en protases, interrogation qui garde « remet-elle en cause » et nomme le critère manquant). Reconstruction : on part de la volonté transparente, on bute sur la seule condition, on examine l’appartenance, on bute sur la culpabilité ; la III doit fournir le critère. Relecture : aucune radicalisation.",
     "critere": "Sur Œdipe au carrefour, une solution devra dire si l’idée d’inconscient remet en cause sa responsabilité, conserver que la volonté n’est pas transparente et que ses désirs sont siens, expliquer les deux arrêts, et fournir le critère de la culpabilité.",
     "contrainte_scene": "montrer un acte accompli à l’insu de son auteur, dont il répond pourtant.",
-    "III": "Composition d’Aristote et Freud : distinguer la connaissance des circonstances de l’opacité des mobiles. L’ignorance d’un motif n’abolit pas automatiquement la responsabilité ; le discernement et la possibilité effective de retenir l’acte doivent être examinés.",
+    "III": {
+      "operation": "critère de frontière (III.7 a) : l’imputation suppose la connaissance des circonstances et la maîtrise de l’acte, non la connaissance des motifs ; Freud établit l’opacité des mobiles sans la confondre avec l’absence de discernement.",
+      "III1": "Est imputable l’acte dont le principe est dans l’agent et dont il connaît les circonstances ; ce critère ne demande pas qu’il connaisse ses motifs.",
+      "III2": "Conserve XA (la transparence des motifs n’est pas une condition de responsabilité) et XB (on répond de ce qui est à soi) ; distingue, avec Freud et Aristote, l’opacité des mobiles de l’ignorance des circonstances ; explique LA (FA prenait les motifs pour les circonstances) et LB (la culpabilité porte sur ce qu’on savait et maîtrisait, non sur tout ce qui vient de soi).",
+      "III3": "Responsabilité réévaluée suivant discernement des circonstances et maîtrise effective, sans exigence de transparence entière des motifs ; reste la mesure des altérations partielles.",
+      "tests": "Cas témoin : Œdipe est coupable d’avoir tué un homme dans la colère, qu’il savait tuer, non d’un parricide dont il ignorait la circonstance décisive ; la lecture freudienne du mythe comme expression de désirs inconscients ne modifie pas ce critère. Second cas : l’irresponsabilité pénale pour abolition du discernement. Restitution : oui. Rechute : le reste (l’altération) ne redit ni LA ni LB. Test propre : frontière définie indépendamment des deux thèses (par les circonstances connues et la maîtrise). Report : non. Acquis nouveau : l’ignorance qui excuse porte sur les circonstances, non sur les motifs ; nécessaire à la décision."
+    },
     "candidats_III": [
       {
         "id": "retenue",
