@@ -98,7 +98,7 @@ function derive(d) {
   const lastQ = arr => arr.filter(t => /\?\s*$/.test(t)).pop() || arr[arr.length - 1] || '';
   const retained = f.candidats_III.find(c => c.verdict === 'retenue');
   const iii3 = part(3).filter(([, fn]) => sub(fn) === 'III.3');
-  const reste = (iii3.find(([, fn]) => /reste/i.test(fn)) || [''])[0];
+  const reste = (iii3.find(([t]) => /^Reste\b/iu.test(t.trim())) || iii3.find(([, fn]) => /formuler le reste/i.test(fn)) || iii3.find(([, fn]) => /reste/i.test(fn)) || [''])[0];
   const finalQ = part(4)[part(4).length - 1][0];
   return {
     id: d.id, subject: d.subject,
