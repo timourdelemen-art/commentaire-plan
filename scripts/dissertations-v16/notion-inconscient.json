@@ -44,13 +44,7 @@
     "forme_problematique": "G3 (deux acquis en protases, interrogation qui garde « remet-elle en cause » et nomme le critère manquant). Reconstruction : on part de la volonté transparente, on bute sur la seule condition, on examine l’appartenance, on bute sur la culpabilité ; la III doit fournir le critère. Relecture : aucune radicalisation.",
     "critere": "Sur Œdipe au carrefour, une solution devra dire si l’idée d’inconscient remet en cause sa responsabilité, conserver que la volonté n’est pas transparente et que ses désirs sont siens, expliquer les deux arrêts, et fournir le critère de la culpabilité.",
     "contrainte_scene": "montrer un acte accompli à l’insu de son auteur, dont il répond pourtant.",
-    "III": {
-      "operation": "critère de frontière (III.7 a) : l’imputation suppose la connaissance des circonstances et la maîtrise de l’acte, non la connaissance de ses motifs.",
-      "III1": "Est imputable l’acte dont le principe est dans l’agent et dont il connaît les circonstances ; ce critère ne demande pas qu’il connaisse ses motifs.",
-      "III2": "Conserve XA (la transparence des motifs est perdue, et ce n’était pas la condition) et XB (on répond de tout ce qui est à soi) ; explique LA (FA prenait les motifs pour les circonstances) et LB (la culpabilité porte sur ce qu’on savait et maîtrisait, non sur tout ce qui vient de soi).",
-      "III3": "Responsabilité réévaluée suivant discernement des circonstances et maîtrise effective, sans exigence de transparence entière des motifs ; reste la mesure des altérations partielles.",
-      "tests": "Cas témoin : Œdipe est coupable d’avoir tué un homme dans la colère, qu’il savait tuer, non d’un parricide dont il ignorait la circonstance décisive, et un désir inconscient ne change rien à ce partage. Second cas : l’irresponsabilité pénale pour abolition du discernement. Restitution : oui. Rechute : le reste (l’altération) ne redit ni LA ni LB. Test propre : frontière définie indépendamment des deux thèses (par les circonstances connues et la maîtrise). Report : non. Acquis nouveau : prémisse nouvelle — l’ignorance qui excuse porte sur les circonstances, non sur les motifs ; nécessaire à la décision. Contrôle renforcé : Comparer « transparence des motifs », « simple appartenance causale » et « connaissance des circonstances avec contrôle effectif » ; mettre à l'épreuve le cas d'une capacité altérée. Audit : gestes S5, F17, C7, N12. Alternatives : Opacité des motifs = excuse générale (confond cause et capacité) / tout désir intérieur imputable (appartenance n'est pas culpabilité) / discernement et contrôle effectifs (retenu avec degrés)."
-    },
+    "III": "Composition d’Aristote et Freud : distinguer la connaissance des circonstances de l’opacité des mobiles. L’ignorance d’un motif n’abolit pas automatiquement la responsabilité ; le discernement et la possibilité effective de retenir l’acte doivent être examinés.",
     "candidats_III": [
       {
         "id": "retenue",
@@ -82,7 +76,7 @@
       }
     ],
     "generateur": "figure : la frontière ; registre opératoire : dialectique ; registre de lecture : par cas ; branches B4 ; annonce N3.",
-    "scene": "Sophocle, Œdipe roi (Œdipe se crève les yeux) et Œdipe à Colone (il plaide qu’il a agi sans savoir) ; lecture de Freud, qui voit dans Œdipe la figure de désirs que chacun ignore. Paraphrase seulement. Verdict : homologue. Retour : la III départage les deux Œdipe.",
+    "scene": "Sophocle, Œdipe roi (Œdipe se crève les yeux) et Œdipe à Colone (il plaide qu’il a agi sans savoir) ; Freud, dans L’Interprétation du rêve, chap. V, D, lit le mythe comme l’expression de désirs inconscients. Paraphrase seulement. Verdict : homologue. Retour : la III départage les deux Œdipe.",
     "statut": {
       "problematique": "suffisamment justifiée",
       "copie": "révision argumentée I-II-III — audit contradictoire encore requis"
@@ -104,6 +98,26 @@
       "verification": "œuvre fournie, passage retrouvé mot pour mot",
       "regime": "citation exacte, transfert justifié : Aristote ne connaît pas l’inconscient ; son critère est emprunté parce qu’il ne demande pas la connaissance des motifs",
       "fonction": "III.1 : donner la forme exacte du critère emprunté ; la III l’établit ensuite sans l’autorité de l’auteur."
+    },
+    {
+      "texte": "das Ich nicht Herr sei in seinem eigenen Hause",
+      "auteur": "Sigmund Freud",
+      "oeuvre": "Eine Schwierigkeit der Psychoanalyse",
+      "lieu": "1917, GW XII, p. 11",
+      "edition": "Gesammelte Werke, Bd. XII, Imago, 1947, p. 11 ; traduction française proposée",
+      "verification": "Fragment allemand contrôlé dans le texte de 1917 : Freud écrit que le moi n’est pas maître dans sa propre maison. La phrase est citée dans sa forme subordonnée originale.",
+      "regime": "citation exacte, fragment allemand ; traduction française proposée",
+      "fonction": "III.2 : établir l’opacité des mobiles sans la confondre avec l’ignorance des circonstances de l’acte."
+    },
+    {
+      "texte": "Freud lit le mythe comme l’expression de désirs inconscients",
+      "auteur": "Sigmund Freud",
+      "oeuvre": "L’Interprétation du rêve (Die Traumdeutung)",
+      "lieu": "1900, chapitre V, section D, « Rêves typiques »",
+      "edition": "Édition originale allemande ; repère par chapitre et section",
+      "verification": "Paraphrase de l’analyse freudienne du mythe d’Œdipe dans la section consacrée aux rêves typiques ; aucune citation littérale n’est attribuée à Freud.",
+      "regime": "paraphrase fidèle, non citation littérale",
+      "fonction": "III.3 : rapporter le cas d’Œdipe à la lecture freudienne sans confondre désir inconscient et ignorance des circonstances."
     }
   ],
   "copy": [
@@ -127,8 +141,12 @@
           "Introduction · les mots du sujet"
         ],
         [
-          "On n’impute d’abord à quelqu’un que ce qu’il a voulu ; or l’inconscient échappe à cette volonté. Pourtant, ce qui nous échappe peut encore venir de nous.",
+          "On n’impute d’abord à quelqu’un que ce qu’il a voulu ; or l’inconscient échappe à cette volonté.",
           "Introduction · les deux réponses, portées par la scène, et ce qu’elles ne permettent pas encore"
+        ],
+        [
+          "Pourtant, ce qui nous échappe peut encore venir de nous.",
+          "Éprouver la portée par l’objection"
         ],
         [
           "Si l’idée d’inconscient ruine la transparence de la volonté, mais que les désirs ignorés restent les nôtres, remet-elle en cause la responsabilité, quand on ignore encore à quoi se reconnaît un acte dont on est coupable ?",
@@ -156,8 +174,16 @@
           "I.2 La fonder : la condition de l’imputation"
         ],
         [
-          "Un désir peut orienter mes gestes sans que je le reconnaisse comme le véritable motif de mon choix. Dès lors, dire « je l'ai voulu » ne suffit plus à montrer que je sais pourquoi je l'ai voulu. L'idée d'inconscient fragilise la confiance que je plaçais dans ma bonne conscience.",
+          "Un désir peut orienter mes gestes sans que je le reconnaisse comme le véritable motif de mon choix.",
           "I.2 Montrer l'opacité possible des mobiles"
+        ],
+        [
+          "Dès lors, dire « je l'ai voulu » ne suffit plus à montrer que je sais pourquoi je l'ai voulu.",
+          "I.2 Préciser l’inférence"
+        ],
+        [
+          "L'idée d'inconscient fragilise la confiance que je plaçais dans ma bonne conscience.",
+          "I.2 Préciser l’inférence"
         ],
         [
           "Ce fondement établit que l’idée d’inconscient ruine une conception de la responsabilité fondée sur la transparence de la volonté à elle-même.",
@@ -176,8 +202,12 @@
           "I.3 La portée et le manque du premier fondement"
         ],
         [
-          "L’inconscient rend la volonté moins transparente à elle-même. Mais la conscience de tous ses motifs est-elle nécessaire pour répondre de ses actes ?",
+          "L’inconscient rend la volonté moins transparente à elle-même.",
           "Transition · Le nouveau travail que la difficulté rend nécessaire"
+        ],
+        [
+          "Mais la conscience de tous ses motifs est-elle nécessaire pour répondre de ses actes ?",
+          "Transition · Formuler la question qui ouvre la partie suivante"
         ]
       ]
     ],
@@ -197,8 +227,16 @@
           "II.2 La fonder : l’appartenance"
         ],
         [
-          "Mais ignorer un désir n'en fait pas l'acte d'un étranger. Si j'ai menti par jalousie sans me l'avouer, le mensonge reste le mien. Cela fonde une responsabilité à examiner, non une culpabilité déjà démontrée.",
+          "Mais ignorer un désir n'en fait pas l'acte d'un étranger.",
           "II.2 Distinguer appartenance à soi et transparence à soi"
+        ],
+        [
+          "Si j'ai menti par jalousie sans me l'avouer, le mensonge reste le mien.",
+          "II.2 Préciser l’inférence"
+        ],
+        [
+          "Cela fonde une responsabilité à examiner, non une culpabilité déjà démontrée.",
+          "II.2 Préciser l’inférence"
         ],
         [
           "Cette raison établit qu’on peut et qu’on doit répondre de ce que l’inconscient nous fait faire.",
@@ -217,8 +255,12 @@
           "II.3 La portée et le manque du second fondement"
         ],
         [
-          "On ne peut imputer seulement ce qui est voulu en pleine conscience, ni tout ce qui vient de nous. À quelles conditions un acte est-il vraiment imputable ?",
+          "On ne peut imputer seulement ce qui est voulu en pleine conscience, ni tout ce qui vient de nous.",
           "Transition · Le nouveau travail que la difficulté rend nécessaire"
+        ],
+        [
+          "À quelles conditions un acte est-il vraiment imputable ?",
+          "Transition · Formuler la question qui ouvre la partie suivante"
         ]
       ]
     ],
@@ -242,20 +284,60 @@
           "III.2 Ce qu’il explique"
         ],
         [
-          "En séparant les raisons cachées d'un geste de ce que l'agent savait et pouvait faire, on ouvre un jugement plus précis. Une jalousie ignorée peut expliquer une violence ; elle ne suffit pas à prouver que l'auteur ne pouvait pas la retenir. Nous pouvons désormais chercher le discernement et le contrôle effectifs, au lieu de choisir entre culpabilité totale et excuse générale.",
+          "En séparant les raisons cachées d'un geste de ce que l'agent savait et pouvait faire, on ouvre un jugement plus précis.",
           "III.2 Distinguer mobile inconscient et absence de discernement"
         ],
         [
-          "Mais cette nouvelle enquête doit rester ouverte : connaître son geste ne signifie pas toujours pouvoir le maîtriser. Si une capacité de se retenir était fortement diminuée, la responsabilité pourrait l'être aussi. La distinction rend l'examen possible, elle ne décide pas d'avance du verdict.",
+          "Une jalousie ignorée peut expliquer une violence ; elle ne suffit pas à prouver que l'auteur ne pouvait pas la retenir.",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "Nous pouvons désormais chercher le discernement et le contrôle effectifs, au lieu de choisir entre culpabilité totale et excuse générale.",
+          "III.2 Préciser la conséquence du raisonnement"
+        ],
+        [
+          "Freud rappelle que « das Ich nicht Herr sei in seinem eigenen Hause » : le moi n’est pas maître dans sa propre maison (Une difficulté de la psychanalyse, 1917, GW XII, p.",
+          "III.2 Faire travailler Freud et Aristote ensemble : motifs ignorés et circonstances connues"
+        ],
+        [
+          "11).",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "Cette opacité des motifs ne se confond pas avec l’ignorance des circonstances qu’Aristote retient pour juger l’acte involontaire : Freud explique pourquoi l’agent ne connaît pas tous ses mobiles ; Aristote permet de demander ce qu’il savait de ce qu’il faisait.",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "Mais cette nouvelle enquête doit rester ouverte : connaître son geste ne signifie pas toujours pouvoir le maîtriser.",
           "III.2 Contre-épreuve de la solution choisie"
         ],
         [
-          "L'idée d'inconscient ne détruit donc pas la responsabilité. Elle demande de juger séparément ce que l'agent savait de son acte et la liberté qu'il conservait de ne pas l'accomplir ; cette liberté peut être altérée sans disparaître entièrement.",
+          "Si une capacité de se retenir était fortement diminuée, la responsabilité pourrait l'être aussi.",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "La distinction rend l'examen possible, elle ne décide pas d'avance du verdict.",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "L'idée d'inconscient ne détruit donc pas la responsabilité.",
           "III.3 La réponse au sujet, avec son opérateur"
         ],
         [
-          "Œdipe est coupable d’avoir tué un homme dans la colère, ce qu’il savait faire et pouvait ne pas faire ; il ne l’est pas d’un parricide dont il ignorait la circonstance décisive, et le désir que Freud lui prête ne change rien à ce partage.",
+          "Elle demande de juger séparément ce que l'agent savait de son acte et la liberté qu'il conservait de ne pas l'accomplir ; cette liberté peut être altérée sans disparaître entièrement.",
+          "III.3 Préciser l’inférence"
+        ],
+        [
+          "Œdipe est coupable d’avoir tué un homme dans la colère, ce qu’il savait faire et pouvait ne pas faire ; il ne l’est pas d’un parricide dont il ignorait la circonstance décisive.",
           "III.3 La réponse vérifiée sur le cas"
+        ],
+        [
+          "Freud lit le mythe comme l’expression de désirs inconscients (L’Interprétation du rêve, 1900, chap.",
+          "III.3 Mobiliser la référence pour établir la prémisse"
+        ],
+        [
+          "V, D) ; cette lecture ne change rien au partage aristotélicien entre les circonstances connues et les mobiles ignorés.",
+          "III.3 Préciser l’inférence"
         ],
         [
           "Reste que le discernement peut être altéré sans être aboli, et que la frontière devient alors une affaire de degré.",
@@ -267,8 +349,12 @@
       "CONCLUSION",
       [
         [
-          "L'idée d'inconscient ne ruine pas toute responsabilité. Elle oblige à distinguer les causes ignorées d'un acte, la connaissance des circonstances et le pouvoir réel de se retenir : c'est selon ces conditions, parfois inégalement réunies, que la culpabilité peut être jugée.",
+          "L'idée d'inconscient ne ruine pas toute responsabilité.",
           "Conclusion · la réponse, avec l’opérateur"
+        ],
+        [
+          "Elle oblige à distinguer les causes ignorées d'un acte, la connaissance des circonstances et le pouvoir réel de se retenir : c'est selon ces conditions, parfois inégalement réunies, que la culpabilité peut être jugée.",
+          "Conclusion · Justifier la réponse et sa portée"
         ],
         [
           "Les deux Œdipe avaient chacun raison sur un acte : celui de Colone sur le parricide, celui qui se crève les yeux sur le meurtre du carrefour.",
