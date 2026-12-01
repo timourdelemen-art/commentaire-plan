@@ -71,6 +71,7 @@ function openingExercise(copy, key) {
     '<li>Après la deuxième partie, écrivez en une phrase ce que son fondement permet d’établir et que le premier n’établissait pas.</li>'+
     '<li>Après la troisième partie, expliquez en une phrase ce que l’opération nouvelle permet précisément de penser et de justifier.</li>'+
     '<li>Reprenez les fins des parties I et II. Énoncez ce que chaque fondement ne permet pas d’établir, puis le travail distinct qu’appelle la transition.</li>'+
+    '<li>Choisissez un passage. Cachez les fonctions et attribuez à chaque phrase son rôle : thèse, prémisse, exemple, objection, inférence ou limite. Réaffichez les fonctions et vérifiez que vous avez identifié ce que chaque phrase fait, et non seulement ce dont elle parle.</li>'+
     '</ol>'+
     '<details><summary>Comparer avec les acquis des trois parties</summary>'+answers+
     '<p>Vérifiez ensuite : la difficulté finale d’une partie détermine ce que sa preuve ne démontre pas ; la transition formule le travail qui devient nécessaire.</p></details>'+
