@@ -44,13 +44,7 @@
     "forme_problematique": "G2 (deux raisons, chacune avec sa borne ; « sommes-nous » conservé). Reconstruction : on part de la dépendance, on bute sur la différence avec la clôture, on passe à la transformation, on bute sur l’absence de dehors ; la III doit dire si cette absence fait une prison. Relecture : aucune radicalisation.",
     "critere": "Sur le projet du novlangue, une solution devra dire si nous sommes prisonniers du langage, conserver la dépendance et la transformation, expliquer pourquoi la dépendance ne prouvait pas la clôture et pourquoi la transformation ne sortait pas de la langue, et dire ce que vaut l’absence de dehors.",
     "contrainte_scene": "montrer un projet fondé sur la dépendance de la pensée aux mots, et ce qui lui résiste.",
-    "III": {
-      "operation": "transformation d’un présupposé (III.7 a) : la liberté n’est pas un dehors, le langage est une résistance qui porte.",
-      "III1": "Une pensée non verbale existe ; mais l’image de la prison confond dépendance et enfermement : une pensée conceptuelle a besoin de signes pour se fixer, se corriger et se communiquer.",
-      "III2": "Le langage est pour la pensée ce que l’air est à la colombe : ce qui gêne porte. Conserve XA et XB ; explique LA (dépendance de l’aile, non du prisonnier) et LB (la transformation n’avait pas à sortir).",
-      "III3": "Nous ne sommes pas prisonniers du langage par le seul fait d’en dépendre : cette dépendance rend possible une pensée que nous pouvons travailler, corriger et transformer. Le novlangue échouerait tant que les locuteurs pourraient encore faire jouer les mots les uns contre les autres. Reste : ce travail suppose une communauté qui accueille les mots changés.",
-      "tests": "Cas témoin : la III dit pourquoi le novlangue échouerait tant que les locuteurs travaillent la langue, ce que ni A ni B ne disaient. Second cas : la notation mathématique, qui permet de penser ce qu’on ne pensait pas sans elle. Restitution : oui. Rechute : le reste (la communauté qui accueille) ne redit pas LB : il porte sur une condition sociale que la III fait apparaître, non sur l’absence de dehors. Test propre : prémisse précisée (la pensée non verbale n’est pas niée ; la pensée conceptuelle a besoin de signes pour se fixer et se corriger) ; illusion expliquée (l’image du vol dans le vide). Report : non. Acquis nouveau : la distinction entre condition qui gêne et clôture ; nécessaire à la décision. Contrôle renforcé : Comparer « évasion hors des mots », « jeu interne libre » et « pouvoir réel de modifier les usages en commun » ; réfuter l'analogie naïve selon laquelle toute dépendance serait libératrice. Audit : gestes C9, D7, O9, X12, F17. Alternatives : Prison des mots (dépendance pas enfermement) / création souveraine de mots (néglige compréhension commune) / liberté de modifier les usages avec les autres (retenue)."
-    },
+    "III": "Déplacer la question : la dépendance au langage n’est pas un enfermement, car la résistance des mots reçus rend possible une pensée qui peut les travailler. Wittgenstein précise que le sens partagé se forme dans l’usage ; la liberté est donc collective et non solitaire.",
     "candidats_III": [
       {
         "id": "retenue",
@@ -104,6 +98,16 @@
       "verification": "Citation retrouvée mot pour mot dans la traduction GF-Flammarion ; repère canonique confirmé : A 5 / B 9.",
       "regime": "citation exacte, transfert justifié : Kant parle de la raison et de l’expérience ; l’opération (l’obstacle comme condition) est transposée au langage",
       "fonction": "III.2 : faire voir l’illusion qui fait prendre la condition pour une prison ; la prémisse (une pensée sans signes ne se fixe pas) est établie sans elle."
+    },
+    {
+      "texte": "the meaning of a word is its use in the language",
+      "auteur": "Ludwig Wittgenstein",
+      "oeuvre": "Philosophical Investigations",
+      "lieu": "§43",
+      "edition": "Trad. G. E. M. Anscombe, 2e éd., Oxford, Blackwell, 1958 ; texte anglais",
+      "verification": "Texte anglais du §43 vérifié. Wittgenstein précise que cette définition vaut pour une grande classe de cas, non pour tous ; cette restriction est conservée dans la copie.",
+      "regime": "citation exacte en anglais ; traduction française proposée dans le commentaire",
+      "fonction": "II.2 : établir que la transformation d’un mot dépend d’un usage partageable et non de la seule intention privée du locuteur."
     }
   ],
   "copy": [
@@ -127,8 +131,12 @@
           "Introduction · les mots du sujet"
         ],
         [
-          "Nous pensons avec des mots que nous n’avons pas choisis : c’est une dépendance, non encore une prison. Mais transformer ces mots ne signifie pas penser hors d’eux.",
+          "Nous pensons avec des mots que nous n’avons pas choisis : c’est une dépendance, non encore une prison.",
           "Introduction · les deux réponses, leur raison, ce qu’elles ne permettent pas encore"
+        ],
+        [
+          "Mais transformer ces mots ne signifie pas penser hors d’eux.",
+          "Éprouver la portée par l’objection"
         ],
         [
           "Sommes-nous prisonniers du langage parce que nous ne pensons qu’avec des mots reçus, alors que dépendre n’est pas être enfermé, ou libres parce que nous les transformons, alors que nous ne le faisons jamais qu’avec d’autres mots ?",
@@ -152,12 +160,24 @@
           "I.1 Ce qu’elle sauve"
         ],
         [
-          "Penser distinctement, c’est pouvoir maintenir des différences et les reprendre. Pour la pensée conceptuelle, les signes d’une langue commune permettent de fixer ces distinctions, de les comparer et de les discuter.",
+          "Penser distinctement, c’est pouvoir maintenir des différences et les reprendre.",
           "I.2 La fonder par une condition de possibilité"
         ],
         [
-          "Cela ne signifie pas que toute pensée soit verbale : une perception, une image ou une intuition peut précéder les mots. Mais une pensée qui veut se formuler, se corriger et se communiquer s’appuie sur des signes partageables. Cette dépendance explique la force de la langue sur nous, sans prouver encore qu’elle nous enferme.",
+          "Pour la pensée conceptuelle, les signes d’une langue commune permettent de fixer ces distinctions, de les comparer et de les discuter.",
+          "I.2 Préciser l’inférence"
+        ],
+        [
+          "Cela ne signifie pas que toute pensée soit verbale : une perception, une image ou une intuition peut précéder les mots.",
           "I.2 Montrer le rôle des signes dans la pensée"
+        ],
+        [
+          "Mais une pensée qui veut se formuler, se corriger et se communiquer s’appuie sur des signes partageables.",
+          "I.2 Éprouver la portée par l’objection"
+        ],
+        [
+          "Cette dépendance explique la force de la langue sur nous, sans prouver encore qu’elle nous enferme.",
+          "I.2 Préciser l’inférence"
         ],
         [
           "Ce fondement établit une dépendance réelle : notre pensée a besoin des ressources d’une langue reçue.",
@@ -176,8 +196,12 @@
           "I.3 La portée et le manque du premier fondement"
         ],
         [
-          "Nous dépendons des mots reçus ; une condition de pensée n’est pourtant pas une prison. Que pouvons-nous faire des mots qui nous ont été donnés ?",
+          "Nous dépendons des mots reçus ; une condition de pensée n’est pourtant pas une prison.",
           "Transition · Le nouveau travail que la difficulté rend nécessaire"
+        ],
+        [
+          "Que pouvons-nous faire des mots qui nous ont été donnés ?",
+          "Transition · Formuler la question qui ouvre la partie suivante"
         ]
       ]
     ],
@@ -195,6 +219,14 @@
         [
           "Les langues se transforment par les usages : un mot peut recevoir un sens nouveau, mais il n’élargit la langue commune que si d’autres locuteurs le comprennent et le reprennent.",
           "II.2 La fonder : la langue est l’œuvre de ses locuteurs"
+        ],
+        [
+          "Wittgenstein écrit, pour une grande classe de cas, que « the meaning of a word is its use in the language » (Philosophical Investigations, §43).",
+          "II.2 Mobiliser Wittgenstein : le sens se forme dans l’usage partagé"
+        ],
+        [
+          "La formule ne réduit pas toute signification à l’usage ; elle précise qu’un mot ne change de sens partagé qu’au sein d’une pratique où d’autres peuvent le reprendre et le discuter.",
+          "II.2 Préciser l’inférence"
         ],
         [
           "La liberté d’inventer est donc une liberté de proposer, non de décréter le sens.",
@@ -221,8 +253,12 @@
           "II.3 La portée et le manque du second fondement"
         ],
         [
-          "Nous pouvons transformer nos mots, mais jamais parler hors du langage. À quoi reconnaît-on une liberté qui s’exerce sans en sortir ?",
+          "Nous pouvons transformer nos mots, mais jamais parler hors du langage.",
           "Transition · Le nouveau travail que la difficulté rend nécessaire"
+        ],
+        [
+          "À quoi reconnaît-on une liberté qui s’exerce sans en sortir ?",
+          "Transition · Formuler la question qui ouvre la partie suivante"
         ]
       ]
     ],
@@ -234,24 +270,52 @@
           "III.1 Effectuer le déplacement nécessaire"
         ],
         [
-          "Une image, une perception ou une intuition peut se passer de mots ; mais une pensée conceptuelle qui veut se maintenir, se corriger et se communiquer a besoin de signes partageables. L’absence de langage ne garantit donc pas une pensée plus libre : elle peut aussi priver la pensée des moyens de se préciser.",
+          "Une image, une perception ou une intuition peut se passer de mots ; mais une pensée conceptuelle qui veut se maintenir, se corriger et se communiquer a besoin de signes partageables.",
           "III.1 La prémisse qui le ruine, établie en I.2"
         ],
         [
-          "Kant fait voir cette illusion sur un autre objet : « La colombe légère, quand, dans son libre vol, elle fend l’air dont elle sent la résistance, pourrait se représenter qu’elle réussirait encore bien mieux dans l’espace vide d’air. »",
+          "L’absence de langage ne garantit donc pas une pensée plus libre : elle peut aussi priver la pensée des moyens de se préciser.",
+          "III.1 Tirer l’inférence"
+        ],
+        [
+          "Kant fait voir cette illusion sur un autre objet : « La colombe légère, quand, dans son libre vol, elle fend l’air dont elle sent la résistance, pourrait se représenter qu’elle réussirait encore bien mieux dans l’espace vide d’air.",
           "III.2 Citation transposée : elle fait voir l’illusion"
         ],
         [
-          "La résistance du langage peut donc jouer deux rôles : elle gêne celui qui cherche à dire du nouveau, mais elle lui fournit aussi les distinctions grâce auxquelles sa découverte sera intelligible. Supprimer toute résistance ne libérerait pas la pensée : cela lui ôterait son moyen de se préciser.",
+          "»",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "La résistance du langage peut donc jouer deux rôles : elle gêne celui qui cherche à dire du nouveau, mais elle lui fournit aussi les distinctions grâce auxquelles sa découverte sera intelligible.",
           "III.2 L’inférence décisive"
         ],
         [
-          "La langue n'est plus seulement ce qui limite la pensée : ses mots donnent aussi les prises nécessaires pour contester leurs usages. Quand un mot ne suffit pas, nous pouvons le comparer à d'autres, le préciser, parfois en inventer un nouveau. La difficulté rencontrée dans la langue fournit alors l'occasion de la travailler de l'intérieur.",
+          "Supprimer toute résistance ne libérerait pas la pensée : cela lui ôterait son moyen de se préciser.",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "La langue n'est plus seulement ce qui limite la pensée : ses mots donnent aussi les prises nécessaires pour contester leurs usages.",
           "III.2 Penser une liberté rendue possible par sa dépendance"
         ],
         [
-          "Ce pouvoir n'appartient pourtant pas au locuteur isolé. Un mot nouveau doit être compris, discuté et repris par d'autres. Dans un régime qui interdit cette discussion, la langue peut devenir une véritable prison : ce n'est pas le besoin de mots qui enferme, mais l'impossibilité de les transformer ensemble.",
+          "Quand un mot ne suffit pas, nous pouvons le comparer à d'autres, le préciser, parfois en inventer un nouveau.",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "La difficulté rencontrée dans la langue fournit alors l'occasion de la travailler de l'intérieur.",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "Ce pouvoir n'appartient pourtant pas au locuteur isolé.",
           "III.2 Contre-épreuve de la solution choisie"
+        ],
+        [
+          "Un mot nouveau doit être compris, discuté et repris par d'autres.",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "Dans un régime qui interdit cette discussion, la langue peut devenir une véritable prison : ce n'est pas le besoin de mots qui enferme, mais l'impossibilité de les transformer ensemble.",
+          "III.2 Mettre le raisonnement à l’épreuve du cas"
         ],
         [
           "Nous ne sommes donc pas prisonniers du langage par le seul fait d’en dépendre : cette dépendance rend possible une pensée que nous pouvons travailler, corriger et transformer.",
