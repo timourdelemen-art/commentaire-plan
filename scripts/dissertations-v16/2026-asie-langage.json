@@ -44,7 +44,13 @@
     "forme_problematique": "G2 (deux raisons, chacune avec sa borne ; « sommes-nous » conservé). Reconstruction : on part de la dépendance, on bute sur la différence avec la clôture, on passe à la transformation, on bute sur l’absence de dehors ; la III doit dire si cette absence fait une prison. Relecture : aucune radicalisation.",
     "critere": "Sur le projet du novlangue, une solution devra dire si nous sommes prisonniers du langage, conserver la dépendance et la transformation, expliquer pourquoi la dépendance ne prouvait pas la clôture et pourquoi la transformation ne sortait pas de la langue, et dire ce que vaut l’absence de dehors.",
     "contrainte_scene": "montrer un projet fondé sur la dépendance de la pensée aux mots, et ce qui lui résiste.",
-    "III": "Déplacer la question : la dépendance au langage n’est pas un enfermement, car la résistance des mots reçus rend possible une pensée qui peut les travailler. Wittgenstein précise que le sens partagé se forme dans l’usage ; la liberté est donc collective et non solitaire.",
+    "III": {
+      "operation": "transformation d’un présupposé (III.7 a) : la liberté n’est pas un dehors ; le langage est une résistance qui porte. Wittgenstein précise que le sens partagé se forme dans l’usage.",
+      "III1": "Une pensée non verbale existe ; mais l’image de la prison confond dépendance et enfermement : une pensée conceptuelle a besoin de signes pour se fixer, se corriger et se communiquer.",
+      "III2": "Le langage est pour la pensée ce que l’air est à la colombe : ce qui gêne porte. Conserve XA et XB ; explique LA (dépendance de l’aile, non du prisonnier) et LB (la transformation n’avait pas à sortir). Wittgenstein (§43) précise que, pour une grande classe de cas, le sens d’un mot est son usage dans la langue ; cette pratique commune rend possible la transformation.",
+      "III3": "Nous ne sommes pas prisonniers du langage par le seul fait d’en dépendre : cette dépendance rend possible une pensée que nous pouvons travailler, corriger et transformer. Le novlangue échouerait tant que les locuteurs pourraient encore faire jouer les mots les uns contre les autres. Reste : ce travail suppose une communauté qui accueille les mots changés.",
+      "tests": "Cas témoin : la III dit pourquoi le novlangue échouerait tant que les locuteurs travaillent la langue, ce que ni A ni B ne disaient. Wittgenstein permet de préciser que le sens dépend d’un usage partagé, non d’une décision privée. Second cas : la notation mathématique, qui permet de penser ce qu’on ne pensait pas sans elle. Restitution : oui. Rechute : le reste (la communauté qui accueille) ne redit pas LB ; il porte sur une condition sociale que la III fait apparaître, non sur l’absence de dehors. Test propre : la pensée conceptuelle a besoin de signes pour se fixer et se corriger ; la liberté consiste à travailler les usages avec les autres."
+    },
     "candidats_III": [
       {
         "id": "retenue",
