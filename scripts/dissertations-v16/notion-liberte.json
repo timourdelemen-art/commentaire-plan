@@ -45,8 +45,8 @@
     "critere": "Sur Ulysse au mât, une solution devra dire s’il a renoncé à sa liberté, conserver que l’engagement ferme des possibles et qu’il est un acte libre, expliquer les deux arrêts, et dire laquelle des deux volontés est libre, par un autre critère que leur date.",
     "contrainte_scene": "montrer un engagement librement pris et une volonté ultérieure qui veut le rompre.",
     "III": {
-      "operation": "distinction (III.7 a, ρ : conflit) : changer de volonté par des raisons, ou être emporté par ce qui capture le jugement.",
-      "III1": "Distinguer deux manières de ne plus vouloir : réviser sa règle pour des raisons qu’on peut examiner, ou être capturé par ce qui ôte le pouvoir d’examiner.",
+      "operation": "distinction (III.7 a, ρ : conflit) : changer de volonté par des raisons, ou être emporté par ce qui capture le jugement ; Aristote précise que le choix est un désir délibéré de ce qui dépend de nous.",
+      "III1": "Distinguer deux manières de ne plus vouloir : réviser sa règle pour des raisons qu’on peut examiner, ou être capturé par ce qui ôte le pouvoir d’examiner. Aristote permet de nommer le choix comme désir délibéré de ce qui dépend de nous.",
       "III2": "Conserve XA (des possibles sont fermés) et XB (la règle est libre) ; explique LA (FA comptait des possibles, non le pouvoir de juger) et LB (la volonté future n’est pas libre du seul fait qu’elle est présente).",
       "III3": "S’engager n’est pas renoncer à sa liberté, si l’engagement protège le jugement contre ce qui le capturerait et laisse ouverte sa révision par des raisons ; vérifié sur Ulysse. Reste : qui juge, au moment de rompre, de la nature de ce qui parle.",
       "tests": "Cas témoin : la supplication d’Ulysse est celle d’un homme charmé, non d’un homme qui révise ; ses compagnons ont raison de ne pas le délier ; ni A, ni B, ni le partage des moments ne le disaient. Second cas : la promesse de mariage rompue pour des raisons exposées, que la III reconnaît libre. Restitution : oui. Rechute : le reste (qui juge ?) ne redit ni LA ni LB. Test propre : la distinction vaut sur un second cas. Report : non. Acquis nouveau : prémisse nouvelle — la liberté se mesure au pouvoir de juger, non au nombre des possibles ni à la date de la volonté ; nécessaire à la décision. Contrôle renforcé : Confronter « fidélité absolue », « changement de désir » et « révision critiquable par des raisons » ; éprouver les rationalisations d'une impulsion. Audit des opérations : gestes E2, L12, X12, O15. Candidats en concurrence : Choix disponibles (réduction absurde de toute décision) / autorité du passé (promesse injuste) / autorité de l'instant (impulsion) / jugement critique de la révision (retenu)."
@@ -124,6 +124,16 @@
       "verification": "Passage vérifié dans le texte de la Groundwork et dans l’index de l’édition Cambridge, qui situe la définition de l’autonomie à AA 4:440.16 ; le paragraphe suivant oppose explicitement l’hétéronomie à AA 4:441.",
       "regime": "référence conceptuelle, paraphrase (non citation)",
       "fonction": "II.2 : donner son sens philosophique strict à l’autonomie et empêcher de confondre la fidélité à une décision passée avec une volonté qui se donne une loi universalisable. La référence borne donc l'usage de Kant au lieu de l'invoquer comme simple caution."
+    },
+    {
+      "texte": "Aristote définit le choix comme un désir délibéré de ce qui dépend de nous",
+      "auteur": "Aristote",
+      "oeuvre": "Éthique à Nicomaque",
+      "lieu": "III, 3, 1113a10-11",
+      "edition": "Œuvres complètes, dir. Pierre Pellegrin, Flammarion, 2014",
+      "verification": "Paraphrase contrôlée sur le passage grec consacré à la prohairesis : Aristote la définit comme un désir délibéré portant sur ce qui dépend de nous.",
+      "regime": "référence conceptuelle, paraphrase fidèle, non citation littérale",
+      "fonction": "III.1 : distinguer le choix délibéré d’un simple changement d’appétit ou d’impulsion."
     }
   ],
   "copy": [
@@ -296,6 +306,10 @@
         [
           "La première est encore un jugement ; la seconde est une capture.",
           "III.1 Ce que la distinction sépare"
+        ],
+        [
+          "Aristote définit le choix comme un désir délibéré de ce qui dépend de nous (Éthique à Nicomaque, III, 3, 1113a10-11) : la révision n’est donc pas un simple changement d’envie, mais un jugement sur ce qu’il est encore possible et juste de faire.",
+          "III.1 Mobiliser Aristote pour distinguer choix délibéré et impulsion"
         ],
         [
           "Si une promesse m'ordonnait désormais de faire du mal, la tenir aveuglément ne serait pas plus libre que la rompre par caprice.",
