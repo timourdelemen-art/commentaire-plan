@@ -44,13 +44,7 @@
     "forme_problematique": "G3 (deux acquis en protases, « toute vérité est-elle bonne à dire » conservé, interrogation sur le cas de conflit). Reconstruction : on part du devoir de ne pas tromper, on bute sur la décision de parler, on juge par les effets, on bute sur la tutelle ; la III doit dire à qui revient la décision. Relecture : « toute » conservé.",
     "critere": "Sur la mère de Beauvoir, une solution devra dire si cette vérité était bonne à dire, conserver qu’on ne doit pas tromper et qu’une vérité peut blesser sans servir, expliquer les deux arrêts, et dire qui décide.",
     "contrainte_scene": "montrer une vérité grave, tue par amour, et le malaise de celles qui la taisent.",
-    "III": {
-      "operation": "principe d’ordre (III.7 a, ρ : conflit) : une vérité qui concerne la vie de quelqu’un lui appartient ; c’est à lui de décider s’il veut la savoir.",
-      "III1": "Le principe : une vérité qui concerne la vie de quelqu’un lui appartient ; on lui doit de pouvoir la savoir, et c’est à lui, non à celui qui parle, de décider s’il veut l’entendre et quand.",
-      "III2": "Conserve XA (l’autre est traité comme capable de juger) et XB (dire est un acte qui touche, d’où le choix du moment et de la manière) ; explique LA (le devoir de ne pas tromper ne disait pas qui décide de parler) et LB (le jugement par les effets donnait la décision au mauvais juge).",
-      "III3": "Toute vérité n’est pas bonne à dire, mais celle qui concerne la vie d’un autre est bonne à lui offrir, et c’est à lui de la recevoir ou non ; vérifié sur la mère de Beauvoir. Reste : ceux qui ne peuvent ni demander ni refuser.",
-      "tests": "Cas témoin : la vérité appartenait à la mère, non à ses filles ; il fallait lui offrir de savoir, non décider qu’elle ne saurait pas ; ni A, ni B, ni le ménagement ne le disaient. Second cas : la rumeur, vérité qui ne concerne pas celui à qui on la dit, et que le principe ne rend pas bonne à dire. Restitution : oui. Rechute : le reste (ceux qui ne peuvent décider) ne redit ni LA ni LB. Test propre : le principe vaut sur un second cas, il n’est pas taillé pour le cas témoin. Report : non. Acquis nouveau : prémisse nouvelle — une vérité sur une vie appartient à celui qui la vit ; nécessaire à la décision. Contrôle renforcé : Comparer « vérité systématiquement annoncée », « silence protecteur » et « accessibilité avec décision du destinataire » ; éprouver la temporalité du consentement. Révision du 8 novembre — gestes examinés : S5 (fait/raison), N14 (juge compétent), N12 (concéder sans conclure), O15 (statut d'un droit). Chemins mis en concurrence : Tout dire (échoue sur le refus de savoir) ; taire pour protéger (paternalisme) ; répartir le jugement entre porteur du droit et interlocuteur (retenu : possibilité d'information, respect du refus, exceptions justifiées)."
-    },
+    "III": "Déplacer le jugement vers le destinataire de l’information, puis éprouver ce principe par l’objection kantienne : la véracité dans les déclarations inévitables ne se confond pas avec un devoir de divulgation universelle. La décision de savoir doit être rendue possible sans être imposée.",
     "candidats_III": [
       {
         "id": "retenue",
@@ -94,7 +88,18 @@
       "statut": "Test V1.1 : distinguer possibilité construite, justification, coût et reste ; voir rapport individuel."
     }
   },
-  "citations": [],
+  "citations": [
+    {
+      "texte": "Wahrhaftigkeit in Aussagen, die man nicht umgehen kann, ist formale Pflicht des Menschen gegen jeden",
+      "auteur": "Emmanuel Kant",
+      "oeuvre": "Über ein vermeintes Recht aus Menschenliebe zu lügen",
+      "lieu": "1797, AA VIII, 426",
+      "edition": "Akademie-Ausgabe, Bd. VIII, p. 426 ; traduction française proposée",
+      "verification": "Fragment allemand vérifié dans le texte de 1797, p. 426. La traduction française est proposée ici ; Kant vise les déclarations auxquelles on ne peut se dérober.",
+      "regime": "citation exacte, fragment allemand ; traduction française proposée",
+      "fonction": "III.2 : distinguer le devoir de véracité dans une réponse et l’obligation de divulguer spontanément toute information."
+    }
+  ],
   "copy": [
     [
       "INTRODUCTION",
@@ -116,8 +121,12 @@
           "Introduction · les mots du sujet"
         ],
         [
-          "Ne pas mentir respecte celui qui écoute ; cela n’oblige pourtant pas à tout dire. Mais décider de taire une vérité pour protéger autrui revient à juger à sa place.",
+          "Ne pas mentir respecte celui qui écoute ; cela n’oblige pourtant pas à tout dire.",
           "Introduction · les deux réponses, leur raison, ce qu’elles ne permettent pas encore"
+        ],
+        [
+          "Mais décider de taire une vérité pour protéger autrui revient à juger à sa place.",
+          "Éprouver la portée par l’objection"
         ],
         [
           "S’il est vrai qu’on ne doit jamais tromper celui à qui l’on parle, mais qu’une vérité peut blesser sans rien lui apporter, toute vérité est-elle bonne à dire, quand celui qui la tait décide à la place de celui qu’elle concerne ?",
@@ -141,20 +150,40 @@
           "I.1 Ce qu’elle sauve"
         ],
         [
-          "Si je mens à quelqu'un pour le protéger, je l'empêche de décider à partir des faits qui le concernent. Je ne lui retire pas seulement une information : je profite de sa confiance pour prendre sa décision à sa place. Une parole honnête respecte donc sa capacité de juger.",
+          "Si je mens à quelqu'un pour le protéger, je l'empêche de décider à partir des faits qui le concernent.",
           "I.2 La fonder : la condition de toute parole"
         ],
         [
-          "Mentir ne retire pas seulement un fait à autrui : en exploitant sa confiance, on l'empêche de juger lui-même sur ce qui le concerne. Le devoir de vérité protège ainsi sa capacité de décider.",
+          "Je ne lui retire pas seulement une information : je profite de sa confiance pour prendre sa décision à sa place.",
+          "I.2 Préciser l’inférence"
+        ],
+        [
+          "Une parole honnête respecte donc sa capacité de juger.",
+          "I.2 Tirer l’inférence"
+        ],
+        [
+          "Mentir ne retire pas seulement un fait à autrui : en exploitant sa confiance, on l'empêche de juger lui-même sur ce qui le concerne.",
           "I.2 Fonder le devoir de vérité sur l'autonomie d'autrui"
+        ],
+        [
+          "Le devoir de vérité protège ainsi sa capacité de décider.",
+          "I.2 Tirer l’inférence"
         ],
         [
           "Ce fondement établit que mentir n’est jamais bon : la vérité est due à celui à qui l’on parle, comme à un être capable de juger.",
           "I.3 L’éprouver : ce qu’il établit"
         ],
         [
-          "Mais cette preuve montre pourquoi mentir est une faute ; elle ne prouve pas qu'il faille révéler tout ce qu'on sait. Ne pas répondre à une question indiscrète et inventer une réponse sont deux actes différents. Le devoir d'honnêteté ne règle donc pas encore le devoir de parler.",
+          "Mais cette preuve montre pourquoi mentir est une faute ; elle ne prouve pas qu'il faille révéler tout ce qu'on sait.",
           "I.3 Ce qu’il ne permet pas encore, et pourquoi"
+        ],
+        [
+          "Ne pas répondre à une question indiscrète et inventer une réponse sont deux actes différents.",
+          "I.3 Préciser l’inférence"
+        ],
+        [
+          "Le devoir d'honnêteté ne règle donc pas encore le devoir de parler.",
+          "I.3 Tirer l’inférence"
         ],
         [
           "Les filles auraient pu ne rien dire du tout, sans inventer de péritonite : elles n’auraient pas trompé leur mère, et la question de savoir s’il fallait lui dire le cancer serait restée entière.",
@@ -165,8 +194,12 @@
           "I.3 La portée et le manque du premier fondement"
         ],
         [
-          "Ne pas tromper quelqu’un ne signifie pas lui dire toute vérité. À quoi reconnaît-on celles qu’il est juste de lui révéler ?",
+          "Ne pas tromper quelqu’un ne signifie pas lui dire toute vérité.",
           "Transition · Le nouveau travail que la difficulté rend nécessaire"
+        ],
+        [
+          "À quoi reconnaît-on celles qu’il est juste de lui révéler ?",
+          "Transition · Formuler la question qui ouvre la partie suivante"
         ]
       ]
     ],
@@ -182,8 +215,12 @@
           "II.1 Ce qu’elle conserve"
         ],
         [
-          "Dire une vérité est aussi agir sur quelqu'un : annoncer une maladie, dévoiler un secret ou corriger une erreur ne produisent pas les mêmes conséquences. Avant de parler, il faut donc demander ce que cette connaissance permettra réellement à l'autre de faire.",
+          "Dire une vérité est aussi agir sur quelqu'un : annoncer une maladie, dévoiler un secret ou corriger une erreur ne produisent pas les mêmes conséquences.",
           "II.2 La fonder par les effets"
+        ],
+        [
+          "Avant de parler, il faut donc demander ce que cette connaissance permettra réellement à l'autre de faire.",
+          "II.2 Tirer l’inférence"
         ],
         [
           "Dire vrai est aussi un acte adressé à quelqu'un : lorsque l'information ne lui offre aucune prise sur sa situation et ne fait que le blesser, sa communication demande un examen moral que sa vérité ne suffit pas à clore.",
@@ -194,8 +231,16 @@
           "II.3 L’éprouver : ce qu’elle établit"
         ],
         [
-          "Mais dire « cela lui ferait trop de mal » suppose que le locuteur puisse prévoir et juger ce qui vaut pour l'autre. Le médecin qui cache un diagnostic peut éviter une angoisse immédiate tout en privant son patient d'un dernier choix décisif. La sollicitude risque ainsi de redevenir une domination.",
+          "Mais dire « cela lui ferait trop de mal » suppose que le locuteur puisse prévoir et juger ce qui vaut pour l'autre.",
           "II.3 Ce qu’elle ne permet pas encore, et pourquoi"
+        ],
+        [
+          "Le médecin qui cache un diagnostic peut éviter une angoisse immédiate tout en privant son patient d'un dernier choix décisif.",
+          "II.3 Préciser l’inférence"
+        ],
+        [
+          "La sollicitude risque ainsi de redevenir une domination.",
+          "II.3 Tirer l’inférence"
         ],
         [
           "Pendant longtemps, les médecins ont caché leur diagnostic aux malades graves, avec l’accord des familles, en jugeant mieux qu’eux de ce qu’ils pouvaient supporter.",
@@ -206,8 +251,12 @@
           "II.3 La portée et le manque du second fondement"
         ],
         [
-          "Ne pas mentir respecte autrui ; taire une vérité peut le protéger, mais aussi le priver de décider. À qui revient la décision de savoir ?",
+          "Ne pas mentir respecte autrui ; taire une vérité peut le protéger, mais aussi le priver de décider.",
           "Transition · Le nouveau travail que la difficulté rend nécessaire"
+        ],
+        [
+          "À qui revient la décision de savoir ?",
+          "Transition · Formuler la question qui ouvre la partie suivante"
         ]
       ]
     ],
@@ -215,8 +264,12 @@
       "III. À QUI APPARTIENT UNE VÉRITÉ",
       [
         [
-          "Il faut alors changer de juge : pour une vérité qui engage la vie d'une personne, la décision de savoir ne revient pas d'abord à celui qui détient l'information, mais à celui dont la vie est en jeu. Le secret protecteur devient contestable parce qu'il retire un choix à son destinataire.",
+          "Il faut alors changer de juge : pour une vérité qui engage la vie d'une personne, la décision de savoir ne revient pas d'abord à celui qui détient l'information, mais à celui dont la vie est en jeu.",
           "III.1 Effectuer le déplacement nécessaire"
+        ],
+        [
+          "Le secret protecteur devient contestable parce qu'il retire un choix à son destinataire.",
+          "III.1 Préciser l’inférence"
         ],
         [
           "On lui doit de pouvoir la savoir ; on ne lui doit pas de la lui imposer.",
@@ -227,12 +280,32 @@
           "III.2 La démontrer : ce qu’il conserve"
         ],
         [
-          "Distinguer la vérité de l'obligation de la révéler permet un geste nouveau : proposer à la personne de connaître ce qui la concerne. Elle peut ainsi demander, refuser ou différer. Le choix n'existait pas lorsque le médecin décidait seul du silence ; il existe dès qu'on lui rend la parole sur ce qu'elle veut savoir.",
+          "Distinguer la vérité de l'obligation de la révéler permet un geste nouveau : proposer à la personne de connaître ce qui la concerne.",
           "III.2 Articuler vérité offerte et décision du destinataire"
         ],
         [
-          "Mais demander « voulez-vous savoir ? » peut être trompeur si l'on ne dit rien de l'importance de l'information. Pour rendre le choix réel, il faut en expliquer l'enjeu sans imposer la révélation, puis permettre à la personne de revenir sur sa décision. Sans cela, on a seulement déplacé le secret.",
+          "Elle peut ainsi demander, refuser ou différer.",
+          "III.2 Tirer l’inférence"
+        ],
+        [
+          "Le choix n'existait pas lorsque le médecin décidait seul du silence ; il existe dès qu'on lui rend la parole sur ce qu'elle veut savoir.",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "Mais demander « voulez-vous savoir ?",
           "III.2 Éprouver l'objection décisive et consolider la preuve"
+        ],
+        [
+          "» peut être trompeur si l'on ne dit rien de l'importance de l'information.",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "Pour rendre le choix réel, il faut en expliquer l'enjeu sans imposer la révélation, puis permettre à la personne de revenir sur sa décision.",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "Sans cela, on a seulement déplacé le secret.",
+          "III.2 Préciser l’inférence"
         ],
         [
           "Toute vérité n’est donc pas bonne à dire ; mais celle qui concerne la vie d’un autre est bonne à lui offrir, et c’est à lui de la recevoir ou non.",
@@ -241,6 +314,18 @@
         [
           "La vérité du cancer appartenait à la mère de Beauvoir, non à ses filles : il fallait lui offrir de savoir, quitte à respecter son refus, non décider qu’elle ne saurait pas.",
           "III.3 La réponse vérifiée sur le cas"
+        ],
+        [
+          "Kant radicalise le devoir de véracité : « Wahrhaftigkeit in Aussagen, die man nicht umgehen kann, ist formale Pflicht des Menschen gegen jeden » (Über ein vermeintes Recht aus Menschenliebe zu lügen, AA VIII, 426).",
+          "III.2 Objection kantienne : distinguer véracité et divulgation"
+        ],
+        [
+          "La véracité dans les déclarations auxquelles on ne peut se dérober est un devoir envers tous ; mais répondre à une question inévitable n’est pas la même chose que révéler spontanément toute information.",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "Le devoir de ne pas mentir ne suffit donc pas à établir un devoir de tout dire.",
+          "III.2 Tirer l’inférence"
         ],
         [
           "Reste le cas de ceux qui ne peuvent ni demander ni refuser, l’enfant, le malade qui n’a plus sa conscience, et pour qui d’autres doivent bien décider.",
