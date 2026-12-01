@@ -33,6 +33,7 @@ const server = http.createServer((req,res) => {
       assert.equal(await page.locator('.c20-bridge').count(),2,'deux transitions visibles');
       assert.ok(await page.locator('.c20-s').count()>=36,'annotations détaillées (copie V16 : 36 segments annotés)');
       assert.ok(await page.getByText('EXERCICE · LA PORTÉE DE « TOUJOURS »').count()>=1,'exercice présent');
+      assert.equal(await page.locator('.c20-opening-work li').count(),5,'exercice de portée et de fonctions de phrases présent');
       const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-window.innerWidth);
       assert.ok(overflow<=2,'pas de débordement horizontal en '+width+' px : '+overflow+' px');
       // Le site propose maintenant deux modes : la copie entière et les fonctions.
