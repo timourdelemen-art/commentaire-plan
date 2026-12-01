@@ -26,7 +26,7 @@ const server = http.createServer((req,res) => {
       const errors = [];
       page.on('pageerror',e => errors.push(e.message));
       const url = 'http://127.0.0.1:' + server.address().port + '/philosophie-copie-20-2025-me-verite.html';
-      const response = await page.goto(url,{waitUntil:'load'});
+      const response = await page.goto(url,{waitUntil:'domcontentloaded'});
       assert.equal(response.status(),200,'page générée trouvée');
       assert.match(await page.locator('h1').innerText(),/vérité est-elle toujours convaincante/i,'titre exact');
       assert.equal(await page.locator('.c20-block').count(),5,'introduction, trois parties, conclusion');
