@@ -43,26 +43,49 @@ jobs:
           git ls-files -co --exclude-standard | tar -cf - -T - | tar -xf - -C "$B"
           cd "$B"
           eval "$(sed -n 's/^ *command = "\(.*\)"/\1/p' netlify.toml)"
-      - name: Contrôler les pages à 390, 768 et 1280 pixels
-        run: |
-          if [ "${{ inputs.micro_only }}" = "true" ]; then
-            node scripts/check-browser-micro.cjs "$BUILD_DIR"
-            exit
-          fi
-          node scripts/check-browser-micro.cjs "$BUILD_DIR"
-          node scripts/check-browser-accueil.cjs "$BUILD_DIR"
-          node scripts/check-browser-commentaire-entree.cjs "$BUILD_DIR"
-          node scripts/check-browser-pages.cjs "$BUILD_DIR"
-          node scripts/check-browser-hlp.cjs "$BUILD_DIR"
-          node scripts/check-browser-parcours.cjs "$BUILD_DIR"
-          node scripts/check-browser-navigation-etudes.cjs "$BUILD_DIR"
-          node scripts/check-browser-consignes.cjs "$BUILD_DIR"
-          node scripts/check-browser-brevet-redaction.cjs "$BUILD_DIR"
-          node scripts/check-browser-brevet-exercices.cjs "$BUILD_DIR"
-          node scripts/check-browser-annales-direct.cjs "$BUILD_DIR"
-          node scripts/check-browser-philo-banque.cjs "$BUILD_DIR"
-          node scripts/check-browser-philo-copie20.cjs "$BUILD_DIR"
-          PHILO_SCREENSHOT_DIR="$BUILD_DIR/browser-audit" node scripts/check-browser-explication.cjs "$BUILD_DIR"
+      - name: Navigateur — microphone
+        run: node scripts/check-browser-micro.cjs "$BUILD_DIR"
+      - name: Navigateur — accueil
+        if: inputs.micro_only != true
+        run: node scripts/check-browser-accueil.cjs "$BUILD_DIR"
+      - name: Navigateur — entrée du commentaire
+        if: inputs.micro_only != true
+        run: node scripts/check-browser-commentaire-entree.cjs "$BUILD_DIR"
+      - name: Navigateur — pages générales
+        if: inputs.micro_only != true
+        run: node scripts/check-browser-pages.cjs "$BUILD_DIR"
+      - name: Navigateur — HLP
+        if: inputs.micro_only != true
+        run: node scripts/check-browser-hlp.cjs "$BUILD_DIR"
+      - name: Navigateur — parcours
+        if: inputs.micro_only != true
+        run: node scripts/check-browser-parcours.cjs "$BUILD_DIR"
+      - name: Navigateur — navigation des études
+        if: inputs.micro_only != true
+        run: node scripts/check-browser-navigation-etudes.cjs "$BUILD_DIR"
+      - name: Navigateur — consignes
+        if: inputs.micro_only != true
+        run: node scripts/check-browser-consignes.cjs "$BUILD_DIR"
+      - name: Navigateur — rédaction du brevet
+        if: inputs.micro_only != true
+        run: node scripts/check-browser-brevet-redaction.cjs "$BUILD_DIR"
+      - name: Navigateur — exercices du brevet
+        if: inputs.micro_only != true
+        run: node scripts/check-browser-brevet-exercices.cjs "$BUILD_DIR"
+      - name: Navigateur — annales
+        if: inputs.micro_only != true
+        run: node scripts/check-browser-annales-direct.cjs "$BUILD_DIR"
+      - name: Navigateur — banque philosophique
+        if: inputs.micro_only != true
+        run: node scripts/check-browser-philo-banque.cjs "$BUILD_DIR"
+      - name: Navigateur — copies V16 et fonctions de phrases
+        if: inputs.micro_only != true
+        run: node scripts/check-browser-philo-copie20.cjs "$BUILD_DIR"
+      - name: Navigateur — explications de texte
+        if: inputs.micro_only != true
+        env:
+          PHILO_SCREENSHOT_DIR: ${{ env.BUILD_DIR }}/browser-audit
+        run: node scripts/check-browser-explication.cjs "$BUILD_DIR"
       - name: Archiver le contrôle visuel
         if: always()
         uses: actions/upload-artifact@v4
