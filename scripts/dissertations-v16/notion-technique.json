@@ -44,13 +44,7 @@
     "forme_problematique": "G3 (deux acquis en protases, « toujours souhaitable » conservé, interrogation sur le cas où ils divergent). Reconstruction : on part de l’option, on bute sur les possibles qui s’imposent, on juge par les effets, on bute sur leur ignorance ; la III doit fournir un critère préalable. Relecture : aucune radicalisation.",
     "critere": "Sur les embryons modifiés de 2018, une solution devra dire si ce possible était souhaitable, conserver que le possible élargit les choix et que certains effets ruinent ce qu’ils devaient servir, expliquer les deux arrêts, et fournir un critère applicable avant les effets.",
     "contrainte_scene": "montrer un possible technique réalisé, ce qu’il promettait, et ce qui le rend douteux avant toute connaissance des effets.",
-    "III": {
-      "operation": "critère de frontière (III.7 a) : est souhaitable le possible dont l’usage laisse intact le pouvoir de le juger et d’y renoncer.",
-      "III1": "On peut juger avant les effets si l’on demande, non ce que le possible produira, mais s’il laissera intact le pouvoir de le corriger : un possible réversible et choisi par ceux qu’il engage peut être essayé ; un possible irréversible imposé à d’autres ne le peut pas.",
-      "III2": "Conserve XA (le choix élargi est le bien que le critère protège) et XB (l’irréversible ruine les biens) ; explique LA (l’option cessait d’en être une quand elle ôtait à d’autres le pouvoir de choisir) et LB (on n’a pas besoin de connaître les effets pour savoir s’ils seront corrigibles).",
-      "III3": "Le souhaitable dépend des biens servis, des risques, du consentement et des conditions de correction ; l'irréversibilité seule ne suffit pas ; reste l'irréversibilité du renoncement.",
-      "tests": "Cas témoin : la modification d’un génome transmissible engage des générations qui ne l’ont pas choisie et ne peuvent la défaire : la III la juge non souhaitable avant tout effet connu ; une thérapie génique sur un malade qui y consent reste souhaitable. Second cas : l’arme nucléaire, dont l’usage ôte tout pouvoir de corriger. Restitution : oui. Rechute : le reste (le refus irréversible) ne redit ni LA ni LB. Test propre : frontière définie indépendamment des deux thèses (par la corrigibilité). Report : la question ne se repose pas à l’identique, le critère étant lui-même applicable avant l’usage. Acquis nouveau : prémisse nouvelle — on peut juger la corrigibilité d’un acte sans connaître ses effets ; nécessaire à la décision. Contrôle renforcé : Confronter « expansion des options », « calcul des effets » et « préservation du jugement avec examen du risque et du consentement » ; contre-exemple d'une décision irréversible salvatrice. Révision éditoriale : gestes X13, N7, C7, X12, K3. Chemins en concurrence : Possible = bien (usage imposé) / effets seuls (inconnus avant usage) / décision prudente sous risque, consentement, possibilité de correction (retenue)."
-    },
+    "III": "Juger un possible par sa corrigibilité, en comparant les risques de l’action et de l’abstention ; avec Jonas, étendre l’examen aux conditions d’une vie humaine future et aux dommages irréversibles imposés aux générations absentes.",
     "candidats_III": [
       {
         "id": "retenue",
@@ -104,6 +98,16 @@
       "verification": "œuvre fournie, passage retrouvé mot pour mot",
       "regime": "citation exacte",
       "fonction": "II.2 : donner la distinction exacte entre produire une technique et la juger ; la prémisse (on juge un moyen par ses effets) tient sans elle."
+    },
+    {
+      "texte": "Hans Jonas étend la responsabilité aux conditions de possibilité d’une vie humaine future",
+      "auteur": "Hans Jonas",
+      "oeuvre": "Das Prinzip Verantwortung",
+      "lieu": "1979, p. 36",
+      "edition": "Insel Verlag, 1979 ; paraphrase française, non citation littérale",
+      "verification": "Paraphrase du principe de responsabilité formulé au début de l’ouvrage, qui demande de préserver les conditions d’une vie authentiquement humaine sur Terre ; le passage est repéré p. 36.",
+      "regime": "référence conceptuelle, paraphrase fidèle, non citation littérale",
+      "fonction": "III.2 : donner au critère de corrigibilité une portée intergénérationnelle."
     }
   ],
   "copy": [
@@ -127,8 +131,12 @@
           "Introduction · les mots du sujet"
         ],
         [
-          "Un pouvoir technique nouveau offre davantage de choix, mais sa réalisation peut détruire certains biens. Attendre d’en voir les effets peut être trop tard pour décider.",
+          "Un pouvoir technique nouveau offre davantage de choix, mais sa réalisation peut détruire certains biens.",
           "Introduction · les deux réponses, leur raison, ce qu’elles ne permettent pas encore"
+        ],
+        [
+          "Attendre d’en voir les effets peut être trop tard pour décider.",
+          "Introduction · Préciser les termes et l’enjeu"
         ],
         [
           "Si tout pouvoir nouveau élargit nos choix, mais que certains possibles ruinent ce qu’ils devaient servir, ce qui est techniquement possible est-il toujours souhaitable, quand il faut en juger avant d’en connaître les effets ?",
@@ -156,8 +164,12 @@
           "I.2 La fonder par la fin"
         ],
         [
-          "Posséder un nouveau moyen paraît d'abord laisser chacun libre de l'employer ou non. Mais ce raisonnement suppose que son usage reste une décision individuelle : une technique peut transformer l'environnement commun même pour ceux qui la refusent.",
+          "Posséder un nouveau moyen paraît d'abord laisser chacun libre de l'employer ou non.",
           "I.2 Distinguer la possibilité technique et son usage"
+        ],
+        [
+          "Mais ce raisonnement suppose que son usage reste une décision individuelle : une technique peut transformer l'environnement commun même pour ceux qui la refusent.",
+          "I.2 Éprouver la portée par l’objection"
         ],
         [
           "Ce fondement établit que tout pouvoir technique nouveau élargit le champ de ce que nous pouvons choisir.",
@@ -176,8 +188,12 @@
           "I.3 La portée et le manque du premier fondement"
         ],
         [
-          "Un pouvoir nouveau peut élargir nos choix, mais aussi en détruire certains. Quelles conséquences faut-il considérer pour juger son usage souhaitable ?",
+          "Un pouvoir nouveau peut élargir nos choix, mais aussi en détruire certains.",
           "Transition · Le nouveau travail que la difficulté rend nécessaire"
+        ],
+        [
+          "Quelles conséquences faut-il considérer pour juger son usage souhaitable ?",
+          "Transition · Formuler la question qui ouvre la partie suivante"
         ]
       ]
     ],
@@ -197,8 +213,20 @@
           "II.2 La fonder par les conséquences ; citation qui distingue produire et juger"
         ],
         [
-          "Lorsque les effets d'une technique engagent ceux qui n'ont pas choisi de la subir, le simple progrès de notre pouvoir devient une question de justice. Il ne suffit pas de demander « pouvons-nous le faire ? » : il faut encore demander « pour qui et à quel risque ? »",
+          "Lorsque les effets d'une technique engagent ceux qui n'ont pas choisi de la subir, le simple progrès de notre pouvoir devient une question de justice.",
           "II.2 Montrer comment un moyen peut restreindre le choix"
+        ],
+        [
+          "Il ne suffit pas de demander « pouvons-nous le faire ?",
+          "II.2 Préciser l’inférence"
+        ],
+        [
+          "» : il faut encore demander « pour qui et à quel risque ?",
+          "II.2 Préciser l’inférence"
+        ],
+        [
+          "»",
+          "II.2 Préciser l’inférence"
         ],
         [
           "Cette raison établit que certains possibles ne sont pas souhaitables, parce que leurs effets irréversibles ruinent les biens qu’ils devaient servir.",
@@ -217,8 +245,12 @@
           "II.3 La portée et le manque du second fondement"
         ],
         [
-          "Tous les possibles élargissent le choix, mais certains choix sont irréversibles. Comment juger un pouvoir technique avant qu’il ait produit ses effets ?",
+          "Tous les possibles élargissent le choix, mais certains choix sont irréversibles.",
           "Transition · Le nouveau travail que la difficulté rend nécessaire"
+        ],
+        [
+          "Comment juger un pouvoir technique avant qu’il ait produit ses effets ?",
+          "Transition · Formuler la question qui ouvre la partie suivante"
         ]
       ]
     ],
@@ -230,20 +262,48 @@
           "III.1 Effectuer le déplacement nécessaire"
         ],
         [
-          "On peut préférer un essai limité, corrigible et accepté par les personnes concernées à une transformation irréversible imposée à tous. Mais ce n'est pas une règle absolue : une intervention irréversible peut parfois sauver une vie qu'une abstention condamnerait.",
+          "On peut préférer un essai limité, corrigible et accepté par les personnes concernées à une transformation irréversible imposée à tous.",
           "III.1 Le critère énoncé"
+        ],
+        [
+          "Mais ce n'est pas une règle absolue : une intervention irréversible peut parfois sauver une vie qu'une abstention condamnerait.",
+          "III.1 Éprouver la portée par l’objection"
         ],
         [
           "Ce critère conserve les deux réponses : il protège le bien que la première défendait, l’élargissement de nos choix, et il retient de la seconde le danger de l’irréversible.",
           "III.2 La démontrer : ce qu’il conserve"
         ],
         [
-          "La comparaison des risques donne accès à une décision que le seul calcul des effets ne permettait pas : essayer à petite échelle, vérifier, puis corriger ou arrêter. Cette possibilité ne vaut que lorsque l'essai laisse réellement un choix aux personnes concernées et ne leur impose pas d'emblée un dommage irréparable.",
+          "La comparaison des risques donne accès à une décision que le seul calcul des effets ne permettait pas : essayer à petite échelle, vérifier, puis corriger ou arrêter.",
           "III.2 Fonder la décision sur la liberté préservée"
         ],
         [
-          "Mais s'abstenir peut lui aussi fermer l'avenir : refuser un traitement risqué peut condamner un malade. Il faut donc comparer deux séries de possibles, celles que l'action ouvre ou ferme et celles que le renoncement détruit. Une décision prudente n'est pas une décision sans risque ; c'est une décision qui répond de ce risque.",
+          "Cette possibilité ne vaut que lorsque l'essai laisse réellement un choix aux personnes concernées et ne leur impose pas d'emblée un dommage irréparable.",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "Hans Jonas étend la responsabilité aux conditions de possibilité d’une vie humaine future (Das Prinzip Verantwortung, 1979, p.",
+          "III.2 Étendre la corrigibilité aux générations futures avec Jonas"
+        ],
+        [
+          "36).",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "Le critère de corrigibilité prend alors une portée intergénérationnelle : un usage ne se juge pas seulement selon la possibilité de le corriger par ses auteurs, mais aussi selon les dommages irréversibles qu’il impose à ceux qui ne peuvent pas consentir aujourd’hui.",
+          "III.2 Préciser l’inférence"
+        ],
+        [
+          "Mais s'abstenir peut lui aussi fermer l'avenir : refuser un traitement risqué peut condamner un malade.",
           "III.2 Contre-épreuve de la solution choisie"
+        ],
+        [
+          "Il faut donc comparer deux séries de possibles, celles que l'action ouvre ou ferme et celles que le renoncement détruit.",
+          "III.2 Tirer l’inférence"
+        ],
+        [
+          "Une décision prudente n'est pas une décision sans risque ; c'est une décision qui répond de ce risque.",
+          "III.2 Préciser la conséquence du raisonnement"
         ],
         [
           "Tout ce qui est techniquement possible n'est pas souhaitable : un pouvoir nouveau doit être jugé selon les biens qu'il sert, les risques qu'il fait peser et la liberté qu'il laisse à ceux qu'il engage.",
@@ -263,8 +323,12 @@
       "CONCLUSION",
       [
         [
-          "Tout ce qui est techniquement possible n'est pas souhaitable. Avant d'user d'un pouvoir nouveau, il faut examiner le bien qu'il sert, les risques supportés par autrui et les moyens de corriger l'erreur, sans croire que la seule réversibilité donne une réponse.",
+          "Tout ce qui est techniquement possible n'est pas souhaitable.",
           "Conclusion · la réponse, avec l’opérateur"
+        ],
+        [
+          "Avant d'user d'un pouvoir nouveau, il faut examiner le bien qu'il sert, les risques supportés par autrui et les moyens de corriger l'erreur, sans croire que la seule réversibilité donne une réponse.",
+          "Conclusion · Justifier la réponse et sa portée"
         ],
         [
           "Ce qu’on reprochait à He Jiankui n’était pas un effet connu : c’était d’avoir décidé pour d’autres ce qu’ils ne pourront jamais défaire.",
