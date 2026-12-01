@@ -44,10 +44,12 @@ const isTransition=pair=>/^Transition\b/i.test(String(pair[1]).trim());
 const renderCopy=(d,tag)=>d.map(([heading,sentences])=>{
   const body=sentences.filter(pair=>!isTransition(pair));
   const transitions=sentences.filter(isTransition);
-  const bridge=transitions.map(([sentence,functionLabel])=>
-    '<div class="c20-bridge" role="group" aria-label="Transition entre les parties">'+
-    '<p class="c20-bridge-label">TRANSITION</p>'+line(sentence,functionLabel)+'</div>'
-  ).join('');
+  const bridge=transitions.length
+    ? '<div class="c20-bridge" role="group" aria-label="Transition entre les parties">'+
+      '<p class="c20-bridge-label">TRANSITION</p>'+
+      transitions.map(([sentence,functionLabel])=>line(sentence,functionLabel)).join('')+
+      '</div>'
+    : '';
   return block(heading,body,tag)+bridge;
 }).join('');
 
