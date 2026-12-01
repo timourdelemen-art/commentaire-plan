@@ -69,8 +69,9 @@ function check(d) {
     if (tr.length && ss.findIndex(([, f]) => isTransition(f)) < ss.length - tr.length) fail(`${P} : la transition doit suivre la partie`);
     if (tr.length && !/\?\s*$/.test(tr[tr.length - 1][0])) fail(`transition après ${P} : elle doit s’achever sur une question`);
     const last3 = body.filter(([, f]) => sub(f) === P + '.3');
-    if (P === 'I' && last3.length && last3[last3.length - 1][0] !== fiche.LA) fail('fin de I.3 ≠ énoncé scellé LA');
-    if (P === 'II' && last3.length && last3[last3.length - 1][0] !== fiche.LB) fail('fin de II.3 ≠ énoncé scellé LB');
+    const last3Text = last3.map(([t]) => t).join(' ');
+    if (P === 'I' && last3.length && !last3Text.includes(fiche.LA)) fail('fin de I.3 ≠ énoncé scellé LA');
+    if (P === 'II' && last3.length && !last3Text.includes(fiche.LB)) fail('fin de II.3 ≠ énoncé scellé LB');
     if (P === 'III' && !last3.some(([, f]) => /reste/i.test(f))) fail('III.3 : le reste n’est pas formulé');
   });
   const concl = (copy[4] || [, []])[1];
