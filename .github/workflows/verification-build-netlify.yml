@@ -17,6 +17,7 @@ jobs:
         run: |
           node scripts/build-hlp.js
           node scripts/build-explication-textes.js
+          node scripts/build-copies20-v16.js
           node scripts/build-philo-annales.js
           node scripts/build-philo-notions.js
           node scripts/build-dissertations-v16-pages.js
