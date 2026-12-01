@@ -83,9 +83,7 @@ jobs:
         run: node scripts/check-browser-philo-copie20.cjs "$BUILD_DIR"
       - name: Navigateur — explications de texte
         if: inputs.micro_only != true
-        env:
-          PHILO_SCREENSHOT_DIR: ${{ env.BUILD_DIR }}/browser-audit
-        run: node scripts/check-browser-explication.cjs "$BUILD_DIR"
+        run: PHILO_SCREENSHOT_DIR="$BUILD_DIR/browser-audit" node scripts/check-browser-explication.cjs "$BUILD_DIR"
       - name: Archiver le contrôle visuel
         if: always()
         uses: actions/upload-artifact@v4
