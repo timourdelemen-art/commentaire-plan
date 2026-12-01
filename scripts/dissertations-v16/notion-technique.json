@@ -44,7 +44,13 @@
     "forme_problematique": "G3 (deux acquis en protases, « toujours souhaitable » conservé, interrogation sur le cas où ils divergent). Reconstruction : on part de l’option, on bute sur les possibles qui s’imposent, on juge par les effets, on bute sur leur ignorance ; la III doit fournir un critère préalable. Relecture : aucune radicalisation.",
     "critere": "Sur les embryons modifiés de 2018, une solution devra dire si ce possible était souhaitable, conserver que le possible élargit les choix et que certains effets ruinent ce qu’ils devaient servir, expliquer les deux arrêts, et fournir un critère applicable avant les effets.",
     "contrainte_scene": "montrer un possible technique réalisé, ce qu’il promettait, et ce qui le rend douteux avant toute connaissance des effets.",
-    "III": "Juger un possible par sa corrigibilité, en comparant les risques de l’action et de l’abstention ; avec Jonas, étendre l’examen aux conditions d’une vie humaine future et aux dommages irréversibles imposés aux générations absentes.",
+    "III": {
+      "operation": "critère de frontière (III.7 a) : est souhaitable le possible dont l’usage laisse intact le pouvoir de le juger et d’y renoncer ; Jonas étend ce jugement aux conditions d’une vie humaine future.",
+      "III1": "On peut juger avant les effets si l’on demande, non ce que le possible produira, mais s’il laissera intact le pouvoir de le corriger : un possible réversible et choisi par ceux qu’il engage peut être essayé ; un possible irréversible imposé à d’autres ne le peut pas.",
+      "III2": "Conserve XA (le choix élargi est le bien que le critère protège) et XB (l’irréversible ruine les biens) ; explique LA (l’option cessait d’en être une quand elle ôtait à d’autres le pouvoir de choisir) et LB (on n’a pas besoin de connaître les effets pour savoir s’ils seront corrigibles). Avec Jonas, la corrigibilité prend une portée intergénérationnelle : les dommages irréversibles imposés aux générations absentes entrent dans le jugement.",
+      "III3": "Le souhaitable dépend des biens servis, des risques, du consentement et des conditions de correction ; l'irréversibilité seule ne suffit pas. La responsabilité s’étend aux conditions d’une vie humaine future ; reste l'irréversibilité du renoncement.",
+      "tests": "Cas témoin : la modification d’un génome transmissible engage des générations qui ne l’ont pas choisie et ne peuvent la défaire : la III la juge avant tout effet connu ; Jonas permet de préciser pourquoi les conditions d’une vie humaine future sont en jeu. Une thérapie génique sur un malade qui y consent reste souhaitable. Second cas : l’arme nucléaire, dont l’usage ôte tout pouvoir de corriger. Restitution : oui. Rechute : le reste (le refus irréversible) ne redit ni LA ni LB. Test propre : frontière définie indépendamment des deux thèses (par la corrigibilité)."
+    },
     "candidats_III": [
       {
         "id": "retenue",
