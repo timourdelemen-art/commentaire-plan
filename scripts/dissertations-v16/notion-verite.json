@@ -44,7 +44,13 @@
     "forme_problematique": "G3 (deux acquis en protases, « toute vérité est-elle bonne à dire » conservé, interrogation sur le cas de conflit). Reconstruction : on part du devoir de ne pas tromper, on bute sur la décision de parler, on juge par les effets, on bute sur la tutelle ; la III doit dire à qui revient la décision. Relecture : « toute » conservé.",
     "critere": "Sur la mère de Beauvoir, une solution devra dire si cette vérité était bonne à dire, conserver qu’on ne doit pas tromper et qu’une vérité peut blesser sans servir, expliquer les deux arrêts, et dire qui décide.",
     "contrainte_scene": "montrer une vérité grave, tue par amour, et le malaise de celles qui la taisent.",
-    "III": "Déplacer le jugement vers le destinataire de l’information, puis éprouver ce principe par l’objection kantienne : la véracité dans les déclarations inévitables ne se confond pas avec un devoir de divulgation universelle. La décision de savoir doit être rendue possible sans être imposée.",
+    "III": {
+      "operation": "principe d’ordre (III.7 a, ρ : conflit) : une vérité qui concerne la vie de quelqu’un lui appartient ; c’est à lui de décider s’il veut la savoir. L’objection de Kant oblige à distinguer véracité dans une réponse inévitable et divulgation spontanée.",
+      "III1": "Le principe : une vérité qui concerne la vie de quelqu’un lui appartient ; on lui doit de pouvoir la savoir, et c’est à lui, non à celui qui parle, de décider s’il veut l’entendre et quand.",
+      "III2": "Conserve XA (l’autre est traité comme capable de juger) et XB (dire est un acte qui touche, d’où le choix du moment et de la manière) ; explique LA (le devoir de ne pas tromper ne disait pas qui décide de parler) et LB (le jugement par les effets donnait la décision au mauvais juge). L’objection kantienne précise que le devoir de véracité dans les déclarations auxquelles on ne peut se dérober n’équivaut pas à une obligation de tout révéler.",
+      "III3": "Toute vérité n’est pas bonne à dire, mais celle qui concerne la vie d’un autre est bonne à lui offrir, et c’est à lui de la recevoir ou non ; vérifié sur la mère de Beauvoir. Reste : ceux qui ne peuvent ni demander ni refuser.",
+      "tests": "Cas témoin : la vérité appartenait à la mère, non à ses filles ; il fallait lui offrir de savoir, non décider qu’elle ne saurait pas. Kant rappelle qu’une déclaration inévitable engage un devoir de véracité, mais cela ne tranche pas le devoir de révéler spontanément. Second cas : la rumeur, vérité qui ne concerne pas celui à qui on la dit, et que le principe ne rend pas bonne à dire. Restitution : oui. Rechute : le reste (ceux qui ne peuvent décider) ne redit ni LA ni LB. Test propre : le principe vaut sur un second cas, il n’est pas taillé pour le cas témoin."
+    },
     "candidats_III": [
       {
         "id": "retenue",
