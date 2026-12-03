@@ -718,30 +718,30 @@
               "L’ordre doit montrer comment la confidence devient une réflexion sur l’instabilité du moi, plutôt qu’un catalogue d’images."
             ],
             [
-              "Rédigez un paragraphe de six à dix phrases sur une forme du déchirement.",
-              "Reliez l’image, le mouvement de la lettre et la question posée. Le nombre de phrases est un repère pour cet entraînement, pas une règle de l’épreuve.",
-              "La réponse interprète la manière d’exposer une division ; elle ne pose pas un diagnostic médical."
+              "Rédigez un paragraphe de six à dix phrases sur la progression finale de la lettre.",
+              "Le texte s’achève sur une question. Ne lui donnez pas une réponse que Rivière ne formule pas.",
+              "La fin élargit le cas à toute une catégorie d’hommes, puis laisse ouverte l’origine et le retour de l’être."
             ]
           ],
           "criteria": [
             "Je précise les deux aspects du moi qui se déchirent.",
-            "J’analyse les images, l’adresse et le mouvement de la lettre.",
+            "J’analyse les images, l’adresse, l’élargissement de la réflexion et la question finale.",
             "Je distingue une expérience personnelle et son élargissement réfléchi."
           ],
           "model": [
             {
               "sentences": [
                 {
-                  "text": "Rivière expose un moi qui existe sans parvenir à se posséder continûment.",
-                  "function": "Répondre par une première division : exister sans se posséder continûment."
+                  "text": "Rivière décrit un être dont l’existence ne fait pas doute, mais dont le degré de réalité vécue varie.",
+                  "function": "Répondre par la distinction entre existence certaine et degrés de réalité vécue."
                 },
                 {
-                  "text": "Le déchirement n’oppose donc pas l’être au néant, mais la certitude d’une existence à une présence à soi toujours insuffisante.",
-                  "function": "Préciser les termes du déchirement pour écarter une opposition au néant."
+                  "text": "Le déchirement n’oppose donc pas l’être au néant : il sépare la certitude d’exister de la possibilité de se sentir pleinement soi.",
+                  "function": "Préciser le déchirement sans le confondre avec une négation de l’existence."
                 },
                 {
-                  "text": "La lettre à Artaud rend cette division sensible par le dialogue, les images et une réflexion qui dépasse progressivement la confidence.",
-                  "function": "Annoncer les moyens d’écriture qui rendent cette division perceptible."
+                  "text": "Sa lettre à Artaud rend cette variation sensible par l’adresse, les images et l’élargissement progressif de la réflexion.",
+                  "function": "Annoncer les moyens d’écriture qui rendent cette variation perceptible."
                 }
               ]
             },
@@ -752,20 +752,20 @@
                   "function": "Relier l’adresse épistolaire au partage de l’expérience."
                 },
                 {
-                  "text": "Rivière reconnaît chez son correspondant un rapport intermittent à soi, tout en maintenant que leurs souffrances diffèrent.",
-                  "function": "Reconnaître le point commun sans confondre les souffrances des correspondants."
+                  "text": "Rivière reprend à son correspondant l’idée qu’un homme ne se possède que par éclaircies, puis reconnaît en lui-même une expérience moins douloureuse.",
+                  "function": "Distinguer la formule reprise à Artaud et l’expérience propre de Rivière."
                 },
                 {
-                  "text": "Il écarte l’explication commode par l’inspiration : l’enjeu est plus profond, puisqu’il s’agit de degrés dans sa propre réalité.",
+                  "text": "Il précise qu’il ne connaît ni les « tornades » ni la « volonté méchante » décrites par Artaud : la ressemblance n’efface pas la différence des souffrances.",
+                  "function": "Appuyer sur les distinctions explicites de Rivière pour éviter de confondre les deux expériences."
+                },
+                {
+                  "text": "Il écarte l’explication commode par l’inspiration : il s’agit, pour lui, de degrés accidentels dans sa propre réalité.",
                   "function": "Expliquer pourquoi Rivière écarte la seule question de l’inspiration."
                 },
                 {
-                  "text": "La lettre ne réduit donc pas Artaud à un cas général ; elle fait naître une pensée de la rencontre entre deux expériences.",
+                  "text": "La comparaison lui permet ainsi de passer d’une expérience singulière à une réflexion sur les variations du moi, sans confondre les deux correspondants.",
                   "function": "Dégager le rôle du dialogue dans la naissance de la réflexion."
-                },
-                {
-                  "text": "La comparaison permet de nommer ce qui serait difficile à saisir seul : le sentiment de n’être que partiellement celui que l’on pourrait être.",
-                  "function": "Préciser ce que la comparaison permet de nommer."
                 }
               ]
             },
@@ -820,36 +820,44 @@
             {
               "sentences": [
                 {
-                  "text": "Enfin, le rôle tenu devant les autres peut continuer lorsque les ressources intérieures font défaut.",
-                  "function": "Introduire l’écart entre rôle habituel et ressources intérieures."
+                  "text": "Enfin, l’attitude psychologique familière peut soudain dépasser celui qui l’adopte.",
+                  "function": "Introduire l’écart entre une attitude familière et les ressources intérieures."
                 },
                 {
-                  "text": "La continuité sociale masque alors une discontinuité vécue.",
-                  "function": "Expliquer comment la continuité visible peut masquer la discontinuité vécue."
+                  "text": "Le « personnage » habituel paraît alors factice, voire fictif, faute des ressources spirituelles ou « essentielles » qui devaient l’alimenter.",
+                  "function": "Analyser la comparaison du personnage habituel avec une figure factice."
                 },
                 {
-                  "text": "En rapprochant cette expérience des intermittences du cœur puis en l’élargissant à l’être, Rivière passe d’un état singulier à une interrogation sur le fonctionnement du moi.",
-                  "function": "Suivre l’élargissement de la confidence aux intermittences de l’être."
-                },
-                {
-                  "text": "La réflexion ne reconstruit pas une unité certaine : elle oblige à entendre ensemble les moments où l’on se sent soi et ceux où cette évidence se retire.",
-                  "function": "Préciser ce que cette réflexion laisse ouvert sur l’unité du moi."
+                  "text": "Cette image prolonge le déchirement : la personne ne se reconnaît plus dans la figure qu’elle tenait pour la plus habituelle.",
+                  "function": "Expliquer comment le personnage familier devient étranger à celui qui l’éprouve."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "La lettre expose donc ces déchirements sans en abolir les causes : entre existence et plénitude, pensées reconnues et pensées réellement habitées, rôle habituel et présence intérieure.",
-                  "function": "Rassembler les divisions analysées sans prétendre les résoudre."
+                  "text": "En élargissant le cas singulier à toute une catégorie d’hommes, Rivière fait des intermittences du moi un problème général.",
+                  "function": "Montrer le passage de l’expérience personnelle à une interrogation plus générale."
                 },
                 {
-                  "text": "Elle leur donne une forme communicable.",
-                  "function": "Répondre au verbe « exposer » par la possibilité de communiquer la division."
+                  "text": "La question finale — « Où passe, et d’où revient notre être ? » — interroge l’origine et le retour de ces variations.",
+                  "function": "Analyser la portée de la question finale."
                 },
                 {
-                  "text": "Elle manifeste ainsi une unité minimale — pouvoir reconnaître et dire sa division — sans prétendre retrouver un moi parfaitement continu.",
-                  "function": "Dégager la portée de l’écriture sans lui attribuer une unité parfaite retrouvée."
+                  "text": "Il ne lui apporte pas de réponse : il souligne au contraire que la psychologie a feint de traiter l’être comme une constante.",
+                  "function": "Préciser que le texte ouvre un problème au lieu de le résoudre."
+                },
+                {
+                  "text": "La lettre expose ainsi plusieurs déchirements : existence certaine et réalité vécue inégale, pensées présentes mais devenues étrangères, personnage habituel devenu factice.",
+                  "function": "Rassembler les divisions analysées dans le texte."
+                },
+                {
+                  "text": "L’adresse à Artaud permet de reconnaître une expérience commune sans confondre les souffrances des deux correspondants.",
+                  "function": "Rappeler la portée du dialogue et la différence entre les deux expériences."
+                },
+                {
+                  "text": "Le texte transforme donc une expérience singulière en problème général, mais laisse ouverte l’énigme du moi.",
+                  "function": "Conclure sur la portée et la limite de la réflexion."
                 }
               ]
             }
@@ -1038,6 +1046,18 @@
               ]
             }
           ]
+        }
+      ],
+      "source_checks": [
+        {
+          "claim": "L'extrait proposé dans le sujet officiel commence par la reprise d'une formule d'Artaud et s'achève sur la question « Où passe, et d'où revient notre être ? ».",
+          "source": "Éduscol, HLP Terminale, sujet zéro n° 2 commenté, août 2020, PDF officiel, pp. 2–3.",
+          "verification": "Le PDF reproduit le passage de la lettre jusqu'à la question finale ; il ne comprend pas la suite de la lettre intégrale."
+        },
+        {
+          "claim": "La fin de la lettre intégrale développe ensuite la clairvoyance, la distance envers le jugement d'autrui et le « degré supérieur d'identité à nous-mêmes ».",
+          "source": "Jacques Rivière, lettre à Antonin Artaud, 8 juin 1924, dans Antonin Artaud, L’Ombilic des limbes [et autres textes], Gallimard, 1968 ; transcription intégrale sur Wikisource.",
+          "verification": "Ces développements se trouvent après la question finale reproduite dans le sujet officiel ; ils ne doivent pas être importés dans l'interprétation de l'extrait."
         }
       ]
     },
