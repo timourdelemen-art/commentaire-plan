@@ -130,7 +130,7 @@ ESSAI = {
   [('L’action orientée vers un but nous rend d’abord moins sensibles.', 'Premier moment : la thèse.'),
    ('Celui qui agit pour obtenir quelque chose trie ce qu’il perçoit : il retient ce qui sert son but et laisse le reste dans l’ombre.',
     'Fonder la thèse par une raison.'),
-   ('C’est ce que soutient Bergson dans le chapitre III du Rire : notre perception, réglée sur les besoins de l’action, ne retient des choses que leur utilité, et l’artiste est celui chez qui ce lien se relâche.',
+   ('Bergson soutient, dans la dernière section du chapitre III du Rire, que nous ne retenons ordinairement des choses que les impressions utiles à l’action ; chez l’artiste, le voile se soulève dans une direction particulière, ce qui rend perceptible ce que l’usage laisse dans l’ombre.',
     'Appuyer la raison sur un auteur, ouvrage nommé.'),
    ('Sur le trajet que je fais chaque matin en retard, je ne vois plus les façades ni les visages que je découvrirais en flânant : mon but les efface.',
     'Montrer la thèse par un exemple.'),
