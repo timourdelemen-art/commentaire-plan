@@ -2480,12 +2480,12 @@
                   "function": "Établir le critère et le montrer par un exemple."
                 },
                 {
-                  "text": "On objectera que Sophronie, si bien éduquée, choisit le mariage de raison que sa société approuve : son choix ne serait qu’une norme si bien apprise qu’elle paraît libre.",
-                  "function": "Mettre la position à l’épreuve : l’objection la plus forte."
+                  "text": "On objectera que l’émancipation de Sophronie reste limitée : elle choisit librement entre deux hommes, mais le mariage demeure son horizon, et l’éducation qu’elle décrit est pensée pour une fille « née pour vivre dans la société ».",
+                  "function": "Formuler une objection qui respecte les limites historiques du personnage."
                 },
                 {
-                  "text": "Je réponds qu’un jugement libre n’a pas à être original : il l’est s’il peut donner ses raisons et reste ouvert à les réviser, ce qu’une norme subie ne permet pas ; Sophronie a d’ailleurs « étudié » avant de décider.",
-                  "function": "Répondre à l’objection par une distinction."
+                  "text": "Cette limite situe historiquement son autonomie sans l’annuler : elle refuse l’époux socialement convenable que représente Éraste et fonde son choix d’Ariste sur l’étude du caractère, l’estime et l’espoir d’aimer.",
+                  "function": "Répondre à l’objection en revenant aux raisons précises du choix de Sophronie."
                 }
               ]
             },
@@ -2502,6 +2502,18 @@
               ]
             }
           ]
+        }
+      ],
+      "source_checks": [
+        {
+          "claim": "Éraste est présenté dans la note du sujet comme un époux idéal aux yeux de la société, tandis que Sophronie choisit Ariste, qu’elle estime et espère aimer.",
+          "source": "Voltaire, L’Éducation des filles (1761), extrait reproduit dans le sujet officiel HLP, centres étrangers, groupe 1, jour 1, session 2024, pp. 1–2.",
+          "verification": "Le texte distingue le jugement social sur Éraste et le choix raisonné de Sophronie ; la note (1) explicite la valeur socialement convenable du parti."
+        },
+        {
+          "claim": "L’autonomie de Sophronie reste située dans un horizon social et matrimonial, même si elle exerce son jugement et refuse un mariage qui la menacerait.",
+          "source": "Voltaire, L’Éducation des filles (1761), extrait reproduit dans le sujet officiel HLP, centres étrangers, groupe 1, jour 1, session 2024, p. 2.",
+          "verification": "Sophronie se décrit comme « née pour vivre dans la société » et évoque le choix personnel d’un époux ; elle ne remet pas en cause l’institution du mariage dans cet extrait."
         }
       ]
     },
