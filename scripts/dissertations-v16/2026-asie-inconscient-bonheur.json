@@ -24,40 +24,40 @@
     "type_LA": "portée insuffisante (le contentement, non le bonheur qui dure)",
     "LA": "L’inattention ne permet donc pas encore d’établir un bonheur durable, parce que ce qu’elle procure dépend d’une ignorance que le premier malheur suffit à lever.",
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3 (la pensée fait cesser le contentement : son absence est requise). Meilleur cas : la vie la mieux protégée (Ivan Ilitch) ne résiste pas à un mal au côté. Absorption : FA dirait « on peut se distraire toujours » ; le mal présent rend la distraction impossible. Non-lacune : oui. Calibration : oui.",
-    "T1": "Nous avons établi que l’inattention rend content ; mais ce contentement ne dure pas, parce qu’il tient à une ignorance que la réalité peut lever ; il faut donc examiner si le bonheur peut reposer sur ce qu’on sait (W : le niveau que le fondement n’atteint pas, III.5).",
-    "B": "Le bonheur durable demande la conscience plutôt que son absence. B conserve XA : la pensée du malheur gâte bien le contentement.",
-    "FB": "Cause (III.3). 1. Ce qui dépend d’une ignorance peut être détruit par une connaissance (E). 2. Ce qui repose sur une connaissance ne peut être défait par une connaissance de plus, qui la corrige et l’affermit (E). Donc seul un bonheur fondé sur le savoir est à l’abri de ce qu’on apprend. Indépendance : vaut sans LA. Principe propre : la stabilité de ce qui repose sur le savoir.",
-    "XB": "Un bonheur stable doit reposer sur ce que la conscience ne peut défaire.",
+    "T1": "Nous avons établi que l’inattention rend parfois content ; mais ce contentement ne dure pas, parce qu’il tient à une ignorance que la réalité peut lever ; il faut donc examiner si une conscience plus adéquate peut transformer le rapport au malheur.",
+    "B": "Une conscience plus adéquate peut transformer le rapport au malheur, sans garantir à elle seule un bonheur durable. B conserve XA : la pensée anticipée du malheur peut bien troubler le contentement.",
+    "FB": "Cause (III.3). 1. Ce qui dépend d’une ignorance peut être déstabilisé par ce qu’on apprend (E). 2. Une connaissance plus adéquate peut rendre l’esprit moins passif à l’égard de ses affects (Spinoza, Éthique, V, prop. 3, dans les limites de sa doctrine). 3. Donc la connaissance peut contribuer à une stabilité qui ne repose pas sur l’ignorance ; elle ne garantit pas à elle seule le bonheur ni la disparition de la douleur. Indépendance : vaut sans LA. Principe propre : la possibilité de transformer le rapport à un affect par une compréhension plus adéquate.",
+    "XB": "Un bonheur stable peut reposer sur une conscience qui transforme le rapport au malheur, plutôt que sur son absence.",
     "YB": "Qu’on puisse être heureux en sachant les maux présents.",
-    "ZB": "FB suppose une connaissance assez complète pour comprendre les choses ; ce que nous savons d’abord de nos maux, c’est qu’ils sont là.",
+    "ZB": "FB suppose que la compréhension puisse modifier le rapport affectif au malheur ; savoir qu’on va mourir ne signifie ni comprendre ce qui nous arrive ni avoir transformé ce rapport.",
     "type_LB": "condition non établie",
-    "LB": "La connaissance qui rendrait le bonheur durable ne permet donc pas encore d’établir qu’on puisse être heureux en sachant les maux présents, parce qu’elle suppose une compréhension que la conscience du malheur ne donne pas d’elle-même.",
-    "six_LB": "Mesure : XB écrit. Filiation : prémisse 2 (une connaissance complète). Meilleur cas : savoir qu’on va mourir n’est pas comprendre sa mort. Absorption : FB dirait « il suffit de savoir davantage » ; c’est reconnaître que la condition manque. Non-lacune : oui. Calibration : oui. Geste : mesure de portée, différent de I.3.",
-    "T2": "Bilan : XA, XB. ρ : conflit sur un cas (le malheur présent : A demande de ne pas y penser, ce qui n’est plus possible ; B de le comprendre, ce qui n’est pas fait). D : déterminer une manière d’être conscient du malheur compatible avec le bonheur. Cumul : « oublier ce qu’on ne peut changer, connaître ce qu’on peut changer » échoue sur le mal présent, qui ne peut être ni changé ni oublié (la frontière ne se trace qu’avec ce que l’une refuse). Classe : décision.",
-    "epreuves": "1. Contre-exemple : le sage lucide ; il confirme XB sans combler LB pour nous. 2. Meilleur cas : survit. 3. Cumul : échec écrit. 4. Antériorité : la distinction entre imagination et entendement d’un même objet (Spinoza) est une opération réelle : candidat de III, transposé sans la doctrine.",
+    "LB": "La connaissance qui pourrait rendre le bonheur moins dépendant de l’ignorance ne permet donc pas encore d’établir qu’on puisse être heureux en sachant les maux présents : leur connaissance peut demeurer une expérience de peur et de souffrance.",
+    "six_LB": "Mesure : XB écrit. Filiation : prémisse 2 (la compréhension peut transformer le rapport à l’affect). Meilleur cas : savoir qu’on va mourir n’est pas encore pouvoir vivre ce savoir autrement. Absorption : FB dirait « il suffit de savoir davantage » ; c’est reconnaître que l’information ne transforme pas nécessairement le rapport au mal. Non-lacune : oui. Calibration : oui. Geste : mesure de portée, différent de I.3.",
+    "T2": "Bilan : XA, XB. ρ : conflit sur un cas (le malheur présent : A demande de ne pas y penser, ce qui n’est plus possible ; B suppose qu’une conscience plus adéquate puisse transformer le rapport au mal, ce qui n’est pas acquis par la seule connaissance du diagnostic). D : déterminer ce qui, dans la manière de se rapporter au malheur, peut rendre la paix compatible avec la lucidité. Cumul : « oublier ce qu’on ne peut changer, connaître ce qu’on peut changer » échoue sur le mal présent, qui ne peut être ni changé ni oublié. Classe : décision.",
+    "epreuves": "1. Contre-exemple : le sage lucide ; il confirme la possibilité d’une vie plus active sans prouver que tout sujet puisse l’atteindre. 2. Meilleur cas : survit. 3. Cumul : échec écrit. 4. Antériorité : Spinoza, V, proposition 3, établit dans son système qu’une idée claire et distincte transforme le statut d’un affect passionnel ; le transfert exige de ne pas généraliser cette thèse à toute souffrance.",
     "soupcon_aporie": "aucun indice écrit ; régime ordinaire.",
     "chemins_echoues": "Chemin aporétique de l’ancienne copie (savoir prévient les dangers / entretient l’angoisse) : soupçon sans indice ; écarté.",
     "dictionnaire": "non consulté.",
-    "phrase_mouvement": "A, parce que penser à ce qui menace fait cesser le contentement, établit que certains contentements dépendent de l’inattention ; mais pas un bonheur durable, parce que l’inattention dépend d’une ignorance ; il faut donc examiner un bonheur fondé sur le savoir. B, parce que ce qui repose sur le savoir ne craint aucune vérité, établit la stabilité d’un tel bonheur ; mais non qu’on soit heureux en sachant les maux présents. Or les deux s’affrontent sur le malheur présent ; il reste la manière d’en être conscient.",
-    "probleme_directeur": "Faut-il être inconscient pour être heureux, si la pensée du malheur gâte le contentement et si seul le savoir donne un bonheur durable ?",
-    "problematique": "S’il est vrai que la pensée du malheur gâte le contentement, mais qu’un bonheur ignorant reste à la merci de la première vérité, faut-il être inconscient pour être heureux, quand le malheur est déjà là et qu’on ne peut plus l’ignorer ?",
+    "phrase_mouvement": "A, parce que penser à ce qui menace peut faire cesser le contentement, établit que certains contentements dépendent de l’inattention ; mais pas un bonheur durable, parce que l’inattention dépend d’une ignorance que la réalité peut lever. B montre qu’une conscience plus adéquate peut transformer le rapport à un affect ; mais savoir qu’un mal est présent ne suffit pas à cette transformation. Or les deux réponses s’affrontent sur le malheur présent ; il reste à déterminer quelle manière de s’y rapporter peut rendre la paix possible.",
+    "probleme_directeur": "Faut-il être inconscient pour être heureux, si l’inattention protège le contentement mais si la connaissance du malheur ne suffit pas à l’apaiser ?",
+    "problematique": "S’il est vrai que l’inattention protège parfois le contentement, mais que savoir le malheur présent ne suffit pas à le rendre supportable, faut-il être inconscient pour être heureux, ou peut-on transformer son rapport à ce que l’on sait ?",
     "forme_problematique": "G3 (deux protases d’acquis, interrogation sur le cas de conflit ; « faut-il… pour » conservé). Reconstruction : on part de l’inattention, on bute sur sa fragilité, on cherche un bonheur fondé sur le savoir, on bute sur le malheur présent ; la III doit dire quelle conscience convient. Relecture : aucune radicalisation.",
-    "critere": "Sur Ivan Ilitch mourant, une solution devra dire s’il faut être inconscient pour être heureux, conserver le trouble que cause la pensée du malheur et la stabilité du bonheur fondé sur le savoir, expliquer pourquoi l’inattention ne durait pas et pourquoi le savoir ne suffisait pas au malade, et désigner la conscience compatible avec le bonheur.",
-    "contrainte_scene": "montrer un contentement fondé sur l’inattention, son effondrement devant la vérité, et une paix finale sans oubli.",
+    "critere": "Sur Ivan Ilitch mourant, une solution devra dire s’il faut être inconscient pour être heureux, conserver le trouble que peut causer l’anticipation du malheur et la possibilité d’une conscience plus adéquate, expliquer pourquoi l’inattention ne durait pas et pourquoi le seul savoir du diagnostic ne suffisait pas au malade, puis déterminer ce qui transforme son rapport au malheur.",
+    "contrainte_scene": "montrer un contentement entretenu par l’évitement, son effondrement devant la maladie, puis une paix finale qui ne vient ni de l’ignorance ni d’une simple explication médicale, mais d’une transformation du rapport à soi et aux autres.",
     "III": {
-      "operation": "distinction (III.7 a, ρ : conflit) : deux manières de savoir un même malheur.",
-      "III1": "Distinguer imaginer un malheur (le vivre d’avance comme ce qu’il nous ôte) et le comprendre (le saisir comme un événement qui a ses causes et sa place).",
-      "III2": "La distinction conserve XA (c’est l’imagination qui gâte) et XB (la compréhension ne craint aucune vérité) ; explique LA (l’inattention supprimait la pensée au lieu d’en changer la manière) et LB (savoir qu’un mal est là n’est pas comprendre ce qu’il est).",
-      "III3": "La lucidité peut diminuer certaines peurs et rendre le bonheur possible sans ignorance, sans suffire à faire disparaître tout malheur.",
-      "tests": "Cas témoin : la III décide le cas du mourant, ce que le partage ne faisait pas. Second cas : le deuil, où la douleur comprise cesse de s’aggraver de ce qu’on imagine. Restitution : oui. Rechute : le reste (l’espoir) ne redit ni LA ni LB. Test propre : la distinction vaut sur un second cas, elle n’est pas taillée pour le cas témoin. Report : non. Acquis nouveau : prémisse nouvelle — un même objet peut être su sous deux modes, dont un seul trouble ; nécessaire à la décision. Contrôle renforcé : Comparer « oubli protecteur », « compréhension consolatrice automatique » et « lucidité qui transforme certains affects sans abolir toute souffrance » ; ne pas inférer une guérison de la connaissance. Travail approfondi : gestes F12, L7, N12, O3. Alternatives examinées : Inconscience protectrice (bonheur fragile) / connaissance comme remède absolu (douleur réelle) / intelligence de certaines craintes, sans nier la peine (retenu)."
+      "operation": "distinction (III.7 a, ρ : conflit) : distinguer l’ignorance, l’anticipation imaginative et une compréhension qui transforme le rapport au malheur.",
+      "III1": "Distinguer ne pas savoir ou détourner son attention, anticiper imaginativement un malheur en le vivant d’avance comme une perte, et comprendre ce qui arrive sans réduire toute son existence à cette menace.",
+      "III2": "La distinction conserve XA : l’anticipation inquiète peut troubler le contentement ; elle conserve XB : une compréhension plus adéquate peut rendre l’esprit moins passif à l’égard de ses affects. Elle explique LA : l’inattention supprime la pensée sans transformer le rapport au malheur ; elle précise LB : connaître le diagnostic ou la mort ne suffit pas à comprendre ni à transformer ce que cette connaissance fait vivre.",
+      "III3": "La lucidité peut rendre la paix possible lorsqu’elle transforme le rapport au malheur et aux autres ; elle ne supprime ni nécessairement la douleur ni toute inquiétude. L’inconscience n’est donc pas une condition nécessaire du bonheur, mais la conscience ne suffit pas à le garantir.",
+      "tests": "Cas témoin : la III décide le cas du mourant sans prétendre que sa paix résulte d’une explication médicale. Second cas : le deuil, où comprendre ce qui s’est passé peut aider à ne pas ajouter à la douleur l’anticipation répétée de pertes nouvelles, sans abolir le chagrin. Restitution : oui. Rechute : le reste (espoir et incertitude) ne redit ni LA ni LB. Test propre : la distinction vaut sur un second cas, elle n’est pas taillée pour le cas témoin. Report : non. Acquis nouveau : la conscience du malheur n’est pas univoque ; l’information, l’anticipation et la compréhension n’ont pas les mêmes effets. Contrôle renforcé : ne pas réduire l’imagination à une faculté toujours nuisible ; ne pas identifier la paix d’Ivan Ilitch à une démonstration de la doctrine spinoziste ; ne pas inférer une guérison de la connaissance. Travail approfondi : gestes F12, L7, N12, O3. Alternatives examinées : inconscience protectrice (bonheur fragile) / savoir comme remède absolu (douleur réelle) / transformation possible du rapport au malheur, sans nier la peine (retenu)."
     },
     "candidats_III": [
       {
         "id": "retenue",
         "operation": "Distinction",
-        "proposition": "Distinguer imaginer un malheur et le comprendre : seule la première manière trouble le bonheur.",
+        "proposition": "Distinguer l’ignorance, l’anticipation inquiète et la compréhension qui peut transformer le rapport au malheur, sans garantir la disparition de la douleur.",
         "verdict": "retenue",
-        "raison": "Décide le cas du malheur présent, conserve les deux acquis, explique les deux arrêts."
+        "raison": "Décide le cas du malheur présent, conserve les deux acquis et évite de confondre information, imagination et compréhension."
       },
       {
         "id": "frontiere",
@@ -82,15 +82,15 @@
       }
     ],
     "generateur": "figure : le conflit ; registre opératoire : causal ; registre de lecture : progressif ; branches B2 ; annonce N1.",
-    "scene": "Tolstoï, La Mort d’Ivan Ilitch (1886) : une vie organisée pour ne pas penser, l’épouvante de la maladie, la peur qui le quitte à la fin. Verdict : homologue. Retour : la paix finale n’est pas un oubli.",
+    "scene": "Tolstoï, La Mort d’Ivan Ilitch (1886), chapitre XII : l’évitement de la pensée de la mort, l’épouvante de la maladie, puis la compassion pour son fils et sa femme et la disparition de la peur de mourir. Verdict : homologue. Retour : sa paix finale n’est pas un oubli ; elle accompagne une conversion morale et affective.",
     "statut": {
       "problematique": "suffisamment justifiée",
       "copie": "révision argumentative I-II-III — audit indépendant encore requis"
     },
     "ouvertures_de_pensee": {
       "I": "L'anticipation d'une perte ôte au présent le repos qu'on recherche : détourner provisoirement son attention n'est donc pas une simple erreur, mais une manière possible de préserver le contentement.",
-      "II": "Un bonheur appuyé sur ce que l'on comprend plutôt que sur ce que l'on ignore dépend moins de la surprise des événements ; cette stabilité ne signifie pourtant pas qu'aucune douleur ne puisse l'atteindre.",
-      "III": "L'inquiétude imagine mille malheurs possibles, tandis que comprendre un danger permet de reconnaître ce qui le rend réellement probable et ce que l'on peut y faire. On ne supprime pas le risque ; on ouvre une possibilité d'action ou d'apaisement que la crainte vague empêchait de voir. Portée : Apaisement et action parfois possibles par compréhension, douleur persistante admise.",
+      "II": "Une compréhension plus adéquate peut rendre l’esprit moins passif à l’égard de ses affects ; cette possibilité ne signifie pourtant pas que toute douleur disparaisse dès qu’on en connaît la cause.",
+      "III": "L’inquiétude anticipe la perte et peut transformer une menace en présence obsédante. Comprendre ce qui arrive peut parfois modifier ce rapport, en faisant apparaître des causes, des limites ou des possibilités d’action ; mais Ivan Ilitch ne retrouve pas la paix par une explication de sa maladie : il cesse de ne voir dans les autres que des obstacles à sa propre souffrance et éprouve de la compassion pour eux. Portée : la lucidité peut accompagner une transformation du rapport au malheur, sans abolir la douleur ni garantir le bonheur.",
       "statut": "Test V1.1 : possibilité construite, justification, coût et reste explicités."
     }
   },
@@ -103,7 +103,7 @@
       "edition": "trad. Maxime Rovere, Flammarion, 2021",
       "verification": "œuvre fournie, passage retrouvé mot pour mot",
       "regime": "citation exacte",
-      "fonction": "II.2 : faire voir que l’inconscience est l’état de celui que tout peut défaire ; la preuve tient sans elle."
+      "fonction": "II.2 : situer l’inconscience dans la description spinoziste de l’ignorant, agité par les causes extérieures et privé du vrai contentement de l’âme ; ne pas faire de la formule une preuve générale que toute ignorance rend nécessairement malheureux."
     },
     {
       "texte": "il n’y a pas d’espoir sans crainte, ni de crainte sans espoir",
@@ -113,7 +113,17 @@
       "edition": "trad. Maxime Rovere, Flammarion, 2021",
       "verification": "œuvre fournie, passage retrouvé mot pour mot",
       "regime": "citation exacte",
-      "fonction": "III.3 : fournir la prémisse du reste (la crainte et l’espoir vont ensemble)."
+      "fonction": "III.3 : rappeler que l’espoir et la crainte sont liés tant que l’issue demeure incertaine ; cette liaison empêche de confondre la paix ponctuelle d’Ivan Ilitch avec une sérénité garantie dans toute existence."
+    },
+    {
+      "texte": "Un affect qui est une passion cesse d’être une passion, sitôt que nous en formons une idée claire et distincte.",
+      "auteur": "Spinoza",
+      "oeuvre": "Éthique",
+      "lieu": "partie V, proposition 3 et corollaire",
+      "edition": "trad. Maxime Rovere, Flammarion, 2021",
+      "verification": "passage localisé dans le corpus fourni ; formulation française également attestée dans les éditions consultables",
+      "regime": "citation exacte",
+      "fonction": "III.2 : établir, dans le système de Spinoza, que la connaissance adéquate peut transformer le statut passif d’un affect ; ne pas généraliser cette thèse en remède universel à la souffrance."
     }
   ],
   "copy": [
@@ -192,14 +202,14 @@
       ]
     ],
     [
-      "II. SAVOIR POUR ÊTRE HEUREUX",
+      "II. COMPRENDRE POUR NE PAS SUBIR PASSIVEMENT",
       [
         [
-          "Un bonheur qui repose sur ce qu’on sait est à l’abri de ce qu’on apprend, et c’est pourquoi le bonheur durable demande la conscience plutôt que son absence.",
+          "Une conscience plus adéquate peut transformer notre rapport au malheur, et rendre le bonheur moins dépendant de ce que nous ignorons.",
           "II.1 Ouvrir une autre manière de penser"
         ],
         [
-          "Elle ne nie pas que la pensée du malheur gâte le contentement : elle cherche un bonheur que cette pensée ne puisse pas gâter.",
+          "Elle ne nie pas que l’anticipation du malheur puisse gâter le contentement : elle cherche une manière de ne pas rester entièrement passif devant ce que l’on sait.",
           "II.1 Ce qu’elle conserve"
         ],
         [
@@ -207,19 +217,19 @@
           "II.2 La fonder : un principe propre, la stabilité de ce qui repose sur le savoir"
         ],
         [
-          "Spinoza oppose ainsi au sage l’ignorant qui « vit aussi presque inconscient de lui-même, de Dieu et des choses », et que tout ce qui lui arrive peut défaire.",
+          "Spinoza oppose ainsi au sage l’ignorant, agité de mille façons par les causes extérieures, qui ne jouit jamais du vrai contentement de l’âme et « vit aussi presque inconscient de lui-même, de Dieu et des choses ». Il ne décrit pas seulement quelqu’un qui détourne son attention : il oppose une vie livrée aux causes extérieures à une existence plus active.",
           "II.2 Citation qui fait voir l’inconscience comme fragilité ; la preuve tient sans elle"
         ],
         [
-          "Comprendre ce qui nous arrive peut au contraire écarter des peurs vagues : une maladie expliquée cesse de paraître un mal mystérieux. Cette lucidité peut rendre le bonheur moins fragile, sans garantir que l'événement lui-même devienne supportable.",
+          "Comprendre les causes d’un danger peut parfois réduire les peurs que nourrit l’incertitude ; mais savoir qu’on va mourir peut laisser intacte l’épouvante. La connaissance n’apaise donc pas par elle-même : encore faut-il qu’elle transforme le rapport à ce qui arrive.",
           "II.2 Établir le rôle stabilisateur de la connaissance"
         ],
         [
-          "Cette raison établit qu’un bonheur stable doit reposer sur ce que la conscience ne peut défaire.",
+          "Cette raison établit qu’une compréhension plus adéquate peut rendre l’esprit moins passif à l’égard de ses affects ; elle ne prouve pas encore qu’elle suffise à rendre heureux.",
           "II.3 L’éprouver : ce qu’elle établit"
         ],
         [
-          "Mais elle suppose une connaissance assez complète pour comprendre pourquoi les choses arrivent comme elles arrivent ; or ce que nous savons d’abord de nos maux, c’est qu’ils sont là, bien avant d’en comprendre quoi que ce soit.",
+          "Mais savoir qu’un malheur est là ne signifie pas encore comprendre ce qui nous arrive ni transformer notre rapport à cette situation ; l’information peut demeurer une source de peur et de souffrance.",
           "II.3 Ce qu’elle ne permet pas encore, et pourquoi : la portée du savoir requis"
         ],
         [
@@ -231,7 +241,7 @@
           "II.3 La portée et le manque du second fondement"
         ],
         [
-          "L’ignorance fuit le malheur, tandis que le savoir ne suffit pas à l’apaiser. Comment être heureux devant un mal qu’on ne peut ni ignorer ni changer ?",
+          "L’ignorance fuit le malheur, tandis que le seul savoir ne suffit pas à l’apaiser. Comment transformer son rapport à un mal qu’on ne peut ni ignorer ni changer ?",
           "Transition · Le nouveau travail que la difficulté rend nécessaire"
         ]
       ]
@@ -240,39 +250,39 @@
       "III. DEUX MANIÈRES DE SAVOIR SON MALHEUR",
       [
         [
-          "Pour qu’une conscience du malheur soit compatible avec le bonheur, il faut distinguer deux manières de savoir un même malheur : l’imaginer, c’est le vivre d’avance comme ce qu’il nous ôtera ; le comprendre, c’est le saisir comme un événement qui a ses causes et sa place dans une vie.",
+          "Pour qu’une conscience du malheur soit compatible avec le bonheur, il faut distinguer l’ignorance, l’anticipation inquiète et une compréhension qui peut transformer notre rapport à ce qui arrive. Imaginer la perte, c’est parfois la vivre d’avance comme si elle occupait déjà toute la place ; comprendre, c’est chercher à saisir ce qui arrive sans réduire toute son existence à cette menace.",
           "III.1 Effectuer le déplacement nécessaire"
         ],
         [
-          "Ce qui trouble le contentement n’est pas la connaissance du mal, mais l’imagination qui la prolonge en attente et en regret.",
+          "Ce qui trouble le contentement n’est pas nécessairement la connaissance du mal en elle-même, mais la manière dont l’anticipation peut rendre la perte présente, répétée et envahissante.",
           "III.1 Ce que la distinction fait voir"
         ],
         [
-          "Cette distinction conserve les deux réponses : la première avait raison de dire que la pensée du malheur gâte le présent, parce que c’est l’imagination qu’elle décrivait ; la seconde avait raison de fonder le bonheur durable sur le savoir, parce que la compréhension ne craint aucune vérité.",
+          "Cette distinction conserve les deux réponses : la première avait raison de dire que l’anticipation du malheur peut gâter le présent ; la seconde avait raison de chercher dans une connaissance plus adéquate une manière de ne pas rester entièrement passif devant ce qui arrive. Spinoza écrit qu’un affect passionnel cesse d’être une passion lorsque nous en formons une idée claire et distincte (Éthique, V, proposition 3). Cette thèse appartient à son système : elle n’autorise pas à prétendre que toute prise de conscience apaise toute souffrance.",
           "III.2 La démontrer : ce qu’elle conserve"
         ],
         [
-          "Elle explique aussi leurs arrêts : l’inattention ne durait pas parce qu’elle supprimait la pensée au lieu d’en changer la manière, et le savoir ne suffisait pas au malade parce que savoir qu’un mal est là n’est pas encore comprendre ce qu’il est.",
+          "Elle explique aussi leurs arrêts : l’inattention ne durait pas parce qu’elle supprimait la pensée au lieu de transformer le rapport au malheur ; le savoir ne suffisait pas au malade parce que connaître le diagnostic et l’issue probable ne changeait pas encore ce que sa mort signifiait pour lui.",
           "III.2 Ce qu’elle explique"
         ],
         [
-          "L'inquiétude imagine mille malheurs possibles, tandis que comprendre un danger permet de reconnaître ce qui le rend réellement probable et ce que l'on peut y faire. On ne supprime pas le risque ; on ouvre une possibilité d'action ou d'apaisement que la crainte vague empêchait de voir.",
+          "L’inquiétude peut faire d’une perte possible une menace qui envahit tout le présent. La comprendre peut parfois en préciser les causes et les limites, mais cela ne suffit pas toujours. Ivan Ilitch ne retrouve pas la paix parce qu’il aurait enfin compris médicalement sa maladie : il voit la souffrance de son fils et de sa femme, éprouve de la compassion pour eux et cesse de ne considérer la mort que comme ce qui lui est arraché.",
           "III.2 Distinguer anticipation inquiète et compréhension"
         ],
         [
-          "Mais la connaissance n'est pas un remède universel. Celui qui comprend parfaitement sa douleur peut continuer à la subir. Elle rend certaines peurs moins puissantes et certaines décisions plus libres ; elle ne prouve pas que la conscience suffise au bonheur ni qu'il soit mauvais de chercher momentanément le repos.",
+          "La compréhension n’est pas un remède universel. Celui qui sait ce qui lui arrive peut continuer à souffrir ; celui qui comprend mieux peut encore avoir peur. La fin d’Ivan Ilitch associe la paix à une transformation morale et affective, non à la seule acquisition d’une information.",
           "III.2 Objection forte et détermination de la portée"
         ],
         [
-          "Il ne faut donc pas être inconscient pour être heureux : une connaissance plus juste peut apaiser les craintes que notre imagination multiplie. Mais elle ne supprime pas nécessairement la douleur du malheur réel.",
+          "Il ne faut donc pas nécessairement être inconscient pour être heureux : une transformation de notre rapport à ce que nous savons peut rendre la paix possible. Mais la conscience, même plus lucide, ne supprime pas nécessairement la douleur du malheur réel.",
           "III.3 La réponse au sujet, avec son opérateur"
         ],
         [
-          "Ivan Ilitch ne retrouve pas la paix en oubliant sa mort, mais en cessant de la regarder comme ce qui lui arrache une vie qu’il voulait garder : c’est lucide qu’il cesse d’avoir peur.",
+          "Ivan Ilitch ne retrouve pas la paix en oubliant sa mort. La peur cède lorsqu’il se tourne vers la souffrance de son fils et de sa femme, éprouve de la compassion et veut agir pour eux. Sa lucidité est inséparable de cette conversion morale et affective.",
           "III.3 La réponse vérifiée sur le cas"
         ],
         [
-          "Reste que cette compréhension, si elle délivre de la crainte, délivre aussi de l’espoir, puisque, selon Spinoza, « il n’y a pas d’espoir sans crainte, ni de crainte sans espoir » ; or certains bonheurs vivent d’espérer.",
+          "Cette paix ne signifie pas que toute inquiétude soit abolie pour les vivants. Spinoza rappelle que l’espoir et la crainte sont liés tant que l’issue demeure incertaine : la lucidité ne garantit donc pas une sérénité permanente.",
           "III.3 Le reste : ce qui demande encore à être pensé"
         ]
       ]
@@ -289,7 +299,7 @@
           "Conclusion · retour à la scène"
         ],
         [
-          "Mais un bonheur sans espoir est-il encore celui que nous désirions ?",
+          "Mais comment préserver cette paix lorsque l’avenir demeure incertain et que l’espoir lui-même s’accompagne de crainte ?",
           "Conclusion · le reste en question"
         ]
       ]
