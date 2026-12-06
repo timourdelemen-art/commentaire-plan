@@ -32,8 +32,8 @@ const server = http.createServer((req,res) => {
       const copy=page.locator('#copie-conscience');
       assert.equal(await copy.locator('.c20-block').count(),11,'introduction, neuf sous-parties et conclusion');
       assert.equal(await copy.locator('.bridge.transition').count(),2,'deux transitions');
-      assert.equal(await copy.locator('.c20-s').count(),43,'43 phrases dans les blocs annotés');
-      assert.equal(await copy.locator('.c20-f').count(),45,'une fonction pour chacune des 45 phrases, transitions comprises');
+      assert.equal(await copy.locator('.c20-s').count(),56,'56 phrases dans les blocs annotés');
+      assert.equal(await copy.locator('.c20-f').count(),58,'une fonction pour chacune des 56 phrases, plus une par transition');
       assert.equal(await page.locator('#entrainement .exercise').count(),6,'six exercices présents');
       const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-window.innerWidth);
       assert.ok(overflow<=2,'pas de débordement horizontal à '+width+' px : '+overflow+' px');
@@ -43,10 +43,10 @@ const server = http.createServer((req,res) => {
       assert.equal(await full.getAttribute('aria-pressed'),'true','copie entière par défaut');
       const plain=page.locator('#copie-conscience-entiere');
       assert.equal(await plain.locator('p').count(),13,'treize paragraphes dans la copie entière');
-      assert.doesNotMatch(await plain.innerText(),/Ouvrir le problème|Distinguer la présence|Formuler la difficulté centrale/,'aucune annotation dans la copie entière');
+      assert.doesNotMatch(await plain.innerText(),/Poser la scène|Faire voir la première exigence|Isoler le reste/,'aucune annotation dans la copie entière');
       await detail.click();
       assert.equal(await detail.getAttribute('aria-pressed'),'true','mode fonctions activé');
-      assert.equal(await copy.locator('.c20-f:visible').count(),45,'les 45 fonctions deviennent visibles');
+      assert.equal(await copy.locator('.c20-f:visible').count(),58,'les 58 fonctions deviennent visibles');
       await full.click();
       assert.equal(await full.getAttribute('aria-pressed'),'true','retour à la copie entière');
       assert.equal(await copy.isVisible(),false,'les annotations sont masquées');
