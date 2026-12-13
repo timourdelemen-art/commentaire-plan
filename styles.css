@@ -2928,3 +2928,13 @@ main :is(.actions,.funnel-actions,.atelier-nav,.chaine-nav){flex-wrap:wrap;row-g
   .cm-plain .cm-part-title{margin-top:1.5rem;font-size:1rem}
   .cm-plain p.cm-subpart{margin-bottom:1.2em;padding-bottom:.8em}
 }
+
+
+/* Correctif ciblé : aucune ligne de séparation dans la copie conscience de soi. */
+#copie-conscience .c20-s,
+#copie-conscience .c20-s::before,
+#copie-conscience .c20-s::after {
+  border: 0 !important;
+  box-shadow: none !important;
+  background-image: none !important;
+}
