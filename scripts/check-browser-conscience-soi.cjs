@@ -30,10 +30,11 @@ const server = http.createServer((req,res) => {
       assert.equal(response.status(),200,'page trouvée');
       assert.match(await page.locator('h1').innerText(),/complète conscience de soi/i,'titre exact');
       const copy=page.locator('#copie-conscience');
-      assert.equal(await copy.locator('.c20-block').count(),11,'introduction, neuf sous-parties et conclusion');
+      assert.equal(await copy.locator('.c20-block').count(),10,'introduction et neuf sous-parties');
+      assert.equal(await copy.locator('.c20-block.c20-subpart').count(),9,'neuf sous-parties matérialisées dans la copie annotée');
       assert.equal(await copy.locator('.bridge.transition').count(),2,'deux transitions');
-      assert.equal(await copy.locator('.c20-s').count(),56,'56 phrases dans les blocs annotés');
-      assert.equal(await copy.locator('.c20-f').count(),58,'une fonction pour chacune des 56 phrases, plus une par transition');
+      assert.equal(await copy.locator('.c20-s').count(),13,'treize paragraphes-phrases dans la copie annotée');
+      assert.equal(await copy.locator('.c20-f').count(),14,'fonctions des treize paragraphes et des deux transitions');
       assert.equal(await page.locator('#entrainement .exercise').count(),6,'six exercices présents');
       const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-window.innerWidth);
       assert.ok(overflow<=2,'pas de débordement horizontal à '+width+' px : '+overflow+' px');
@@ -43,6 +44,9 @@ const server = http.createServer((req,res) => {
       assert.equal(await full.getAttribute('aria-pressed'),'true','copie entière par défaut');
       const plain=page.locator('#copie-conscience-entiere');
       assert.equal(await plain.locator('p').count(),13,'treize paragraphes dans la copie entière');
+      assert.equal(await plain.locator('h3.cm-part-title').count(),3,'les trois titres de partie sont conservés dans la copie entière');
+      assert.equal(await plain.locator('p.cm-subpart').count(),9,'les neuf sous-parties sont visiblement matérialisées dans la copie entière');
+      assert.match(await plain.locator('h3.cm-part-title').nth(2).innerText(),/^III\\./,'le titre de la troisième partie est affiché');
       assert.doesNotMatch(await plain.innerText(),/Poser la scène|Faire voir la première exigence|Isoler le reste/,'aucune annotation dans la copie entière');
       await detail.click();
       assert.equal(await detail.getAttribute('aria-pressed'),'true','mode fonctions activé');
