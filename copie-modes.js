@@ -25,18 +25,35 @@
      Un paragraphe s’ouvre à chaque bloc, à chaque titre, à chaque transition,
      et quand le repère de sous-partie change (I.1, puis I.2…). */
   function parasC20(root){
-    var out=[],cur=null,lastSub='',part=true,block=false;
-    function open(np,tr){cur={s:[],newPart:np,tr:!!tr};out.push(cur);}
+    var out=[],cur=null,lastSub='',part=true,block=false,subpart=false,pendingTitle='';
+    function open(np,tr){
+      cur={s:[],newPart:np,tr:!!tr,subpart:false,partTitle:''};
+      out.push(cur);
+    }
     [].slice.call(root.querySelectorAll('.c20-block,.c20-h,h2,h3,h4,.c20-s,.bridge,aside.transition')).forEach(function(e){
-      if(e.classList.contains('c20-block')){block=true;return;}
-      if(e.classList.contains('bridge')||e.matches('aside.transition')){var p=e.querySelector('p');if(p){open(true,true);cur.s.push(p.innerHTML.trim());}part=true;cur=null;return;}
-      if(!e.classList.contains('c20-s')){if(!e.closest('.bridge,aside.transition')){part=true;lastSub='';}return;}
+      if(e.classList.contains('c20-block')){
+        block=true;
+        subpart=e.classList.contains('c20-subpart');
+        return;
+      }
+      if(e.classList.contains('bridge')||e.matches('aside.transition')){
+        var p=e.querySelector('p');
+        if(p){open(true,true);cur.s.push(p.innerHTML.trim());}
+        part=true;cur=null;pendingTitle='';subpart=false;return;
+      }
+      if(!e.classList.contains('c20-s')){
+        if(e.classList.contains('c20-part-title'))pendingTitle=e.textContent.trim();
+        if(!e.closest('.bridge,aside.transition')){part=true;lastSub='';}
+        return;
+      }
       var fe=e.querySelector('.c20-f'),f=fe?fe.textContent:'',sb=e.getAttribute('data-dynamic-sub')||sub(f),tr=isTransition(f);
       if(!cur||part||block||tr||cur.tr||(sb&&lastSub&&sb!==lastSub)){
         open(part||tr||(cur&&cur.tr)||!cur,tr);
+        if(pendingTitle){cur.partTitle=pendingTitle;pendingTitle='';}
+        cur.subpart=subpart;
       }
       if(sb)lastSub=sb;
-      part=false;block=false;
+      part=false;block=false;subpart=false;
       cur.s.push(txt(e.querySelector('.c20-t')||e));
     });
     return out.filter(function(p){return p.s.length;});
@@ -60,8 +77,15 @@
   function plainView(paras){
     var d=document.createElement('div');d.className='cm-plain';d.lang='fr';
     paras.forEach(function(p,i){
+      if(p.partTitle){
+        var h=document.createElement('h3');
+        h.className='cm-part-title';
+        h.textContent=p.partTitle;
+        d.appendChild(h);
+      }
       var e=document.createElement('p');
-      if(p.newPart&&i)e.className='cm-part';
+      if(p.newPart&&i)e.classList.add('cm-part');
+      if(p.subpart)e.classList.add('cm-subpart');
       e.innerHTML=p.s.join(' ');
       d.appendChild(e);
     });
