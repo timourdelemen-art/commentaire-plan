@@ -1,0 +1,122 @@
+name: Vérification réelle après publication Netlify
+
+on:
+  workflow_run:
+    workflows: ["Vérifier le build complet avant Netlify"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: netlify-live-check-${{ github.event.workflow_run.head_sha || github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  verify-live:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Vérifier la configuration Netlify
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+        run: |
+          test -n "$NETLIFY_AUTH_TOKEN" || { echo "::error::Secret NETLIFY_AUTH_TOKEN manquant dans GitHub."; exit 1; }
+          test -n "$NETLIFY_SITE_ID" || { echo "::error::Secret NETLIFY_SITE_ID manquant dans GitHub."; exit 1; }
+
+      - name: Attendre la publication du commit exact sur Netlify
+        id: deploy
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+          TARGET_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+        run: |
+          set -euo pipefail
+          echo "Commit attendu : $TARGET_SHA"
+          for attempt in $(seq 1 24); do
+            response=$(curl --silent --show-error --fail \
+              -H "Authorization: Bearer $NETLIFY_AUTH_TOKEN" \
+              "https://api.netlify.com/api/v1/sites/$NETLIFY_SITE_ID/deploys?per_page=30")
+            match=$(printf '%s' "$response" | jq -c --arg sha "$TARGET_SHA" \
+              '[.[] | select(.commit_ref == $sha and .context == "production" and .state == "ready" and .published_at != null)] | first // empty')
+            if [ -n "$match" ]; then
+              deploy_url=$(printf '%s' "$match" | jq -r '.deploy_ssl_url // .ssl_url // .url')
+              deploy_id=$(printf '%s' "$match" | jq -r '.id')
+              echo "deploy_url=$deploy_url" >> "$GITHUB_OUTPUT"
+              echo "deploy_id=$deploy_id" >> "$GITHUB_OUTPUT"
+              echo "Publication Netlify confirmée : $deploy_id"
+              exit 0
+            fi
+            echo "Déploiement exact pas encore publié (tentative $attempt/24)."
+            sleep 25
+          done
+          echo "::error::Aucun déploiement de production publié pour le commit $TARGET_SHA après 10 minutes."
+          exit 1
+
+      - name: Installer Playwright et Chromium
+        run: |
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+
+      - name: Tester les pages publiées et prendre des captures
+        env:
+          DEPLOY_URL: ${{ steps.deploy.outputs.deploy_url }}
+          NETLIFY_SITE_URL: ${{ vars.NETLIFY_SITE_URL }}
+        run: |
+          mkdir -p netlify-live-audit
+          node <<'NODE'
+          const { chromium } = require('playwright');
+          const fs = require('node:fs');
+          const base = (process.env.NETLIFY_SITE_URL || process.env.DEPLOY_URL).replace(/\/$/, '');
+          const paths = [
+            '/',
+            '/philosophie-dissertation-2019-liban-conscience-de-soi.html'
+          ];
+          (async () => {
+            const browser = await chromium.launch({ headless: true });
+            let failed = false;
+            for (const path of paths) {
+              const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+              const errors = [];
+              page.on('pageerror', error => errors.push(error.message));
+              const url = base + path;
+              const response = await page.goto(url, { waitUntil: 'networkidle', timeout: 60000 });
+              if (!response || response.status() !== 200) {
+                console.error('ÉCHEC HTTP', url, response?.status());
+                failed = true;
+              } else {
+                const text = await page.locator('body').innerText();
+                if (!text.trim()) {
+                  console.error('ÉCHEC : page vide', url);
+                  failed = true;
+                }
+                const file = path === '/' ? 'accueil' : 'conscience-de-soi';
+                await page.screenshot({ path: `netlify-live-audit/${file}-desktop.png`, fullPage: true });
+                await page.setViewportSize({ width: 390, height: 844 });
+                await page.screenshot({ path: `netlify-live-audit/${file}-mobile.png`, fullPage: true });
+                console.log('OK HTTP 200', url, '| titre :', await page.title());
+              }
+              if (errors.length) {
+                console.error('Erreurs JavaScript', url, errors);
+                failed = true;
+              }
+              await page.close();
+            }
+            await browser.close();
+            fs.writeFileSync('netlify-live-audit/result.txt',
+              failed ? 'ÉCHEC : voir les logs GitHub Actions.' : 'SUCCÈS : pages publiques accessibles, captures desktop/mobile créées.');
+            if (failed) process.exit(1);
+          })().catch(error => { console.error(error); process.exit(1); });
+          NODE
+
+      - name: Archiver les captures du site publié
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: netlify-live-audit
+          path: netlify-live-audit/
+          retention-days: 30
