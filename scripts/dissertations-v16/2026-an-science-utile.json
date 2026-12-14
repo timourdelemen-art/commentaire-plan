@@ -48,7 +48,7 @@
       "operation": "critère de frontière (III.7 a).",
       "III1": "Pour savoir jusqu’où l’utilité peut être exigée, il faut distinguer trois décisions : quelles questions une société choisit de financer, quelles réponses l’enquête établit, et comment les résultats sont diffusés ou employés. Ces décisions n’obéissent pas au même critère : le choix des priorités engage des fins communes ; la conclusion dépend des faits et des preuves ; la diffusion engage une responsabilité envers ceux qu’un savoir peut affecter.",
       "III2": "La frontière se justifie par la nature des décisions. Choisir une priorité engage des ressources communes et relève d’une délibération sur les fins ; établir un résultat oblige à répondre des faits et des preuves. Un essai clinique peut décevoir ceux qui l’ont financé : déclarer un traitement efficace ne relève pas de la volonté collective. Diffuser le résultat soulève encore une autre question : qui peut en faire usage, avec quels risques et sous quelles garanties ? Cette distinction conserve le droit collectif d’orienter la recherche sans lui donner le pouvoir de commander ses conclusions. Elle corrige aussi la seconde thèse : protéger l’autonomie du jugement scientifique ne dispense pas de répondre des conditions dans lesquelles les découvertes sont rendues publiques et deviennent des moyens d’action. Mais le choix des questions ne doit pas être limité à ce qui promet un résultat prochain. Une recherche apparemment inutile peut révéler une possibilité que personne ne savait demander. Et le danger d’un résultat ne suffit pas, à lui seul, à justifier son secret : il faut encore établir que la restriction est possible, efficace et proportionnée. La responsabilité porte donc sur des décisions précises, non sur une condamnation générale du savoir.",
-      "III3": "La science doit être utile en ce que la collectivité peut discuter ses priorités et les conditions de diffusion de ses résultats ; elle ne doit pas l’être au sens où l’utilité dicterait ses conclusions. Le vrai règle ce qui peut être affirmé ; la responsabilité règle, avec d’autres raisons, ce qu’il convient de faire de ce savoir. Le cas de Szilard et Joliot montre que la vérité d’un résultat ne règle pas sa diffusion. Au printemps 1939, Szilard proposa de retarder la publication des résultats sur les neutrons secondaires ; Joliot refusa notamment parce qu’un accord entre quelques équipes ne garantissait pas que les autres laboratoires garderaient le silence. Leur désaccord portait sur la faisabilité et les conséquences du secret, non sur l’exactitude des résultats : la décision de publier ne se déduit donc pas de la seule norme de vérité. Reste le cas où la connaissance elle-même donne à certains un pouvoir dangereux. Il faut alors juger non seulement la liberté de chercher et la responsabilité de diffuser, mais aussi les conditions politiques qui rendent un usage incontrôlable.",
+      "III3": "La science doit être utile en ce que la collectivité peut discuter ses priorités et les conditions de diffusion de ses résultats ; elle ne doit pas l’être au sens où l’utilité dicterait ses conclusions. Le vrai règle ce qui peut être affirmé ; la responsabilité règle, avec d’autres raisons, ce qu’il convient de faire de ce savoir. Le cas de Szilard et Joliot montre que la vérité d’un résultat ne règle pas sa diffusion. En février 1939, Szilard proposa à Joliot un embargo volontaire. Joliot jugea qu’un accord auquel les autres laboratoires ne se joindraient pas ne suffirait pas ; son équipe publia ensuite ses résultats sur les neutrons dans Nature, notamment le 22 avril, avec une estimation de leur nombre moyen. Leur désaccord portait sur la possibilité et les conséquences du secret, non sur l’exactitude des mesures : la décision de publier ne se déduit donc pas de la seule norme de vérité. Reste le cas où la connaissance elle-même donne à certains un pouvoir dangereux. Il faut alors juger non seulement la liberté de chercher et la responsabilité de diffuser, mais aussi les conditions politiques qui rendent un usage incontrôlable.",
       "tests": "Cas témoin : la III distingue le choix des priorités, l’établissement des résultats et la décision de diffusion ; elle explique ainsi le désaccord de Szilard et Joliot sans le réduire à un conflit sur la vérité. Second cas : Lyssenko (l’utilité politique commande la conclusion : illégitime). Restitution : oui. Rechute : le reste ne redit ni LA ni LB. Test propre : chaque décision reçoit son critère propre — délibération sur les fins, preuve pour les conclusions, responsabilité proportionnée pour la diffusion. Report : le cas de la connaissance dangereuse demeure ouvert, sans justifier d’avance le secret. Acquis nouveau : la distinction entre priorité, conclusion et diffusion, nécessaire à la décision. Alternatives : science au service immédiat (peut falsifier) / liberté scientifique sans responsabilité (ignore les usages) / choix public des priorités, autonomie des conclusions et examen responsable de la diffusion (retenu)."
     },
     "candidats_III": [
@@ -82,7 +82,7 @@
       }
     ],
     "generateur": "figure : la frontière entre priorité, conclusion et diffusion ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B2 ; annonce N4.",
-    "scene": "Szilard demande en 1939 à Joliot de ne pas publier la multiplication des neutrons dans la fission ; l’équipe de Joliot publie (Nature, mars-avril 1939). Verdict : homologue. Retour : la III décide la demande.",
+    "scene": "En février 1939, Szilard propose à Joliot un embargo volontaire sur les publications relatives aux neutrons issus de la fission. Joliot juge qu’un accord limité ne garantit pas que les autres laboratoires s’y conformeront ; son équipe publie notamment le 22 avril 1939 dans Nature une estimation du nombre moyen de neutrons secondaires. Verdict : homologue. Retour : la III décide la demande.",
     "statut": {
       "problematique": "suffisamment justifiée",
       "copie": "révision argumentée I-II-III — audit contradictoire encore requis"
@@ -111,15 +111,15 @@
       "INTRODUCTION",
       [
         [
-          "Au début de 1939, le physicien Leo Szilard demande à Frédéric Joliot de ne pas publier ce que son équipe vient de mesurer : la fission de l’uranium libère des neutrons, ce qui rend possible une réaction en chaîne.",
+          "En février 1939, Leo Szilard écrit à Frédéric Joliot pour lui proposer de différer les publications sur les neutrons secondaires issus de la fission de l’uranium.",
           "Introduction · la scène"
         ],
         [
-          "Szilard craint que la publication ne facilite la mise au point d’une arme ; Joliot refuse de s’engager dans un secret que les autres laboratoires pourraient ne pas respecter.",
+          "Joliot comprend le motif de prudence, mais juge qu’un embargo auquel les autres laboratoires ne seraient pas tenus ne peut être efficace ; son équipe poursuit la publication de ses résultats.",
           "Introduction · la scène : la décision"
         ],
         [
-          "Le désaccord ne porte pas sur l’exactitude du résultat, mais sur les conséquences de sa diffusion et sur la possibilité réelle de la retenir.",
+          "Le désaccord ne porte pas sur l’exactitude des mesures, mais sur la possibilité et la légitimité de retenir leur diffusion.",
           "Introduction · ce que la scène fait voir : l’exigence de servir, et ce qui lui résiste"
         ],
         [
@@ -254,7 +254,7 @@
           "III.3 La réponse au sujet, avec son opérateur"
         ],
         [
-          "Le cas de Szilard et Joliot montre que la vérité d’un résultat ne règle pas sa diffusion. Au printemps 1939, Szilard proposa de retarder la publication des résultats sur les neutrons secondaires ; Joliot refusa notamment parce qu’un accord entre quelques équipes ne garantissait pas que les autres laboratoires garderaient le silence. Leur désaccord portait sur la faisabilité et les conséquences du secret, non sur l’exactitude des résultats : la décision de publier ne se déduit donc pas de la seule norme de vérité.",
+          "En février 1939, Szilard propose à Joliot un embargo volontaire. Joliot répond qu’un accord auquel les autres laboratoires ne se joindraient pas ne suffirait pas ; son équipe publie ensuite ses résultats sur les neutrons dans Nature, notamment le 22 avril, avec une estimation du nombre moyen de neutrons secondaires. Leur désaccord porte sur la possibilité et les conséquences du secret, non sur l’exactitude des mesures : la décision de publier ne se déduit donc pas de la seule norme de vérité.",
           "III.3 La réponse vérifiée sur le cas"
         ],
         [
