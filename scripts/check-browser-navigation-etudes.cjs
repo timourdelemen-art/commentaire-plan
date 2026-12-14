@@ -59,7 +59,7 @@ const server=http.createServer((req,res)=>{
    const search=page.getByRole('searchbox',{name:'Un mot du sujet'});
    await search.focus();await page.keyboard.type('VERITE');
    assert((await page.locator('[data-card]:visible').count())>0);
-   assert((await page.locator('[data-card]:visible').count())<27);
+   assert((await page.locator('[data-card]:visible').count())<28);
    await page.getByLabel('Une notion',{exact:true}).selectOption('Technique');
    assert.equal(await page.locator('[data-card]:visible').count(),0);
    assert(await page.locator('[data-empty]').isVisible());
@@ -134,7 +134,7 @@ const server=http.createServer((req,res)=>{
     assert((await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth))<=1,file+' déborde à 200 %');
    }
    assert.deepEqual(errors,[]);
-   console.log(width+' px : 7 entrées, liens et ancres, Nietzsche, 27 dissertations, recherche et filtres, HLP par classe/exercice/discipline, clavier et texte à 200 % : OK.');
+   console.log(width+' px : 7 entrées, liens et ancres, Nietzsche, 28 dissertations, recherche et filtres, HLP par classe/exercice/discipline, clavier et texte à 200 % : OK.');
    await context.close();
   }
   const nojs=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:900}}),p=await nojs.newPage();
