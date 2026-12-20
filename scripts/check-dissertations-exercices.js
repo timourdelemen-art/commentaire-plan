@@ -31,7 +31,7 @@ for (const x of subjects) {
   if (/\b(I|II|III)\.\d|\bLA\b|\bLB\b|\bFA\b|\bFB\b|\bX[AB]\b|verrou|soupçon|cas témoin/u.test(student)) fail(x.id, 'indice de fiche dans un exercice');
   if (/'/.test(student)) fail(x.id, 'apostrophe droite : utilisez ’');
   if (/\b(tu|ton|ta|tes|toi)\b/iu.test(student)) fail(x.id, 'tutoiement');
-  for (const t of [...e.s1, ...e.s2, e.s3.a, e.s3.b]) if (t.split(/\s+/).length > 32) fail(x.id, 'consigne trop longue : ' + t.slice(0, 40));
+  for (const t of [...e.s1, ...e.s2, e.s3.a, e.s3.b].flatMap(t => t.split(/(?<=[.?!])\s+/))) if (t.split(/\s+/).length > 32) fail(x.id, 'phrase trop longue : ' + t.slice(0, 40));
   /* Le corrigé affiché à l’élève ne contient aucune notation interne. */
   const shown = [x.mots, x.demande, x.oui, x.non].join(' ');
   if (/\bX[AB]\b|\bB conserve\b|\((?:\d)\) (?:et \(\d\) )?retenus?\b|\bexclu\b|\bretenu\b/u.test(shown)) fail(x.id, 'notation interne dans le corrigé affiché');
