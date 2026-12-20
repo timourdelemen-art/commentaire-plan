@@ -104,6 +104,36 @@
       "verification": "Citation exacte, vérifiée dans le texte intégral de l’édition Vrin de 1938, au chapitre I, p. 14.",
       "regime": "citation exacte",
       "fonction": "II.2 : montrer que la réduction de la connaissance à l’utilité immédiate constitue un obstacle épistémologique."
+    },
+    {
+      "texte": "savent des choses exceptionnelles, stupéfiantes, difficiles, mais sans utilité, parce qu’ils ne cherchent pas les biens humains",
+      "auteur": "Aristote",
+      "oeuvre": "Éthique à Nicomaque",
+      "lieu": "VI, 7",
+      "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "I.2 : le reproche d’inutilité fait aux savants, que la société peut adresser."
+    },
+    {
+      "texte": "bien ridicule et bien utilitaire",
+      "auteur": "Platon",
+      "oeuvre": "République",
+      "lieu": "VII, 527a-b",
+      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "II.2 : la géométrie se cherche pour le vrai ; l’utile vient par surcroît."
+    },
+    {
+      "texte": "en visant la connaissance",
+      "auteur": "Platon",
+      "oeuvre": "République",
+      "lieu": "VII, 527a-b",
+      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "II.2 : on ne s’y consacre qu’en visant la connaissance."
     }
   ],
   "copy": [
@@ -152,11 +182,19 @@
           "I.1 Ce qu’elle sauve"
         ],
         [
-          "Les moyens d’une société sont limités. Soutenir une recherche, c’est choisir de ne pas consacrer ces mêmes ressources à d’autres besoins. La collectivité peut donc demander pourquoi une priorité mérite d’être financée et quel bien elle vise. Ce droit porte sur les orientations et les moyens, non sur la vérité des résultats.",
+          "Les moyens d’une société sont limités : soutenir une recherche, c’est renoncer à en financer une autre.",
           "I.2 La fonder : la responsabilité dans l’emploi des ressources communes"
         ],
         [
-          "Une communauté peut demander aux chercheurs d’expliquer pourquoi ils consacrent des moyens à telle question plutôt qu’à telle autre. Elle ne peut pas exiger que l’expérience confirme le résultat qu’elle espère : ce serait déjà décider à la place de l’enquête.",
+          "Le reproche est ancien : on dit de Thalès et d’Anaxagore qu’ils « savent des choses exceptionnelles, stupéfiantes, difficiles, mais sans utilité, parce qu’ils ne cherchent pas les biens humains » (Éthique à Nicomaque, VI, 7).",
+          "I.2 Un passage : le reproche d’inutilité adressé aux savants"
+        ],
+        [
+          "Ce reproche ne conteste pas leur science mais l’usage qu’ils en font : on les dit sages sans les dire avisés, et la collectivité garde le droit de demander à quoi sert ce qu’elle paie.",
+          "I.2 Analyse : le reproche vise l’usage, non la vérité"
+        ],
+        [
+          "Cette demande de comptes porte sur les orientations et les moyens. Elle ne peut pas exiger que l’expérience confirme ce qu’on espère : ce serait décider à la place de l’enquête.",
           "I.2 Délimiter le droit de regard collectif"
         ],
         [
@@ -193,19 +231,27 @@
           "II.1 Ce qu’elle conserve de la première"
         ],
         [
-          "Une activité se juge à sa fonction propre, non au profit qu’on en tire : le médecin soigne selon ce que son art exige, même si le malade espère autre chose. La science, elle, doit établir ce qui est. Sa recherche ne peut donc tenir une conclusion pour vraie parce qu’elle serait utile ; elle doit la soumettre aux faits et aux raisons qui la justifient.",
+          "Une activité se juge à sa fonction propre : le médecin soigne selon ce que son art exige, même si le malade espère autre chose. La science, elle, doit établir ce qui est, non ce qui arrangerait.",
           "II.2 La fonder par la fonction propre de la recherche"
         ],
         [
-          "L’affaire Lyssenko montre ce qui arrive lorsque cette exigence est renversée : en Union soviétique, la doctrine biologique soutenue par le pouvoir fut imposée comme vérité officielle, tandis que la génétique concurrente était disqualifiée et ses défenseurs persécutés. La recherche ne servait plus à éprouver une thèse ; elle devait confirmer une décision politique.",
+          "Platon le dit des géomètres, qui parlent de « mettre au carré » comme des praticiens : leur langage est « bien ridicule et bien utilitaire », puisque l’on ne s’y consacre qu’« en visant la connaissance » (République, VII, 527a-b).",
+          "II.2 Un passage : la géométrie cherchée pour le vrai, l’utile venant en plus"
+        ],
+        [
+          "Les bienfaits pour la guerre ne viennent qu’ensuite, « supplémentaires » : l’utilité est un surcroît que l’on reçoit en cherchant le vrai, non un but qu’on lui fixe.",
+          "II.2 Analyse : l’utilité vient par surcroît"
+        ],
+        [
+          "Lyssenko montre le renversement : en Union soviétique, la doctrine biologique du pouvoir fut imposée comme vérité officielle, la génétique concurrente disqualifiée et ses défenseurs persécutés. La recherche ne servait plus à éprouver une thèse, mais à confirmer une décision.",
           "II.2 Le cas qui éprouve le renversement de la norme"
         ],
         [
-          "Lorsque l’attente politique décide d’avance de la conclusion, l’enquête perd sa fonction : elle ne cherche plus ce qui est, mais l’approbation de ce qu’on a décidé. La fidélité au vrai n’est donc pas un luxe désintéressé ; elle est la condition pour que la science puisse corriger les attentes, y compris celles de la société qui la finance.",
+          "Quand l’attente politique décide d’avance de la conclusion, l’enquête ne cherche plus ce qui est, mais l’approbation de ce qu’on a décidé. La fidélité au vrai n’est donc pas un luxe : elle permet à la science de corriger les attentes, y compris celles de la société qui la finance.",
           "II.2 L’inférence : la vérité comme condition de correction"
         ],
         [
-          "Bachelard formule précisément le danger : « En désignant les objets par leur utilité, elle s’interdit de les connaître. » L’opinion substitue alors le besoin à la question ; l’exigence d’un résultat utile peut déformer de l’intérieur l’acte même de connaître, avant même qu’un pouvoir impose une conclusion.",
+          "Bachelard en donne le mécanisme intérieur : « En désignant les objets par leur utilité, elle s’interdit de les connaître. » Le besoin prend la place de la question : l’exigence d’utilité peut déformer l’acte de connaître avant même qu’un pouvoir impose une conclusion.",
           "II.2 Bachelard : l’utilité immédiate comme obstacle à la connaissance"
         ],
         [
@@ -230,23 +276,27 @@
       "III. PRIORITÉS, VÉRITÉ ET RESPONSABILITÉ DE LA DIFFUSION",
       [
         [
-          "Pour savoir jusqu’où l’utilité peut être exigée, il faut distinguer trois décisions : quelles questions une société choisit de financer, quelles réponses l’enquête établit, et comment les résultats sont diffusés ou employés. Ces décisions n’obéissent pas au même critère : le choix des priorités engage des fins communes ; la conclusion dépend des faits et des preuves ; la diffusion engage une responsabilité envers ceux qu’un savoir peut affecter.",
+          "Pour savoir jusqu’où l’utilité peut être exigée, distinguons trois décisions : quelles questions financer, quelles réponses l’enquête établit, comment les résultats sont diffusés.",
           "III.1 Effectuer le déplacement nécessaire"
         ],
         [
-          "L’utilité peut donc orienter les priorités, sans dicter les réponses ; quant à la diffusion, elle ne relève ni d’une liberté sans limite ni d’une censure automatique : elle demande un jugement distinct sur les risques, les destinataires et les possibilités réelles de contrôle.",
+          "Elles n’obéissent pas au même critère : les fins communes pour les priorités, les faits et les preuves pour la conclusion, la responsabilité envers ceux qu’un savoir peut affecter pour la diffusion.",
+          "III.1 Effectuer le déplacement nécessaire"
+        ],
+        [
+          "L’utilité peut donc orienter les priorités sans dicter les réponses ; la diffusion, elle, ne relève ni d’une liberté sans limite ni d’une censure automatique : elle demande un jugement sur les risques, les destinataires et les possibilités réelles de contrôle.",
           "III.1 Le critère énoncé"
         ],
         [
-          "La frontière se justifie par la nature des décisions. Choisir une priorité engage des ressources communes et relève d’une délibération sur les fins ; établir un résultat oblige à répondre des faits et des preuves. Un essai clinique peut décevoir ceux qui l’ont financé : déclarer un traitement efficace ne relève pas de la volonté collective. Diffuser le résultat soulève encore une autre question : qui peut en faire usage, avec quels risques et sous quelles garanties ?",
+          "La frontière tient à la nature des décisions. Choisir une priorité engage des ressources communes et se délibère ; établir un résultat oblige à répondre des faits. Un essai clinique peut décevoir ceux qui l’ont financé : le traitement ne devient pas efficace par reconnaissance.",
           "III.2 La démontrer : pourquoi la frontière passe là"
         ],
         [
-          "Cette distinction conserve le droit collectif d’orienter la recherche sans lui donner le pouvoir de commander ses conclusions. Elle corrige aussi la seconde thèse : protéger l’autonomie du jugement scientifique ne dispense pas de répondre des conditions dans lesquelles les découvertes sont rendues publiques et deviennent des moyens d’action.",
+          "Cette distinction garde à la collectivité le droit d’orienter la recherche sans lui donner celui de commander ses conclusions. Protéger l’autonomie du jugement scientifique ne dispense pas de répondre de la manière dont les découvertes sont rendues publiques.",
           "III.2 Ce qu’il conserve et ce qu’il explique"
         ],
         [
-          "Mais le choix des questions ne doit pas être limité à ce qui promet un résultat prochain. Une recherche apparemment inutile peut révéler une possibilité que personne ne savait demander. Et le danger d’un résultat ne suffit pas, à lui seul, à justifier son secret : il faut encore établir que la restriction est possible, efficace et proportionnée. La responsabilité porte donc sur des décisions précises, non sur une condamnation générale du savoir.",
+          "Mais le choix des questions ne doit pas se limiter à ce qui promet un résultat prochain : une recherche apparemment inutile peut révéler ce que personne ne savait demander. Et le danger d’un résultat ne suffit pas à justifier son secret : il faut encore que la restriction soit possible, efficace et proportionnée.",
           "III.2 Objection forte et détermination de la portée"
         ],
         [
@@ -254,7 +304,11 @@
           "III.3 La réponse au sujet, avec son opérateur"
         ],
         [
-          "Le cas de Szilard et Joliot montre que la vérité d’un résultat ne règle pas sa diffusion. Au printemps 1939, Szilard proposa de retarder la publication des résultats sur les neutrons secondaires ; Joliot refusa notamment parce qu’un accord entre quelques équipes ne garantissait pas que les autres laboratoires garderaient le silence. Leur désaccord portait sur la faisabilité et les conséquences du secret, non sur l’exactitude des résultats : la décision de publier ne se déduit donc pas de la seule norme de vérité.",
+          "Szilard et Joliot l’illustrent : au printemps 1939, Szilard propose de retarder la publication des résultats sur les neutrons secondaires ; Joliot refuse, notamment parce qu’un accord entre quelques équipes ne garantit pas le silence des autres laboratoires.",
+          "III.3 La réponse vérifiée sur le cas"
+        ],
+        [
+          "Leur désaccord portait sur la faisabilité et les conséquences du secret, non sur l’exactitude : la décision de publier ne se déduit donc pas de la seule norme de vérité.",
           "III.3 La réponse vérifiée sur le cas"
         ],
         [

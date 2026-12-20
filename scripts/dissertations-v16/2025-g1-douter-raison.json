@@ -107,14 +107,14 @@
       "fonction": "I.2 : donner l’énoncé exact du second fait sur lequel repose la première réponse."
     },
     {
-      "texte": "C’est la rétorsion qu’Aristote met en œuvre contre celui qui refuse le principe de non-contradiction : l’adversaire doit encore signifier quelque chose pour soutenir sa position (Métaphysique, Γ, 4, 1006a 11-18).",
+      "texte": "ne pas signifier une seule chose est ne rien signifier et, si les mots n’ont pas de signification, les discussions avec les autres sont supprimées, et à vrai dire avec soi-même aussi",
       "auteur": "Aristote",
       "oeuvre": "Métaphysique",
-      "lieu": "Γ, 4, 1006a 11-18",
-      "edition": "Référence Bekker",
-      "verification": "Passage contrôlé : Aristote montre que celui qui nie le principe doit encore signifier quelque chose ; s'il refuse toute signification déterminée, il ne soutient plus aucune thèse.",
-      "regime": "référence conceptuelle précise",
-      "fonction": "II.2 : donner à la rétorsion son ancrage philosophique et distinguer la réfutation de l'adversaire d'une preuve générale de la fiabilité de la raison."
+      "lieu": "Γ, 4, 1006a",
+      "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "II.2 : qui ne signifie rien ne peut plus discuter, même avec lui-même."
     },
     {
       "texte": "dans son article « Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I » (1931, propositions VI et XI)",
@@ -135,6 +135,16 @@
       "verification": "Publication primaire et résumé de l'article vérifiés : Rosser modifie les preuves de Gödel pour obtenir l'indécidabilité sous la seule hypothèse de cohérence simple.",
       "regime": "référence à l'œuvre",
       "fonction": "III.3 : justifier la précision des conditions logiques mentionnées dans l'exposé du théorème."
+    },
+    {
+      "texte": "tout comme la lumière fait apparaître elle-même et les ténèbres, la vérité est la norme d’elle-même et du faux",
+      "auteur": "Baruch Spinoza",
+      "oeuvre": "Éthique",
+      "lieu": "II, 43, scolie",
+      "edition": "Spinoza, Éthique, traduction en édition Flammarion, 2021",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "III.1 : la raison éclaire aussi ses limites."
     }
   ],
   "copy": [
@@ -183,11 +193,15 @@
           "I.1 Ce qu’elle sauve"
         ],
         [
-          "Des raisonnements rigoureux se révèlent faux, et Kant ouvre la Critique de la raison pure en constatant que la raison, dans un genre de ses connaissances, est telle « qu’elle se trouve accablée par des questions qu’elle ne peut écarter – car elles lui sont proposées par la nature de la raison elle-même –, mais auxquelles elle ne peut pas non plus apporter de réponse ».",
+          "Kant ouvre la Critique de la raison pure sur un constat plus grave : la raison, dans un genre de ses connaissances, est telle « qu’elle se trouve accablée par des questions qu’elle ne peut écarter – car elles lui sont proposées par la nature de la raison elle-même –, mais auxquelles elle ne peut pas non plus apporter de réponse ».",
           "I.2 La fonder sur des faits ; citation qui donne le second"
         ],
         [
-          "Certaines questions dépassent les preuves dont nous disposons, et la raison peut elle-même le reconnaître. Constater ces échecs n'est pas prouver que tout raisonnement vaut rien : cela invite à distinguer les domaines où une preuve est possible.",
+          "Ces questions ne viennent pas d’une méthode défaillante, mais de la nature de la raison : elle les pose, et elle avoue ne pas pouvoir y répondre.",
+          "I.2 Analyse : l’aveu vient de la raison elle-même"
+        ],
+        [
+          "Certaines questions dépassent les preuves dont nous disposons, et la raison peut elle-même le reconnaître. Constater ces échecs n’est pas prouver que tout raisonnement ne vaut rien : cela invite à distinguer les domaines où une preuve est possible.",
           "I.2 Montrer que la raison peut examiner ses prétentions"
         ],
         [
@@ -224,8 +238,16 @@
           "II.1 Ce qu’elle conserve"
         ],
         [
-          "Celui qui défend cette thèse doit pourtant en donner des raisons : il utilise ainsi ce qu’il met en cause. C’est la rétorsion qu’Aristote met en œuvre contre celui qui refuse le principe de non-contradiction : l’adversaire doit encore signifier quelque chose pour soutenir sa position (Métaphysique, Γ, 4, 1006a 11-18). Il ne s’ensuit pas qu’on doive cesser de douter ; seulement qu’on ne peut présenter le rejet universel de la raison comme une vérité démontrée.",
+          "Celui qui défend cette thèse doit pourtant en donner des raisons : il utilise ainsi ce qu’il met en cause.",
           "II.2 Établir la limite d'un doute absolument général"
+        ],
+        [
+          "Aristote le remarque contre ceux qui nient le principe de non-contradiction : « ne pas signifier une seule chose est ne rien signifier et, si les mots n’ont pas de signification, les discussions avec les autres sont supprimées, et à vrai dire avec soi-même aussi » (Métaphysique, Γ, 4).",
+          "II.2 Un passage : qui ne signifie rien ne peut plus discuter"
+        ],
+        [
+          "Qui récuse toute raison se prive donc de la discussion, avec autrui et avec lui-même : le sceptique total, s’il est cohérent, devrait se taire, ce qu’il fait rarement. Cela n’oblige pas à cesser de douter, mais à ne pas ériger le rejet de la raison en vérité démontrée.",
+          "II.2 Analyse : la rétorsion montre la limite d’un doute absolu"
         ],
         [
           "Cette objection établit qu’une récusation démontrée de toute raison ne peut se passer de l’instrument qu’elle récuse.",
@@ -261,6 +283,14 @@
           "III.1 Ce qui le distingue du doute total"
         ],
         [
+          "Spinoza le dit d’une image : « tout comme la lumière fait apparaître elle-même et les ténèbres, la vérité est la norme d’elle-même et du faux » (Éthique, II, 43, scolie).",
+          "III.1 Un passage : la raison, norme d’elle-même et de ses limites"
+        ],
+        [
+          "La lumière qui montre les ténèbres ne les ignore pas : la raison qui découvre où elle échoue n’en est pas détruite, elle en est éclairée.",
+          "III.1 Analyse : la lumière montre aussi les ténèbres"
+        ],
+        [
           "Ce critère conserve les deux réponses : des pouvoirs particuliers peuvent être mis en doute, et la raison ne peut être récusée en bloc.",
           "III.2 La démontrer : ce qu’il conserve"
         ],
@@ -277,7 +307,15 @@
           "III.3 La réponse au sujet, avec son opérateur"
         ],
         [
-          "Gödel n’a pas renoncé aux mathématiques : dans son article « Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I » (1931, propositions VI et XI), il établit des limites de démontrabilité pour des systèmes formels déterminés ; Rosser étend en 1936 le résultat d’indécidabilité à des systèmes simplement cohérents. Le résultat montre qu’un système formel cohérent, effectivement axiomatisé et assez puissant pour formaliser l’arithmétique laisse des énoncés qu’il ne peut décider en son sein. La limite concerne le système de preuve, non la raison tout entière.",
+          "Gödel n’a pas renoncé aux mathématiques : dans son article « Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I » (1931, propositions VI et XI), il établit des limites de démontrabilité pour des systèmes formels déterminés ; Rosser étend en 1936 le résultat d’indécidabilité à des systèmes simplement cohérents.",
+          "III.3 La réponse vérifiée sur le cas"
+        ],
+        [
+          "Le résultat montre qu’un système formel cohérent, effectivement axiomatisé et assez puissant pour formaliser l’arithmétique laisse des énoncés qu’il ne peut décider en son sein.",
+          "III.3 La réponse vérifiée sur le cas"
+        ],
+        [
+          "La limite concerne le système de preuve, non la raison tout entière.",
           "III.3 La réponse vérifiée sur le cas"
         ],
         [

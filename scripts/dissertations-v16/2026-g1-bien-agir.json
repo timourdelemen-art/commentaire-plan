@@ -114,24 +114,44 @@
       "fonction": "I.3 : faire voir que la conscience de soi rapporte ce que l’orgueil admet, non ce qui s’est passé ; la preuve tient sans elle (ZA)."
     },
     {
-      "texte": "une action accomplie par devoir tire sa valeur morale non de l’effet qu’elle vise, mais de la maxime selon laquelle elle est décidée",
-      "auteur": "Kant",
-      "oeuvre": "Fondements de la métaphysique des mœurs",
-      "lieu": "première section, deuxième proposition, AA 4:399-400",
-      "edition": "Pagination de l’Akademie-Ausgabe ; texte original de 1785.",
-      "verification": "Paraphrase contrôlée sur le texte de la deuxième proposition : Kant écrit que la valeur morale d’une action accomplie par devoir ne réside pas dans le but à atteindre, mais dans la maxime qui la détermine. Le passage distingue la valeur morale de l’action de l’effet espéré ; il ne dit pas que les conséquences sont sans importance pour toute délibération.",
-      "regime": "référence conceptuelle, paraphrase",
-      "fonction": "I.2 : préciser le critère kantien de la valeur morale et distinguer le principe qui détermine la volonté de l’effet espéré."
+      "texte": "en laquelle seule consiste leur valeur morale intérieure, est entièrement en notre pouvoir",
+      "auteur": "Emmanuel Kant",
+      "oeuvre": "Critique de la faculté de juger",
+      "lieu": "note de la méthodologie (§ 91)",
+      "edition": "Kant, Critique de la faculté de juger, Flammarion, 2015 ; numéro de paragraphe de la note à confirmer sur l’édition papier",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "I.2 : la valeur morale intérieure de l’action est en notre pouvoir."
     },
     {
-      "texte": "l’ignorance des circonstances particulières, qui peut rendre l’acte involontaire lorsqu’elle s’accompagne de douleur et de regret",
+      "texte": "la valeur extérieure de mes actions",
+      "auteur": "Emmanuel Kant",
+      "oeuvre": "Critique de la faculté de juger",
+      "lieu": "note de la méthodologie (§ 91)",
+      "edition": "Kant, Critique de la faculté de juger, Flammarion, 2015 ; numéro de paragraphe de la note à confirmer sur l’édition papier",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "I.2 : la valeur extérieure des actions n’est pas en notre pouvoir."
+    },
+    {
+      "texte": "quelque chose qui n’est jamais complètement en mon pouvoir",
+      "auteur": "Emmanuel Kant",
+      "oeuvre": "Critique de la faculté de juger",
+      "lieu": "note de la méthodologie (§ 91)",
+      "edition": "Kant, Critique de la faculté de juger, Flammarion, 2015 ; numéro de paragraphe de la note à confirmer sur l’édition papier",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "I.2 : ce dont dépend la valeur extérieure échappe en partie à l’agent."
+    },
+    {
+      "texte": "il y a place pour la pitié et l’indulgence, car celui qui ignore l’une de ces circonstances agit contre son gré",
       "auteur": "Aristote",
       "oeuvre": "Éthique à Nicomaque",
-      "lieu": "livre III, chapitre 1, 1110b18-1111a",
-      "edition": "Référence selon la pagination Bekker.",
-      "verification": "Passage contrôlé dans le texte grec et la traduction de H. Rackham : l’ignorance des circonstances particulières peut rendre l’action involontaire, mais Aristote précise que l’agent doit ensuite éprouver douleur et regret ; l’ignorance de la règle générale n’excuse pas l’acte.",
-      "regime": "référence conceptuelle, paraphrase",
-      "fonction": "III.1 : préciser le critère aristotélicien de l’action involontaire et éviter de confondre ignorance des circonstances et ignorance de la règle morale."
+      "lieu": "III, 1, 1111a",
+      "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "III.1 : l’ignorance des circonstances excuse."
     }
   ],
   "copy": [
@@ -188,12 +208,16 @@
           "I.2 La fonder par une définition : ce qui est jugé dans un acte"
         ],
         [
-          "Je peux examiner la règle qui a guidé ma décision : ai-je voulu aider autrui pour lui-même ou m'en servir ? L'épreuve d'une règle, que Kant aide à formuler, donne ainsi un contenu à mon jugement : il ne suffit pas que mon action me plaise. Kant distingue ainsi la valeur morale de l’action de ses effets et la rapporte au principe de la volonté (Fondements de la métaphysique des mœurs, première section, AA 4:397-400).",
+          "Je peux examiner la règle qui a guidé ma décision : ai-je voulu aider autrui pour lui-même, ou m’en servir ? Il ne suffit pas que mon action me plaise.",
           "I.2 L’inférence décisive : la règle est accessible à celui qui l’a formée"
         ],
         [
-          "Je peux examiner la règle qui a guidé ma décision : ai-je voulu aider autrui pour lui-même ou m'en servir ? L'épreuve d'une règle, que Kant aide à formuler, donne ainsi un contenu à mon jugement : il ne suffit pas que mon action me plaise. Kant précise qu’une action accomplie par devoir tire sa valeur morale non de l’effet qu’elle vise, mais de la maxime selon laquelle elle est décidée (Fondements de la métaphysique des mœurs, première section, deuxième proposition, AA 4:399-400).",
+          "Kant sépare ce qui dépend de nous de ce qui n’en dépend pas : la constitution formelle de mes actions, « en laquelle seule consiste leur valeur morale intérieure, est entièrement en notre pouvoir », tandis que « la valeur extérieure de mes actions » tient à « quelque chose qui n’est jamais complètement en mon pouvoir » (Critique de la faculté de juger, § 91, note).",
           "I.2 Distinguer la valeur de l'intention et la chance"
+        ],
+        [
+          "Ce que je veux est donc à moi ; ce qui en résulte ne l’est qu’à moitié : c’est ce partage qui rend possible une certitude sur l’intention.",
+          "I.2 Analyse : le partage entre ce qui dépend de moi et ce qui n’en dépend pas"
         ],
         [
           "Ce fondement établit réellement que je peux connaître la décision que je reconnais comme mienne et examiner la règle que je dis avoir suivie ; il soustrait une part du jugement moral au hasard des conséquences.",
@@ -204,7 +228,7 @@
           "I.3 Ce qu’elle ne permet pas encore, et pourquoi : la raison tirée du fondement lui-même"
         ],
         [
-          "Nietzsche nous invite à vérifier ce pouvoir de déformation du récit intérieur : « Je ne puis l’avoir fait — dit mon orgueil, qui reste inflexible. La mémoire — finit par céder. » Quand un souvenir menace notre bonne image, nous pouvons modifier ce dont nous croyons nous souvenir. Une intention proclamée n'est donc pas une preuve de sincérité.",
+          "Nietzsche nous invite à vérifier ce pouvoir de déformation du récit intérieur : « Je ne puis l’avoir fait — dit mon orgueil, qui reste inflexible. La mémoire — finit par céder. » Quand un souvenir menace notre bonne image, nous pouvons modifier ce dont nous croyons nous souvenir. Une intention proclamée n'est donc pas une preuve de sincérité. L’orgueil plaide mieux que la mémoire.",
           "I.3 Citation qui fait voir le mécanisme ; la preuve tient sans elle"
         ],
         [
@@ -262,8 +286,16 @@
       "III. JUGER L’ACTE DANS SA SITUATION",
       [
         [
-          "Il faut donc juger une action depuis la situation de l'agent, et non depuis la seule conscience de sa bonne intention ni depuis l'avance du spectateur. Que pouvait-il savoir ? Quelles possibilités pouvait-il réellement reconnaître ? De combien de temps disposait-il pour choisir ? Aristote distingue l’ignorance des circonstances particulières, qui peut rendre l’acte involontaire lorsqu’elle s’accompagne de douleur et de regret, de l’ignorance de la règle générale, qui ne l’excuse pas (Éthique à Nicomaque, III, 1, 1110b18-1111a).",
+          "Il faut donc juger une action depuis la situation de l’agent, non depuis la seule conscience de sa bonne intention ni depuis l’avance du spectateur : que pouvait-il savoir, quelles possibilités pouvait-il reconnaître, de combien de temps disposait-il ?",
           "III.1 Effectuer le déplacement nécessaire"
+        ],
+        [
+          "Aristote en fait la règle : quand l’agent ignore l’une des circonstances de l’action, « il y a place pour la pitié et l’indulgence, car celui qui ignore l’une de ces circonstances agit contre son gré » (Éthique à Nicomaque, III, 1, 1111a).",
+          "III.1 Un passage : l’ignorance des circonstances excuse"
+        ],
+        [
+          "Le pilote qui ignore, pendant trente-cinq secondes, ce qu’est la panne n’est donc pas jugé sur ce que le simulateur sait déjà.",
+          "III.1 Analyse : on juge le pilote sur ce qu’il pouvait savoir"
         ],
         [
           "La question ne porte plus seulement sur ce qui s'est produit, mais sur les possibilités réellement offertes au pilote lorsqu'il décidait. Cette distinction rend possible une comparaison honnête : une trajectoire réalisable au simulateur n'était pas forcément un choix qu'il pouvait reconnaître à temps.",
