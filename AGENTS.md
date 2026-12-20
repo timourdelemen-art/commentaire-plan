@@ -78,7 +78,8 @@ Plusieurs pages sont **générées** au déploiement (commande de `netlify.toml`
    - **le geste** : quel geste intellectuel l’élève accomplit-il réellement (répondre, justifier, pousser une idée, comparer, formuler) ? Est-ce bien celui que la page annonce, et pas une simple reconnaissance ?
    - **les aides** : chaque aide fait-elle avancer sans donner la réponse ? Les justifications des propositions expliquent-elles pourquoi, en une phrase ?
    - **l’autonomie** : l’élève peut-il recommencer, passer au niveau suivant, et refaire le geste seul sur un autre sujet ? Le chemin vers l’étape suivante est-il visible ?
-5. Après fusion : vérifiez que le déploiement Netlify est « ready » sur le bon commit, et, si le worker a changé, que l’action « Test du retour déployé » est verte.
+5. **Audit d’excellence** (`AUDIT-EXCELLENCE.md`) : `python3 scripts/audit-excellence.py <copie du build>` doit sortir sans ERREUR ; chaque point À REVOIR est corrigé ou accepté avec sa raison dans le rapport daté.
+6. Après fusion : vérifiez que le déploiement Netlify est « ready » sur le bon commit, et, si le worker a changé, que l’action « Test du retour déployé » est verte.
 
 ### Contenu obligatoire de chaque PR
 
@@ -139,6 +140,7 @@ Format : date · ce qui s’est passé · la règle qui en découle. Proposez un
 - 2026-10-26 · Dans le menu Philosophie, « Dissertation » ouvrait l’accueil (avec le choix des deux épreuves), « Explication » sa propre page · Chaque entrée d’un menu ouvre la page de cette entrée, jamais un accueil qui repropose le choix ; les entrées sœurs d’un même menu mènent à des pages de même nature.
 - 2026-12-20 · Les corrigés des dix dissertations 2026 affichaient aux élèves des notations internes (« B conserve XA », « (1) retenu »), et les consignes donnaient d’avance les attentes, les réponses et les mots de la problématique. · Faire chaque exercice comme un élève avant de publier ; le contrôle `check-dissertations-exercices` refuse désormais ces notations et les consignes qui recopient la problématique.
 - 2026-12-20 · Les canonicals des pages Verlaine étaient décalés d’une page (et l’une pointait vers `/undefined`), si bien que six commentaires pouvaient être ignorés par les moteurs de recherche ; la copie modèle d’« Après trois ans » n’avait par ailleurs qu’un paragraphe d’analyse par partie, suivi de reformulations. · Après toute génération de pages en série, vérifier par script que chaque `canonical` pointe vers la page elle-même ; contrôler chaque copie de commentaire en mode « copie entière » (treize paragraphes, § 6, 2026-10-25).
+- 2026-12-20 · Un premier audit d’excellence automatisé a trouvé une citation inexacte, deux transitions en « suffit-elle », trois en-têtes dont la problématique différait de l’introduction et cinquante meta descriptions absentes ou trop longues, ainsi qu’un module JavaScript corrompu qui cassait la page « Choisir la troisième partie » depuis la PR #335. · Lancer `scripts/audit-excellence.py` sur le build avant chaque fusion (§ 5).
 - 2026-12-20 · L’audit complet du site a trouvé quatorze commentaires publiés hors de la structure en treize paragraphes (reformulations empilées, phrases « Thèse » isolées, une phrase par paragraphe) et un intertitre glissé dans une copie. · Avant toute fusion d’un commentaire modèle, compter par script les paragraphes du mode « copie entière » et les transitions.
 
 ## 7. Décisions du propriétaire
