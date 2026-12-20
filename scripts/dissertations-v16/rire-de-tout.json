@@ -101,14 +101,14 @@
    "fonction": "I.1 : montrer que le rire est surveillé, donc possible même pour les meilleurs."
   },
   {
-   "texte": "le Sage ne rit qu’en tremblant",
-   "auteur": "Charles Baudelaire",
-   "oeuvre": "De l’essence du rire",
-   "lieu": "section II",
-   "edition": "Baudelaire, Curiosités esthétiques, Michel Lévy, 1868 (texte consulté sur Wikisource) ; édition papier à confirmer",
-   "verification": "texte relevé sur une édition en ligne ; édition papier à confirmer avant publication définitive",
+   "texte": "là où l’on trouve rire et gaieté, la pensée ne vaut rien",
+   "auteur": "Friedrich Nietzsche",
+   "oeuvre": "Le Gai Savoir",
+   "lieu": "§ 327",
+   "edition": "Nietzsche, Œuvres complètes, Flammarion (édition numérique de la bibliothèque) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
-   "fonction": "I.1 : même le Sage tremble devant ce qui peut arriver."
+   "fonction": "I.1 : le préjugé du sérieux, qui garde le rire comme un danger pour la pensée."
   },
   {
    "texte": "le rire est un affect procédant de la manière dont la tension d’une attente se trouve soudain réduite à néant",
@@ -168,7 +168,7 @@
    "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
-   "fonction": "II.1 : rire de ses amis mêle jalousie et plaisir ; la raison cachée du non."
+   "fonction": "III.3 : rire de ses amis mêle jalousie et plaisir ; l’ancêtre du plaisir cruel."
   },
   {
    "texte": "homme de tact",
@@ -219,16 +219,6 @@
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
    "fonction": "II.3 : cette règle condamne ce que Socrate approuve."
-  },
-  {
-   "texte": "rien ne nous fait tant de bien que le bonnet de bouffon",
-   "auteur": "Friedrich Nietzsche",
-   "oeuvre": "Le Gai Savoir",
-   "lieu": "§ 107",
-   "edition": "Nietzsche, Œuvres complètes, Flammarion (édition numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "II.3 : le sage a besoin de rire de lui."
   },
   {
    "texte": "grave, méticuleux, profond, solennel",
@@ -325,10 +315,20 @@
    "auteur": "Samuel Beckett (lettre citée par Cioran)",
    "oeuvre": "Cahiers",
    "lieu": "21 avril 1969",
-   "edition": "Cioran, La Chute dans le temps, Gallimard (édition numérique de la bibliothèque) ; pagination papier à confirmer",
+   "edition": "Cioran, Cahiers 1957-1972, Gallimard (édition numérique de la bibliothèque) ; pagination papier à confirmer",
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
    "fonction": "III.2 : un lecteur réel se reconnaît dans le Créateur déçu."
+  },
+  {
+   "texte": "qui n’entraîne ni souffrance ni mort",
+   "auteur": "Aristote",
+   "oeuvre": "Poétique",
+   "lieu": "5",
+   "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "III.3 : le ridicule s’arrête à la souffrance et à la mort ; le rire du naufrage les franchit."
   },
   {
    "texte": "extermination sans restes",
@@ -397,11 +397,11 @@
      "I.1 Ouvrir la première réponse : on accorde d’abord l’objection"
     ],
     [
-     "Platon juge « inacceptable de représenter des hommes de grande valeur incapables de résister au rire » (République, III, 388e-389a) ; Baudelaire écrit que « le Sage ne rit qu’en tremblant » (De l’essence du rire, II).",
+     "Platon juge « inacceptable de représenter des hommes de grande valeur incapables de résister au rire » (République, III, 388e-389a) ; Nietzsche en nomme le préjugé : « là où l’on trouve rire et gaieté, la pensée ne vaut rien » (Le Gai Savoir, § 327).",
      "I.1 Deux passages qui montrent que le rire est surveillé"
     ],
     [
-     "Ces gardes prouvent le contraire : on n’interdit que ce qui est possible, et l’on ne tremble que devant ce qui peut arriver.",
+     "Cette garde prouve le contraire : on n’interdit que ce qui est possible, et l’on ne craint que ce qui peut arriver.",
      "I.1 Retourner la preuve : l’interdit suppose la possibilité"
     ],
     [
@@ -462,10 +462,6 @@
      "II.1 Un passage qui pose la règle : railler, c’est insulter"
     ],
     [
-     "Platon : en se moquant de ses amis, « nous mélangeons de la jalousie au plaisir » (Philèbe, 50a).",
-     "II.1 Second passage : rire de ce qu’on tient abîme aussi celui qui rit"
-    ],
-    [
      "Celui qui ne s’interdit rien est un bouffon : « ni lui-même ni les autres ne sont épargnés s’il peut faire rire ».",
      "II.1 Le contre-exemple : le bouffon"
     ],
@@ -504,10 +500,6 @@
     [
      "Tenir à la quête du savoir n’empêche donc pas d’en rire : cette règle condamne ce que Socrate approuve.",
      "II.3 Ce qu’il ne permet pas : il condamne une bonne plaisanterie"
-    ],
-    [
-     "Nietzsche : « rien ne nous fait tant de bien que le bonnet de bouffon », car il faut rire de sa folie pour continuer à tenir à sa sagesse (Le Gai Savoir, § 107).",
-     "II.3 Second cas : tenir à sa sagesse suppose de rire de soi"
     ],
     [
      "Cette règle, qui voulait protéger le sage, lui ôte le rire dont sa sagesse a besoin.",
@@ -579,7 +571,7 @@
      "III.3 Le reste : un rire que le critère condamne"
     ],
     [
-     "Nietzsche en donne la généalogie : « Voir souffrir fait du bien, faire souffrir, plus encore », et « Point de fête sans cruauté » (Généalogie de la morale, II, § 6).",
+     "Platon en soupçonnait la source : « nous mélangeons de la jalousie au plaisir » (Philèbe, 50a) ; Nietzsche en donne la généalogie : « Voir souffrir fait du bien, faire souffrir, plus encore », et « Point de fête sans cruauté » (Généalogie de la morale, II, § 6).",
      "III.3 Le cas type : l’origine du rire cruel"
     ],
     [
@@ -597,6 +589,10 @@
     [
      "Ici une raison qui avait tout prévu s’engloutit, et ce sens qui disparaît « possède en lui-même […] une vertu comique ».",
      "III.3 Le reste, ce qui le distingue du cas de Thalès"
+    ],
+    [
+     "Aristote bornait le ridicule à une laideur « qui n’entraîne ni souffrance ni mort » (Poétique, 5) : les noyés sont hors de sa borne, et l’on rit pourtant.",
+     "III.3 Le reste : la limite d’Aristote est franchie"
     ],
     [
      "Ce rire est cruel : les noyés ne peuvent pas s’y reconnaître, le critère le condamne, et il fait rire quand même.",
