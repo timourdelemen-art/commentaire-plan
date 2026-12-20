@@ -17,8 +17,11 @@ const SETS=window.PHILO_ANNALES_2026||[];
 const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const PRINT='<p class="print-line"><button type="button" class="philo-print" onclick="document.querySelectorAll(\'details\').forEach(function(d){d.open=true});window.print()">Imprimer la fiche (corrigé compris)</button></p>';
 
-function step(k,h,i,kind,rows,help=''){
-  return `<section class="exercise-wrap"><article class="exercise"><div class="kicker">${k}</div><h2>${h}</h2><div class="instruction">${i}</div>${help?`<details><summary>Une aide pour commencer</summary><p>${help}</p></details>`:''}<textarea rows="${rows}" aria-label="${esc(h)}" data-feedback-instruction="${esc(i.replace(/<[^>]*>/g, ' '))}"${kind.startsWith('philo-texte-')?' data-feedback="off"':''} data-feedback-kind="${kind}"></textarea></article></section>\n`;
+function step(k,h,i,kind,rows,help='',bous=null,exemple=''){
+  const b=bous?`<details class="exercice-reperes"><summary>Le but de cet exercice</summary><div class="boussole" aria-label="Avant de commencer"><p><b>D’où vous partez</b>${esc(bous[0])}</p><p><b>Ce que vous faites</b>${esc(bous[1])}</p><p><b>Ce que vous obtenez</b>${esc(bous[2])}</p></div></details>`:'';
+  const a=help?`<details><summary>Une aide pour commencer</summary><p>${esc(help)}</p></details>`:'';
+  const e=exemple?`<details><summary>Un exemple sur un autre sujet</summary>${exemple}</details>`:'';
+  return `<section class="exercise-wrap"><article class="exercise"><div class="kicker">${k}</div><h2>${h}</h2>${b}<div class="instruction">${i}</div>${a}${e}<textarea rows="${rows}" aria-label="${esc(h)}" data-feedback-instruction="${esc(i.replace(/<[^>]*>/g, ' '))}"${kind.startsWith('philo-texte-')?' data-feedback="off"':''} data-feedback-kind="${kind}"></textarea></article></section>\n`;
 }
 const p=(label,txt)=>txt?`<p><strong>${label} :</strong> ${esc(txt)}</p>`:'';
 
@@ -63,17 +66,26 @@ ${C20.has&&C20.has(x.id)?'<p class="micro"><strong>4. La conclusion rédigée</s
 ${PRINT}</article></section>\n`;
   const E=EXO[x.id];
   const li=a=>`<ol class="consigne-simple">${a.map(t=>`<li>${esc(t)}</li>`).join('')}</ol>`;
+  const ex=t=>`<p>${t.map(esc).join('</p><p>')}</p>`;
   const c1=E?li(E.s1):'<ol class="consigne-simple"><li>Répondez au sujet en une phrase qui reprend ses mots.</li><li>Expliquez en une phrase le rôle d’un petit mot du sujet.</li></ol>';
   const a1=E?E.h1:'Des mots comme « toujours », « sans » ou « seulement » changent ce qu’il faut examiner. « Suffire » signifie qu’aucune autre condition ne serait nécessaire.';
   const c2=E?li(E.s2):'<ol class="consigne-simple"><li>Écrivez deux choses que l’on attend de la notion, une phrase chacune.</li><li>Décrivez en une phrase un cas où ces attentes se gênent.</li></ol>';
   const a2=E?E.h2:'Une exigence, c’est ce qu’on attend du grand mot du sujet. Cherchez ce que les mots de votre sujet demandent précisément.';
-  const c3=E?`<p>${esc(E.s3)}</p>`:'<p>Pour chaque réponse, expliquez en une phrase ce qu’elle préserve et la difficulté qu’elle rencontre.</p>';
-  const c4=E?`<p>${esc(E.s4)}</p>`:'<p>À partir des deux difficultés relevées, formulez le problème en une question.</p>';
-  const train=niveaux(x)+step('1 · LIRE LE SUJET','Votre première réponse.',c1,'philo-reponse',4,a1)+
-  step('2 · CE QUE LA NOTION DEMANDE','Deux exigences à examiner.',c2,'philo-consequence',4,a2)+
-  step('3 · CE QUE CHAQUE RÉPONSE PERD','Examinez les deux réponses.',c3,'philo-cout',5)+
-  BROUILLON(3)+step('4 · LA PROBLÉMATIQUE','Formulez le problème.',c4,'philo-problematique',4)+
-  BROUILLON(4)+step('5 · LE PLAN','Trois réponses et deux questions de transition.','<ol class="consigne-simple"><li>Écrivez la réponse de I, de II et de III, une phrase chacune.</li><li>Entre deux parties, écrivez la question à laquelle la suivante répondra.</li></ol>','philo-plan',10);
+  const c3=E?`<p>Deux réponses s’opposent. Pour chacune, faites deux choses.</p><ol class="consigne-simple"><li>Réponse A, « ${esc(E.s3.a)} » Écrivez en une phrase ce qu’elle garde de vrai.</li><li>Écrivez en une phrase ce qu’elle perd.</li><li>Réponse B, « ${esc(E.s3.b)} » Écrivez en une phrase ce qu’elle garde de vrai.</li><li>Écrivez en une phrase ce qu’elle perd.</li></ol>`:'<p>Pour chaque réponse, expliquez en une phrase ce qu’elle préserve et la difficulté qu’elle rencontre.</p>';
+  const c4='<ol class="consigne-simple"><li>Relisez les deux pertes que vous venez d’écrire.</li><li>Écrivez une seule question qui les garde toutes les deux.</li></ol>';
+  const c5='<ol class="consigne-simple"><li>Partie I : écrivez en une phrase la réponse que vous défendez d’abord.</li><li>Écrivez la question que pose ce que I laisse sans réponse.</li><li>Partie II : écrivez en une phrase la réponse à cette question.</li><li>Écrivez la question que pose ce que II laisse sans réponse.</li><li>Partie III : écrivez en une phrase la réponse à cette dernière question.</li></ol>';
+  const X='Exemple sur « Le travail peut-il rendre libre ? »';
+  const ex1=ex([X+' : « Répondez au sujet en une phrase. » Oui, il me donne de l’argent, donc des moyens d’agir.','« Le mot qui fait hésiter. » « Rendre » : le travail me donne la liberté, ou seulement les moyens de la chercher ?']);
+  const ex2=ex([X+' : que demande-t-on à la liberté ? De ne dépendre de personne, et de pouvoir choisir ce que l’on fait.','Un cas où cela ne va pas ensemble : je ne dépends plus de personne, mais mon métier m’impose des horaires que je n’ai pas choisis.']);
+  const ex3=ex([X+' : réponse A, « oui : le travail me donne des moyens ».','Elle garde de vrai : je ne dépends plus des autres pour vivre.','Elle perd : je passe mes journées à obéir à d’autres.']);
+  const ex4=ex([X+' : le travail me libère du besoin, mais il m’oblige à obéir ; refuser d’obéir me laisse sans moyens.','Question possible : « Peut-on être libre grâce à un travail qu’on ne choisit pas ? »','La question garde les deux pertes. Elle ne dit pas comment résoudre le problème.']);
+  const ex5=ex([X+' : I : le travail libère, car il donne des moyens. Question : mais ces moyens se paient-ils d’une obéissance ?','II : il enferme, car il oblige à obéir. Question : existe-t-il un travail qui libère sans enfermer ?','III : le travail libère quand on en choisit le sens.']);
+  const train=niveaux(x)+
+  step('1 · LIRE LE SUJET','Votre première réponse.',c1,'philo-reponse',4,a1,['Vous lisez le sujet et vous ne savez pas par quel bout le prendre.','Répondre en une phrase, puis chercher le petit mot qui fait hésiter.','Votre première réponse, et la raison pour laquelle elle ne suffit pas.'],ex1)+
+  step('2 · CE QUE LA NOTION DEMANDE','Deux exigences à examiner.',c2,'philo-consequence',4,a2,['Vous connaissez le grand mot du sujet, mais vous ne voyez pas où est la difficulté.','Partir d’une situation, dire deux choses qu’on attend de ce mot, puis un cas où elles se gênent.','Deux attentes qui se gênent : c’est là que se cache le problème.'],ex2)+
+  step('3 · CE QUE CHAQUE RÉPONSE PERD','Examinez les deux réponses.',c3,'philo-cout',6,'Poussez chaque réponse jusqu’au bout : ce qu’elle garde de vrai, c’est ce qui la rend défendable ; ce qu’elle perd, c’est ce qu’elle ne peut plus expliquer.',['Vous avez deux réponses au sujet, et chacune vous paraît tenable.','Écrire, pour chaque réponse, ce qu’elle garde et ce qu’elle perd.','Deux pertes, une par réponse : la matière de votre problématique.'],ex3)+
+  BROUILLON(3)+step('4 · LA PROBLÉMATIQUE','Formulez le problème.',c4,'philo-problematique',4,'Une question qui contient les deux pertes se lit comme : « Peut-on garder ce que perd la réponse A sans perdre ce que garde la réponse B ? » Dites-le avec vos mots, sans réutiliser cette tournure.',['Vous savez ce que chaque réponse perd.','Réunir les deux pertes en une seule question.','Votre problématique : la dernière phrase de l’introduction.'],ex4)+
+  BROUILLON(4)+step('5 · LE PLAN','Trois réponses et deux questions de transition.',c5,'philo-plan',10,'Chaque question de transition part de ce que la partie précédente laisse sans réponse : c’est ce qu’elle perd. Reprenez vos pertes de l’étape 3.',['Vous avez votre problématique et vos deux pertes.','Écrire trois réponses courtes, reliées par deux questions.','Un plan où chaque partie naît de la précédente.'],ex5);
   const gant=
   `<section class="offer-band"><div class="kicker">AVANT DE RÉDIGER</div><h2>Le test du gant.</h2><div class="sequence-spec"><p><strong>Aucun doigt ne manque :</strong> chaque mot du sujet travaille-t-il dans ma problématique ?</p><p><strong>Aucun doigt en trop :</strong> ai-je évité d’ajouter une notion que le sujet ne contient pas ?</p><p><strong>Les deux réponses restent ouvertes :</strong> chacune perd-elle quelque chose (pas de « comment pourrait-on… si… ») ?</p><p><strong>On reconnaît le sujet :</strong> le retrouve-t-on sans qu’il soit recopié ?</p><p><strong>D’une traite :</strong> une seule question, une trentaine de mots au plus ?</p><p><strong>Elle donne le plan :</strong> I défend une réponse, II part de ce qu’elle perd, III cherche une réponse qui perde moins ?</p></div><p class="micro"><strong>Sans IA :</strong> les questions, le corrigé et ce test suffisent. <strong>Avec IA :</strong> « Vérifier ma réponse » donne un retour sur votre travail ; il ne produit jamais le plan à votre place.</p></section>\n`;
   return {train:train+gant, corr};
@@ -122,6 +134,7 @@ function page(set,x,all){
 <meta name="description" content="${esc(desc.slice(0,155))}">
 <link rel="canonical" href="${DOMAIN}/${annaleFile(x)}">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="consignes-exercices.css">
 </head><body><header class="top"></header><main class="wrap">
 <section class="pagehead"><div><div class="kicker">PHILOSOPHIE · BAC 2026 · ${esc(set.center.toUpperCase())}</div><h1>${esc(x.title)}</h1><p class="lede">${diss?'Travaillez le sujet en cinq questions, sur un brouillon. Le corrigé est dans le troisième onglet : ne l’ouvrez qu’après votre essai.':'Lisez d’abord le texte dans le sujet officiel, deux fois, crayon en main. Puis préparez et rédigez votre explication en cinq étapes. Le corrigé est dans le troisième onglet : ne l’ouvrez qu’après votre rédaction.'}</p></div><aside class="side-note"><p><strong>${diss?'Dissertation':'Explication de texte'}</strong><br>${esc(set.code)}</p><p><a href="${esc(set.source)}">Sujet officiel (PDF) ↗</a></p><p><a href="#corrige">Aller directement au corrigé →</a></p>${diss?'<p class="ici"><b>Où vous êtes</b>L’étape 5 du parcours : un vrai sujet du bac. Vous débutez ? <a href="philosophie-dissertation-parcours.html#parcours">Le parcours en cinq étapes →</a></p>':'<p class="ici"><b>Où vous êtes</b>Un vrai texte du bac à expliquer. <a href="philosophie-explication.html">Méthode, trois niveaux et copies annotées →</a></p><p class="micro">Les cinq étapes conduisent du problème et de la thèse aux raisons du texte, puis à une explication entièrement rédigée.</p>'}</aside></section>
 ${onglets(set,x,diss)}

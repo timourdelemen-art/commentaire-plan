@@ -6,12 +6,14 @@
     ],
     "h1": "« Utile » peut vouloir dire qu’on s’en sert, ou qu’elle rend un service précis. Ces deux sens ne sont pas les mêmes.",
     "s2": [
-      "Écrivez trois décisions qui ne se confondent pas : choisir les recherches à financer, établir si un résultat est vrai, décider comment le diffuser ou l’utiliser.",
-      "Pour chacune, indiquez en une phrase qui peut légitimement décider et selon quelles raisons."
+      "Des chercheurs trouvent un résultat vrai, mais dangereux. Que demande-t-on à la science ? Écrivez deux choses, une phrase chacune.",
+      "Écrivez en une phrase un cas où ces deux choses ne vont pas ensemble."
     ],
-    "h2": "Le financement engage des choix collectifs ; la validité d’un résultat dépend des preuves ; la diffusion peut engager la responsabilité de ceux qui connaissent les risques.",
-    "s3": "Une réponse dit oui : la société peut demander des comptes à une recherche qu’elle soutient. Une autre dit non : la science doit établir le vrai sans recevoir ses conclusions d’une attente extérieure. Pour chacune, précisez ce qu’elle permet de comprendre et ce qu’elle laisse encore sans réponse.",
-    "s4": "Formulez une seule question : comment la science peut-elle rester utile sans taire ce qu’elle sait ni chercher seulement ce qu’on espère ? Votre question doit distinguer le choix des priorités, la vérité des résultats et la responsabilité de leur diffusion."
+    "h2": "Pensez à ce qu’on attend d’elle quand elle cherche le vrai, puis à ce qu’on attend d’elle quand ses résultats servent ou menacent.",
+    "s3": {
+      "a": "oui : la société peut demander des comptes à une recherche qu’elle soutient.",
+      "b": "non : la science doit établir le vrai sans recevoir ses conclusions de l’extérieur."
+    }
   },
   "2026-an-artiste-sait": {
     "s1": [
@@ -20,12 +22,14 @@
     ],
     "h1": "« Faire » peut désigner l’action qu’on accomplit, ou le résultat qu’elle donne.",
     "s2": [
-      "Écrivez deux choses que l’on attend de l’artiste : qu’il connaisse son métier, et qu’il sache ce que son œuvre sera.",
-      "Décrivez en une phrase un cas où ces deux attentes se gênent."
+      "Un peintre change son tableau en route, parce qu’il vient de voir quelque chose qu’il n’avait pas prévu. Que demande-t-on à l’artiste ? Écrivez deux choses, une phrase chacune.",
+      "Écrivez en une phrase un cas où ces deux choses ne vont pas ensemble."
     ],
-    "h2": "Pensez à un artiste qui découvre, en travaillant, quelque chose qu’il n’avait pas prévu.",
-    "s3": "Une réponse dit oui : l’art est un faire réglé, dont l’artiste connaît les moyens. Une autre dit non : l’œuvre se découvre en se faisant. Pour chaque réponse, écrivez d'abord ce qu'elle vous permet désormais de comprendre. Puis précisez ce qu'elle ne suffit pas à démontrer.",
-    "s4": "Formulez une seule question qui garde à la fois le métier de l’artiste et ce que son œuvre lui révèle. Votre question doit faire apparaître ce qu'il faut rechercher ensuite, sans répéter seulement une difficulté."
+    "h2": "Pensez à ce qu’on attend d’un métier maîtrisé, puis à ce qu’on attend d’une œuvre qui surprend même son auteur.",
+    "s3": {
+      "a": "oui : l’art est un faire réglé, dont l’artiste connaît les moyens.",
+      "b": "non : l’œuvre se découvre en se faisant."
+    }
   },
   "2026-me-paroles": {
     "s1": [
@@ -34,26 +38,30 @@
     ],
     "h1": "Maîtriser peut signifier savoir ce qu’on dit, ou contrôler les effets de ce qu’on dit.",
     "s2": [
-      "Écrivez deux choses que l’on attend de la parole : qu’elle soit un acte que l’on choisit, et qu’elle produise des effets dont on répond.",
-      "Décrivez en une phrase un cas où ces deux attentes se gênent."
+      "Vous dites une phrase, et elle est comprise tout autrement que vous le vouliez. Que demande-t-on à celui qui parle ? Écrivez deux choses, une phrase chacune.",
+      "Écrivez en une phrase un cas où ces deux choses ne vont pas ensemble."
     ],
-    "h2": "Pensez à une parole dite qui a été comprise autrement que prévu.",
-    "s3": "Une réponse dit oui : parler est un acte volontaire. Une autre dit non : le sens et les effets de la parole ne dépendent pas de celui qui parle. Pour chaque réponse, écrivez d'abord ce qu'elle vous permet désormais de comprendre. Puis précisez ce qu'elle ne suffit pas à démontrer.",
-    "s4": "Formulez une seule question qui tienne ensemble le choix de nos mots, le sens qu’ils prennent chez les autres et ce que nous devons à nos paroles. Votre question doit faire apparaître ce qu'il faut rechercher ensuite, sans répéter seulement une difficulté."
+    "h2": "Pensez à ce qu’on attend de celui qui choisit ses mots, puis à ce qu’on attend de celui qui doit répondre de ce que les autres ont compris.",
+    "s3": {
+      "a": "oui : parler est un acte volontaire.",
+      "b": "non : le sens et les effets de la parole ne dépendent pas de celui qui parle."
+    }
   },
   "2026-me-bonheur-autres": {
     "s1": [
       "Répondez au sujet en une phrase : peut-on être heureux quand les autres ne le sont pas ?",
       "Expliquez en une phrase qui désigne le mot « autres » : tous les hommes, ou les personnes qui nous sont liées."
     ],
-    "h1": "Le sujet ne demande pas si l’on doit être heureux avec tous les hommes, mais avec ceux qui nous sont liés ou avec tous.",
+    "h1": "« Les autres » peut désigner ceux qui nous sont liés (famille, amis) ou tous les hommes. Votre réponse change selon le sens que vous choisissez.",
     "s2": [
-      "Écrivez deux choses que l’on attend du bonheur : qu’il soit à soi, et qu’il tienne aux autres.",
-      "Décrivez en une phrase un cas où ces deux attentes se gênent."
+      "Vous passez une bonne journée, puis vous apprenez le malheur d’un proche. Que demande-t-on au bonheur ? Écrivez deux choses, une phrase chacune.",
+      "Écrivez en une phrase un cas où ces deux choses ne vont pas ensemble."
     ],
-    "h2": "Pensez à quelqu’un qui apprend le malheur d’un proche, ou d’un inconnu, sans pouvoir rien y faire.",
-    "s3": "Une réponse dit oui : le bonheur est la satisfaction de nos inclinations. Une autre dit non : notre bonheur inclut le bien de ceux qui nous sont liés. Pour chaque réponse, écrivez d'abord ce qu'elle vous permet désormais de comprendre. Puis précisez ce qu'elle ne suffit pas à démontrer.",
-    "s4": "Formulez une seule question qui distingue le malheur de tous les hommes et celui des personnes qui nous sont liées. Votre question doit faire apparaître ce qu'il faut rechercher ensuite, sans répéter seulement une difficulté."
+    "h2": "Pensez à ce qui rend un bonheur personnel, puis à ce qui le rend dépendant des autres.",
+    "s3": {
+      "a": "oui : le bonheur est la satisfaction de mes envies.",
+      "b": "non : mon bonheur inclut le bien de ceux qui me sont liés."
+    }
   },
   "2026-ag-etat-injustice": {
     "s1": [
@@ -62,26 +70,30 @@
     ],
     "h1": "« Principalement » ne dit pas « exclusivement » : il indique la part première de la tâche.",
     "s2": [
-      "Écrivez deux choses que l’on attend de l’État : qu’il impose la même règle à tous, et qu’il permette de juger une loi injuste. Distinguez ensuite l’autorité qui fait la loi de celle qui peut la contrôler.",
-      "Décrivez en une phrase un cas où ces deux attentes se gênent."
+      "Une loi s’applique à tous, mais elle est injuste pour certains. Que demande-t-on à l’État ? Écrivez deux choses, une phrase chacune.",
+      "Écrivez en une phrase un cas où ces deux choses ne vont pas ensemble."
     ],
-    "h2": "Pensez à une loi acceptée par ceux qui l’appliquent, mais injuste pour ceux qui la subissent : qui peut alors la juger ?",
-    "s3": "Une réponse dit : la lutte revient d’abord à l’État, qui seul juge en tiers avec la force de tous. Une autre dit : elle revient d’abord aux citoyens, qui peuvent juger les lois. Pour chaque réponse, écrivez d'abord ce qu'elle vous permet désormais de comprendre. Puis précisez ce qu'elle ne suffit pas à démontrer.",
-    "s4": "Formulez une seule question qui tienne ensemble la force commune de l’État, le jugement des citoyens et l’indépendance du juge. Votre question doit faire apparaître comment l’État peut lutter contre l’injustice sans être seul à juger ses propres lois."
+    "h2": "Pensez à ce qu’on attend d’une règle commune, puis à ce qu’on attend de celui qui peut dire qu’une règle est injuste.",
+    "s3": {
+      "a": "oui : l’État seul peut juger en arbitre, avec la force de tous.",
+      "b": "non : la lutte revient d’abord aux citoyens, qui peuvent juger les lois."
+    }
   },
   "2026-ag-humanite-religion": {
     "s1": [
       "Répondez au sujet en une phrase : peut-on concevoir une humanité sans religion ?",
       "Expliquez en une phrase le mot « concevoir » : imaginer, ou tenir pour réel."
     ],
-    "h1": "Concevoir peut dire imaginer une chose possible, ou la juger réelle. Le sujet demande les deux.",
+    "h1": "« Concevoir » peut dire : penser sans contradiction, ou juger réellement possible. Les deux sens donnent des réponses différentes.",
     "s2": [
-      "Écrivez deux choses que l’on attend de la religion : qu’elle réponde à la mort et à l’ignorance, et qu’elle soit autre chose qu’une croyance parmi d’autres.",
-      "Décrivez en une phrase un cas où ces deux attentes se gênent."
+      "Des funérailles sans aucun dieu : on se tait, on se rassemble, on dit adieu. Que demande-t-on à la religion ? Écrivez deux choses, une phrase chacune.",
+      "Écrivez en une phrase un cas où ces deux choses ne vont pas ensemble."
     ],
-    "h2": "Pensez aux funérailles, ou à un rite collectif qui ne suppose aucun dieu.",
-    "s3": "Une réponse dit : une humanité sans religion se conçoit, car la religion n’entre pas dans ce qui fait l’homme. Une autre dit : elle ne se conçoit pas comme réelle, car la religion renaît des conditions de la vie. Pour chaque réponse, écrivez d'abord ce qu'elle vous permet désormais de comprendre. Puis précisez ce qu'elle ne suffit pas à démontrer.",
-    "s4": "Formulez une question qui explique comment concevoir la disparition de la religion si des besoins humains persistants appellent encore des pratiques symboliques communes. Votre question doit faire apparaître ce qu'il faut rechercher ensuite, sans répéter seulement une difficulté."
+    "h2": "Pensez à ce que la religion apporte devant la mort et l’ignorance, puis à ce qui la distingue d’un simple rite.",
+    "s3": {
+      "a": "oui : la religion n’entre pas dans ce qui fait l’homme.",
+      "b": "non : la religion renaît des conditions de la vie humaine."
+    }
   },
   "2026-g1-bien-agir": {
     "s1": [
@@ -90,26 +102,30 @@
     ],
     "h1": "Être certain de soi n’est pas la même chose que de pouvoir le prouver à d’autres.",
     "s2": [
-      "Écrivez deux choses que l’on attend d’une certitude : qu’elle s’appuie sur ce que l’on a voulu, et qu’elle puisse être établie par d’autres.",
-      "Décrivez en une phrase un cas où ces deux attentes se gênent."
+      "Vous avez voulu bien faire, et le résultat a été mauvais. Que demande-t-on à une action pour dire qu’elle est bonne ? Écrivez deux choses, une phrase chacune.",
+      "Écrivez en une phrase un cas où ces deux choses ne vont pas ensemble."
     ],
-    "h2": "Pensez à un acte dont le résultat a été tout autre que ce qu’on voulait.",
-    "s3": "Une réponse dit : je peux être certain, car la valeur de l’acte tient à la volonté, que je connais. Une autre dit : la certitude vient de l’examen de l’acte, que d’autres peuvent constater. Pour chaque réponse, écrivez d'abord ce qu'elle vous permet désormais de comprendre. Puis précisez ce qu'elle ne suffit pas à démontrer.",
-    "s4": "Formulez une question qui distingue la certitude d’avoir bien agi d’un jugement moral justifié, lorsque la conscience et les conséquences ne révèlent pas tous les mobiles de l’action. Votre question doit faire apparaître ce qu'il faut rechercher ensuite, sans répéter seulement une difficulté."
+    "h2": "Pensez à ce qu’on regarde d’abord, l’intention ou le résultat, puis à ce que l’autre apporte.",
+    "s3": {
+      "a": "oui : la valeur de l’acte tient à la volonté, que je connais.",
+      "b": "non : la certitude vient de l’examen de l’acte, que d’autres peuvent constater."
+    }
   },
   "2026-g1-nature-besoin": {
     "s1": [
       "Répondez au sujet en une phrase : la nature a-t-elle besoin de nous ?",
       "Expliquez en une phrase le mot « besoin » : ce dont on ne peut se passer, ou ce dont on a l’usage."
     ],
-    "h1": "Avoir besoin de quelqu’un n’est pas la même chose que d’en dépendre pour exister.",
+    "h1": "Avoir besoin de quelqu’un, c’est ne pas pouvoir s’en passer ; avoir l’usage de quelqu’un, c’est en profiter sans en dépendre.",
     "s2": [
-      "Écrivez deux choses que l’on attend de la nature : qu’elle se produise d’elle-même, et qu’elle se maintienne.",
-      "Décrivez en une phrase un cas où ces deux attentes se gênent."
+      "Un jardin abandonné se couvre de plantes ; un champ entretenu donne du blé. Que demande-t-on à la nature ? Écrivez deux choses, une phrase chacune.",
+      "Écrivez en une phrase un cas où ces deux choses ne vont pas ensemble."
     ],
-    "h2": "Pensez à un jardin ou à une forêt abandonnés, puis à un champ entretenu.",
-    "s3": "Une réponse dit : la nature se produit d’elle-même, elle n’a pas besoin de nous. Une autre dit : les natures que nous avons transformées ont besoin de nos soins. Pour chaque réponse, écrivez d'abord ce qu'elle vous permet désormais de comprendre. Puis précisez ce qu'elle ne suffit pas à démontrer.",
-    "s4": "Formulez une seule question qui tienne ensemble la nature qui se produit sans nous et ce que nous avons transformé, qui ne se maintient plus sans nos soins. Votre question doit faire apparaître ce qu'il faut rechercher ensuite, sans répéter seulement une difficulté."
+    "h2": "Pensez à ce qu’on appelle naturel (ce qui se fait seul), puis à ce qu’on voudrait protéger.",
+    "s3": {
+      "a": "non : la nature se produit d’elle-même.",
+      "b": "oui : les natures que nous avons transformées ont besoin de nos soins."
+    }
   },
   "2026-asie-langage": {
     "s1": [
@@ -118,25 +134,29 @@
     ],
     "h1": "Dépendre de quelque chose ne veut pas dire être enfermé dedans.",
     "s2": [
-      "Écrivez deux choses que l’on attend du langage : qu’il nous donne nos pensées, et qu’il nous laisse les transformer.",
-      "Décrivez en une phrase un cas où ces deux attentes se gênent."
+      "Vous cherchez un mot pour dire ce que vous ressentez, et vous ne trouvez que des mots reçus des autres. Que demande-t-on au langage ? Écrivez deux choses, une phrase chacune.",
+      "Écrivez en une phrase un cas où ces deux choses ne vont pas ensemble."
     ],
-    "h2": "Pensez à un mot que vous avez appris par d’autres, puis à un mot que vous avez changé de sens.",
-    "s3": "Une réponse dit : nous ne pensons qu’avec des mots reçus, donc nous sommes prisonniers. Une autre dit : nous travaillons nos mots, donc nous ne le sommes pas. Pour chaque réponse, écrivez d'abord ce qu'elle vous permet désormais de comprendre. Puis précisez ce qu'elle ne suffit pas à démontrer.",
-    "s4": "Formulez une seule question sur le langage qui tienne ensemble la dépendance aux mots reçus, la liberté de les transformer et ce que nous pensons avec eux. Votre question doit faire apparaître ce qu'il faut rechercher ensuite, sans répéter seulement une difficulté."
+    "h2": "Pensez à ce qu’il donne pour penser, puis à ce qu’il laisse libre de juger.",
+    "s3": {
+      "a": "oui : nous ne pensons qu’avec des mots reçus.",
+      "b": "non : nous travaillons nos mots."
+    }
   },
   "2026-asie-inconscient-bonheur": {
     "s1": [
       "Répondez au sujet en une phrase : faut-il être inconscient pour être heureux ?",
-      "Expliquez en une phrase le mot « faut-il » : une nécessité, ou une condition."
+      "Expliquez en une phrase ce que veut dire « inconscient » ici : ne pas savoir ce qui menace, ou ne pas vouloir y penser."
     ],
-    "h1": "« Faut-il » peut poser une condition indispensable, ou une simple façon d’être heureux.",
+    "h1": "Ici, « inconscient » qualifie une personne : celle qui ignore le danger, ou qui détourne les yeux.",
     "s2": [
-      "Écrivez deux choses que l’on attend du bonheur : qu’il ne soit pas gâté par la pensée du malheur, et qu’il tienne devant la vérité.",
-      "Décrivez en une phrase un cas où ces deux attentes se gênent."
+      "Vous apprenez une mauvaise nouvelle au milieu d’une journée heureuse. Que demande-t-on au bonheur ? Écrivez deux choses, une phrase chacune.",
+      "Écrivez en une phrase un cas où ces deux choses ne vont pas ensemble."
     ],
-    "h2": "Pensez à une nouvelle grave que l’on apprend et qui gâte une journée heureuse.",
-    "s3": "Une réponse dit : il faut ignorer ce qui menace pour être heureux. Une autre dit : un bonheur durable demande la conscience de ce qui le menace. Pour chaque réponse, écrivez d'abord ce qu'elle vous permet désormais de comprendre. Puis précisez ce qu'elle ne suffit pas à démontrer.",
-    "s4": "Formulez une seule question qui tienne ensemble la pensée du malheur et la vérité qui le rend inévitable. Votre question doit faire apparaître ce qu'il faut rechercher ensuite, sans répéter seulement une difficulté."
+    "h2": "Pensez à un bonheur que rien ne vient gâter, puis à un bonheur qui tient devant la vérité.",
+    "s3": {
+      "a": "oui : il faut ignorer ce qui menace.",
+      "b": "non : un bonheur durable demande la conscience de ce qui le menace."
+    }
   }
 }
