@@ -3,6 +3,7 @@
  "subject": "Peut-on rire de tout ?",
  "notion": "Le devoir",
  "page": "philosophie-dissertation-rire-de-tout.html",
+ "origine": "Sujet de concours : oral de philosophie de l’ENS Ulm (sujet proposé en 2017, 2019 et 2022).",
  "fiche": {
   "operateur": "possibilité (« peut-on ») de principe : le rire peut-il, en droit, s’adresser à n’importe quoi, y compris à ce qui compte ?",
   "sens": "rire : réaction à un écart entre une attente et ce qui arrive. tout : toute chose, y compris celles que l’on tient. ruiner : ôter à une chose sa valeur ou son existence, non seulement la toucher.",
@@ -32,7 +33,7 @@
   "YB": "Que cette interdiction soit sans coût.",
   "ZB": "FB applique la loi jusqu’au bout : Socrate approuve la plaisanterie sur Thalès ; le sage a besoin de rire de lui.",
   "type_LB": "portée insuffisante",
-  "LB": "Le non, qui protège le sage, lui retire son bonnet, et sa sagesse avec.",
+  "LB": "Le non, qui protège le sage, le prive donc du rire dont sa sagesse a besoin.",
   "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
   "T2": "Bilan : XA, XB. ρ : XA dit que le rire peut tout atteindre, XB que ce qu’on tient est à épargner ; tous deux supposent que rire d’une chose tenue la ruine. D : rire d’une chose tenue ne la ruine pas, il ruine sa prétention d’être intouchable ; il faut dire quand il fait du tort.",
   "epreuves": "1. Contre-exemple : le bouffon, qui ruine ce qu’il tient. 2. Meilleur cas : Thalès. 3. Cumul : « rire avec tact » échoue sur le rire de Rosset. 4. Antériorité : Aristote juge le rire du côté de celui qui le reçoit.",
@@ -230,14 +231,14 @@
    "fonction": "III.2 : critère du côté de celui qui rit."
   },
   {
-   "texte": "n’épuisent pas la source profonde du rire",
-   "auteur": "Clément Rosset",
-   "oeuvre": "Logique du pire",
-   "lieu": "ch. IV",
-   "edition": "Rosset, Logique du pire, PUF (édition numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "III.3 : le reste, un rire sans attendus."
+   "texte": "une gloire soudaine",
+   "auteur": "Thomas Hobbes",
+   "oeuvre": "Léviathan",
+   "lieu": "I, 6",
+   "edition": "Hobbes, Léviathan (traduction française à identifier) ; édition à confirmer avant publication définitive",
+   "verification": "théorie du rire comme gloire soudaine (De la nature humaine, 1650, citée par Morreall) ; texte français du Léviathan non encore contrôlé",
+   "regime": "paraphrase fidèle, non citation littérale",
+   "fonction": "III.3 : le rire cruel d’inversion, que Rosset déplace vers l’engloutissement du sens."
   },
   {
    "texte": "extermination sans restes",
@@ -273,12 +274,8 @@
      "Introduction · ce que la scène fait voir : un rire sur un sujet grave"
     ],
     [
-     "Ce qui fait rire, c’est l’écart : on attendait un réquisitoire, on trouve l’éloge d’un échec « magistral » et une déception partagée poliment, sans renchérir.",
+     "Ce qui fait rire, c’est l’écart : on attendait un réquisitoire, on trouve l’éloge d’un échec « magistral » et une déception partagée sans renchérir.",
      "Introduction · analyse de la scène : le rire naît d’un écart"
-    ],
-    [
-     "Deux conséquences.",
-     "Introduction · ce que la scène fait voir : deux conséquences"
     ],
     [
      "Si la déchéance même de l’homme peut faire rire, rien ne semble à l’abri : on peut rire de tout.",
@@ -314,11 +311,11 @@
      "I.1 Deux passages qui montrent que le rire est surveillé"
     ],
     [
-     "Mais ces gardes prouvent le contraire de ce qu’elles veulent : on ne monte pas la garde devant une porte qui ne s’ouvre pas, et l’on ne tremble que devant ce qui peut arriver.",
+     "Mais ces gardes prouvent le contraire de ce qu’elles veulent : on n’interdit que ce qui est possible, et l’on ne tremble que devant ce qui peut arriver.",
      "I.1 Retourner la preuve : l’interdit suppose la possibilité"
     ],
     [
-     "Même le Sage tremble : ces interdits supposent que le rire peut prendre n’importe qui, y compris les meilleurs.",
+     "Ces interdits supposent que le rire peut prendre n’importe qui, y compris les meilleurs.",
      "I.1 Ce qu’elle établit : le rire peut prendre n’importe qui"
     ],
     [
@@ -334,8 +331,8 @@
      "I.2 Analyse : le rire ne dépend d’aucun objet en particulier"
     ],
     [
-     "Rabelais le dit du côté de celui qui rit : « Mieulx est de ris que de larmes escrire, / Pour ce que rire est le propre de l’homme » (Gargantua, « Aux lecteurs »).",
-     "I.2 Second passage : le rire, propre de l’homme, s’exerce contre le pire"
+     "Rabelais le dit du côté de celui qui rit : devant « le dueil qui vous mine & consomme », « Mieulx est de ris que de larmes escrire, / Pour ce que rire est le propre de l’homme » (Gargantua, « Aux lecteurs »).",
+     "I.2 Second passage : le rire répond au deuil même"
     ],
     [
      "La gravité, que les gardiens prenaient pour une limite, mesure ainsi la hauteur de l’attente : elle fait le rire au lieu de l’empêcher.",
@@ -379,11 +376,11 @@
      "II.1 Un passage qui pose la règle"
     ],
     [
-     "Qui rit touche, et le tact est la finesse du toucher : Roustang dit du transfert, la relation du patient à son thérapeute, que son fondement pourrait bien être « la finesse ou le manque de tact » (Comment faire rire un paranoïaque ?, avant-propos).",
-     "II.1 Second passage : rire, c’est toucher, et le tact en est la mesure"
+     "Roustang, dont le livre porte sur le rire en thérapie, dit du transfert, la relation du patient à son thérapeute, que son fondement pourrait bien être « la finesse ou le manque de tact » (Comment faire rire un paranoïaque ?, avant-propos).",
+     "II.1 Second passage : le tact mesure ce qu’on peut toucher"
     ],
     [
-     "Celui qui ne s’interdit rien est un bouffon, et sa règle se retourne contre lui : « ni lui-même ni les autres ne sont épargnés s’il peut faire rire ».",
+     "Celui qui ne s’interdit rien est un bouffon, dit Aristote, et sa règle se retourne contre lui : « ni lui-même ni les autres ne sont épargnés s’il peut faire rire ».",
      "II.1 Le contre-exemple : le bouffon"
     ],
     [
@@ -431,7 +428,7 @@
      "II.3 Second cas : le sage a besoin de rire de lui"
     ],
     [
-     "Le non, qui protège le sage, lui retire son bonnet, et sa sagesse avec.",
+     "Le non, qui protège le sage, le prive donc du rire dont sa sagesse a besoin.",
      "II.3 La portée et le manque du second fondement"
     ],
     [
@@ -454,6 +451,10 @@
     [
      "Nietzsche, que l’on citait plus haut contre le rire, nomme lui-même la cible du rire qui tue : « Allons, sus à l’esprit de Pesanteur ! », son diable (Ainsi parlait Zarathoustra, I, « Lire et écrire »).",
      "III.1 Un passage qui nomme la cible"
+    ],
+    [
+     "Thalès l’a montré : on rit de sa chute, et la philosophie continue.",
+     "III.2 Vérifier sur un cas : la philosophie continue"
     ],
     [
      "Le rire atteint donc ce que l’on tient, mais il lui retire la prétention d’être intouchable : rire de l’homme ne l’annule pas.",
@@ -480,48 +481,48 @@
      "III.2 Second critère : du côté de celui qui rit"
     ],
     [
-     "Les deux critères se rejoignent : une plaisanterie dont on ne peut pas se réjouir en la recevant n’est pas une pure joie en la faisant.",
+     "Les deux critères se rejoignent par la moquerie : rire de quelqu’un qui ne peut pas s’y reconnaître, c’est le tenir à distance, donc le mépriser, et le mépris n’est plus une pure joie.",
      "III.2 Réunir les deux critères"
     ],
     [
-     "Le rire fait donc du tort quand il vise quelqu’un qui ne peut pas s’y reconnaître : c’est ce que nous appelions le manque de tact, car on ne touche sans dommage que celui qui peut se laisser toucher.",
+     "Le rire fait donc du tort quand il vise quelqu’un qui ne peut pas s’y reconnaître : c’est ce que nous appelions le manque de tact, toucher quelqu’un sans qu’il puisse l’accueillir.",
      "III.2 Le critère : le tort, c’est le manque de tact"
     ],
     [
-     "Cioran passe l’épreuve : il vise l’homme, le lecteur est l’homme, et il s’y compte (« partageons sa déception »).",
+     "Cioran passe l’épreuve : il vise l’homme, et le lecteur, qui est l’homme, est invité à partager la déception du Créateur : il peut s’y reconnaître.",
      "III.2 Le critère appliqué à la scène"
     ],
     [
-     "Appelons humour ce rire de soi, où celui qui rit est aussi celui dont on rit : le critère y est satisfait d’avance, et le bonnet de bouffon de Nietzsche en était déjà un.",
+     "Appelons humour ce rire de soi, où celui qui rit est aussi celui dont on rit : le critère y est satisfait d’avance.",
      "III.2 Ce qu’il permet de nommer : l’humour"
     ],
     [
-     "Reste un rire que ce critère ne peut pas juger.",
-     "III.3 Le reste : un rire que le critère ne juge pas"
+     "Reste un rire que ce critère condamne sans le faire taire.",
+     "III.3 Le reste : un rire que le critère condamne"
     ],
     [
-     "Rosset le trouve dans le naufrage du Titanic, où la raison avait tout prévu : un navire « ultra-moderne », une mer calme, et pourtant des vigies qui signalent l’iceberg « aussitôt après » le choc.",
+     "Hobbes en donne la théorie : le rire est une gloire soudaine, tirée de la faiblesse des autres (Léviathan, I, 6).",
+     "III.3 Le cas type : le rire cruel d’inversion"
+    ],
+    [
+     "Rosset en trouve la scène dans le naufrage du Titanic : un navire « ultra-moderne », et pourtant des vigies qui signalent l’iceberg « aussitôt après » le choc.",
      "III.3 Le cas : le Titanic de Rosset"
     ],
     [
-     "Rosset précise que ces détails « n’épuisent pas la source profonde du rire », qui est l’engloutissement lui-même, « extermination sans restes » (Logique du pire, ch. IV).",
+     "Mais la source du rire est l’engloutissement lui-même, « extermination sans restes » (Logique du pire, ch. IV).",
      "III.3 Le reste : la source du rire est l’engloutissement"
     ],
     [
-     "Thalès se relève de son puits ; ce rire-ci porte sur ce qui ne se relève pas, l’engloutissement, qui « possède en lui-même […] une vertu comique ».",
+     "Thalès se relève de son puits ; ici la prétention d’une raison qui avait tout prévu s’engloutit sans rien laisser debout, et ce sens qui disparaît « possède en lui-même […] une vertu comique ».",
      "III.3 Le reste, ce qui le distingue du cas de Thalès"
     ],
     [
-     "« Exterminateur et gratuit », il « ne dit pas pourquoi il rit ».",
-     "III.3 Le reste : un rire sans raison donnée"
+     "Ce rire est cruel : les noyés ne peuvent pas s’y reconnaître, le critère le condamne, et il fait rire quand même.",
+     "III.3 Le reste : un tort que le rire survit"
     ],
     [
-     "Les noyés ne peuvent pas s’y reconnaître, mais personne n’est visé : le critère ne le condamne ni ne l’absout.",
-     "III.3 Le reste : ce que le critère ne tranche pas"
-    ],
-    [
-     "Il rit de tout, mais à un prix : celui qui ne rirait que de cela dépenserait peu à peu les attentes dont le rire vit.",
-     "III.3 Le reste : le prix du rire de tout"
+     "Ici seulement, rire d’une chose, c’est la ruiner : le rire peut donc tout atteindre, mais pas toujours sans ruiner.",
+     "III.3 Le reste : le seul cas où rire ruine"
     ]
    ]
   ],
@@ -533,15 +534,14 @@
      "Conclusion · la réponse, avec l’opérateur"
     ],
     [
-     "Cioran invitait à partager la déception du Créateur sans renchérir : il riait de l’homme en s’y comptant.",
+     "Cioran invitait à partager la déception du Créateur sans renchérir : il riait de l’homme en l’invitant à s’y reconnaître.",
      "Conclusion · retour à la scène"
     ],
     [
-     "Mais le rire de Rosset, qui rit du naufrage sans dire pourquoi, ne tient plus à rien : que lui restera-t-il à couler, le jour où plus rien ne se prendra pour insubmersible ?",
+     "Mais le rire de supériorité, que Rosset pousse jusqu’à l’engloutissement du sens, fait du tort et fait rire quand même : que vaut un critère que le rire peut contourner ?",
      "Conclusion · le reste en question"
     ]
    ]
   ]
- ],
- "origine": "Sujet de concours : oral de philosophie de l’ENS Ulm (sujet proposé en 2017, 2019 et 2022)."
+ ]
 }
