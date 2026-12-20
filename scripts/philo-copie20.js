@@ -22,10 +22,12 @@ const nb=s=>String(s).replace(/ ([;:!?»])/g,' $1').replace(/« /g,'« ');
 const esc=s=>nb(String(s==null?'':s)).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const VITRINE='philosophie-copie-20-s-engager-liberte.html';
 // Le numéro du protocole (II.1, III.3…) reste dans les données, jamais dans la page publique.
-const fnLabel=f=>String(f).replace(/^\s*(I|II|III)\.\d\s+/u,'');
+// Vocabulaire de méthode traduit en mots d’élève à l’affichage seulement ; les données et contrôles V16 restent inchangés.
+const PLAIN=[[/, avec (?:son |l’|l')opérateur/u,''],[/Le nouveau travail que la difficulté rend nécessaire/u,'Ce que la partie suivante devra faire'],[/La portée et le manque du (premier|second|dernier) fondement/u,'Ce que cette partie établit, et ce qu’elle laisse sans réponse'],[/reproblématisé/u,'repris en question']];
+const fnLabel=f=>PLAIN.reduce((t,[a,b])=>t.replace(a,b),String(f).replace(/^\s*(I|II|III)\.\d\s+/u,''));
 const dynamicSub=f=>(String(f).match(/^\s*(I|II|III)\.(1|2|3)\s/u)||[]).slice(1).join('.');
 const line=(t,f)=>`<p class="c20-s"${dynamicSub(f)?` data-dynamic-sub="${dynamicSub(f)}"`:''}><span class="c20-t">${esc(t)}</span><span class="c20-f">${esc(fnLabel(f))}</span></p>`;
-const FUNCTIONS={I:['Établir la première réponse','Fonder cette réponse','Éprouver son fondement'],II:['Établir la seconde réponse','Fonder cette seconde réponse','Éprouver son fondement'],III:['Introduire le travail philosophique nouveau','Démontrer ce qu’il apporte','Répondre au sujet et en mesurer la portée']};
+const FUNCTIONS={I:['Établir la première réponse','Fonder cette réponse','Mettre cette réponse à l’épreuve'],II:['Établir la seconde réponse','Fonder cette seconde réponse','Mettre cette réponse à l’épreuve'],III:['Introduire ce que la dernière partie apporte','Démontrer ce qu’il apporte','Répondre au sujet et en mesurer la portée']};
 const block=(h,ss,tag)=>{
   let last='';
   const sentences=ss.map(([t,f])=>{
@@ -80,7 +82,7 @@ function openingExercise(copy, key) {
     '<li>Entre I et II : quelle question la fin de la partie I laisse-t-elle ouverte ?</li>'+
     '<li>Entre II et III : quelle question la fin de la partie II laisse-t-elle ouverte ?</li>'+
     '</ol>'+
-    '<details><summary>Un exemple sur un autre sujet</summary><p>Sur « Le travail peut-il rendre libre ? » : après la partie I, on peut affirmer que le travail donne des moyens d’agir ; après la partie II, qu’il peut aussi enfermer dans l’obéissance. Question entre les deux : ces moyens se paient-ils d’une obéissance ?</p></details>'+
+    '<details><summary>Un exemple sur un autre sujet</summary><p>Sur « Le travail peut-il rendre libre ? » : après la partie I, on peut affirmer que le travail donne des moyens d’agir, dont celui de démissionner ; après la partie II, qu’il peut aussi enfermer dans l’obéissance. Question entre les deux : ces moyens se paient-ils d’une obéissance ?</p></details>'+
     '<details><summary>Comparer avec la copie</summary>'+answers+qs+
     '<p>Comparez avec vos phrases. Si l’une affirme plus que la copie ne le montre, reprenez-la. Quand vous avez fini, refaites l’exercice sur une autre copie du site.</p></details>'+
     '</section>';
