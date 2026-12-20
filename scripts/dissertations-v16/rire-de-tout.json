@@ -33,7 +33,7 @@
   "YB": "Que cette interdiction soit sans coût.",
   "ZB": "FB applique la loi jusqu’au bout : Socrate approuve la plaisanterie sur Thalès ; le sage a besoin de rire de lui.",
   "type_LB": "portée insuffisante",
-  "LB": "Le non, qui voulait protéger le sage, lui ôte le rire dont sa sagesse a besoin.",
+  "LB": "Cette règle, qui voulait protéger le sage, lui ôte le rire dont sa sagesse a besoin.",
   "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
   "T2": "Bilan : XA, XB. ρ : XA dit que le rire peut tout atteindre, XB que ce qu’on tient est à épargner ; tous deux supposent que rire d’une chose tenue la ruine. D : rire d’une chose tenue ne la ruine pas, il ruine sa prétention d’être intouchable ; il faut dire quand il fait du tort.",
   "epreuves": "1. Contre-exemple : le bouffon, qui ruine ce qu’il tient. 2. Meilleur cas : Thalès. 3. Cumul : « rire avec tact » échoue sur le rire de Rosset. 4. Antériorité : Aristote juge le rire du côté de celui qui le reçoit.",
@@ -218,7 +218,7 @@
    "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
-   "fonction": "II.3 : le non condamne ce que Socrate approuve."
+   "fonction": "II.3 : cette règle condamne ce que Socrate approuve."
   },
   {
    "texte": "rien ne nous fait tant de bien que le bonnet de bouffon",
@@ -413,7 +413,7 @@
      "I.2 Un passage qui définit le rire"
     ],
     [
-     "Elle parle d’une attente et d’une chute, jamais d’un objet.",
+     "Cette définition parle d’une attente et d’une chute, jamais d’un objet.",
      "I.2 Analyse : le rire ne dépend d’aucun objet en particulier"
     ],
     [
@@ -429,7 +429,7 @@
      "I.2 Ce que le fondement établit : aucun objet n’échappe"
     ],
     [
-     "Mais le oui détruit ce qui le rend possible.",
+     "Mais rire de tout semble détruire ce qui rend le rire possible.",
      "I.3 Éprouver le fondement : le manque"
     ],
     [
@@ -454,7 +454,7 @@
    "II. LE RIRE ÉPARGNE CE QU’ON TIENT",
    [
     [
-     "Si l’on tient à quelque chose, on l’épargne : voilà le non.",
+     "Si l’on tient à quelque chose, on l’épargne : le rire doit s’arrêter où l’on tient.",
      "II.1 Ouvrir la seconde réponse : épargner ce qu’on tient"
     ],
     [
@@ -470,15 +470,15 @@
      "II.1 Le contre-exemple : le bouffon"
     ],
     [
-     "Il perd donc ce qu’il tient, comme le oui.",
+     "Il perd donc ce qu’il tient.",
      "II.1 Analyse : le bouffon ruine ce qu’il tient"
     ],
     [
-     "Le non repose ainsi sur une seule idée : rire d’une chose, c’est l’insulter, et l’on n’insulte pas ce à quoi l’on tient.",
+     "Cette règle repose ainsi sur une idée : rire d’une chose, c’est l’insulter, et l’on n’insulte pas ce à quoi l’on tient.",
      "II.1 Ce que cette réponse suppose : railler, c’est insulter"
     ],
     [
-     "Cette règle a pourtant un coût, car selon Spinoza le rire « est une pure joie » et, « s’il est sans excès, il est bon par lui-même » ; « seule une superstition triste et rigide interdit de prendre du plaisir » (Éthique, IV, 45, scolie du corollaire 2).",
+     "Elle a pourtant un coût, car selon Spinoza le rire « est une pure joie » et, « s’il est sans excès, il est bon par lui-même » ; « seule une superstition triste et rigide interdit de prendre du plaisir » (Éthique, IV, 45, scolie du corollaire 2).",
      "II.2 Un passage : le rire est un bien, à condition d’être sans excès"
     ],
     [
@@ -486,11 +486,11 @@
      "II.2 Analyse : la limite se déplace de l’objet vers la mesure"
     ],
     [
-     "Le non ne tient donc que si ce qu’il protège vaut plus que ce bien.",
+     "Épargner n’est juste que si l’on protège plus que le rire.",
      "II.2 Ce que le fondement établit : une condition"
     ],
     [
-     "Éprouvons-la.",
+     "Vérifions.",
      "II.3 Éprouver le fondement : l’appliquer jusqu’au bout"
     ],
     [
@@ -502,7 +502,7 @@
      "II.3 Le jugement de Socrate, lui-même visé"
     ],
     [
-     "Tenir à la quête du savoir n’empêche donc pas d’en rire : le non condamne ce que Socrate approuve.",
+     "Tenir à la quête du savoir n’empêche donc pas d’en rire : cette règle condamne ce que Socrate approuve.",
      "II.3 Ce qu’il ne permet pas : il condamne une bonne plaisanterie"
     ],
     [
@@ -510,7 +510,7 @@
      "II.3 Second cas : tenir à sa sagesse suppose de rire de soi"
     ],
     [
-     "Le non, qui voulait protéger le sage, lui ôte le rire dont sa sagesse a besoin.",
+     "Cette règle, qui voulait protéger le sage, lui ôte le rire dont sa sagesse a besoin.",
      "II.3 La portée et le manque du second fondement"
     ],
     [
@@ -559,7 +559,7 @@
      "III.2 Le critère vérifié sur un lecteur réel : Beckett"
     ],
     [
-     "Appelons humour ce rire de soi, où le critère est satisfait d’avance.",
+     "Appelons humour ce rire de soi, où celui qui rit est d’avance la cible.",
      "III.2 Ce qu’il permet de nommer : l’humour"
     ],
     [
@@ -595,7 +595,7 @@
      "III.3 Le reste : la source du rire est l’engloutissement"
     ],
     [
-     "Ici une raison qui avait tout prévu s’engloutit sans rien laisser debout, et ce sens qui disparaît « possède en lui-même […] une vertu comique ».",
+     "Ici une raison qui avait tout prévu s’engloutit, et ce sens qui disparaît « possède en lui-même […] une vertu comique ».",
      "III.3 Le reste, ce qui le distingue du cas de Thalès"
     ],
     [
