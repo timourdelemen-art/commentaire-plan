@@ -211,16 +211,6 @@
    "fonction": "II.2 : on ne se prive pas sans raison d’un bien."
   },
   {
-   "texte": "favorise la santé",
-   "auteur": "Emmanuel Kant",
-   "oeuvre": "Critique de la faculté de juger",
-   "lieu": "§ 54",
-   "edition": "Kant, Critique de la faculté de juger, Flammarion, 2015",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "II.2 : la cause corporelle du plaisir du rire."
-  },
-  {
    "texte": "la même plaisanterie continue d’être bonne",
    "auteur": "Platon",
    "oeuvre": "Théétète",
@@ -241,14 +231,14 @@
    "fonction": "II.3 : le sage a besoin de rire de lui."
   },
   {
-   "texte": "Allons, sus à l’esprit de Pesanteur !",
+   "texte": "grave, méticuleux, profond, solennel",
    "auteur": "Friedrich Nietzsche",
    "oeuvre": "Ainsi parlait Zarathoustra",
    "lieu": "I, « Lire et écrire »",
    "edition": "Nietzsche, Œuvres complètes, Flammarion (édition numérique de la bibliothèque) ; pagination papier à confirmer",
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
-   "fonction": "III.1 : la cible du rire qui tue est la gravité."
+   "fonction": "III.1 : le diable que le rire tue est la gravité."
   },
   {
    "texte": "plaisanteries dont un bon juge puisse se réjouir même si elles s’appliquaient à lui-même",
@@ -261,24 +251,34 @@
    "fonction": "III.2 : critère du côté de celui qui reçoit."
   },
   {
-   "texte": "le rire, tout comme la plaisanterie, est une pure joie",
+   "texte": "est une pure joie",
    "auteur": "Baruch Spinoza",
    "oeuvre": "Éthique",
    "lieu": "IV, 45, scolie du corollaire 2",
    "edition": "Spinoza, Éthique, traduction en édition Flammarion, 2021",
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
-   "fonction": "III.2 : critère du côté de celui qui rit."
+   "fonction": "II.2 et III.2 : le rire pur est une joie, non une moquerie."
   },
   {
-   "texte": "une gloire soudaine",
-   "auteur": "Thomas Hobbes",
-   "oeuvre": "Léviathan",
-   "lieu": "I, 6",
-   "edition": "Hobbes, Léviathan (traduction française à identifier) ; édition à confirmer avant publication définitive",
-   "verification": "théorie du rire comme gloire soudaine (De la nature humaine, 1650, citée par Morreall) ; texte français du Léviathan non encore contrôlé",
-   "regime": "paraphrase fidèle, non citation littérale",
-   "fonction": "III.3 : le rire cruel d’inversion, que Rosset déplace vers l’engloutissement du sens."
+   "texte": "la joie née de ce que nous imaginons qu’il y a quelque chose que nous méprisons dans une chose que nous haïssons",
+   "auteur": "Baruch Spinoza",
+   "oeuvre": "Éthique",
+   "lieu": "III, définition des affects XI",
+   "edition": "Spinoza, Éthique, traduction en édition Flammarion, 2021",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "III.2 : la moquerie est mépris."
+  },
+  {
+   "texte": "nous nions d’elle l’existence",
+   "auteur": "Baruch Spinoza",
+   "oeuvre": "Éthique",
+   "lieu": "III, définition des affects XI, explication",
+   "edition": "Spinoza, Éthique, traduction en édition Flammarion, 2021",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "III.2 : la moquerie nie la chose."
   },
   {
    "texte": "extermination sans restes",
@@ -355,10 +355,6 @@
      "I.1 Retourner la preuve : l’interdit suppose la possibilité"
     ],
     [
-     "Ces interdits supposent que le rire peut prendre n’importe qui, y compris les meilleurs.",
-     "I.1 Ce qu’elle établit : le rire peut prendre n’importe qui"
-    ],
-    [
      "Encore faut-il savoir s’il prend n’importe quoi.",
      "I.2 Passer des personnes aux objets"
     ],
@@ -371,7 +367,7 @@
      "I.2 Analyse : le rire ne dépend d’aucun objet en particulier"
     ],
     [
-     "Rabelais le dit du côté de celui qui rit : devant « le dueil qui vous mine & consomme », « Mieulx est de ris que de larmes escrire, / Pour ce que rire est le propre de l’homme » (Gargantua, « Aux lecteurs »).",
+     "Rabelais le dit du côté de celui qui rit : « Mieulx est de ris que de larmes escrire, / Pour ce que rire est le propre de l’homme » (Gargantua, « Aux lecteurs »).",
      "I.2 Second passage : le rire répond au deuil même"
     ],
     [
@@ -412,19 +408,19 @@
      "II.1 Ouvrir la seconde réponse : épargner ce qu’on tient"
     ],
     [
-     "Aristote en donne la règle : « la raillerie en effet constitue une sorte d’insulte », et la personne libérale, dont il fait l’« homme de tact », se l’interdit « puisqu’elle représente une sorte de loi à ses propres yeux » (Éthique à Nicomaque, IV, 8).",
-     "II.1 Un passage qui pose la règle"
+     "Aristote en donne la règle : « la raillerie en effet constitue une sorte d’insulte », et la personne libérale, qu’il appelle « homme de tact », se l’interdit « puisqu’elle représente une sorte de loi à ses propres yeux » (Éthique à Nicomaque, IV, 8).",
+     "II.1 Un passage qui pose la règle : railler, c’est insulter"
     ],
     [
-     "Platon montre ce qu’il en coûte : en riant de ses amis, « nous mélangeons de la jalousie au plaisir » (Philèbe, 50a).",
-     "II.1 Second passage : rire de ceux qu’on tient mêle la jalousie au plaisir"
+     "Platon : en se moquant de ses amis, « nous mélangeons de la jalousie au plaisir » (Philèbe, 50a), et ce plaisir est impur.",
+     "II.1 Second passage : rire de ce qu’on tient abîme aussi celui qui rit"
     ],
     [
-     "Celui qui ne s’interdit rien est un bouffon, dit Aristote, et sa règle se retourne contre lui : « ni lui-même ni les autres ne sont épargnés s’il peut faire rire ».",
+     "Celui qui ne s’interdit rien est un bouffon : « ni lui-même ni les autres ne sont épargnés s’il peut faire rire ».",
      "II.1 Le contre-exemple : le bouffon"
     ],
     [
-     "Le bouffon perd donc ce qu’il tient, comme le oui.",
+     "Il perd donc ce qu’il tient, comme le oui.",
      "II.1 Analyse : le bouffon ruine ce qu’il tient"
     ],
     [
@@ -432,19 +428,19 @@
      "II.1 Ce que cette réponse suppose : railler, c’est insulter"
     ],
     [
-     "Cette loi n’est pas une simple politesse : la personne libérale se la donne à elle-même, « à ses propres yeux ».",
+     "Cette loi n’est pas une simple politesse : la personne libérale se la donne à elle-même.",
      "II.2 Fonder la règle : une loi qu’on se donne"
     ],
     [
-     "Elle a pourtant un coût : le rire fait du bien. Selon Spinoza, il « est une pure joie » et, « s’il est sans excès, il est bon par lui-même » ; « seule une superstition triste et rigide interdit de prendre du plaisir » (Éthique, IV, 45, scolie du corollaire 2).",
-     "II.2 Le prix de la règle : le rire est un bien"
+     "Elle a pourtant un coût, car selon Spinoza le rire « est une pure joie » et, « s’il est sans excès, il est bon par lui-même » ; « seule une superstition triste et rigide interdit de prendre du plaisir » (Éthique, IV, 45, scolie du corollaire 2).",
+     "II.2 Un passage : le rire est un bien, à condition d’être sans excès"
     ],
     [
-     "Kant en décrit le ressort : un mouvement qui « favorise la santé » (Critique de la faculté de juger, § 54).",
-     "II.2 Second passage : la cause corporelle de ce bien"
+     "La limite ne disparaît pas, elle change de place : elle tient à l’excès du rire, non à l’objet dont on rit.",
+     "II.2 Analyse : la limite se déplace de l’objet vers la mesure"
     ],
     [
-     "Le non ne tient que si ce qu’il protège vaut plus que ce bien.",
+     "Le non ne tient donc que si ce qu’il protège vaut plus que ce bien.",
      "II.2 Ce que le fondement établit : une condition"
     ],
     [
@@ -456,16 +452,16 @@
      "II.3 Le cas qui l’éprouve : la servante et Thalès"
     ],
     [
-     "Socrate pense pourtant que « la même plaisanterie continue d’être bonne » (Platon, Théétète, 174a-b).",
-     "II.3 Le jugement de Socrate"
+     "Or Socrate, que cette plaisanterie vise, la juge bonne : « la même plaisanterie continue d’être bonne pour tous ceux qui passent leur vie dans la quête du savoir » (Platon, Théétète, 174a-b).",
+     "II.3 Le jugement de Socrate, lui-même visé"
     ],
     [
-     "Le non condamne donc ce que Socrate approuve.",
+     "Tenir à la quête du savoir n’empêche donc pas d’en rire : le non condamne ce que Socrate approuve.",
      "II.3 Ce qu’il ne permet pas : il condamne une bonne plaisanterie"
     ],
     [
-     "Il prive aussi le sage de son remède : « rien ne nous fait tant de bien que le bonnet de bouffon », écrit Nietzsche (Le Gai Savoir, § 107).",
-     "II.3 Second cas : le sage a besoin de rire de lui"
+     "Nietzsche : « rien ne nous fait tant de bien que le bonnet de bouffon », car il faut rire de sa folie pour continuer à tenir à sa sagesse (Le Gai Savoir, § 107).",
+     "II.3 Second cas : tenir à sa sagesse suppose de rire de soi"
     ],
     [
      "Le non, qui voulait protéger le sage, lui ôte ainsi le rire dont sa sagesse a besoin.",
@@ -489,8 +485,8 @@
      "III.1 La proposition : la cible du rire est la gravité"
     ],
     [
-     "Zarathoustra nomme la cible : son diable, « grave, méticuleux, profond, solennel », l’esprit de Pesanteur. « Allons, sus à l’esprit de Pesanteur ! » (Ainsi parlait Zarathoustra, I, « Lire et écrire »).",
-     "III.1 Un passage qui nomme la cible"
+     "Gorgias voulait détruire « le sérieux » des adversaires, non les adversaires ; et Zarathoustra, qui dit que le rire tue, nomme sa victime : l’esprit de Pesanteur, son diable « grave, méticuleux, profond, solennel » (Ainsi parlait Zarathoustra, I, « Lire et écrire »).",
+     "III.1 Relire les passages du début : le rire vise le sérieux, l’attente, la pesanteur"
     ],
     [
      "Thalès l’a montré : on rit de sa chute, et la philosophie continue.",
@@ -501,31 +497,27 @@
      "III.2 Ce que la proposition conserve : le rire atteint, sans ruiner"
     ],
     [
-     "D’où vient alors le tort ?",
+     "D’où vient alors le tort ? Non de l’objet.",
      "III.2 La question qui reste : le critère du tort"
     ],
     [
-     "Non de l’objet.",
-     "III.2 Écarter l’objet comme critère"
+     "Aristote ne mesure pas la raillerie à la peine de la victime, qui peut être susceptible : il veut des « plaisanteries dont un bon juge puisse se réjouir même si elles s’appliquaient à lui-même » (Éthique à Eudème, III, 7).",
+     "III.2 Premier critère : le renversement des places"
     ],
     [
-     "Aristote ne mesure pas la raillerie à la peine de la victime : il veut des « plaisanteries dont un bon juge puisse se réjouir même si elles s’appliquaient à lui-même » (Éthique à Eudème, III, 7).",
-     "III.2 Premier critère : du côté de celui qui reçoit"
-    ],
-    [
-     "Socrate remplit la condition : la plaisanterie, dit-il, vaut « pour tous ceux qui passent leur vie dans la quête du savoir », donc pour lui (Platon, Théétète, 174a-b).",
+     "Socrate le remplit : visé par la plaisanterie, il la trouve bonne.",
      "III.2 Le critère vérifié sur Socrate"
     ],
     [
-     "Spinoza juge du côté de celui qui rit : « le rire, tout comme la plaisanterie, est une pure joie », la moquerie un affect mauvais (Éthique, IV, 45, scolie du corollaire 2).",
-     "III.2 Second critère : du côté de celui qui rit"
+     "Spinoza regarde du côté de celui qui rit : la moquerie est « la joie née de ce que nous imaginons qu’il y a quelque chose que nous méprisons dans une chose que nous haïssons », et « nous nions d’elle l’existence » ; le rire, lui, « est une pure joie » (Éthique, III, définition des affects XI ; IV, 45).",
+     "III.2 Second critère : la moquerie nie la chose, le rire pur non"
     ],
     [
-     "Les deux critères se rejoignent : rire de quelqu’un qui ne peut pas s’y reconnaître, c’est le mépriser, et le mépris n’est plus une pure joie.",
-     "III.2 Réunir les deux critères"
+     "La moquerie ruine donc la chose, en imagination ; le rire pur ne la ruine pas.",
+     "III.2 Réunir les deux critères : où le rire ruine, où il ne ruine pas"
     ],
     [
-     "Le rire fait donc du tort quand il vise quelqu’un qui ne peut pas s’y reconnaître : c’est ce que nous appelions le manque de tact : railler sans que la personne visée puisse l’entendre.",
+     "Mépriser, c’est refuser à l’autre la place du juge : le rire fait donc du tort quand il vise quelqu’un qui, même bon juge, ne pourrait pas s’y reconnaître. C’est ce que nous appelions le manque de tact.",
      "III.2 Le critère : le tort, c’est le manque de tact"
     ],
     [
@@ -533,7 +525,7 @@
      "III.2 Le critère appliqué à la scène"
     ],
     [
-     "Appelons humour ce rire de soi, où celui qui rit est aussi celui dont on rit : le critère y est satisfait d’avance.",
+     "Appelons humour ce rire de soi, où le critère est satisfait d’avance.",
      "III.2 Ce qu’il permet de nommer : l’humour"
     ],
     [
@@ -541,19 +533,15 @@
      "III.3 Le reste : un rire que le critère condamne"
     ],
     [
-     "Hobbes en donne la théorie : le rire est une gloire soudaine, tirée de la faiblesse des autres (Léviathan, I, 6).",
-     "III.3 Le cas type : le rire cruel d’inversion"
-    ],
-    [
-     "Rosset en trouve la scène dans le naufrage du Titanic : un navire « ultra-moderne », des vigies qui signalent l’iceberg « aussitôt après » le choc.",
-     "III.3 Le cas : le Titanic de Rosset"
+     "C’est la moquerie de Spinoza à l’état pur, et Rosset en trouve la scène dans le naufrage du Titanic : un navire « ultra-moderne », des vigies qui signalent l’iceberg « aussitôt après » le choc, une raison qui arrive après coup.",
+     "III.3 Le cas type : le rire cruel d’inversion, la scène du Titanic"
     ],
     [
      "Mais la source du rire est l’engloutissement lui-même, « extermination sans restes » (Logique du pire, ch. IV).",
      "III.3 Le reste : la source du rire est l’engloutissement"
     ],
     [
-     "Thalès se relève de son puits ; ici la prétention d’une raison qui avait tout prévu s’engloutit sans rien laisser debout, et ce sens qui disparaît « possède en lui-même […] une vertu comique ».",
+     "Thalès se relève de son puits ; ici une raison qui avait tout prévu s’engloutit sans rien laisser debout, et ce sens qui disparaît « possède en lui-même […] une vertu comique ».",
      "III.3 Le reste, ce qui le distingue du cas de Thalès"
     ],
     [
