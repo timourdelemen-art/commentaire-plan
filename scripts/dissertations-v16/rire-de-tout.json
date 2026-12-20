@@ -5,47 +5,47 @@
  "page": "philosophie-dissertation-rire-de-tout.html",
  "origine": "Sujet de concours : oral de philosophie de l’ENS Ulm (sujet proposé en 2017, 2019 et 2022).",
  "fiche": {
-  "operateur": "possibilité (« peut-on ») à deux sens : le rire peut-il atteindre n’importe quoi (le fait), et le peut-il en restant ce qu’il est, un rire que l’on partage (le droit) ?",
-  "sens": "rire : réaction à un écart entre une attente et ce qui arrive ; il est libre (aucune chose n’est trop sérieuse pour lui) et il se partage (on rit avec, non seulement de). tout : toute chose, y compris celles qui blessent. détruire : ôter à une chose son existence, non seulement sa pose.",
+  "operateur": "possibilité (« peut-on ») à deux sens : le rire peut-il atteindre n’importe quoi (le fait), et le peut-il sans insulter (le droit) ?",
+  "sens": "rire : réaction à un écart entre une attente et ce qui arrive ; il peut plaisanter ou blesser. tout : toute chose, y compris celles qui comptent. plaisanterie : rire dont celui qu’on vise peut voir l’écart ; blessure : rire dont il ne le voit pas.",
   "substitutions_interdites": "rire ≠ se moquer ; rire de ≠ détruire ; tout ≠ n’importe quel moyen.",
   "verrou": "Oui : établir que rien ne rend le rire impossible par son objet. Non : établir qu’un rire qui atteint ce qui blesse cesse de se partager. Glissements interdits : de « le rire touche » à « le rire détruit » ; de « rien ne l’arrête » à « rien ne le justifie ».",
   "trois_reponses": "Spontanée : oui, on peut rire de tout. Contraire : non, on épargne ce qui blesse pour rester partagé. Conciliation : rire de tout, mais avec tact.",
   "conciliation_1_8bis": "Partage entre objets et manières. Elle hésite sur le rire de Rosset, qui ne vise personne et n’a pas d’objet épargnable : le tact ne s’y applique pas.",
   "brouillon": {
    "a": "Oui : le rire naît d’un écart, sans objet nommé ; rien n’y échappe.",
-   "b": "Non : rire d’une chose qui blesse, c’est insulter, et l’on ne partage pas une insulte.",
-   "c": "Il faut examiner ce que le rire retire à une chose : sa pose ou son existence.",
-   "d": "Le rire retire à la chose sa prétention d’être intouchable, non la chose elle-même ; il reste partagé si la cible peut prendre le même recul.",
+   "b": "Non : rire d’une chose qui compte, c’est l’insulter, et l’on n’insulte pas ce qui compte.",
+   "c": "Il faut examiner ce qui fait qu’un même rire plaisante ou blesse, si ce n’est pas l’objet.",
+   "d": "Le rire retire à la chose sa pose ; il plaisante si la cible peut prendre le même recul.",
    "e": "Reste le rire dont la cible ne peut pas se reconnaître, et que le critère ne fait pas taire."
   },
-  "A": "On peut rire de tout : le rire est libre, il naît d’un écart entre une attente et ce qui arrive, sans objet nommé.",
+  "A": "On peut rire de tout : le rire naît d’un écart entre une attente et ce qui arrive, sans objet nommé.",
   "FA": "Fait et définition (I.1-I.2). 1. Les interdits du rire supposent qu’il peut atteindre n’importe qui. 2. La définition du rire parle d’une attente, jamais d’un objet. 3. Aucun objet n’échappe.",
   "XA": "Aucun objet n’échappe par lui-même au rire.",
-  "YA": "Que rire de tout laisse intact le partage du rire.",
-  "ZA": "FA ne garde que la liberté du rire : rire de tout fait des cibles, non des convives, et le rire cesse de se partager.",
+  "YA": "Que rire de tout distingue la plaisanterie de ce qui frappe.",
+  "ZA": "FA ne nomme aucun objet : rien dans l’objet ne distingue plus le rire qui plaisante de celui qui frappe (Gorgias, Zarathoustra).",
   "type_LA": "portée insuffisante",
-  "LA": "S’il en était ainsi, rire de tout ne se partagerait plus : il ne resterait que des rieurs et des victimes, et la déception de Cioran ne s’offrirait plus à personne.",
+  "LA": "S’il en était ainsi, rire de tout ne distinguerait plus plaisanter de frapper, et les deux femmes de Notre-Dame auraient raison de fuir.",
   "six_LA": "Mesure : XA écrit. Filiation : prémisse 3 (aucun objet n’échappe). Meilleur cas : Gorgias et le rire qui tue de Nietzsche. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
-  "T1": "Nous avons établi que rien n’échappe au rire par son objet ; mais un rire qui atteint tout cesse de se partager, donc on peut devoir l’arrêter où il blesse (W : le partage).",
-  "B": "Il faut épargner ce qui blesse : rire d’une chose, c’est insulter ceux qui y tiennent, et l’on ne partage pas une insulte. B conserve XA.",
-  "FB": "Règle (II.1-II.2). 1. Railler, c’est insulter (Aristote). 2. On ne partage pas une insulte. 3. La loi qu’on se donne protège ce qui compte.",
-  "XB": "Rire d’une chose qui blesse, c’est insulter ; on s’interdit de rire ainsi pour rester partagé.",
-  "YB": "Que cette interdiction ne coûte pas au rire sa liberté.",
-  "ZB": "FB applique la loi jusqu’au bout : Socrate approuve la plaisanterie sur Thalès ; le sage a besoin de rire de lui, donc le rire perd sa liberté.",
+  "T1": "Nous avons établi que rien n’échappe au rire par son objet ; mais le même rire peut plaisanter ou frapper, donc on peut devoir l’arrêter où il blesse (W : ce qui fait la blessure).",
+  "B": "Il faut épargner ce qui blesse : rire d’une chose, c’est l’insulter, et l’on n’insulte pas ce qui compte. B conserve XA.",
+  "FB": "Règle (II.1-II.2). 1. Railler, c’est insulter (Aristote). 2. On n’insulte pas ce qui compte. 3. La loi qu’on se donne protège ce qui compte.",
+  "XB": "Rire d’une chose qui compte, c’est l’insulter ; on s’interdit de l’insulter.",
+  "YB": "Que cette interdiction dise ce qui sépare la plaisanterie de l’insulte sans condamner Thalès.",
+  "ZB": "FB applique la loi jusqu’au bout : Socrate approuve la plaisanterie sur Thalès ; le sage a besoin de rire de lui.",
   "type_LB": "portée insuffisante",
   "LB": "Cette règle, qui voulait protéger le sage, lui ôte le rire dont sa sagesse a besoin.",
   "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
-  "T2": "Bilan : XA, XB. ρ : XA dit que le rire peut tout atteindre, XB qu’il doit épargner ce qui blesse pour rester partagé ; tous deux supposent que le partage exige d’épargner. D : le partage n’exige que de laisser à la cible un recul qu’elle peut prendre ; il faut dire quand il manque.",
+  "T2": "Bilan : XA, XB. ρ : XA dit que rien dans l’objet ne limite le rire, XB que l’objet blessé décide de l’insulte ; tous deux cherchent la limite dans l’objet. D : ce qui sépare la plaisanterie de la blessure n’est pas l’objet ; il faut dire où il est.",
   "epreuves": "1. Contre-exemple : le bouffon, avec qui personne ne rit plus. 2. Meilleur cas : Thalès. 3. Cumul : « rire avec tact » échoue sur le rire de Rosset. 4. Antériorité : Aristote juge le rire du côté de celui qui le reçoit.",
-  "soupcon_aporie": "indice examiné : les deux réponses sauvent chacune une exigence du rire (sa liberté, son partage) en perdant l’autre ; maintenu comme chiasme ; III desserre la clause « même rapport » : le rire reste libre et partagé quand la cible peut prendre le même recul.",
+  "soupcon_aporie": "indice examiné : les deux réponses cherchent la limite du rire dans l’objet ; maintenu comme présupposé commun ; III la déplace vers le recul de celui qui rit.",
   "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
   "dictionnaire": "non consulté.",
-  "phrase_mouvement": "A, parce que le rire naît d’un écart sans objet nommé, établit qu’on peut rire de tout ; mais ce rire n’a plus que des cibles et ne se partage plus. B, parce que railler, c’est insulter, établit qu’on épargne ce qui blesse ; mais la loi condamne Thalès et prive le sage de son rire. Il reste à dire à quelle condition le rire atteint tout et reste partagé.",
-  "probleme_directeur": "Peut-on rire de tout, si le rire doit à la fois tout atteindre et se partager ?",
-  "problematique": "Le rire n’atteint-il tout qu’en renonçant à être partagé, ou ne se partage-t-il qu’en renonçant à tout atteindre ?",
-  "forme_problematique": "Chiasme : le rire est libre et partagé ; « tout atteindre » sauve la liberté et perd le partage, « se partager » sauve le partage et perd la liberté. Une seule question à deux branches, sans « si ».",
-  "critere": "Sur le rire du Titanic chez Rosset, une solution devra dire si l’on peut rire de tout, conserver que le rire atteint tout et qu’il se partage, et dire ce qu’il laisse sans réponse.",
-  "contrainte_scene": "montrer un rire qui porte sur une chose grave et qui s’offre pourtant à être partagé.",
+  "phrase_mouvement": "A, parce que le rire naît d’un écart sans objet nommé, établit qu’on peut rire de tout ; mais rien dans l’objet ne distingue alors la plaisanterie de ce qui frappe. B, parce que railler, c’est insulter, établit qu’on épargne ce qui blesse ; mais la loi condamne Thalès et prive le sage de son rire. Or les deux cherchent la limite dans l’objet ; il reste à dire où elle est.",
+  "probleme_directeur": "Peut-on rire de tout, si aucun objet n’échappe au rire et si le même rire peut plaire à l’un et blesser l’autre ?",
+  "problematique": "Si aucun objet n’échappe au rire, peut-on rire de tout, quand les mêmes mots font rire l’un et blessent l’autre ?",
+  "forme_problematique": "G1 (acquis et reste). Reconstruction : « aucun objet n’échappe » est XA ; « peut-on rire de tout » garde l’opérateur ; « les mêmes mots font rire l’un et blessent l’autre » est le reste que XA ne permet pas de dire (LA, XB, ρ, D).",
+  "critere": "Sur le cas des deux femmes de Notre-Dame, une solution devra dire si l’on peut rire de tout, conserver que rien n’échappe au rire et que l’on n’insulte pas ce qui compte, et dire ce qui sépare la plaisanterie de la blessure.",
+  "contrainte_scene": "montrer un rire qui porte sur ce qui compte, et qui fait rire l’un tout en effrayant l’autre.",
   "III": {
    "operation": "abolition partielle d’une composante de Π (rire d’une chose, c’est la détruire) ; critère de frontière (le tort tient au recul confisqué, donc au manque de tact) ; reste (le rire dont la cible est exclue).",
    "III1": "Rire d’une chose ne la détruit pas : il lui retire sa pose, sa prétention d’être intouchable (la cible est la gravité).",
@@ -77,15 +77,15 @@
    }
   ],
   "generateur": "figure : le critère ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B1 ; annonce N1.",
-  "scene": "Cioran, La Chute dans le temps, « L’Arbre de vie » : l’éloge d’un échec « magistral » et l’invitation « Partageons ». Verdict : homologue. Retour : le rire qui atteint l’homme sans le défaire et que le lecteur peut partager.",
+  "scene": "Cioran, Cahiers, 1969 (13 septembre) : « Il n’y a pas de Notre-Dame. » Verdict : homologue. Retour : la même phrase fait rire le lecteur et fuir les deux femmes.",
   "statut": {
-   "problematique": "refaite le 20 décembre 2026 sur le chiasme libre/partagé ; audit critère par critère (test du gant) réalisé",
+   "problematique": "refaite le 20 décembre 2026 selon G1 (V16) ; sélection par six épreuves éliminatoires parmi sept candidates",
    "copie": "révision argumentée I-II-III — audit contradictoire encore requis"
   },
   "ouvertures_de_pensee": {
-   "I": "Le rire naît d’un écart : on peut rire de tout objet.",
-   "II": "Rire de ce qui blesse, c’est insulter : on s’en abstient pour que le rire reste partagé.",
-   "III": "Le rire retire à une chose sa prétention d’être intouchable sans la détruire, et reste partagé si la cible peut prendre le même recul ; reste un rire dont la cible ne peut pas se reconnaître.",
+   "I": "Le rire naît d’un écart : aucun objet n’y échappe, pas même Notre-Dame.",
+   "II": "Rire d’une chose qui compte, c’est l’insulter : on s’arrête où l’on blesse.",
+   "III": "Le rire retire à une chose sa pose, non son existence ; il plaisante si la cible peut prendre le même recul, et blesse sinon ; reste un rire qui ne laisse aucune place à la cible.",
    "statut": "Test V1.1 : possibilité construite, justification, coût et reste explicités."
   }
  },
@@ -99,16 +99,6 @@
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
    "fonction": "I.1 : montrer que le rire est surveillé, donc possible même pour les meilleurs."
-  },
-  {
-   "texte": "là où l’on trouve rire et gaieté, la pensée ne vaut rien",
-   "auteur": "Friedrich Nietzsche",
-   "oeuvre": "Le Gai Savoir",
-   "lieu": "§ 327",
-   "edition": "Nietzsche, Œuvres complètes, Flammarion (édition numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "I.1 : le préjugé du sérieux, qui garde le rire comme un danger pour la pensée."
   },
   {
    "texte": "le rire est un affect procédant de la manière dont la tension d’une attente se trouve soudain réduite à néant",
@@ -211,16 +201,6 @@
    "fonction": "III.3 : l’engloutissement comme source du rire."
   },
   {
-   "texte": "Partageons sa déception sans renchérir sur elle, sans tomber dans le dégoût",
-   "auteur": "Emil Cioran",
-   "oeuvre": "La Chute dans le temps",
-   "lieu": "« L’Arbre de vie »",
-   "edition": "Cioran, La Chute dans le temps, Gallimard (édition numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "Introduction et conclusion : la scène qui fait rire d’une déchéance et offre de la partager."
-  },
-  {
    "texte": "vue de loin, la vie n’a rien de tragique, elle n’est tragique que de près, regardée dans le détail. La vue d’ensemble la rend inutile et comique",
    "auteur": "Emil Cioran",
    "oeuvre": "Cahiers",
@@ -238,7 +218,7 @@
    "edition": "Cioran, Cahiers 1957-1972, Gallimard (édition numérique de la bibliothèque) ; pagination papier à confirmer",
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
-   "fonction": "III.2 : voir sans que l’on défasse ; le recul de la cible même."
+   "fonction": "III.2 : voir sans que l’on défasse ; le recul pris sur soi."
   },
   {
    "texte": "Rien n’est plus malhonnête et plus bête que d’exploiter l’auto-ironie d’un… autre, et d’en tirer avantage pour l’écraser",
@@ -329,6 +309,36 @@
    "verification": "allemand : « eigentlich die Realität abweist und einer Illusion dient » ; traduction à valider",
    "regime": "traduction personnelle d’une phrase allemande vérifiée",
    "fonction": "III.2 : l’illusion du recul solitaire, que le partage vérifie."
+  },
+  {
+   "auteur": "Emil Cioran",
+   "oeuvre": "Cahiers",
+   "edition": "Cioran, Cahiers 1957-1972, Gallimard (édition numérique de la bibliothèque) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque (année donnée par le bloc annuel ; date à confirmer sur l’édition papier)",
+   "regime": "citation littérale",
+   "texte": "Il n’y a pas de Notre-Dame. Cela fait vingt ans que je suis à Paris, et, si elle existait, j’aurais pu tout de même la voir.",
+   "lieu": "1969, 13 septembre",
+   "fonction": "Introduction et conclusion : la scène qui fait rire du plus respecté et qui effraie ceux qui ne voient pas l’écart."
+  },
+  {
+   "auteur": "Emil Cioran",
+   "oeuvre": "Cahiers",
+   "edition": "Cioran, Cahiers 1957-1972, Gallimard (édition numérique de la bibliothèque) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque (année donnée par le bloc annuel ; date à confirmer sur l’édition papier)",
+   "regime": "citation littérale",
+   "texte": "sous le coup de la plus vive terreur",
+   "lieu": "1969, 13 septembre",
+   "fonction": "Introduction : l’effet sur les deux femmes."
+  },
+  {
+   "auteur": "Emil Cioran",
+   "oeuvre": "Cahiers",
+   "edition": "Cioran, Cahiers 1957-1972, Gallimard (édition numérique de la bibliothèque) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque (année donnée par le bloc annuel ; date à confirmer sur l’édition papier)",
+   "regime": "citation littérale",
+   "texte": "se moquer de la moquerie, et ainsi de suite",
+   "lieu": "1969, 25 mai",
+   "fonction": "III.3 : un rire sans terrain scie sa propre branche."
   }
  ],
  "copy": [
@@ -336,35 +346,35 @@
    "INTRODUCTION",
    [
     [
-     "Cioran écrit : « Œuvre d’un virtuose du fiasco, l’homme a été raté sans doute, mais raté magistralement. […] Partageons sa déception sans renchérir sur elle, sans tomber dans le dégoût […] ».",
+     "Cioran raconte que deux étrangères lui demandent où se trouve Notre-Dame. « Il n’y a pas de Notre-Dame. Cela fait vingt ans que je suis à Paris, et, si elle existait, j’aurais pu tout de même la voir. » Elles s’éloignent « sous le coup de la plus vive terreur » (Cahiers, 1969).",
      "Introduction · la scène"
     ],
     [
-     "On rit, et pourtant il s’agit de la déchéance de l’homme.",
-     "Introduction · ce que la scène fait voir : un rire sur un sujet grave"
+     "On rit, et pourtant c’est Notre-Dame, que tout Paris respecte, qui est niée.",
+     "Introduction · ce que la scène fait voir : un rire sur ce qui compte"
     ],
     [
-     "Ce qui fait rire, c’est l’écart : on attendait un réquisitoire, on trouve l’éloge d’un échec « magistral » et une déception partagée sans renchérir.",
+     "Ce qui fait rire, c’est l’écart : on attendait une indication, on trouve un raisonnement d’une logique parfaite et d’une absurdité totale.",
      "Introduction · analyse de la scène : le rire naît d’un écart"
     ],
     [
-     "Si la déchéance même de l’homme peut faire rire, rien ne semble à l’abri : on peut rire de tout.",
+     "Si Notre-Dame elle-même n’échappe pas au rire, aucun objet n’y échappe : on peut rire de tout.",
      "Introduction · première réponse et sa raison"
     ],
     [
-     "Mais ce rire se partage : Cioran dit « Partageons », et n’y réussit qu’en s’arrêtant avant de « renchérir ».",
-     "Introduction · analyse de la scène : le rire se partage"
+     "Mais les mêmes mots font rire le lecteur et terrifient les deux femmes : l’objet est le même, l’effet change.",
+     "Introduction · analyse de la scène : le même rire plaisante ou blesse"
     ],
     [
-     "Le rire semble donc devoir choisir : tout atteindre, ou rester partagé.",
+     "Rien, dans l’objet, ne semble donc distinguer la plaisanterie de ce qui blesse.",
      "Introduction · la tension entre les deux réponses"
     ],
     [
-     "Le rire n’atteint-il tout qu’en renonçant à être partagé, ou ne se partage-t-il qu’en renonçant à tout atteindre ?",
+     "Si aucun objet n’échappe au rire, peut-on rire de tout, quand les mêmes mots font rire l’un et blessent l’autre ?",
      "Introduction · la problématique : une seule question"
     ],
     [
-     "Nous verrons d’abord que rien ne semble échapper au rire, puis qu’il paraît devoir épargner ce qui blesse pour rester partagé, enfin à quelle condition il peut faire les deux.",
+     "Nous verrons d’abord que rien n’échappe au rire, puis qu’il doit s’arrêter où il blesse, enfin ce qui fait d’un même rire une plaisanterie ou une blessure.",
      "Introduction · l’annonce"
     ]
    ]
@@ -377,7 +387,7 @@
      "I.1 Ouvrir la première réponse : on accorde d’abord l’objection"
     ],
     [
-     "Platon juge « inacceptable de représenter des hommes de grande valeur incapables de résister au rire » (République, III, 388e-389a) ; Nietzsche en nomme le préjugé : « là où l’on trouve rire et gaieté, la pensée ne vaut rien » (Le Gai Savoir, § 327).",
+     "Platon juge « inacceptable de représenter des hommes de grande valeur incapables de résister au rire » (République, III, 388e-389a).",
      "I.1 Deux passages qui montrent que le rire est surveillé"
     ],
     [
@@ -405,23 +415,23 @@
      "I.2 Ce que le fondement établit : aucun objet n’échappe"
     ],
     [
-     "Mais rire de tout semble rompre ce qui fait un rire : qu’il se partage.",
+     "Mais rire de tout semble laisser le rire sans frein.",
      "I.3 Éprouver le fondement : le manque"
     ],
     [
      "Aristote approuve le mot de Gorgias, selon lequel il faut « détruire le sérieux des adversaires par le rire » (Rhétorique, III, 18) : ce rire a des cibles, non des convives.",
-     "I.3 Ce qu’il ne permet pas : le rire se partage"
+     "I.3 Ce qu’il ne permet pas : le rire peut viser"
     ],
     [
      "Or Zarathoustra semble lui donner pour office de tuer : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I, « Lire et écrire »).",
      "I.3 Le cas qui le montre : un rire qui tue"
     ],
     [
-     "S’il en était ainsi, rire de tout ne se partagerait plus : il ne resterait que des rieurs et des victimes, et la déception de Cioran ne s’offrirait plus à personne.",
+     "S’il en était ainsi, rire de tout ne distinguerait plus plaisanter de frapper, et les deux femmes de Notre-Dame auraient raison de fuir.",
      "I.3 La portée et le manque du premier fondement"
     ],
     [
-     "Faut-il donc que le rire s’arrête où il blesse, pour rester partagé ?",
+     "Faut-il donc arrêter le rire là où il blesse, quitte à ne plus rire de tout ?",
      "Transition · Le nouveau travail que la difficulté rend nécessaire"
     ]
    ]
@@ -430,7 +440,7 @@
    "II. LE RIRE ÉPARGNE CE QUI BLESSE",
    [
     [
-     "Si le rire doit se partager, il doit s’arrêter où il blesse.",
+     "Si le rire peut frapper, il doit s’arrêter où il blesse.",
      "II.1 Ouvrir la seconde réponse : épargner ce qui blesse"
     ],
     [
@@ -446,7 +456,7 @@
      "II.1 Analyse : le bouffon perd le partage"
     ],
     [
-     "Cette règle repose ainsi sur une idée : rire d’une chose, c’est insulter ceux qui y tiennent, et l’on ne partage pas une insulte.",
+     "Cette règle repose ainsi sur une idée : rire d’une chose, c’est l’insulter, et l’on n’insulte pas ce qui compte.",
      "II.1 Ce que cette réponse suppose : railler, c’est insulter"
     ],
     [
@@ -478,7 +488,7 @@
      "II.3 La portée et le manque du second fondement"
     ],
     [
-     "Mais le rire peut-il tout atteindre sans scier la branche où l’on rit à plusieurs ?",
+     "Mais qu’est-ce qui sépare alors Thalès, dont on peut rire, des deux femmes de Notre-Dame, que le rire a fait fuir ?",
      "Transition · Le nouveau travail que la difficulté rend nécessaire"
     ]
    ]
@@ -543,15 +553,11 @@
      "III.2 Le ressort appliqué : le crachat vu de loin"
     ],
     [
-     "Il rit de l’homme dont il fait partie : le recul est celui de la cible même.",
-     "III.2 Le recul de la cible : Cioran rit de lui-même"
-    ],
-    [
      "Le tort commence quand le recul d’un autre sert à l’écraser : « Rien n’est plus malhonnête et plus bête que d’exploiter l’auto-ironie d’un… autre, et d’en tirer avantage pour l’écraser » (Cahiers, 1969).",
      "III.2 Le critère : le tort, quand le recul est confisqué"
     ],
     [
-     "Se moquer, c’est refuser à l’autre ce recul. C’est ce que nous appelions le manque de tact. Tant que la cible peut y entrer, le rire atteint tout et reste partagé.",
+     "Se moquer, c’est refuser à l’autre ce recul : c’est le manque de tact. Les deux femmes de Notre-Dame ne l’avaient pas : elles n’ont pu entrer dans l’écart, et ce qui nous fait rire les a effrayées.",
      "III.2 Le critère : le tort, c’est le manque de tact"
     ],
     [
@@ -575,7 +581,7 @@
      "III.3 Le reste : la source du rire est l’engloutissement"
     ],
     [
-     "Thalès se relève de son puits ; ici le sens s’engloutit « en un seul coup et une fois pour toutes », « plus rien n’est à dire », et le rire « tourne naturellement court » : il scie la branche qui le porte.",
+     "Ici le sens s’engloutit « en un seul coup et une fois pour toutes », « plus rien n’est à dire », et le rire « tourne naturellement court » : il scie la branche qui le porte. Cioran le dit de lui-même : « se moquer de la moquerie, et ainsi de suite » (Cahiers, 1969).",
      "III.3 Le reste : le rire qui scie sa branche"
     ],
     [
@@ -583,7 +589,7 @@
      "III.3 Le reste : un tort que le rire survit"
     ],
     [
-     "Ici seulement, le rire laisse la cible dehors pour toujours : il peut donc tout atteindre, mais pas toujours en restant partagé.",
+     "Ici seulement, le rire laisse la cible dehors pour toujours : il peut donc tout atteindre, mais pas toujours en restant une plaisanterie.",
      "III.3 Le reste : le seul cas où le rire n’est plus partagé"
     ]
    ]
@@ -592,11 +598,11 @@
    "CONCLUSION",
    [
     [
-     "On peut rire de tout, à une condition : que celui qui rit garde un recul que la cible peut prendre aussi. Le rire n’ôte alors à la chose que sa pose et il reste partagé ; il ne fait du tort qu’à qui ne peut pas s’y reconnaître.",
+     "On peut rire de tout, à une condition : que celui qui rit garde un recul que la cible peut prendre aussi. Alors la même phrase fait rire sans blesser ; elle ne fait du tort qu’à qui ne peut pas s’y reconnaître.",
      "Conclusion · la réponse, avec l’opérateur"
     ],
     [
-     "Cioran, déçu de l’homme, en rit sans le défaire, et nous invite à partager sa déception.",
+     "Cioran n’avait pas donné cette clef aux deux femmes de Notre-Dame : sa phrase les a fait fuir, et nous fait rire.",
      "Conclusion · retour à la scène"
     ],
     [
