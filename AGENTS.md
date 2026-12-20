@@ -137,6 +137,7 @@ Format : date · ce qui s’est passé · la règle qui en découle. Proposez un
 - 2026-10-26 · La banque `philosophie-explication.html`, complétée à la main, perdait trois annales au déploiement, qui la régénère. · Une page produite par un générateur appelé dans `netlify.toml` se corrige dans ce générateur, jamais dans le HTML.
 - 2026-10-26 · Un script ponctuel a écrit une liste Python (`['<section…']`) dans trois pages du brevet, visible des élèves pendant des semaines · Après tout script qui écrit du HTML, relire le rendu de chaque page touchée (texte visible), pas seulement le code.
 - 2026-10-26 · Dans le menu Philosophie, « Dissertation » ouvrait l’accueil (avec le choix des deux épreuves), « Explication » sa propre page · Chaque entrée d’un menu ouvre la page de cette entrée, jamais un accueil qui repropose le choix ; les entrées sœurs d’un même menu mènent à des pages de même nature.
+- 2026-12-20 · Les corrigés des dix dissertations 2026 affichaient aux élèves des notations internes (« B conserve XA », « (1) retenu »), et les consignes donnaient d’avance les attentes, les réponses et les mots de la problématique. · Faire chaque exercice comme un élève avant de publier ; le contrôle `check-dissertations-exercices` refuse désormais ces notations et les consignes qui recopient la problématique.
 
 ## 7. Décisions du propriétaire
 
