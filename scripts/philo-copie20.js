@@ -51,9 +51,9 @@ const renderCopy=(d,tag)=>d.map(([heading,sentences])=>{
   return block(heading,body,tag)+bridge;
 }).join('');
 
-// Exercice relié à la copie : retrouver les possibilités découvertes avant de lire leur formulation.
+// Exercice relié à la copie : dire ce que chaque partie permet de penser, avant de lire la formulation de la copie.
 function openingExercise(copy, key) {
-  const names = ['Première partie', 'Deuxième partie', 'Troisième partie'];
+  const names = ['Partie I', 'Partie II', 'Partie III'];
   const discovered = names.map((name, i) => {
     const P = ['I','II','III'][i];
     const proofs = (copy[i+1]?.[1] || []).filter(([, fn]) => fn.startsWith(P+'.2'));
@@ -61,19 +61,28 @@ function openingExercise(copy, key) {
     return {name, text:pair?.[0] || ''};
   });
   if (discovered.some(d => !d.text)) throw new Error('Acquis non retrouvé dans la copie : ' + key);
+  const questions = [1,2].map(i => (copy[i]?.[1] || []).filter(isTransition).map(([t]) => t)[0] || '');
+  if (questions.some(q => !q)) throw new Error('Transition non retrouvée dans la copie : ' + key);
   const answers = discovered.map(d => '<p><strong>'+esc(d.name)+' :</strong> '+esc(d.text)+'</p>').join('');
+  const qs = '<p><strong>Question entre I et II :</strong> '+esc(questions[0])+'</p><p><strong>Question entre II et III :</strong> '+esc(questions[1])+'</p>';
   return '<section class="offer-band c20-opening-work" id="decouvertes-'+esc(key)+'">'+
-    '<div class="kicker">EXERCICE · PORTÉE DU RAISONNEMENT</div>'+
+    '<div class="kicker">EXERCICE · LIRE UNE COPIE</div>'+
     '<h2>Ce que chaque partie permet de penser</h2>'+
-    '<p>Cachez la copie, puis écrivez vos réponses avant d’ouvrir l’aide.</p>'+
+    '<details class="exercice-reperes"><summary>Le but de cet exercice</summary><div class="boussole" aria-label="Avant de commencer">'+
+    '<p><b>D’où vous partez</b>Vous lisez une copie et vous ne voyez pas ce que chaque partie apporte au raisonnement.</p>'+
+    '<p><b>Ce que vous faites</b>Dire en une phrase ce que chaque partie permet de penser, puis retrouver la question qui mène à la suivante.</p>'+
+    '<p><b>Ce que vous obtenez</b>Le réflexe de lire un plan comme un raisonnement qui avance, partie après partie.</p></div></details>'+
+    '<p>Cachez la copie. Écrivez chaque réponse en une phrase, avant d’ouvrir l’aide.</p>'+
     '<ol>'+
-    '<li>Après la première partie, écrivez en une phrase ce qui devient pensable grâce au raisonnement, sans dépasser ce qu’il prouve.</li>'+
-    '<li>Après la deuxième partie, écrivez en une phrase ce que son fondement permet d’établir et que le premier n’établissait pas.</li>'+
-    '<li>Après la troisième partie, expliquez en une phrase ce que l’opération nouvelle permet précisément de penser et de justifier.</li>'+
-    '<li>Reprenez les fins des parties I et II. Énoncez ce que chaque fondement ne permet pas d’établir, puis le travail distinct qu’appelle la transition.</li>'+
+    '<li>Partie I : qu’est-ce que le raisonnement permet maintenant d’affirmer ?</li>'+
+    '<li>Partie II : que permet-elle d’affirmer que la partie I ne permettait pas ?</li>'+
+    '<li>Partie III : qu’est-ce que cette dernière partie permet de penser que les deux premières ne permettaient pas ?</li>'+
+    '<li>Entre I et II : quelle question la fin de la partie I laisse-t-elle ouverte ?</li>'+
+    '<li>Entre II et III : quelle question la fin de la partie II laisse-t-elle ouverte ?</li>'+
     '</ol>'+
-    '<details><summary>Comparer avec les acquis des trois parties</summary>'+answers+
-    '<p>Vérifiez ensuite : la difficulté finale d’une partie détermine ce que sa preuve ne démontre pas ; la transition formule le travail qui devient nécessaire.</p></details>'+
+    '<details><summary>Un exemple sur un autre sujet</summary><p>Sur « Le travail peut-il rendre libre ? » : après la partie I, on peut affirmer que le travail donne des moyens d’agir ; après la partie II, qu’il peut aussi enfermer dans l’obéissance. Question entre les deux : ces moyens se paient-ils d’une obéissance ?</p></details>'+
+    '<details><summary>Comparer avec la copie</summary>'+answers+qs+
+    '<p>Comparez avec vos phrases. Si l’une affirme plus que la copie ne le montre, reprenez-la. Quand vous avez fini, refaites l’exercice sur une autre copie du site.</p></details>'+
     '</section>';
 }
 
