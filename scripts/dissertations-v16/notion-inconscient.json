@@ -104,6 +104,26 @@
       "verification": "œuvre fournie, passage retrouvé mot pour mot",
       "regime": "citation exacte, transfert justifié : Aristote ne connaît pas l’inconscient ; son critère est emprunté parce qu’il ne demande pas la connaissance des motifs",
       "fonction": "III.1 : donner la forme exacte du critère emprunté ; la III l’établit ensuite sans l’autorité de l’auteur."
+    },
+    {
+      "texte": "se croient libres du fait qu’ils ont conscience de leurs volitions et de leurs aspirations",
+      "auteur": "Baruch Spinoza",
+      "oeuvre": "Éthique",
+      "lieu": "I, appendice",
+      "edition": "Spinoza, Éthique, traduction en édition Flammarion, 2021",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "I.2 : la conscience du vouloir n’est pas celle de ses causes."
+    },
+    {
+      "texte": "ils n’y pensent même pas en rêve, parce qu’ils n’en savent rien",
+      "auteur": "Baruch Spinoza",
+      "oeuvre": "Éthique",
+      "lieu": "I, appendice",
+      "edition": "Spinoza, Éthique, traduction en édition Flammarion, 2021",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "I.2 : les causes du vouloir sont ignorées."
     }
   ],
   "copy": [
@@ -158,6 +178,14 @@
         [
           "Un désir peut orienter mes gestes sans que je le reconnaisse comme le véritable motif de mon choix. Dès lors, dire « je l'ai voulu » ne suffit plus à montrer que je sais pourquoi je l'ai voulu. L'idée d'inconscient fragilise la confiance que je plaçais dans ma bonne conscience.",
           "I.2 Montrer l'opacité possible des mobiles"
+        ],
+        [
+          "Spinoza dit des hommes qu’ils « se croient libres du fait qu’ils ont conscience de leurs volitions et de leurs aspirations », mais que les causes qui les y disposent, « ils n’y pensent même pas en rêve, parce qu’ils n’en savent rien » (Éthique, I, appendice).",
+          "I.2 Un passage : la conscience du vouloir n’est pas celle de ses causes"
+        ],
+        [
+          "Pas même en rêve : après Freud, la formule ne manque pas de sel, et elle dit surtout que sentir qu’on veut n’est pas savoir pourquoi.",
+          "I.2 Analyse : sentir qu’on veut n’est pas savoir pourquoi"
         ],
         [
           "Ce fondement établit que l’idée d’inconscient ruine une conception de la responsabilité fondée sur la transparence de la volonté à elle-même.",
