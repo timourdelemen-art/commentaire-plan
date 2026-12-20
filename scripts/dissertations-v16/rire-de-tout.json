@@ -49,8 +49,8 @@
   "III": {
    "operation": "abolition partielle d’une composante de Π (rire d’une chose tenue, c’est la ruiner) ; critère de frontière (le tort tient au manque de tact) ; reste (le rire sans attendus).",
    "III1": "Rire d’une chose tenue ne la ruine pas : il ruine sa prétention d’être intouchable (la cible est la gravité).",
-   "III2": "Conserve XA et XB ; le critère de tort est du côté de celui qui reçoit et de celui qui rit : le tact. L’humour est le rire de soi.",
-   "III3": "Reste : le rire de Rosset, sans objet visé, que le critère ne juge pas ; son prix : dépenser les attentes dont le rire vit.",
+   "III2": "Conserve XA et XB ; le tort tient à la confiscation du recul (Cioran) : celui qui rit de soi garde la distance, celui qui rit d’un autre peut la lui refuser.",
+   "III3": "Reste : le rire de Rosset, qui ne garde aucun appui (« tourne court ») ; son prix : il scie la branche qui le porte.",
    "tests": "Cas de Thalès (la philosophie continue) ; cas de Cioran (le lecteur s’y reconnaît) ; cas du Titanic (le critère ne tranche pas)."
   },
   "candidats_III": [
@@ -221,56 +221,6 @@
    "fonction": "III.2 : critère du côté de celui qui reçoit."
   },
   {
-   "texte": "est une pure joie",
-   "auteur": "Baruch Spinoza",
-   "oeuvre": "Éthique",
-   "lieu": "IV, 45, scolie du corollaire 2",
-   "edition": "Spinoza, Éthique, traduction en édition Flammarion, 2021",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "II.2 et III.2 : le rire pur est une joie, non une moquerie."
-  },
-  {
-   "texte": "Voir souffrir fait du bien, faire souffrir, plus encore",
-   "auteur": "Friedrich Nietzsche",
-   "oeuvre": "Généalogie de la morale",
-   "lieu": "II, § 6",
-   "edition": "Nietzsche, Œuvres complètes, Flammarion (édition numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "III.3 : l’origine cruelle de la fête et du rire."
-  },
-  {
-   "texte": "Point de fête sans cruauté",
-   "auteur": "Friedrich Nietzsche",
-   "oeuvre": "Généalogie de la morale",
-   "lieu": "II, § 6",
-   "edition": "Nietzsche, Œuvres complètes, Flammarion (édition numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "III.3 : la fête suppose la cruauté."
-  },
-  {
-   "texte": "le plus gai des livres",
-   "auteur": "Friedrich Nietzsche",
-   "oeuvre": "Généalogie de la morale",
-   "lieu": "II, § 6",
-   "edition": "Nietzsche, Œuvres complètes, Flammarion (édition numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "III.3 : ce qui faisait rire hier se lit aujourd’hui avec amertume."
-  },
-  {
-   "texte": "avec un goût amer sur la langue",
-   "auteur": "Friedrich Nietzsche",
-   "oeuvre": "Généalogie de la morale",
-   "lieu": "II, § 6",
-   "edition": "Nietzsche, Œuvres complètes, Flammarion (édition numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "III.3 : la honte a déplacé le rire."
-  },
-  {
    "texte": "Dans vos ruines je me sens à l’abri",
    "auteur": "Samuel Beckett (lettre citée par Cioran)",
    "oeuvre": "Cahiers",
@@ -309,6 +259,76 @@
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
    "fonction": "Introduction et conclusion : la scène qui fait rire d’une déchéance."
+  },
+  {
+   "texte": "vue de loin, la vie n’a rien de tragique, elle n’est tragique que de près, regardée dans le détail. La vue d’ensemble la rend inutile et comique",
+   "auteur": "Emil Cioran",
+   "oeuvre": "Cahiers",
+   "lieu": "1964",
+   "edition": "Cioran, Cahiers 1957-1972, Gallimard (édition numérique de la bibliothèque) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "III.2 : le rire tient au recul."
+  },
+  {
+   "texte": "L’humanité entière me cracherait à la figure, je m’en apercevrais, c’est entendu ; mais je n’en tirerais pas les conséquences",
+   "auteur": "Emil Cioran",
+   "oeuvre": "Cahiers",
+   "lieu": "1968",
+   "edition": "Cioran, Cahiers 1957-1972, Gallimard (édition numérique de la bibliothèque) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "III.2 : voir sans que la ruine suive."
+  },
+  {
+   "texte": "Rien n’est plus malhonnête et plus bête que d’exploiter l’auto-ironie d’un… autre, et d’en tirer avantage pour l’écraser",
+   "auteur": "Emil Cioran",
+   "oeuvre": "Cahiers",
+   "lieu": "1969",
+   "edition": "Cioran, Cahiers 1957-1972, Gallimard (édition numérique de la bibliothèque) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "III.2 : le tort quand le recul est confisqué."
+  },
+  {
+   "texte": "une instance stable qui surnage dans le naufrage de ce qu’elle vient d’engloutir",
+   "auteur": "Clément Rosset",
+   "oeuvre": "Logique du pire",
+   "lieu": "ch. IV",
+   "edition": "Rosset, Logique du pire, PUF (édition numérique de la bibliothèque) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "III.3 : le rire qui garde son appui."
+  },
+  {
+   "texte": "ôte sans rien donner en échange",
+   "auteur": "Clément Rosset",
+   "oeuvre": "Logique du pire",
+   "lieu": "ch. IV",
+   "edition": "Rosset, Logique du pire, PUF (édition numérique de la bibliothèque) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "III.3 : le rire qui ne garde aucun appui."
+  },
+  {
+   "texte": "ne croit pas à l’existence de terrains sûrs où loger le sens",
+   "auteur": "Clément Rosset",
+   "oeuvre": "Logique du pire",
+   "lieu": "ch. IV",
+   "edition": "Rosset, Logique du pire, PUF (édition numérique de la bibliothèque) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "III.3 : le rire qui ne garde aucun appui."
+  },
+  {
+   "texte": "en un seul coup et une fois pour toutes",
+   "auteur": "Clément Rosset",
+   "oeuvre": "Logique du pire",
+   "lieu": "ch. IV",
+   "edition": "Rosset, Logique du pire, PUF (édition numérique de la bibliothèque) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "III.3 : le sens englouti d’un coup."
   }
  ],
  "copy": [
@@ -430,7 +450,7 @@
      "II.1 Ce que cette réponse suppose : railler, c’est insulter"
     ],
     [
-     "Elle a pourtant un coût, car selon Spinoza le rire « est une pure joie » et, « s’il est sans excès, il est bon par lui-même » ; « seule une superstition triste et rigide interdit de prendre du plaisir » (Éthique, IV, 45, scolie du corollaire 2).",
+     "Elle a pourtant un coût, car selon Spinoza le rire, « s’il est sans excès, il est bon par lui-même » ; « seule une superstition triste et rigide interdit de prendre du plaisir » (Éthique, IV, 45, scolie du corollaire 2).",
      "II.2 Un passage : le rire est un bien, à condition d’être sans excès"
     ],
     [
@@ -450,7 +470,7 @@
      "II.3 Le jugement de Socrate, lui-même visé"
     ],
     [
-     "Cette règle condamne donc ce que Socrate approuve : on peut tenir à la quête du savoir et en rire.",
+     "Cette règle condamne donc ce que Socrate approuve.",
      "II.3 Ce qu’il ne permet pas : il condamne une bonne plaisanterie"
     ],
     [
@@ -487,27 +507,39 @@
      "III.2 La question qui reste : le critère du tort"
     ],
     [
-     "Aristote ne mesure pas la raillerie à la peine de la victime : il veut des « plaisanteries dont un bon juge puisse se réjouir même si elles s’appliquaient à lui-même » (Éthique à Eudème, III, 7).",
-     "III.2 Premier critère : le renversement des places"
+     "Cioran en donne le ressort : « vue de loin, la vie n’a rien de tragique, elle n’est tragique que de près, regardée dans le détail. La vue d’ensemble la rend inutile et comique » (Cahiers, 1964).",
+     "III.2 Le ressort du rire : le recul"
     ],
     [
-     "Cioran passe l’épreuve : il vise l’homme, et le lecteur, qui l’est, est invité à partager la déception du Créateur : il peut s’y reconnaître.",
-     "III.2 Le critère appliqué à la scène"
+     "Rire, c’est donc prendre assez de recul pour qu’une chose cesse de blesser sans cesser d’être vue.",
+     "III.2 Ce que dit le ressort : voir sans souffrir"
+    ],
+    [
+     "Il le fait sur lui-même : « L’humanité entière me cracherait à la figure, je m’en apercevrais, c’est entendu ; mais je n’en tirerais pas les conséquences » (Cahiers, 1968).",
+     "III.2 Le ressort appliqué : le crachat vu de loin"
+    ],
+    [
+     "Il voit tout, et la ruine ne suit pas.",
+     "III.2 Ce que le cas établit : voir sans que la ruine suive"
     ],
     [
      "Beckett, qui l’a lu, lui écrit : « Dans vos ruines je me sens à l’abri » (Cahiers, 21 avril 1969).",
      "III.2 Le critère vérifié sur un lecteur réel : Beckett"
     ],
     [
-     "La cible y trouve un toit.",
-     "III.2 Ce que le critère laisse voir : la cible peut s’y abriter"
+     "Le lecteur visé y trouve le même recul.",
+     "III.2 Ce que la lettre établit : le recul se partage"
     ],
     [
-     "Appelons humour ce rire de soi, où celui qui rit est d’avance la cible.",
-     "III.2 Ce qu’il permet de nommer : l’humour"
+     "Aristote ne mesure pas la raillerie à la peine de la victime : il veut des « plaisanteries dont un bon juge puisse se réjouir même si elles s’appliquaient à lui-même » (Éthique à Eudème, III, 7).",
+     "III.2 Premier critère : le renversement des places"
     ],
     [
-     "Se moquer, c’est refuser à l’autre la place du juge : le rire fait donc du tort quand il vise quelqu’un qui, même bon juge, ne pourrait pas s’y reconnaître. C’est ce que nous appelions le manque de tact.",
+     "Le tort commence quand ce recul n’appartient plus à celui qui rit de soi : « Rien n’est plus malhonnête et plus bête que d’exploiter l’auto-ironie d’un… autre, et d’en tirer avantage pour l’écraser » (Cahiers, 1969).",
+     "III.2 Le critère : le tort, quand le recul est confisqué"
+    ],
+    [
+     "Se moquer, c’est refuser à l’autre la place du juge. C’est ce que nous appelions le manque de tact.",
      "III.2 Le critère : le tort, c’est le manque de tact"
     ],
     [
@@ -515,12 +547,12 @@
      "III.3 Le reste : un rire que le critère condamne"
     ],
     [
-     "Nietzsche en donne la généalogie : « Voir souffrir fait du bien, faire souffrir, plus encore », et « Point de fête sans cruauté » (Généalogie de la morale, II, § 6).",
-     "III.3 Le cas type : l’origine du rire cruel"
+     "Rosset distingue deux façons de rire : l’une « va loin », l’autre « tourne court ».",
+     "III.3 Le reste : deux manières de rire"
     ],
     [
-     "Ce qui a changé, c’est la honte : Don Quichotte, jadis « le plus gai des livres », se lit « avec un goût amer sur la langue ».",
-     "III.3 Ce que le temps a changé : la honte, non le rire"
+     "La première garde « une instance stable qui surnage dans le naufrage de ce qu’elle vient d’engloutir », comme Thalès ou Cioran ; la seconde « ôte sans rien donner en échange » et « ne croit pas à l’existence de terrains sûrs où loger le sens ».",
+     "III.3 Le reste : le rire qui garde son appui, et celui qui n’en garde aucun"
     ],
     [
      "Rosset en trouve la scène dans le naufrage du Titanic : un navire « ultra-moderne », des vigies qui signalent l’iceberg « aussitôt après » le choc.",
@@ -531,8 +563,8 @@
      "III.3 Le reste : la source du rire est l’engloutissement"
     ],
     [
-     "Thalès se relève de son puits ; ici une raison qui avait tout prévu s’engloutit, et ce sens qui disparaît « possède en lui-même […] une vertu comique ».",
-     "III.3 Le reste, ce qui le distingue du cas de Thalès"
+     "Thalès se relève de son puits ; ici le sens s’engloutit « en un seul coup et une fois pour toutes », « plus rien n’est à dire », et le rire « tourne naturellement court » : il scie la branche qui le porte.",
+     "III.3 Le reste : le rire qui scie sa branche"
     ],
     [
      "Aristote bornait le ridicule à une laideur « qui n’entraîne ni souffrance ni mort » (Poétique, 5) : les noyés sont hors de sa borne, et l’on rit pourtant.",
@@ -552,7 +584,7 @@
    "CONCLUSION",
    [
     [
-     "Le rire peut s’attaquer à ce à quoi l’on tient sans le ruiner : il ne lui retire que sa prétention d’être intouchable, et il ne fait du tort qu’à qui ne peut pas s’y reconnaître.",
+     "Le rire peut s’attaquer à ce à quoi l’on tient sans le ruiner, tant que celui qui rit garde un recul que la cible peut prendre aussi : il ne retire à la chose que sa prétention d’être intouchable, et il ne fait du tort qu’à qui ne peut pas s’y reconnaître.",
      "Conclusion · la réponse, avec l’opérateur"
     ],
     [
@@ -560,7 +592,7 @@
      "Conclusion · retour à la scène"
     ],
     [
-     "Mais le rire de supériorité, que Rosset pousse jusqu’à l’engloutissement du sens, fait du tort et fait rire quand même : que vaut un critère que le rire peut contourner ?",
+     "Mais le rire qui « tourne court », celui que Rosset trouve au Titanic, ne garde aucun appui et fait rire quand même : que reste-t-il d’un rire qui n’a plus de terrain où loger le sens ?",
      "Conclusion · le reste en question"
     ]
    ]
