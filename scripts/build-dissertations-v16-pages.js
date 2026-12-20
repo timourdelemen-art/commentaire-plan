@@ -21,7 +21,8 @@ function page(d) {
 </head><body><header class="top"></header><main class="wrap">
 <section class="pagehead"><div><div class="kicker">PHILOSOPHIE · DISSERTATION ANNOTÉE</div>
 <h1>« ${esc(title)} »</h1>
-<p class="lede">La copie complète, phrase par phrase. Chaque phrase a sa fonction dans le plan, écrite en marge.</p>
+<p class="lede">La copie complète, phrase par phrase. Chaque phrase a sa fonction dans le plan, écrite en marge.</p>${d.origine ? `
+<p class="lede">${esc(d.origine)}</p>` : ''}
 </div><aside class="side-note"><p><strong>Comment lire ?</strong><br>D’abord avec les fonctions, pour voir comment le devoir avance. Puis sans, pour le lire comme une copie.</p><p><button type="button" class="philo-print c20-toggle" aria-controls="c20-${d.id}">Masquer les fonctions</button></p></aside></section>
 <section class="offer-band" id="corrige"><div class="c20" id="c20-${d.id}">${C.renderCopy(d.copy, 'h2')}</div></section>
 ${C.openingExercise(d.copy,d.id)}
