@@ -24,7 +24,7 @@
   "YA": "Que rire de tout soit sans conséquence.",
   "ZA": "FA suppose une attente : on ne rit que de ce à quoi l’on tient ; rire de tout détruirait ce qui rend le rire possible.",
   "type_LA": "portée insuffisante",
-  "LA": "S’il en était ainsi, rire de tout tuerait aussi la grandeur de l’homme, et l’échec « magistral » ne ferait plus rire : plus d’attente, plus d’écart.",
+  "LA": "S’il en était ainsi, rire de tout tuerait ce à quoi l’on tient, et la déception de Cioran ne ferait plus rire : plus d’attente, plus d’écart.",
   "six_LA": "Mesure : XA écrit. Filiation : prémisse 3 (aucun objet n’échappe). Meilleur cas : le rire qui tue de Nietzsche. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
   "T1": "Nous avons établi que rien n’échappe au rire par son objet ; mais le rire suppose ce qu’il atteint, donc on peut devoir l’épargner (W : ce qu’on tient).",
   "B": "Il faut épargner ce qu’on tient : rire d’une chose, c’est l’insulter. B conserve XA.",
@@ -41,9 +41,9 @@
   "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
   "dictionnaire": "non consulté.",
   "phrase_mouvement": "A, parce que le rire naît d’un écart sans objet nommé, établit qu’on peut rire de tout ; mais il suppose ce à quoi l’on tient. B, parce que railler, c’est insulter, établit qu’on épargne ce qu’on tient ; mais la loi condamne Thalès et le sage. Il reste à dire ce que ruiner veut dire.",
-  "probleme_directeur": "Peut-on rire de tout, si le rire suppose ce qu’il atteint ?",
-  "problematique": "Le rire peut-il tout atteindre sans ruiner ce qui le rend possible ?",
-  "forme_problematique": "G3 (deux acquis en protases). Reconstruction : on part du rire sans objet, on bute sur ce qu’il suppose, on épargne, on bute sur la loi ; la III doit dire ce que ruiner veut dire.",
+  "probleme_directeur": "Peut-on rire de tout, si le rire naît de ce à quoi l’on tient ?",
+  "problematique": "Si le rire naît de ce à quoi l’on tient, peut-il s’y attaquer sans le ruiner ?",
+  "forme_problematique": "G3 (deux acquis en protases). Reconstruction : on part du rire sans objet, né pourtant d’un attachement, on bute sur ce qu’il suppose, on épargne, on bute sur la loi ; la III doit dire ce que ruiner veut dire.",
   "critere": "Sur le rire du Titanic chez Rosset, une solution devra dire si l’on peut rire de tout, conserver que le rire atteint tout et qu’il suppose ce qu’il atteint, et dire ce qu’il laisse sans réponse.",
   "contrainte_scene": "montrer un rire qui porte sur une chose grave, sans la détruire.",
   "III": {
@@ -332,15 +332,15 @@
      "Introduction · première réponse et sa raison"
     ],
     [
-     "Mais l’écart n’existe que si l’on tient encore l’homme pour grand : sans cela, plus d’attente, donc plus de rire.",
-     "Introduction · seconde réponse et sa raison"
+     "Mais cette déception est celle d’un homme qui tient à l’homme : on n’est déçu que de ce à quoi l’on tient.",
+     "Introduction · analyse de la scène : le rire naît d’un attachement"
     ],
     [
-     "Or rire de tout semble devoir ruiner cette grandeur, et avec elle ce dont le rire a besoin.",
+     "Le rire semble donc naître de l’attachement même qu’il met en péril.",
      "Introduction · la tension entre les deux réponses"
     ],
     [
-     "Le rire peut-il tout atteindre sans ruiner ce qui le rend possible ?",
+     "Si le rire naît de ce à quoi l’on tient, peut-il s’y attaquer sans le ruiner ?",
      "Introduction · la problématique : une seule question"
     ],
     [
@@ -397,7 +397,7 @@
      "I.3 Le cas qui le montre : un rire qui tue"
     ],
     [
-     "S’il en était ainsi, rire de tout tuerait aussi la grandeur de l’homme, et l’échec « magistral » ne ferait plus rire : plus d’attente, plus d’écart.",
+     "S’il en était ainsi, rire de tout tuerait ce à quoi l’on tient, et la déception de Cioran ne ferait plus rire : plus d’attente, plus d’écart.",
      "I.3 La portée et le manque du premier fondement"
     ],
     [
@@ -483,7 +483,7 @@
      "III.2 Ce que la proposition conserve : le rire atteint, sans ruiner"
     ],
     [
-     "D’où vient alors le tort ? Non de l’objet.",
+     "D’où vient alors le tort ? Non de l’objet, et l’excès ne dit pas de quoi il est l’excès.",
      "III.2 La question qui reste : le critère du tort"
     ],
     [
@@ -531,7 +531,7 @@
      "III.3 Le reste : la source du rire est l’engloutissement"
     ],
     [
-     "Ici une raison qui avait tout prévu s’engloutit, et ce sens qui disparaît « possède en lui-même […] une vertu comique ».",
+     "Thalès se relève de son puits ; ici une raison qui avait tout prévu s’engloutit, et ce sens qui disparaît « possède en lui-même […] une vertu comique ».",
      "III.3 Le reste, ce qui le distingue du cas de Thalès"
     ],
     [
@@ -552,11 +552,11 @@
    "CONCLUSION",
    [
     [
-     "On peut rire de l’homme jusqu’à sa déchéance sans le défaire : le rire ne lui retire que sa prétention d’être intouchable, et il ne fait du tort qu’à qui ne peut pas s’y reconnaître.",
+     "Le rire peut s’attaquer à ce à quoi l’on tient sans le ruiner : il ne lui retire que sa prétention d’être intouchable, et il ne fait du tort qu’à qui ne peut pas s’y reconnaître.",
      "Conclusion · la réponse, avec l’opérateur"
     ],
     [
-     "Cioran invitait à partager la déception du Créateur sans renchérir : il riait de l’homme en l’invitant à s’y reconnaître.",
+     "Cioran, déçu de l’homme, en rit sans le défaire : il invite le lecteur à partager sa déception, donc à s’y reconnaître.",
      "Conclusion · retour à la scène"
     ],
     [
