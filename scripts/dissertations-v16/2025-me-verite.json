@@ -124,6 +124,26 @@
       "verification": "Passage contrôlé dans le texte intégral des Œuvres complètes : Aristote explique que l’amitié, la haine ou l’intérêt personnel peuvent intervenir dans le jugement du juré ; son plaisir ou son déplaisir personnels obscurcissent alors son discernement de ce qui est vrai. Le fragment cité est littéral.",
       "regime": "citation littérale, fragment bref",
       "fonction": "II.2 : montrer que la vérité d’une preuve ne garantit pas à elle seule les conditions de son accueil ; les intérêts et affects du juge peuvent troubler son jugement."
+    },
+    {
+      "texte": "l’une qui permet de croire sans savoir, et l’autre qui fait connaître",
+      "auteur": "Platon",
+      "oeuvre": "Gorgias",
+      "lieu": "454e",
+      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "II.2 : deux sortes de conviction ; la rhétorique persuade sans faire connaître."
+    },
+    {
+      "texte": "Les convictions sont des ennemis de la vérité plus dangereux que les mensonges",
+      "auteur": "Friedrich Nietzsche",
+      "oeuvre": "Humain, trop humain I",
+      "lieu": "§ 483",
+      "edition": "Nietzsche, Œuvres complètes, Flammarion (édition numérique de la bibliothèque) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "II.3 : la conviction se prend pour la vérité."
     }
   ],
   "copy": [
@@ -217,7 +237,19 @@
           "II.2 La fonder par les faits : vrai et prouvé divergent"
         ],
         [
-          "L'accueil d'une proposition dépend des preuves qu'on possède alors. On peut avoir raison trop tôt et disposer de mauvais arguments ; on peut aussi convaincre avec des raisons séduisantes mais fausses. Aristote remarque que, chez le juré, « l’amitié, la haine ou l’intérêt personnel » peuvent obscurcir le discernement de ce qui est vrai. La valeur d'une preuve ne suffit donc pas à garantir qu'elle sera reçue sans préjugé : il faut aussi examiner les conditions dans lesquelles elle est entendue. L'adhésion ne mesure donc pas directement la vérité.",
+          "L’accueil d’une proposition dépend des preuves qu’on possède alors : on peut avoir raison trop tôt avec de mauvais arguments, et convaincre avec des raisons séduisantes mais fausses.",
+          "II.2 Distinguer la vérité de la persuasion effective"
+        ],
+        [
+          "Platon distingue deux convictions : « l’une qui permet de croire sans savoir, et l’autre qui fait connaître » (Gorgias, 454e).",
+          "II.2 Un passage : deux sortes de conviction"
+        ],
+        [
+          "La rhétorique relève de la première : elle fait croire sans faire connaître. Le vrai peut donc échouer là où une belle erreur réussit.",
+          "II.2 Analyse : persuader n’est pas faire connaître"
+        ],
+        [
+          "Aristote ajoute que, chez le juré, « l’amitié, la haine ou l’intérêt personnel » peuvent obscurcir le discernement : l’adhésion ne mesure donc pas directement la vérité.",
           "II.2 Distinguer la vérité de la persuasion effective"
         ],
         [
@@ -227,6 +259,14 @@
         [
           "Mais elle sépare la conviction de la vérité, et c’est pourtant en montrant le vrai qu’une preuve se distingue d’un argument qui réussit : une démonstration a une autorité qu’un discours habile n’a pas, et cette différence ne vient pas de leur efficacité.",
           "II.3 Ce qu’elle ne permet pas encore, et pourquoi"
+        ],
+        [
+          "Nietzsche pousse le soupçon : « Les convictions sont des ennemis de la vérité plus dangereux que les mensonges » (Humain, trop humain, I, § 483).",
+          "II.3 Un passage : la conviction, ennemie de la vérité"
+        ],
+        [
+          "Un mensonge se démasque ; une conviction se défend, et elle se prend pour la vérité qu’elle remplace.",
+          "II.3 Analyse : on défend une conviction, on démasque un mensonge"
         ],
         [
           "Les ponts engloutis convainquaient aussi bien qu’une preuve ; ils n’en étaient pas une.",

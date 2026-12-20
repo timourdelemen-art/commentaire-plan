@@ -100,11 +100,31 @@
       "texte": "tandis que, lui, il s’imagine qu’il sait quelque chose alors qu’il ne sait rien, moi qui effectivement ne sais rien, je ne vais pas m’imaginer que je sais quelque chose",
       "auteur": "Platon",
       "oeuvre": "Apologie de Socrate",
-      "lieu": "21d",
+      "lieu": "Apologie de Socrate, 21d",
       "edition": "Œuvres complètes, dir. Luc Brisson, Flammarion, 2008",
       "verification": "œuvre fournie, passage retrouvé mot pour mot",
       "regime": "citation exacte",
       "fonction": "II.3 : faire voir une parole qui ne prétend pas savoir ; la limite est démontrée sans elle."
+    },
+    {
+      "texte": "quel que soit le sujet dont il parle, sans lui donner la moindre connaissance de ce sujet, mais par persuasion",
+      "auteur": "Platon",
+      "oeuvre": "Gorgias",
+      "lieu": "458e-459a",
+      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "II.2 : l’orateur persuade sans faire savoir."
+    },
+    {
+      "texte": "il pourrait en fait, parce qu’il ne sait pas, se mettre à chercher avec plaisir",
+      "auteur": "Platon",
+      "oeuvre": "Ménon",
+      "lieu": "84b-c",
+      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "I.2 : l’aveu d’ignorance donne l’envie de chercher."
     }
   ],
   "copy": [
@@ -161,6 +181,14 @@
           "I.2 Montrer comment une hypothèse précède le savoir"
         ],
         [
+          "Socrate le dit du jeune esclave qu’il vient de réduire à l’embarras : « il pourrait en fait, parce qu’il ne sait pas, se mettre à chercher avec plaisir » (Ménon, 84b-c).",
+          "I.2 Un passage : ne pas savoir donne l’envie de chercher"
+        ],
+        [
+          "Savoir qu’on ne sait pas devient la raison de chercher : une parole sans savoir, qui le dit, ouvre l’enquête au lieu de la fermer.",
+          "I.2 Analyse : l’aveu d’ignorance ouvre l’enquête"
+        ],
+        [
           "Ce fondement établit qu’on peut parler de manière sensée de ce qu’on ne sait pas.",
           "I.3 L’éprouver : ce qu’il établit"
         ],
@@ -202,11 +230,23 @@
           "II.2 Distinguer le sens d'une affirmation et son engagement"
         ],
         [
+          "Gorgias convient que l’orateur peut convaincre « quel que soit le sujet dont il parle, sans lui donner la moindre connaissance de ce sujet, mais par persuasion » (Gorgias, 458e-459a), et mieux que le médecin devant ceux qui ignorent ce dont on leur parle.",
+          "II.2 Un passage : l’orateur persuade sans faire savoir"
+        ],
+        [
+          "Devant des médecins, l’orateur ne serait pas plus convaincant que le médecin ; devant des habitants inquiets, il l’est davantage : l’auditeur croit recevoir un savoir et reçoit une persuasion, comme à L’Aquila.",
+          "II.2 Analyse : l’assurance sans savoir trompe l’auditeur"
+        ],
+        [
           "Cette raison établit qu’on ne peut présenter comme certain ce qu’on ne sait pas.",
           "II.3 L’éprouver : ce qu’elle établit"
         ],
         [
-          "Mais elle réduit la parole à l’assertion, et certaines paroles disent elles-mêmes ce qu’elles savent et ce qu’elles ignorent : Socrate a passé sa vie à parler, en disant de l’homme qui se croyait savant : « tandis que, lui, il s’imagine qu’il sait quelque chose alors qu’il ne sait rien, moi qui effectivement ne sais rien, je ne vais pas m’imaginer que je sais quelque chose ».",
+          "Mais elle réduit la parole à l’assertion, et certaines paroles disent elles-mêmes ce qu’elles savent et ce qu’elles ignorent.",
+          "II.3 Le cas qui l’éprouve : un autre moyen qu’en I.3"
+        ],
+        [
+          "Socrate a passé sa vie à parler, en disant de l’homme qui se croyait savant : « tandis que, lui, il s’imagine qu’il sait quelque chose alors qu’il ne sait rien, moi qui effectivement ne sais rien, je ne vais pas m’imaginer que je sais quelque chose » (Apologie de Socrate, 21d).",
           "II.3 Le cas qui l’éprouve : un autre moyen qu’en I.3"
         ],
         [
