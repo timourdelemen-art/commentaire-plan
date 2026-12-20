@@ -21,7 +21,7 @@
   "A": "On peut rire de tout : le rire naît d’un écart, sans objet nommé, et rien ne lui interdit rien.",
   "FA": "Fait et définition (I.1-I.2). 1. Les interdits du rire supposent qu’il peut atteindre n’importe qui. 2. La définition du rire parle d’une attente, jamais d’un objet. 3. Aucun objet n’échappe.",
   "XA": "Aucun objet n’échappe par lui-même au rire.",
-  "YA": "Que rire de tout laisse au rire quelque chose à transgresser.",
+  "YA": "Que tout permettre laisse au rire de quoi transgresser.",
   "ZA": "FA ne nomme aucun objet ; mais le rire vit d’un écart avec ce qui compte (Cioran 1972) : s’il n’y a plus rien de sérieux, il n’y a plus de rire.",
   "type_LA": "portée insuffisante",
   "LA": "S’il en était ainsi, rire de tout n’aurait bientôt plus rien à transgresser, et la phrase sur Notre-Dame ne ferait plus rire.",
@@ -40,16 +40,16 @@
   "soupcon_aporie": "indice examiné : le rire a besoin d’un sérieux à transgresser (« tout atteindre » le supprime, « épargner » le prive de liberté) ; maintenu ; III distingue la gravité, transgressée, de la valeur, qui reste debout.",
   "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
   "dictionnaire": "non consulté.",
-  "phrase_mouvement": "A, parce que le rire naît d’un écart sans objet nommé, établit qu’on peut rire de tout ; mais il vit d’un sérieux à transgresser et meurt sans lui. B, parce que railler, c’est insulter, établit qu’on épargne ce qui compte ; mais la règle condamne Thalès et prive le sage de son rire. Or le rire ne transgresse que la gravité : il reste à dire comment.",
-  "probleme_directeur": "Le rire peut-il tout atteindre, s’il vit d’un sérieux à transgresser ?",
-  "problematique": "Le rire exige-t-il qu’on puisse tout atteindre, alors qu’il meurt sans rien à transgresser, ou qu’on épargne le sérieux, alors qu’il cesse d’être libre ?",
-  "forme_problematique": "G2 (double fondement, conservant « peut » sous la forme « exige-t-il qu’on puisse » et « tout »). Reconstruction : « tout atteindre » est XA ; « il meurt sans rien à transgresser » est LA ; « on épargne le sérieux » est XB ; « il cesse d’être libre » est LB ; le rapport ρ est que le rire vit d’un sérieux qu’il transgresse ; D est de dire quoi transgresser sans rien détruire.",
-  "critere": "Sur le cas des deux femmes de Notre-Dame, une solution devra dire si l’on peut rire de tout, conserver que rien n’échappe au rire et que ce qui compte reste debout, et dire ce que le rire transgresse sans détruire.",
+  "phrase_mouvement": "A, parce que le rire naît d’un écart sans objet nommé, établit qu’on peut tout lui permettre ; mais il vit de ce qu’on tient pour grave et perd tout écart si tout est permis. B, parce que railler, c’est insulter, établit qu’on épargne ce qui compte ; mais la règle condamne Thalès et ôte au rire la liberté de viser le sage. Or le rire ne renverse que la gravité, non la valeur, et ne blesse que celui qui ne peut s’en distancier.",
+  "probleme_directeur": "Le rire, qui ne vit que de transgresser, peut-il tout se permettre sans se détruire, et s’interdire quelque chose sans perdre sa liberté ?",
+  "problematique": "Le rire ne vit que de ce qu’il transgresse : peut-on lui permettre tout sans lui retirer de quoi transgresser, ou lui épargner ce qui compte sans lui retirer sa liberté ?",
+  "forme_problematique": "G2 (double fondement, opérateur « peut-on » conservé, « tout » conservé). Reconstruction : « de ce qu’il transgresse » est le rapport ρ ; « permettre tout sans lui retirer de quoi transgresser » est XA et sa limite LA ; « lui épargner ce qui compte sans lui retirer sa liberté » est XB et sa limite LB ; D est de dire ce que le rire renverse sans rien détruire, et à quel moment il blesse.",
+  "critere": "Sur le cas des deux femmes de Notre-Dame, une solution devra dire si l’on peut rire de tout, conserver que rien n’échappe au rire et que ce qui compte reste debout, dire ce que le rire renverse sans rien détruire, et dire quand il blesse.",
   "contrainte_scene": "montrer un rire qui transgresse ce qui compte, et qui fait rire l’un tout en effrayant l’autre.",
   "III": {
    "operation": "abolition partielle d’une composante de Π (rire d’une chose, c’est la détruire) ; critère de frontière (le tort tient au recul confisqué, donc au manque de tact) ; reste (le rire dont la cible est exclue).",
    "III1": "Rire d’une chose ne la détruit pas : il lui retire sa pose, sa prétention d’être intouchable (la cible est la gravité).",
-   "III2": "Conserve XA et XB ; le tort tient à la confiscation du recul (Cioran) : celui qui rit de soi garde la distance, celui qui rit d’un autre peut la lui refuser ; le recul se vérifie à deux (Freud).",
+   "III2": "Conserve XA et XB ; le tort tient à la confiscation du recul (Cioran) : celui qui rit de soi garde la distance, celui qui rit d’un autre peut la lui refuser ; épargner ce qui compte, c’est épargner le recul d’autrui, non un objet.",
    "III3": "Reste : le rire de Rosset, qui ne garde aucun appui (« tourne court ») ; son prix : il laisse la cible dehors pour toujours.",
    "tests": "Cas de Thalès (la philosophie continue) ; cas de Cioran (le lecteur s’y reconnaît) ; cas du Titanic (le critère ne tranche pas)."
   },
@@ -79,13 +79,13 @@
   "generateur": "figure : le critère ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B1 ; annonce N1.",
   "scene": "Cioran, Cahiers, 1969 (13 septembre) : « Il n’y a pas de Notre-Dame. » Verdict : homologue. Retour : la même phrase fait rire le lecteur et fuir les deux femmes ; elle transgresse une gravité sans rien détruire.",
   "statut": {
-   "problematique": "refaite le 20 décembre 2026 selon G2 (V16), à partir de la contradiction propre au rire : transgression et liberté",
+   "problematique": "reprise le 20 décembre 2026 après audit de cohérence : une seule tension (transgresser) dans la problématique et dans les trois parties",
    "copie": "révision argumentée I-II-III — audit contradictoire encore requis"
   },
   "ouvertures_de_pensee": {
    "I": "Le rire naît d’un écart : aucun objet n’y échappe, mais il meurt sans rien à transgresser.",
    "II": "Le rire vit d’un sérieux : on s’arrête où quelque chose compte.",
-   "III": "Le rire transgresse la gravité, non la valeur ; il plaisante si la cible peut prendre le même recul, et blesse sinon ; reste un rire qui ne laisse aucune place à la cible.",
+   "III": "Le rire ne renverse que la gravité, non la valeur ; il blesse quand la cible n’a pas de recul ; reste un rire qui ne laisse aucune place à la cible.",
    "statut": "Test V1.1 : possibilité construite, justification, coût et reste explicités."
   }
  },
@@ -261,36 +261,6 @@
    "fonction": "III.2 : le condamné du lundi."
   },
   {
-   "texte": "minuscule",
-   "auteur": "Sigmund Freud",
-   "oeuvre": "Der Humor",
-   "lieu": "1927",
-   "edition": "Freud, Der Humor (1927), texte allemand en ligne (textlog.de, d’après les Gesammelte Werke XIV) ; édition papier et traduction française à confirmer",
-   "verification": "allemand : « winzig klein » (« Diesem so geschwellten Über-Ich kann nun das Ich winzig klein erscheinen ») ; traduction de l’enseignant à valider",
-   "regime": "traduction personnelle d’un mot allemand vérifié",
-   "fonction": "III.2 : le moi vu d’en haut."
-  },
-  {
-   "texte": "affect épargné",
-   "auteur": "Sigmund Freud",
-   "oeuvre": "Der Humor",
-   "lieu": "1927",
-   "edition": "Freud, Der Humor (1927), texte allemand en ligne (textlog.de, d’après les Gesammelte Werke XIV) ; édition papier et traduction française à confirmer",
-   "verification": "allemand : « erspartem Gefühlsaufwand » (« der humoristische Lustgewinn aus erspartem Gefühlsaufwand ») ; traduction à valider",
-   "regime": "traduction personnelle d’une expression allemande vérifiée",
-   "fonction": "III.2 : le plaisir de l’humour."
-  },
-  {
-   "texte": "repousse la réalité et sert une illusion",
-   "auteur": "Sigmund Freud",
-   "oeuvre": "Der Humor",
-   "lieu": "1927",
-   "edition": "Freud, Der Humor (1927), texte allemand en ligne (textlog.de, d’après les Gesammelte Werke XIV) ; édition papier et traduction française à confirmer",
-   "verification": "allemand : « eigentlich die Realität abweist und einer Illusion dient » ; traduction à valider",
-   "regime": "traduction personnelle d’une phrase allemande vérifiée",
-   "fonction": "III.2 : l’illusion du recul solitaire, que le partage vérifie."
-  },
-  {
    "auteur": "Emil Cioran",
    "oeuvre": "Cahiers",
    "edition": "Cioran, Cahiers 1957-1972, Gallimard (édition numérique de la bibliothèque) ; pagination papier à confirmer",
@@ -309,16 +279,6 @@
    "texte": "sous le coup de la plus vive terreur",
    "lieu": "1969, 13 septembre",
    "fonction": "Introduction : l’effet sur les deux femmes."
-  },
-  {
-   "auteur": "Emil Cioran",
-   "oeuvre": "Cahiers",
-   "edition": "Cioran, Cahiers 1957-1972, Gallimard (édition numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque (année donnée par le bloc annuel ; date à confirmer sur l’édition papier)",
-   "regime": "citation littérale",
-   "texte": "se moquer de la moquerie, et ainsi de suite",
-   "lieu": "1969, 25 mai",
-   "fonction": "III.3 : un rire sans terrain scie sa propre branche."
   },
   {
    "texte": "là où l’on trouve rire et gaieté, la pensée ne vaut rien",
@@ -362,19 +322,23 @@
      "Introduction · première réponse et sa raison"
     ],
     [
-     "Mais ce rire n’a de force que parce que Notre-Dame compte : il vit de ce qu’il transgresse.",
+     "Mais la même phrase fait rire le lecteur et terrifie les deux femmes : ce rire peut aussi blesser.",
+     "Introduction · analyse de la scène : le même rire plaisante ou blesse"
+    ],
+    [
+     "Il n’a de force que parce que Notre-Dame est tenue pour grave : il vit de ce qu’il transgresse.",
      "Introduction · analyse de la scène : le rire vit de ce qu’il transgresse"
     ],
     [
-     "Si rien ne comptait plus, il n’aurait plus rien à renverser ; si l’on épargne ce qui compte, il n’est plus libre.",
+     "Si l’on permet tout, plus rien n’est grave et il n’a plus rien à transgresser ; si l’on épargne ce qui compte, il n’est plus libre.",
      "Introduction · la tension entre les deux réponses"
     ],
     [
-     "Le rire exige-t-il qu’on puisse tout atteindre, alors qu’il meurt sans rien à transgresser, ou qu’on épargne le sérieux, alors qu’il cesse d’être libre ?",
+     "Le rire ne vit que de ce qu’il transgresse : peut-on lui permettre tout sans lui retirer de quoi transgresser, ou lui épargner ce qui compte sans lui retirer sa liberté ?",
      "Introduction · la problématique : une seule question"
     ],
     [
-     "Nous verrons d’abord que rien n’échappe au rire, puis qu’il doit laisser debout ce qui compte, enfin que ce qu’il renverse est la gravité, non la valeur.",
+     "Nous verrons d’abord que rien n’échappe au rire, puis qu’il doit épargner ce qui compte, enfin qu’il ne renverse que la gravité, et ne blesse que celui qui ne peut s’en distancier.",
      "Introduction · l’annonce"
     ]
    ]
@@ -419,12 +383,16 @@
      "I.2 Ce que le fondement établit : aucun objet n’échappe"
     ],
     [
-     "Mais rire de tout semble laisser le rire sans rien à renverser.",
+     "Mais rire de tout, c’est tout permettre, et le rire semble alors sans rien à renverser.",
      "I.3 Éprouver le fondement : le manque"
     ],
     [
      "Cioran le sait : « Une trop grande tolérance supprime le rire, puisqu’elle accepte toutes les formes de la dissemblance » (Cahiers, 1972).",
      "I.3 Ce qu’il ne permet pas : le rire vit d’un écart"
+    ],
+    [
+     "Le rire naît d’un écart avec ce que l’on tient pour grave : si tout est permis, plus rien ne fait écart.",
+     "I.3 Ce qu’il ne permet pas : plus d’écart sans gravité"
     ],
     [
      "Zarathoustra dit même : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I, « Lire et écrire »). Un rire qui tue ne laisse rien debout.",
@@ -444,7 +412,7 @@
    "II. LE RIRE ÉPARGNE CE QUI COMPTE",
    [
     [
-     "Si le rire vit d’un sérieux à transgresser, il doit le laisser debout : il doit s’arrêter où quelque chose compte.",
+     "Si le rire peut frapper, il doit s’arrêter où quelque chose compte.",
      "II.1 Ouvrir la seconde réponse : épargner ce qui compte"
     ],
     [
@@ -454,10 +422,6 @@
     [
      "Celui qui ne s’interdit rien est un bouffon : « ni lui-même ni les autres ne sont épargnés s’il peut faire rire ».",
      "II.1 Le contre-exemple : le bouffon"
-    ],
-    [
-     "Il fait rire, mais plus personne n’ose rire avec lui, de peur d’être le prochain.",
-     "II.1 Analyse : le bouffon perd le partage"
     ],
     [
      "Cette règle repose ainsi sur une idée : rire d’une chose, c’est l’insulter, et l’on n’insulte pas ce qui compte.",
@@ -484,7 +448,7 @@
      "II.3 Le jugement de Socrate, lui-même visé"
     ],
     [
-     "Cette règle condamne donc ce que Socrate approuve.",
+     "Cette règle condamne donc ce que Socrate approuve, et ôte au rire la liberté de viser le sage lui-même.",
      "II.3 Ce qu’il ne permet pas : il condamne une bonne plaisanterie"
     ],
     [
@@ -517,7 +481,7 @@
      "III.1 Ce que le rire retire : la pose, non la chose"
     ],
     [
-     "Le sérieux qu’il transgresse est cette gravité, non la valeur : tout reste atteignable, et ce qui compte reste debout.",
+     "Ce qu’il transgresse, c’est la gravité dont on entoure la chose, non la valeur : on peut donc lui permettre tout, et ce qui compte reste debout.",
      "III.1 Ce que le rire transgresse : la gravité, non la valeur"
     ],
     [
@@ -541,23 +505,15 @@
      "III.2 Le même cas porté à l’extrême : le condamné"
     ],
     [
-     "Il ne change rien à sa situation, mais il se voit d’en haut, et son moi lui paraît « minuscule » (trad. personnelle).",
+     "Il ne change rien à sa situation, mais il se voit d’en haut.",
      "III.2 Ce qui se passe : le moi vu d’en haut"
-    ],
-    [
-     "La colère et la honte devenaient inutiles, d’où le plaisir : Freud l’appelle un « affect épargné » (trad. personnelle).",
-     "III.2 Pourquoi cela fait plaisir : l’affect épargné"
-    ],
-    [
-     "Il avertit pourtant que ce regard « repousse la réalité et sert une illusion » (trad. personnelle) : seul, le recul peut tromper ; pris à deux, il se vérifie.",
-     "III.2 Le prix : une illusion, que le partage vérifie"
     ],
     [
      "Le tort commence quand le recul d’un autre sert à l’écraser : « Rien n’est plus malhonnête et plus bête que d’exploiter l’auto-ironie d’un… autre, et d’en tirer avantage pour l’écraser » (Cahiers, 1969).",
      "III.2 Le critère : le tort, quand le recul est confisqué"
     ],
     [
-     "Se moquer, c’est refuser à l’autre ce recul : c’est le manque de tact. Les deux femmes de Notre-Dame ne l’avaient pas : elles n’ont pu entrer dans l’écart, et ce qui nous fait rire les a effrayées.",
+     "Se moquer, c’est refuser à l’autre ce recul : c’est le manque de tact. Les deux femmes de Notre-Dame ne l’avaient pas : elles n’ont pu entrer dans l’écart, et ce qui nous fait rire les a effrayées. Épargner ce qui compte, c’est donc épargner le recul d’autrui, non un objet : la liberté du rire n’y perd rien.",
      "III.2 Le critère : le tort, c’est le manque de tact"
     ],
     [
@@ -577,7 +533,7 @@
      "III.3 Le reste : la source du rire est l’engloutissement"
     ],
     [
-     "Ici le sens s’engloutit « en un seul coup et une fois pour toutes », « plus rien n’est à dire », et le rire « tourne naturellement court » : il scie la branche qui le porte. Cioran le dit de lui-même : « se moquer de la moquerie, et ainsi de suite » (Cahiers, 1969).",
+     "Ici le sens s’engloutit « en un seul coup et une fois pour toutes », « plus rien n’est à dire », et le rire « tourne naturellement court » : il scie la branche qui le porte.",
      "III.3 Le reste : le rire qui scie sa branche"
     ],
     [
@@ -594,7 +550,7 @@
    "CONCLUSION",
    [
     [
-     "On peut rire de tout, à une condition : que celui qui rit garde un recul que la cible peut prendre aussi. Le rire transgresse alors la gravité, non la valeur : la même phrase fait rire sans blesser.",
+     "On peut rire de tout, à une condition : que celui qui rit garde un recul que la cible peut prendre aussi. Le rire ne renverse alors que la gravité : on lui permet tout sans lui retirer de quoi transgresser, et l’on épargne le recul d’autrui sans lui retirer sa liberté.",
      "Conclusion · la réponse, avec l’opérateur"
     ],
     [
