@@ -94,7 +94,58 @@
       "statut": "Test V1.1 : distinguer possibilité construite, justification, coût et reste ; voir rapport individuel."
     }
   },
-  "citations": [],
+  "citations": [
+    {
+      "texte": "mensonge véritable",
+      "auteur": "Platon",
+      "oeuvre": "République",
+      "lieu": "II, 382b-c",
+      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "I.2 : le vrai mensonge est l’ignorance installée chez l’autre."
+    },
+    {
+      "texte": "l’ignorance en son âme de celui qu’on a trompé",
+      "auteur": "Platon",
+      "oeuvre": "République",
+      "lieu": "II, 382b-c",
+      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "I.2 : le vrai mensonge est l’ignorance installée chez l’autre."
+    },
+    {
+      "texte": "la folie ou quelque manque de jugement",
+      "auteur": "Platon",
+      "oeuvre": "République",
+      "lieu": "II, 382c-d",
+      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "III.3 : le cas des amis privés de jugement."
+    },
+    {
+      "texte": "une sorte de remède utile, capable de les en détourner",
+      "auteur": "Platon",
+      "oeuvre": "République",
+      "lieu": "II, 382c-d",
+      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "III.3 : le mensonge-remède, décidé par un autre."
+    },
+    {
+      "texte": "Quelle quantité de vérité peut supporter, peut oser un esprit ?",
+      "auteur": "Friedrich Nietzsche",
+      "oeuvre": "Ecce homo",
+      "lieu": "Avant-propos, § 3",
+      "edition": "Nietzsche, Œuvres complètes, Flammarion (édition numérique de la bibliothèque) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "III.1 : la vérité qu’un esprit peut supporter, mesure pour soi."
+    }
+  ],
   "copy": [
     [
       "INTRODUCTION",
@@ -147,6 +198,14 @@
         [
           "Mentir ne retire pas seulement un fait à autrui : en exploitant sa confiance, on l'empêche de juger lui-même sur ce qui le concerne. Le devoir de vérité protège ainsi sa capacité de décider.",
           "I.2 Fonder le devoir de vérité sur l'autonomie d'autrui"
+        ],
+        [
+          "Platon appelle « mensonge véritable » « l’ignorance en son âme de celui qu’on a trompé » (République, II, 382b-c).",
+          "I.2 Un passage : tromper installe une ignorance chez l’autre"
+        ],
+        [
+          "Tromper, c’est donc installer à son insu une ignorance chez l’autre : ce que cette réponse protège, c’est qu’il garde la main sur ce qu’il sait.",
+          "I.2 Analyse : l’autre doit garder la main sur ce qu’il sait"
         ],
         [
           "Ce fondement établit que mentir n’est jamais bon : la vérité est due à celui à qui l’on parle, comme à un être capable de juger.",
@@ -223,6 +282,14 @@
           "III.1 Ce que le principe exige et ce qu’il n’exige pas"
         ],
         [
+          "Nietzsche fait de cette mesure un critère de valeur : « Quelle quantité de vérité peut supporter, peut oser un esprit ? » (Ecce homo, Avant-propos, § 3).",
+          "III.1 Un passage : la vérité qu’un esprit peut supporter"
+        ],
+        [
+          "Mais cette mesure ne vaut que pour soi : la prendre pour un autre, c’est décider à sa place de ce qu’il supporte.",
+          "III.1 Analyse : on ne mesure pas pour autrui ce qu’il supporte"
+        ],
+        [
           "Ce principe conserve les deux réponses : l’autre est traité comme un être capable de juger, et la parole reste un acte dont on choisit le moment et la manière.",
           "III.2 La démontrer : ce qu’il conserve"
         ],
@@ -245,6 +312,14 @@
         [
           "Reste le cas de ceux qui ne peuvent ni demander ni refuser, l’enfant, le malade qui n’a plus sa conscience, et pour qui d’autres doivent bien décider.",
           "III.3 Le reste : ce qui demande encore à être pensé"
+        ],
+        [
+          "Platon admet pourtant, pour des amis que « la folie ou quelque manque de jugement » pousse à faire le mal, un mensonge qui serait « une sorte de remède utile, capable de les en détourner » (République, II, 382c-d).",
+          "III.3 Le reste : un cas que Platon admet, celui de la folie"
+        ],
+        [
+          "C’est toujours un autre qui décide, et le remède n’a jamais demandé l’avis du malade.",
+          "III.3 Le reste : la question demeure ouverte"
         ]
       ]
     ],
