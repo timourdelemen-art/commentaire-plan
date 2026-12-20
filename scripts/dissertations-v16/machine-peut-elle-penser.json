@@ -125,6 +125,16 @@
       "verification": "version v3 et liste complète des auteurs contrôlées sur arXiv ; le rapport conclut qu’aucun système actuel examiné n’est conscient selon les indicateurs proposés, tout en ne trouvant pas d’obstacle technique évident à la construction de systèmes qui les satisferaient",
       "regime": "paraphrase fidèle, non citation littérale",
       "fonction": "III.2 : substituer à l’opposition abstraite une enquête par indicateurs dérivés de théories de la conscience ; mesurer explicitement ce que cette méthode ne prouve pas."
+    },
+    {
+      "texte": "la pensée est le dialogue de l’âme avec elle-même",
+      "auteur": "Platon",
+      "oeuvre": "Sophiste",
+      "lieu": "263e-264a",
+      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation exacte",
+      "fonction": "II.2 : penser, c’est se parler à soi-même."
     }
   ],
   "copy": [
@@ -220,6 +230,14 @@
         [
           "Une réponse correcte peut être produite par des règles qui ne donnent aucun sens aux signes pour celui qui les applique. L'exemple de la chambre chinoise oblige donc à ne pas confondre réussite et compréhension ; il ne suffit pourtant pas à exclure toute autre manière artificielle de comprendre.",
           "II.2 Distinguer manipulation des signes et compréhension"
+        ],
+        [
+          "Platon définit la pensée par un dialogue : « la pensée est le dialogue de l’âme avec elle-même » (Sophiste, 263e-264a).",
+          "II.2 Un passage : penser, c’est se parler à soi-même"
+        ],
+        [
+          "Penser ne serait donc pas seulement produire des réponses, mais se tenir un discours dont on est à la fois l’auteur et l’auditeur : ce que la machine imite, sans que l’on sache qui l’écoute.",
+          "II.2 Analyse : penser suppose un discours que l’on se tient"
         ],
         [
           "L'objection éclaire la limite du succès de Deep Blue : le calcul de coups ne démontre aucune compréhension vécue de la partie.",
