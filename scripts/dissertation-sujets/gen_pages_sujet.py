@@ -139,7 +139,7 @@ def page(k, I, O, other, Ib):
     why = ''.join(f'<div><strong>{a}</strong><p>{b}</p></div>' for a, b in c['why'])
     slug = f'bac-dissertation-copie-20-{O.get("prefixe", "")}{k}.html'
     title = f"Dissertation sur {O['court']} ({O['auteur']}) : {plain(c['titre'])} — sujet, exercices, modèle"
-    desc = f"Un vrai sujet du bac de français, quatre étapes d’entraînement au clic puis à l’écrit, et une copie modèle : {esc(c['sujet'])}"
+    desc = esc(f"Dissertation du bac de français sur {O['court']} ({O['auteur']}) : un vrai sujet, quatre étapes d’entraînement et une copie modèle annotée.")
     return slug, ns, nw, f'''<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{desc}">

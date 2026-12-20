@@ -82,7 +82,7 @@ a, b = s.index('<main'), s.index('</main>') + len('</main>')
 s = s[:a] + main + s[b:]
 if 'onglets.js' not in s:
     s = s.replace('<script src="site-nav.js"></script>', '<script src="onglets.js"></script><script src="site-nav.js"></script>', 1)
-s = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Brevet de français 2027 : de vrais sujets corrigés question par question, des exercices progressifs pour le texte, la langue, la réécriture et la rédaction, des copies à 20.">', s, count=1)
+s = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Brevet de français 2027 : vrais sujets corrigés question par question, exercices progressifs de langue et de rédaction, copies à 20.">', s, count=1)
 if 'href="brevet-redaction-navigation.css"' not in s:
     s = s.replace('</head>', '<link rel="stylesheet" href="brevet-redaction-navigation.css"></head>')
 open(f, 'w', encoding='utf8').write(s)

@@ -44,7 +44,7 @@ const nav=`<nav class="bloque-nav" aria-label="Choisir une difficulté"><p><stro
 const html=`<!doctype html><html lang="fr"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Philosophie : je bloque sur… Un exercice pour chaque difficulté</title>
-<meta name="description" content="Problème introuvable, plan en liste, transitions, troisième partie, citations : choisissez ce qui vous bloque en dissertation de philosophie, et faites l’exercice corrigé qui y répond.">
+<meta name="description" content="Dissertation de philosophie : problème, plan, transitions, troisième partie, citations. Choisissez ce qui vous bloque et faites l’exercice corrigé.">
 <link rel="canonical" href="https://commentaire-plan.com/${LAB}">
 <link rel="stylesheet" href="styles.css">
 </head><body><header class="top"></header><main class="wrap">
