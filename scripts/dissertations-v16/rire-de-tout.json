@@ -181,16 +181,6 @@
    "fonction": "II.2 : le rire est un bien, à condition d’être sans excès."
   },
   {
-   "texte": "seule une superstition triste et rigide interdit de prendre du plaisir",
-   "auteur": "Baruch Spinoza",
-   "oeuvre": "Éthique",
-   "lieu": "IV, 45, scolie du corollaire 2",
-   "edition": "Spinoza, Éthique, traduction en édition Flammarion, 2021",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "II.2 : on ne se prive pas sans raison d’un bien."
-  },
-  {
    "texte": "la même plaisanterie continue d’être bonne",
    "auteur": "Platon",
    "oeuvre": "Théétète",
@@ -209,16 +199,6 @@
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
    "fonction": "III.1 : le diable que le rire tue est la gravité."
-  },
-  {
-   "texte": "plaisanteries dont un bon juge puisse se réjouir même si elles s’appliquaient à lui-même",
-   "auteur": "Aristote",
-   "oeuvre": "Éthique à Eudème",
-   "lieu": "III, 7",
-   "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "III.2 : critère du côté de celui qui reçoit."
   },
   {
    "texte": "Dans vos ruines je me sens à l’abri",
@@ -329,6 +309,46 @@
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
    "fonction": "III.3 : le sens englouti d’un coup."
+  },
+  {
+   "texte": "Na, die Woche fängt gut an",
+   "auteur": "Sigmund Freud",
+   "oeuvre": "Der Humor",
+   "lieu": "1927",
+   "edition": "Freud, Der Humor (1927), texte allemand en ligne (textlog.de, d’après les Gesammelte Werke XIV) ; édition papier et traduction française à confirmer",
+   "verification": "texte allemand relevé mot à mot dans la page textlog.de ; recoupé avec la traduction anglaise de la Standard Edition",
+   "regime": "citation littérale (allemand)",
+   "fonction": "III.2 : le condamné du lundi."
+  },
+  {
+   "texte": "minuscule",
+   "auteur": "Sigmund Freud",
+   "oeuvre": "Der Humor",
+   "lieu": "1927",
+   "edition": "Freud, Der Humor (1927), texte allemand en ligne (textlog.de, d’après les Gesammelte Werke XIV) ; édition papier et traduction française à confirmer",
+   "verification": "allemand : « winzig klein » (« Diesem so geschwellten Über-Ich kann nun das Ich winzig klein erscheinen ») ; traduction de l’enseignant à valider",
+   "regime": "traduction personnelle d’un mot allemand vérifié",
+   "fonction": "III.2 : le moi vu d’en haut."
+  },
+  {
+   "texte": "affect épargné",
+   "auteur": "Sigmund Freud",
+   "oeuvre": "Der Humor",
+   "lieu": "1927",
+   "edition": "Freud, Der Humor (1927), texte allemand en ligne (textlog.de, d’après les Gesammelte Werke XIV) ; édition papier et traduction française à confirmer",
+   "verification": "allemand : « erspartem Gefühlsaufwand » (« der humoristische Lustgewinn aus erspartem Gefühlsaufwand ») ; traduction à valider",
+   "regime": "traduction personnelle d’une expression allemande vérifiée",
+   "fonction": "III.2 : le plaisir de l’humour."
+  },
+  {
+   "texte": "repousse la réalité et sert une illusion",
+   "auteur": "Sigmund Freud",
+   "oeuvre": "Der Humor",
+   "lieu": "1927",
+   "edition": "Freud, Der Humor (1927), texte allemand en ligne (textlog.de, d’après les Gesammelte Werke XIV) ; édition papier et traduction française à confirmer",
+   "verification": "allemand : « eigentlich die Realität abweist und einer Illusion dient » ; traduction à valider",
+   "regime": "traduction personnelle d’une phrase allemande vérifiée",
+   "fonction": "III.2 : la limite de l’humour."
   }
  ],
  "copy": [
@@ -450,7 +470,7 @@
      "II.1 Ce que cette réponse suppose : railler, c’est insulter"
     ],
     [
-     "Elle a pourtant un coût, car selon Spinoza le rire, « s’il est sans excès, il est bon par lui-même » ; « seule une superstition triste et rigide interdit de prendre du plaisir » (Éthique, IV, 45, scolie du corollaire 2).",
+     "Elle a pourtant un coût, car selon Spinoza le rire, « s’il est sans excès, il est bon par lui-même » (Éthique, IV, 45, scolie du corollaire 2). La limite ne disparaît pas, elle change de place : elle tient à l’excès du rire, non à l’objet dont on rit.",
      "II.2 Un passage : le rire est un bien, à condition d’être sans excès"
     ],
     [
@@ -495,7 +515,7 @@
      "III.1 La proposition : la cible du rire est la gravité"
     ],
     [
-     "Gorgias voulait détruire « le sérieux » des adversaires, non les adversaires ; et Zarathoustra, qui dit que le rire tue, nomme sa victime : l’esprit de Pesanteur, son diable « grave, méticuleux, profond, solennel » (Ainsi parlait Zarathoustra, I, « Lire et écrire »).",
+     "Zarathoustra, qui dit que le rire tue, nomme sa victime : l’esprit de Pesanteur, son diable « grave, méticuleux, profond, solennel » (Ainsi parlait Zarathoustra, I, « Lire et écrire »).",
      "III.1 Relire les passages du début : le rire vise le sérieux, l’attente, la pesanteur"
     ],
     [
@@ -511,35 +531,43 @@
      "III.2 Le ressort du rire : le recul"
     ],
     [
-     "Rire, c’est donc prendre assez de recul pour qu’une chose cesse de blesser sans cesser d’être vue.",
-     "III.2 Ce que dit le ressort : voir sans souffrir"
+     "Ce recul est une division dans l’homme.",
+     "III.2 Ce que le recul est : une division dans l’homme"
     ],
     [
-     "Il le fait sur lui-même : « L’humanité entière me cracherait à la figure, je m’en apercevrais, c’est entendu ; mais je n’en tirerais pas les conséquences » (Cahiers, 1968).",
+     "Qui n’a jamais dit « la semaine commence bien » en renversant son café ?",
+     "III.2 Le cas de tous les jours : le café du lundi"
+    ],
+    [
+     "Le condamné de Freud le dit en marchant à la potence : « Na, die Woche fängt gut an » (Der Humor, 1927).",
+     "III.2 Le même cas porté à l’extrême : le condamné"
+    ],
+    [
+     "Il ne nie rien : il se voit d’en haut, et son moi lui paraît « minuscule » (trad. personnelle).",
+     "III.2 Ce qui se passe : le moi vu d’en haut"
+    ],
+    [
+     "La colère et la honte devenaient inutiles, d’où le plaisir : Freud l’appelle un « affect épargné » (trad. personnelle).",
+     "III.2 Pourquoi cela fait plaisir : l’affect épargné"
+    ],
+    [
+     "Il avertit pourtant que ce regard « repousse la réalité et sert une illusion » (trad. personnelle) : seul un recul qu’un autre peut partager reste juste.",
+     "III.2 Le prix : une illusion, qu’un autre doit pouvoir partager"
+    ],
+    [
+     "Cioran le fait sur lui-même : « L’humanité entière me cracherait à la figure, je m’en apercevrais, c’est entendu ; mais je n’en tirerais pas les conséquences » (Cahiers, 1968).",
      "III.2 Le ressort appliqué : le crachat vu de loin"
-    ],
-    [
-     "Il voit tout, et la ruine ne suit pas.",
-     "III.2 Ce que le cas établit : voir sans que la ruine suive"
     ],
     [
      "Beckett, qui l’a lu, lui écrit : « Dans vos ruines je me sens à l’abri » (Cahiers, 21 avril 1969).",
      "III.2 Le critère vérifié sur un lecteur réel : Beckett"
     ],
     [
-     "Le lecteur visé y trouve le même recul.",
-     "III.2 Ce que la lettre établit : le recul se partage"
-    ],
-    [
-     "Aristote ne mesure pas la raillerie à la peine de la victime : il veut des « plaisanteries dont un bon juge puisse se réjouir même si elles s’appliquaient à lui-même » (Éthique à Eudème, III, 7).",
-     "III.2 Premier critère : le renversement des places"
-    ],
-    [
      "Le tort commence quand ce recul n’appartient plus à celui qui rit de soi : « Rien n’est plus malhonnête et plus bête que d’exploiter l’auto-ironie d’un… autre, et d’en tirer avantage pour l’écraser » (Cahiers, 1969).",
      "III.2 Le critère : le tort, quand le recul est confisqué"
     ],
     [
-     "Se moquer, c’est refuser à l’autre la place du juge. C’est ce que nous appelions le manque de tact.",
+     "Se moquer, c’est refuser à l’autre ce recul. C’est ce que nous appelions le manque de tact.",
      "III.2 Le critère : le tort, c’est le manque de tact"
     ],
     [
@@ -555,7 +583,7 @@
      "III.3 Le reste : le rire qui garde son appui, et celui qui n’en garde aucun"
     ],
     [
-     "Rosset en trouve la scène dans le naufrage du Titanic : un navire « ultra-moderne », des vigies qui signalent l’iceberg « aussitôt après » le choc.",
+     "Rosset en trouve la scène dans le naufrage du Titanic.",
      "III.3 Le cas : le Titanic de Rosset"
     ],
     [
@@ -588,7 +616,7 @@
      "Conclusion · la réponse, avec l’opérateur"
     ],
     [
-     "Cioran, déçu de l’homme, en rit sans le défaire : il invite le lecteur à partager sa déception, donc à s’y reconnaître.",
+     "Cioran, déçu de l’homme, en rit sans le défaire, et invite le lecteur à s’y reconnaître.",
      "Conclusion · retour à la scène"
     ],
     [
