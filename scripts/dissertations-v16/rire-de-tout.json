@@ -211,16 +211,6 @@
    "fonction": "II.3 : la plaisanterie vise aussi le philosophe, qui l’approuve."
   },
   {
-   "texte": "Divisés d’avec le réel, divisés d’avec soi",
-   "auteur": "Emil Cioran",
-   "oeuvre": "La Chute dans le temps",
-   "lieu": "« L’Arbre de vie »",
-   "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "III.2 : la conscience divisée de l’homme."
-  },
-  {
    "texte": "Dénué du répit nécessaire à l’exercice de l’auto-ironie",
    "auteur": "Emil Cioran",
    "oeuvre": "La Chute dans le temps",
@@ -239,6 +229,26 @@
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
    "fonction": "I.3 : le rire détruit le sérieux, donc rire de tout ôte toute gravité et tout écart."
+  },
+  {
+   "texte": "minuscule",
+   "auteur": "Sigmund Freud",
+   "oeuvre": "Der Humor",
+   "lieu": "1927",
+   "edition": "Freud, Der Humor (1927), texte allemand en ligne (textlog.de, d’après les Gesammelte Werke XIV) ; édition papier et traduction française à confirmer",
+   "verification": "allemand : « winzig klein » (« Diesem so geschwellten Über-Ich kann nun das Ich winzig klein erscheinen ») ; traduction de l’enseignant à valider",
+   "regime": "traduction personnelle d’un mot allemand vérifié",
+   "fonction": "III.2 : le moi vu d’en haut."
+  },
+  {
+   "texte": "affect épargné",
+   "auteur": "Sigmund Freud",
+   "oeuvre": "Der Humor",
+   "lieu": "1927",
+   "edition": "Freud, Der Humor (1927), texte allemand en ligne (textlog.de, d’après les Gesammelte Werke XIV) ; édition papier et traduction française à confirmer",
+   "verification": "allemand : « erspartem Gefühlsaufwand » (« der humoristische Lustgewinn aus erspartem Gefühlsaufwand ») ; traduction à valider",
+   "regime": "traduction personnelle d’une expression allemande vérifiée",
+   "fonction": "III.2 : le plaisir de l’humour."
   }
  ],
  "copy": [
@@ -309,10 +319,6 @@
     [
      "La gravité, que les gardiens prenaient pour une limite, mesure la hauteur de l’attente : elle fait le rire au lieu de l’empêcher.",
      "I.2 Analyse : la gravité fait le rire au lieu de l’empêcher"
-    ],
-    [
-     "La mort du condamné le montre : plus l’attente est grave, plus la chute fait rire.",
-     "I.2 Analyse : la scène d’ouverture le confirme"
     ],
     [
      "Aucun objet n’échappe donc, puisque la définition n’en nomme aucun.",
@@ -417,12 +423,16 @@
      "III.2 La question qui reste : le critère du tort"
     ],
     [
-     "Le condamné nous le montre : il rit parce qu’il se voit d’en haut, comme divisé en deux, celui qui subit et celui qui regarde.",
-     "III.2 Le ressort du rire : la conscience divisée"
+     "Qui n’a jamais dit « la semaine commence bien » en renversant son café ? Le condamné de l’ouverture est ce même cas, porté à l’extrême.",
+     "III.2 Le cas de tous les jours : le café du lundi, puis le condamné"
     ],
     [
-     "Cioran le dit de l’homme, et le déplore : « Divisés d’avec le réel, divisés d’avec soi » (La Chute dans le temps). Cette division rend pourtant possible le recul sur soi.",
-     "III.2 Cette division est le fonds de l’humanité"
+     "Pourquoi cela fait-il plaisir ? La colère et la honte devenaient inutiles : Freud parle d’un « affect épargné » (trad. personnelle).",
+     "III.2 Pourquoi cela fait plaisir : l’affect épargné"
+    ],
+    [
+     "Freud l’explique par une division : une part du condamné regarde l’autre d’en haut, et celle-ci lui paraît « minuscule » (trad. personnelle).",
+     "III.2 Ce qui se passe : la conscience divisée, le moi vu d’en haut"
     ],
     [
      "Ce recul, on ne le prend que sur soi : à un autre, on ne peut que le laisser ou le refuser.",
