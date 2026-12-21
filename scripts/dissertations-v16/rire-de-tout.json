@@ -24,7 +24,7 @@
   "YA": "Que tout permettre laisse au rire de quoi transgresser.",
   "ZA": "FA ne nomme aucun objet ; mais le rire vit d’un écart avec ce que l’on tient pour grave (Cioran 1972) : si tout est permis, plus rien ne fait écart.",
   "type_LA": "portée insuffisante",
-  "LA": "S’il en était ainsi, rire de tout n’aurait bientôt plus rien à transgresser, et la plaisanterie du condamné ne ferait plus rire.",
+  "LA": "S’il en était ainsi, rire de tout n’aurait bientôt plus rien à transgresser, et la plaisanterie de la fille ne ferait plus rire.",
   "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
   "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
   "B": "Il faut épargner ce qui compte : rire d’une chose, c’est l’insulter, et l’on n’insulte pas ce qui compte. B conserve XA.",
@@ -35,7 +35,7 @@
   "type_LB": "portée insuffisante",
   "LB": "Cette règle, qui voulait protéger le sage, lui ôte le rire dont sa sagesse a besoin.",
   "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
-  "T2": "Mais comment transgresser ce qui compte sans le défaire, comme la servante avec Thalès, et sans blesser, comme celui qui rirait à la place du condamné ?",
+  "T2": "Mais comment transgresser ce qui compte sans le défaire, comme la servante avec Thalès, et sans blesser, comme celui qui rirait à la place de la fille ?",
   "epreuves": "1. Contre-exemple : le bouffon, avec qui personne ne rit plus. 2. Meilleur cas : Thalès. 3. Cas limite : la tombe d’un ami (Cioran 1966) : la gravité tombe, non la valeur. 4. Cumul : « rire avec tact » échoue sur le rire de Rosset. 5. Retour : la plaisanterie de la servante passe l’épreuve du recul, car Socrate, cible, l’approuve.",
   "soupcon_aporie": "indice examiné : le rire a besoin d’un sérieux à transgresser (« tout atteindre » le supprime, « épargner » le prive de liberté) ; maintenu ; III distingue la gravité, transgressée, de la valeur, qui reste debout.",
   "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
@@ -44,8 +44,8 @@
   "probleme_directeur": "Le rire, qui ne vit que de transgresser, peut-il tout se permettre sans se détruire, et s’interdire quelque chose sans perdre sa liberté ?",
   "problematique": "Le rire ne vit que de ce qu’il transgresse : peut-on lui permettre tout sans lui retirer de quoi transgresser, ou lui épargner ce qui compte sans lui retirer sa liberté ?",
   "forme_problematique": "G2 (double fondement, opérateur « peut-on » conservé, « tout » conservé). Reconstruction : « de ce qu’il transgresse » est le rapport ρ ; « permettre tout sans lui retirer de quoi transgresser » est XA et sa limite LA ; « lui épargner ce qui compte sans lui retirer sa liberté » est XB et sa limite LB ; D est de dire ce que le rire renverse sans rien détruire, et à quel moment il blesse.",
-  "critere": "Sur le cas du condamné et des sœurs de Murau, une solution devra dire si l’on peut rire de tout, conserver que rien n’échappe au rire et que ce qui compte reste debout, dire ce que le rire renverse sans rien détruire, et dire quand il blesse.",
-  "contrainte_scene": "montrer un rire qui transgresse une gravité (la mort), et dont la force tient à une division de la conscience que seul celui qui rit de lui-même possède.",
+  "critere": "Sur le cas de la fille en deuil et des sœurs de Murau, une solution devra dire si l’on peut rire de tout, conserver que rien n’échappe au rire et que ce qui compte reste debout, dire ce que le rire renverse sans rien détruire, et dire quand il blesse.",
+  "contrainte_scene": "montrer un rire qui transgresse une gravité (la mort d’une mère), et dont la force tient au recul de celle qui rit de sa propre perte.",
   "III": {
    "operation": "abolition partielle d’une composante de Π (rire d’une chose, c’est la détruire) ; critère de frontière (le tort tient au recul confisqué, donc au manque de tact) ; reste (le rire dont la cible est exclue).",
    "III1": "Rire d’une chose ne la détruit pas : il lui retire sa gravité, non sa valeur ; même devant une tombe, ce qui tombe est l’air sérieux de l’existence.",
@@ -77,7 +77,7 @@
    }
   ],
   "generateur": "figure : le critère ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B1 ; annonce N1.",
-  "scene": "Freud, Der Humor (1927) : le condamné du lundi. Verdict : homologue. Retour : il rit parce que sa conscience se divise ; le même rire venu d’un autre serait une insulte. Cas témoin ultérieur : les sœurs de Murau (Bernhard, Extinction), objets de sa haine.",
+  "scene": "Cioran, Cahiers, 1967 : la lamentation de la fille qui a perdu sa mère (« Ou peut-être l’encre a-t-elle séché ? »), jugée « du plus pur humour noir ». Verdict : homologue. Retour : elle rit de sa propre perte ; le même mot dit par un autre serait une insulte.",
   "statut": {
    "problematique": "reprise le 20 décembre 2026 après audit de cohérence : une seule tension (transgresser) dans la problématique et dans les trois parties",
    "copie": "révision argumentée I-II-III — audit contradictoire encore requis"
@@ -259,6 +259,26 @@
    "verification": "texte relevé dans l’exemplaire fourni (anglais) ; traduction personnelle",
    "regime": "citation traduite (traduction personnelle)",
    "fonction": "III.2 : un rire de haine dont la cible ne rit pas ; cas témoin placé par le critère."
+  },
+  {
+   "texte": "Est-ce que là où tu es, il n’y a pas de papier ? Ou peut-être l’encre a-t-elle séché ?",
+   "auteur": "Emil Cioran",
+   "oeuvre": "Cahiers",
+   "lieu": "1967",
+   "edition": "Cioran, Cahiers 1957-1972, Gallimard (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "Introduction : la lamentation que le rire transgresse."
+  },
+  {
+   "texte": "C’est du plus pur humour noir. J’avoue que cette histoire d’encre m’a retourné",
+   "auteur": "Emil Cioran",
+   "oeuvre": "Cahiers",
+   "lieu": "1967",
+   "edition": "Cioran, Cahiers 1957-1972, Gallimard (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "Introduction : Cioran rit et est retourné."
   }
  ],
  "copy": [
@@ -266,27 +286,27 @@
    "INTRODUCTION",
    [
     [
-     "Un lundi matin, un condamné marche à la potence et dit : « Na, die Woche fängt gut an » (Freud, Der Humor, 1927).",
+     "Cioran lit la lamentation d’une fille qui a perdu sa mère : « Est-ce que là où tu es, il n’y a pas de papier ? Ou peut-être l’encre a-t-elle séché ? » Il note : « C’est du plus pur humour noir. J’avoue que cette histoire d’encre m’a retourné » (Cahiers, 1967).",
      "Introduction · la scène"
     ],
     [
-     "On rit, et pourtant c’est de sa propre mort qu’il plaisante.",
+     "On rit, et pourtant il s’agit d’une morte.",
      "Introduction · ce que la scène fait voir : un rire sur ce qui compte"
     ],
     [
-     "Ce qui fait rire, c’est la transgression : on attendait l’effroi, on trouve une plaisanterie.",
+     "Ce qui fait rire, c’est la transgression : on attendait une plainte, on trouve une plaisanterie sur le papier et l’encre.",
      "Introduction · analyse de la scène : le rire transgresse une gravité"
     ],
     [
-     "Si même la mort n’échappe pas au rire, aucun objet n’y échappe : on peut rire de tout.",
+     "Si même la mort d’une mère n’échappe pas au rire, aucun objet n’y échappe : on peut rire de tout.",
      "Introduction · première réponse et sa raison"
     ],
     [
-     "Mais ce rire est le sien : lancée par un autre devant le condamné, la même plaisanterie serait une insulte, et le rire peut aussi blesser.",
+     "Mais ce rire est celui de la fille : dit par un autre devant elle, le même mot serait une insulte, et le rire peut blesser.",
      "Introduction · analyse de la scène : le même rire plaisante ou blesse"
     ],
     [
-     "Et la plaisanterie n’a de force que parce que la mort est tenue pour grave.",
+     "Et la plaisanterie n’a de force que parce que la mort d’une mère est tenue pour grave.",
      "Introduction · analyse de la scène : le rire vit de ce qu’il transgresse"
     ],
     [
@@ -307,15 +327,15 @@
      "I.1 Ouvrir la première réponse : on accorde d’abord l’objection"
     ],
     [
-     "Platon juge « inacceptable de représenter des hommes de grande valeur incapables de résister au rire » (République, III, 388e-389a). Platon veut cacher des hommes de valeur vaincus par le rire : c’est donc qu’ils peuvent l’être.",
+     "Platon juge « inacceptable de représenter des hommes de grande valeur incapables de résister au rire » (République, III, 388e-389a).",
      "I.1 Deux passages qui montrent que le rire est surveillé"
     ],
     [
-     "Cette garde prouve donc le contraire de ce qu’elle veut : on n’interdit que ce qui est possible, et l’on ne craint que ce qui peut arriver.",
+     "Cette garde prouve, malgré elle, que des hommes de valeur peuvent être vaincus par le rire : on n’interdit que ce qui est possible, et l’on ne craint que ce qui peut arriver.",
      "I.1 Retourner la preuve : l’interdit suppose la possibilité"
     ],
     [
-     "Reste à savoir si le rire peut prendre n’importe quel objet : cherchons d’abord ce qu’il est.",
+     "Reste à savoir si le rire peut prendre n’importe quel objet : voyons ce qu’il est.",
      "I.2 Passer des personnes aux objets"
     ],
     [
@@ -343,15 +363,11 @@
      "I.3 Ce qu’il ne permet pas : le rire vit d’un écart"
     ],
     [
-     "Le rire naît d’un écart avec ce que l’on tient pour grave.",
-     "I.3 Ce qu’il ne permet pas : plus d’écart sans gravité"
-    ],
-    [
      "Gorgias disait qu’il faut « détruire le sérieux des adversaires par le rire » (Aristote, Rhétorique, III, 18). Le rire détruit donc le sérieux : ce qu’on tenait pour grave cesse de l’être. Si le rire atteint tout, plus rien n’est grave, donc plus rien ne fait écart.",
      "I.3 Le cas qui le montre : un rire qui détruit le sérieux"
     ],
     [
-     "S’il en était ainsi, rire de tout n’aurait bientôt plus rien à transgresser, et la plaisanterie du condamné ne ferait plus rire.",
+     "S’il en était ainsi, rire de tout n’aurait bientôt plus rien à transgresser, et la plaisanterie de la fille ne ferait plus rire.",
      "I.3 La portée et le manque du premier fondement"
     ],
     [
@@ -404,7 +420,7 @@
      "II.3 La portée et le manque du second fondement"
     ],
     [
-     "Mais comment transgresser ce qui compte sans le défaire, comme la servante avec Thalès, et sans blesser, comme celui qui rirait à la place du condamné ?",
+     "Mais comment transgresser ce qui compte sans le défaire, comme la servante avec Thalès, et sans blesser, comme celui qui rirait à la place de la fille ?",
      "Transition · Le nouveau travail que la difficulté rend nécessaire"
     ]
    ]
@@ -433,7 +449,7 @@
      "III.2 La question qui reste : le critère du tort"
     ],
     [
-     "Qui n’a jamais dit « la semaine commence bien » en renversant son café ? Le condamné de l’ouverture est ce même cas, porté à l’extrême.",
+     "Qui n’a jamais dit « la semaine commence bien » en renversant son café ? Le condamné de Freud le dit en marchant à la potence : « Na, die Woche fängt gut an » (Der Humor, 1927).",
      "III.2 Le cas de tous les jours : le café du lundi, puis le condamné"
     ],
     [
@@ -441,7 +457,7 @@
      "III.2 Pourquoi cela fait plaisir : l’affect épargné"
     ],
     [
-     "Freud l’explique par une division : une part du condamné regarde l’autre d’en haut, et celle-ci lui paraît « minuscule » (trad. personnelle).",
+     "Freud l’explique par une division : une part du condamné regarde l’autre d’en haut, et celle-ci lui paraît « minuscule » (trad. personnelle). Sans cette division, on ne rit que des autres, et le rire écrase.",
      "III.2 Ce qui se passe : la conscience divisée, le moi vu d’en haut"
     ],
     [
@@ -453,11 +469,7 @@
      "III.2 Le critère : le tort, quand le recul manque"
     ],
     [
-     "Sans division de soi, on ne rit que des autres, et le rire écrase.",
-     "III.2 Ce que montre la citation"
-    ],
-    [
-     "Qui peut dire si le recul est laissé ? La cible, seule juge compétente : Socrate approuve la servante. Murau, chez Bernhard, décrit avec haine les pulls de Noël de ses sœurs, « les pulls les plus laids que j’aie jamais vus » (trad. personnelle) : nous rions, elles ne rient pas avec lui.",
+     "Qui dira si le recul est laissé ? La cible, seule juge : Socrate approuve la servante. Murau, chez Bernhard, décrit avec haine les pulls de Noël de ses sœurs, « les pulls les plus laids que j’aie jamais vus » (trad. personnelle) : nous rions, elles ne rient pas avec lui.",
      "III.2 Le juge compétent : la cible, et le cas témoin placé par le critère"
     ],
     [
@@ -473,7 +485,7 @@
      "III.3 Le reste : deux manières de rire"
     ],
     [
-     "Le premier garde un point d’appui : celui qui rit et celui dont on rit restent debout.",
+     "Le premier laisse un appui à celui qui rit et à celui dont on rit.",
      "III.3 Le reste : le rire qui garde son appui"
     ],
     [
@@ -485,7 +497,7 @@
      "III.3 Le reste : la scène du Titanic"
     ],
     [
-     "Ce rire scie la branche qui le porte : il détruit ce dont il rit, et le recul qui permet de rire.",
+     "Ce rire scie la branche qui le porte : il détruit même le recul qui permet de rire.",
      "III.3 Le reste : le rire qui scie sa branche"
     ],
     [
@@ -502,11 +514,11 @@
      "Conclusion · la réponse, avec l’opérateur"
     ],
     [
-     "Le condamné rit de lui-même parce qu’il se divise ; Murau rit de sœurs qui ne le peuvent pas : le premier rire reste une plaisanterie, le second écrase.",
+     "La fille rit de sa propre perte ; Murau rit de sœurs qui ne le peuvent pas : le premier rire reste une plaisanterie, le second écrase.",
      "Conclusion · retour à la scène"
     ],
     [
-     "La plaisanterie de la servante, elle, passe l’épreuve : Socrate, qui en est la cible, la juge bonne. La philosophie, qui prend si souvent sa gravité pour sa valeur, y gagne le recul qui lui manque.",
+     "La servante passe l’épreuve : Socrate, sa cible, juge sa plaisanterie bonne. La philosophie, qui prend si souvent sa gravité pour sa valeur, y gagne le recul qui lui manque.",
      "Conclusion · la philosophie qui rit d’elle-même"
     ],
     [
