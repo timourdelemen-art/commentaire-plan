@@ -24,7 +24,7 @@
   "YA": "Que tout permettre laisse au rire de quoi transgresser.",
   "ZA": "FA ne nomme aucun objet ; mais le rire vit d’un écart avec ce que l’on tient pour grave (Cioran 1972) : si tout est permis, plus rien ne fait écart.",
   "type_LA": "portée insuffisante",
-  "LA": "S’il en était ainsi, rire de tout n’aurait bientôt plus rien à transgresser, et la phrase sur Notre-Dame ne ferait plus rire.",
+  "LA": "S’il en était ainsi, rire de tout n’aurait bientôt plus rien à transgresser, et la photo des parents ne ferait plus rire.",
   "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
   "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
   "B": "Il faut épargner ce qui compte : rire d’une chose, c’est l’insulter, et l’on n’insulte pas ce qui compte. B conserve XA.",
@@ -35,7 +35,7 @@
   "type_LB": "portée insuffisante",
   "LB": "Cette règle, qui voulait protéger le sage, lui ôte le rire dont sa sagesse a besoin.",
   "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
-  "T2": "Mais comment transgresser ce qui compte sans le défaire, comme la servante avec Thalès, et sans effrayer, comme Cioran à Notre-Dame ?",
+  "T2": "Mais comment transgresser ce qui compte sans le défaire, comme la servante avec Thalès, et sans blesser, comme Murau avec ses parents ?",
   "epreuves": "1. Contre-exemple : le bouffon, avec qui personne ne rit plus. 2. Meilleur cas : Thalès. 3. Cas limite : la tombe d’un ami (Cioran 1966) : la gravité tombe, non la valeur. 4. Cumul : « rire avec tact » échoue sur le rire de Rosset. 5. Retour : la plaisanterie de la servante passe l’épreuve du recul, car Socrate, cible, l’approuve.",
   "soupcon_aporie": "indice examiné : le rire a besoin d’un sérieux à transgresser (« tout atteindre » le supprime, « épargner » le prive de liberté) ; maintenu ; III distingue la gravité, transgressée, de la valeur, qui reste debout.",
   "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
@@ -44,8 +44,8 @@
   "probleme_directeur": "Le rire, qui ne vit que de transgresser, peut-il tout se permettre sans se détruire, et s’interdire quelque chose sans perdre sa liberté ?",
   "problematique": "Le rire ne vit que de ce qu’il transgresse : peut-on lui permettre tout sans lui retirer de quoi transgresser, ou lui épargner ce qui compte sans lui retirer sa liberté ?",
   "forme_problematique": "G2 (double fondement, opérateur « peut-on » conservé, « tout » conservé). Reconstruction : « de ce qu’il transgresse » est le rapport ρ ; « permettre tout sans lui retirer de quoi transgresser » est XA et sa limite LA ; « lui épargner ce qui compte sans lui retirer sa liberté » est XB et sa limite LB ; D est de dire ce que le rire renverse sans rien détruire, et à quel moment il blesse.",
-  "critere": "Sur le cas des deux femmes de Notre-Dame, une solution devra dire si l’on peut rire de tout, conserver que rien n’échappe au rire et que ce qui compte reste debout, dire ce que le rire renverse sans rien détruire, et dire quand il blesse.",
-  "contrainte_scene": "montrer un rire qui transgresse ce qui compte, et qui fait rire l’un tout en effrayant l’autre.",
+  "critere": "Sur le cas de la photo des parents de Murau, une solution devra dire si l’on peut rire de tout, conserver que rien n’échappe au rire et que ce qui compte reste debout, dire ce que le rire renverse sans rien détruire, et dire quand il blesse.",
+  "contrainte_scene": "montrer un rire qui transgresse une gravité, et qui blesse celui qui n’a pas le recul.",
   "III": {
    "operation": "abolition partielle d’une composante de Π (rire d’une chose, c’est la détruire) ; critère de frontière (le tort tient au recul confisqué, donc au manque de tact) ; reste (le rire dont la cible est exclue).",
    "III1": "Rire d’une chose ne la détruit pas : il lui retire sa gravité, non sa valeur ; même devant une tombe, ce qui tombe est l’air sérieux de l’existence.",
@@ -77,7 +77,7 @@
    }
   ],
   "generateur": "figure : le critère ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B1 ; annonce N1.",
-  "scene": "Cioran, Cahiers, 1969 (13 septembre) : « Il n’y a pas de Notre-Dame. » Verdict : homologue. Retour : la même phrase fait rire le lecteur et fuir les deux femmes ; Cioran n’a rien dit pour leur laisser du recul (« l’air très sérieux »).",
+  "scene": "Bernhard, Extinction : la photo des parents montant dans un train (le corps penché, le parapluie vertical). Verdict : homologue. Retour : le rire de Murau fait rire, mais ses parents ne savaient pas qu’on les photographiait et il les voulait ridicules : un rire sans recul laissé à la cible.",
   "statut": {
    "problematique": "reprise le 20 décembre 2026 après audit de cohérence : une seule tension (transgresser) dans la problématique et dans les trois parties",
    "copie": "révision argumentée I-II-III — audit contradictoire encore requis"
@@ -151,26 +151,6 @@
    "fonction": "II.2 : le rire est un bien, à condition d’être sans excès."
   },
   {
-   "texte": "la même plaisanterie continue d’être bonne",
-   "auteur": "Platon",
-   "oeuvre": "Théétète",
-   "lieu": "174a-b",
-   "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "II.3 : cette règle condamne ce que Socrate approuve."
-  },
-  {
-   "texte": "grave, méticuleux, profond, solennel",
-   "auteur": "Friedrich Nietzsche",
-   "oeuvre": "Ainsi parlait Zarathoustra",
-   "lieu": "I, « Lire et écrire »",
-   "edition": "Nietzsche, Œuvres complètes, Flammarion (édition numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "III.1 : le diable que le rire tue est la gravité."
-  },
-  {
    "texte": "extermination sans restes",
    "auteur": "Clément Rosset",
    "oeuvre": "Logique du pire",
@@ -191,14 +171,14 @@
    "fonction": "III.2 : le rire tient au recul."
   },
   {
-   "texte": "Rien n’est plus malhonnête et plus bête que d’exploiter l’auto-ironie d’un… autre, et d’en tirer avantage pour l’écraser",
+   "texte": "Rien n’est plus malhonnête",
    "auteur": "Emil Cioran",
    "oeuvre": "Cahiers",
    "lieu": "1969",
    "edition": "Cioran, Cahiers 1957-1972, Gallimard (édition numérique de la bibliothèque) ; pagination papier à confirmer",
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
-   "fonction": "III.2 : le tort, quand le recul d’un autre sert à l’écraser."
+   "fonction": "III.2 : refuser son recul à un autre pour l’écraser est le tort."
   },
   {
    "texte": "une instance stable qui surnage dans le naufrage de ce qu’elle vient d’engloutir",
@@ -251,26 +231,6 @@
    "fonction": "III.2 : le condamné du lundi."
   },
   {
-   "auteur": "Emil Cioran",
-   "oeuvre": "Cahiers",
-   "edition": "Cioran, Cahiers 1957-1972, Gallimard (édition numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque (année donnée par le bloc annuel ; date à confirmer sur l’édition papier)",
-   "regime": "citation littérale",
-   "texte": "Il n’y a pas de Notre-Dame. Cela fait vingt ans que je suis à Paris, et, si elle existait, j’aurais pu tout de même la voir.",
-   "lieu": "1969, 13 septembre",
-   "fonction": "Introduction et conclusion : la scène qui fait rire du plus respecté et qui effraie ceux qui ne voient pas l’écart."
-  },
-  {
-   "auteur": "Emil Cioran",
-   "oeuvre": "Cahiers",
-   "edition": "Cioran, Cahiers 1957-1972, Gallimard (édition numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque (année donnée par le bloc annuel ; date à confirmer sur l’édition papier)",
-   "regime": "citation littérale",
-   "texte": "sous le coup de la plus vive terreur",
-   "lieu": "1969, 13 septembre",
-   "fonction": "Introduction : l’effet sur les deux femmes."
-  },
-  {
    "texte": "Une trop grande tolérance supprime le rire, puisqu’elle accepte toutes les formes de la dissemblance",
    "auteur": "Emil Cioran",
    "oeuvre": "Cahiers",
@@ -281,16 +241,6 @@
    "fonction": "I.3 : le rire vit d’un écart, donc rire de tout le prive de ce qu’il transgresse."
   },
   {
-   "texte": "il ne s’agissait pas de ma part d’une plaisanterie. J’avais au contraire l’air très sérieux, et je l’étais d’ailleurs",
-   "auteur": "Emil Cioran",
-   "oeuvre": "Cahiers",
-   "lieu": "1969 (13 septembre)",
-   "edition": "Cioran, Cahiers 1957-1972, Gallimard (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "Introduction : Cioran ne plaisantait pas ; son sérieux ne laissait aucun recul aux deux femmes (III.2)."
-  },
-  {
    "texte": "il est absolument impossible de penser qu’exister soit un phénomène sérieux",
    "auteur": "Emil Cioran",
    "oeuvre": "Cahiers",
@@ -299,6 +249,46 @@
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
    "fonction": "III.1 : même devant une tombe, ce qui tombe est la gravité, non la valeur."
+  },
+  {
+   "texte": "parfaitement dans la note et bien tournée",
+   "auteur": "Platon",
+   "oeuvre": "Théétète",
+   "lieu": "174a-b",
+   "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "II.3 : la plaisanterie de la servante est bonne, et Thalès est un sage."
+  },
+  {
+   "texte": "si c’est un homme ou un autre bétail",
+   "auteur": "Platon",
+   "oeuvre": "Théétète",
+   "lieu": "174b",
+   "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "II.3 : la plaisanterie vise aussi le philosophe, qui l’approuve."
+  },
+  {
+   "texte": "La loi de la pesanteur est ce qui les rend comiques et ridicules",
+   "auteur": "Thomas Bernhard",
+   "oeuvre": "Extinction",
+   "lieu": "première partie, la photo des parents",
+   "edition": "Thomas Bernhard, Extinction, trad. anglaise D. McLintock (Knopf, 1995), exemplaire fourni par le professeur ; traduction personnelle en français ; édition française à confirmer",
+   "verification": "texte relevé dans l’exemplaire fourni (anglais) ; traduction personnelle",
+   "regime": "citation traduite (traduction personnelle)",
+   "fonction": "Introduction : la photo des parents fait rire par l’écart entre la gravité et le corps."
+  },
+  {
+   "texte": "sévères, rébarbatifs, froids et calculateurs",
+   "auteur": "Thomas Bernhard",
+   "oeuvre": "Extinction",
+   "lieu": "première partie, la photo des parents",
+   "edition": "Thomas Bernhard, Extinction, trad. anglaise D. McLintock (Knopf, 1995), exemplaire fourni par le professeur ; traduction personnelle en français ; édition française à confirmer",
+   "verification": "texte relevé dans l’exemplaire fourni (anglais) ; traduction personnelle",
+   "regime": "citation traduite (traduction personnelle)",
+   "fonction": "Introduction : la gravité des parents, ce que le rire renverse."
   }
  ],
  "copy": [
@@ -306,27 +296,27 @@
    "INTRODUCTION",
    [
     [
-     "Cioran raconte que deux étrangères lui demandent où se trouve Notre-Dame. « Il n’y a pas de Notre-Dame. Cela fait vingt ans que je suis à Paris, et, si elle existait, j’aurais pu tout de même la voir. » Elles s’éloignent « sous le coup de la plus vive terreur », car « il ne s’agissait pas de ma part d’une plaisanterie. J’avais au contraire l’air très sérieux, et je l’étais d’ailleurs » (Cahiers, 1969).",
+     "Dans Extinction, Murau ne garde qu’une photo de ses parents : ils montent dans un train, le corps penché, leur parapluie resté vertical. « La loi de la pesanteur est ce qui les rend comiques et ridicules » (trad. personnelle), alors qu’ils étaient d’ordinaire « sévères, rébarbatifs, froids et calculateurs ».",
      "Introduction · la scène"
     ],
     [
-     "On rit, et pourtant c’est Notre-Dame, que tout Paris respecte, qui est niée.",
+     "On rit, et pourtant ce sont des parents que l’on craint, surpris à l’instant où leur corps n’est plus grave.",
      "Introduction · ce que la scène fait voir : un rire sur ce qui compte"
     ],
     [
-     "Ce qui fait rire, c’est la transgression : on attendait une indication, on trouve un raisonnement d’une logique parfaite et d’une absurdité totale.",
+     "Ce qui fait rire, c’est la transgression : on attendait la sévérité, on trouve un parapluie qui reste droit.",
      "Introduction · analyse de la scène : le rire transgresse une gravité"
     ],
     [
-     "Si Notre-Dame elle-même n’échappe pas au rire, aucun objet n’y échappe : on peut rire de tout.",
+     "Si même des parents redoutables n’échappent pas au rire, aucun objet n’y échappe : on peut rire de tout.",
      "Introduction · première réponse et sa raison"
     ],
     [
-     "Mais la même phrase fait rire le lecteur et terrifie les deux femmes : ce rire peut aussi blesser.",
+     "Mais ils ne savaient pas qu’on les photographiait, et Murau garde cette image parce qu’il les voulait ridicules : ce rire est aussi une vengeance, et il peut blesser.",
      "Introduction · analyse de la scène : le même rire plaisante ou blesse"
     ],
     [
-     "Ce rire n’a de force que parce que Notre-Dame est tenue pour grave.",
+     "Et ce rire n’a de force que parce que ces parents étaient redoutables.",
      "Introduction · analyse de la scène : le rire vit de ce qu’il transgresse"
     ],
     [
@@ -371,6 +361,10 @@
      "I.2 Analyse : la gravité fait le rire au lieu de l’empêcher"
     ],
     [
+     "Les parents de Murau le montrent : plus ils sont graves, plus la chute fait rire.",
+     "I.2 Analyse : la scène d’ouverture le confirme"
+    ],
+    [
      "Aucun objet n’échappe, puisque la définition n’en nomme aucun.",
      "I.2 Ce que le fondement établit : aucun objet n’échappe"
     ],
@@ -391,7 +385,7 @@
      "I.3 Le cas qui le montre : un rire qui tue"
     ],
     [
-     "S’il en était ainsi, rire de tout n’aurait bientôt plus rien à transgresser, et la phrase sur Notre-Dame ne ferait plus rire.",
+     "S’il en était ainsi, rire de tout n’aurait bientôt plus rien à transgresser, et la photo des parents ne ferait plus rire.",
      "I.3 La portée et le manque du premier fondement"
     ],
     [
@@ -428,15 +422,15 @@
      "II.2 Ce que le fondement établit : une condition"
     ],
     [
-     "Si l’on épargnait tout ce qui compte, la servante thrace aurait tort de plaisanter sur Thalès, tombé dans un puits en regardant le ciel : il « ignorait ce qu’il y avait devant lui, même à ses pieds ».",
+     "Appliquons la règle à une plaisanterie célèbre : une servante thrace voit Thalès tomber dans un puits en regardant le ciel, et lui lance, « parfaitement dans la note et bien tournée », qu’il ignore ce qu’il y a à ses pieds.",
      "II.3 Le cas qui l’éprouve : la servante et Thalès"
     ],
     [
-     "Or Socrate, que cette plaisanterie vise, la juge bonne : « la même plaisanterie continue d’être bonne pour tous ceux qui passent leur vie dans la quête du savoir » (Platon, Théétète, 174a-b).",
+     "Thalès est un sage : la règle doit donc faire taire la servante. Or Socrate, que cette plaisanterie vise aussi, la juge bonne : le philosophe ignore même « si c’est un homme ou un autre bétail » qui vit près de lui (Platon, Théétète, 174a-b).",
      "II.3 Le jugement de Socrate, lui-même visé"
     ],
     [
-     "Cette règle condamne donc ce que Socrate approuve : elle retire au rire sa liberté.",
+     "Celui qui devrait se croire insulté est le premier à applaudir : cette règle condamne ce que la cible approuve, elle retire au rire sa liberté.",
      "II.3 Ce qu’il ne permet pas : il condamne une bonne plaisanterie"
     ],
     [
@@ -444,7 +438,7 @@
      "II.3 La portée et le manque du second fondement"
     ],
     [
-     "Mais comment transgresser ce qui compte sans le défaire, comme la servante avec Thalès, et sans effrayer, comme Cioran à Notre-Dame ?",
+     "Mais comment transgresser ce qui compte sans le défaire, comme la servante avec Thalès, et sans blesser, comme Murau avec ses parents ?",
      "Transition · Le nouveau travail que la difficulté rend nécessaire"
     ]
    ]
@@ -461,10 +455,6 @@
      "III.1 La proposition : la cible du rire est la gravité"
     ],
     [
-     "Zarathoustra, qui dit que le rire tue, nomme sa victime : l’esprit de Pesanteur, son diable « grave, méticuleux, profond, solennel » (Ainsi parlait Zarathoustra, I, « Lire et écrire »).",
-     "III.1 Relire les passages du début : le rire vise le sérieux, l’attente, la pesanteur"
-    ],
-    [
      "Même devant une tombe, « il est absolument impossible de penser qu’exister soit un phénomène sérieux » (Cahiers, 1966) : ce qui tombe alors, c’est l’air sérieux de l’existence, non l’ami. Le rire renverse donc la gravité dont on entoure la chose, non la valeur : on peut lui permettre tout, et ce qui compte reste debout.",
      "III.1 Ce que le rire transgresse : la gravité, non la valeur"
     ],
@@ -473,11 +463,11 @@
      "III.2 Ce que la proposition conserve : le rire atteint, sans détruire"
     ],
     [
-     "D’où vient alors le tort ? Non de l’objet, et l’excès ne dit pas de quoi il est l’excès.",
+     "D’où vient alors le tort ? Non de l’objet, on l’a vu ; non de la mesure, car l’excès ne dit pas de quoi il est l’excès. Il faut donc le chercher dans ce qui fait rire.",
      "III.2 La question qui reste : le critère du tort"
     ],
     [
-     "Cioran en donne le ressort : « vue de loin, la vie n’a rien de tragique, elle n’est tragique que de près, regardée dans le détail. La vue d’ensemble la rend inutile et comique » (Cahiers, 1964).",
+     "Cioran en donne le ressort : « vue de loin, la vie n’a rien de tragique, elle n’est tragique que de près, regardée dans le détail. La vue d’ensemble la rend inutile et comique » (Cahiers, 1964). Rire suppose donc un recul.",
      "III.2 Le ressort du rire : le recul"
     ],
     [
@@ -485,16 +475,16 @@
      "III.2 Le même cas porté à l’extrême : le condamné"
     ],
     [
-     "Il ne change rien à sa situation, mais il se voit d’en haut, comme divisé en deux.",
+     "Sa situation ne change pas, mais il se voit d’en haut : le recul se prend sur soi.",
      "III.2 Ce qui se passe : le moi vu d’en haut"
     ],
     [
-     "Le tort commence quand le recul d’un autre sert à l’écraser : « Rien n’est plus malhonnête et plus bête que d’exploiter l’auto-ironie d’un… autre, et d’en tirer avantage pour l’écraser » (Cahiers, 1969).",
-     "III.2 Le critère : le tort, quand le recul est confisqué"
+     "Sur un autre, on ne peut que le lui laisser ou le lui refuser. Refuser ce recul pour l’écraser, Cioran le juge sévèrement : « Rien n’est plus malhonnête » que d’exploiter l’ironie qu’un autre a sur lui-même (Cahiers, 1969).",
+     "III.2 Le critère : le tort, quand le recul est refusé"
     ],
     [
-     "Se moquer d’un autre en lui refusant ce recul, c’est le manque de tact. Cioran avait l’air très sérieux : il ne laissait aucun recul aux deux femmes de Notre-Dame, et sa phrase les a effrayées au lieu de les faire rire. Épargner ce qui compte, c’est donc épargner le recul d’autrui, non un objet : la liberté du rire n’y perd rien.",
-     "III.2 Le critère : le tort, c’est le manque de tact"
+     "Qui peut dire si ce recul est laissé ? La cible, seule juge compétente : Socrate approuve la servante, mais les parents de Murau ne peuvent rien dire. Épargner ce qui compte, c’est donc épargner le recul d’autrui, non un objet : la liberté du rire n’y perd rien.",
+     "III.2 Le juge compétent : la cible, et le cas témoin placé par le critère"
     ],
     [
      "Reste un rire que ce critère condamne sans le faire taire.",
@@ -534,7 +524,7 @@
      "Conclusion · la réponse, avec l’opérateur"
     ],
     [
-     "Cioran n’avait pas donné cette clef aux deux femmes de Notre-Dame : sa phrase les a fait fuir, et nous fait rire.",
+     "Murau n’a pas laissé ce recul à ses parents : sa photo nous fait rire, et elle les écrase.",
      "Conclusion · retour à la scène"
     ],
     [
