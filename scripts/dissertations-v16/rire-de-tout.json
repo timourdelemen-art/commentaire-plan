@@ -141,16 +141,6 @@
    "fonction": "II.2 : le rire est un bien, à condition d’être sans excès."
   },
   {
-   "texte": "extermination sans restes",
-   "auteur": "Clément Rosset",
-   "oeuvre": "Logique du pire",
-   "lieu": "ch. IV",
-   "edition": "Rosset, Logique du pire, PUF (édition numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "III.3 : l’engloutissement comme source du rire."
-  },
-  {
    "texte": "ôte sans rien donner en échange",
    "auteur": "Clément Rosset",
    "oeuvre": "Logique du pire",
@@ -279,6 +269,16 @@
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
    "fonction": "Introduction : Cioran rit et est retourné."
+  },
+  {
+   "texte": "Œuvre d’un virtuose du fiasco, l’homme a été raté sans doute, mais raté magistralement",
+   "auteur": "Emil Cioran",
+   "oeuvre": "La Chute dans le temps",
+   "lieu": "« L’Arbre de vie »",
+   "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "Introduction : l’homme est raté, donc tout fait écart pour lui et tout peut faire rire."
   }
  ],
  "copy": [
@@ -298,8 +298,8 @@
      "Introduction · analyse de la scène : le rire transgresse une gravité"
     ],
     [
-     "Si même la mort d’une mère n’échappe pas au rire, aucun objet n’y échappe : on peut rire de tout.",
-     "Introduction · première réponse et sa raison"
+     "Cioran en donne la raison : « Œuvre d’un virtuose du fiasco, l’homme a été raté sans doute, mais raté magistralement » (La Chute dans le temps). Un être raté voit partout l’écart entre ce qui devrait être et ce qui est : on peut donc rire de tout.",
+     "Introduction · première réponse et sa raison : l’homme est raté, donc tout fait écart"
     ],
     [
      "Mais ce rire est celui de la fille : dit par un autre devant elle, le même mot serait une insulte, et le rire peut blesser.",
@@ -493,10 +493,6 @@
      "III.3 Le reste : le rire qui n’en garde aucun"
     ],
     [
-     "Rosset en trouve la scène au naufrage du Titanic : on rit de l’engloutissement lui-même, « extermination sans restes » (Logique du pire, ch. IV).",
-     "III.3 Le reste : la scène du Titanic"
-    ],
-    [
      "Ce rire scie la branche qui le porte : il détruit même le recul qui permet de rire.",
      "III.3 Le reste : le rire qui scie sa branche"
     ],
@@ -522,7 +518,7 @@
      "Conclusion · la philosophie qui rit d’elle-même"
     ],
     [
-     "Mais le rire qui « tourne court », celui que Rosset trouve au Titanic, ne laisse à la cible aucun recul et fait rire quand même : que reste-t-il d’un rire qui n’a plus d’appui ?",
+     "Mais le rire qui « tourne court » ne laisse à la cible aucun recul et fait rire quand même : que reste-t-il d’un rire qui n’a plus d’appui ?",
      "Conclusion · le reste en question"
     ]
    ]
