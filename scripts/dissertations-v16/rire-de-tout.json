@@ -221,16 +221,6 @@
    "fonction": "III.2 : le moi vu d’en haut."
   },
   {
-   "texte": "affect épargné",
-   "auteur": "Sigmund Freud",
-   "oeuvre": "Der Humor",
-   "lieu": "1927",
-   "edition": "Freud, Der Humor (1927), texte allemand en ligne (textlog.de, d’après les Gesammelte Werke XIV) ; édition papier et traduction française à confirmer",
-   "verification": "allemand : « erspartem Gefühlsaufwand » (« der humoristische Lustgewinn aus erspartem Gefühlsaufwand ») ; traduction à valider",
-   "regime": "traduction personnelle d’une expression allemande vérifiée",
-   "fonction": "III.2 : le plaisir de l’humour."
-  },
-  {
    "texte": "les pulls les plus laids que j’aie jamais vus",
    "auteur": "Thomas Bernhard",
    "oeuvre": "Extinction",
@@ -299,6 +289,16 @@
    "verification": "phrase lue en ligne (Wikisource) ; à confirmer sur l’exemplaire papier",
    "regime": "citation littérale",
    "fonction": "Conclusion : le rire né de la chute est humain avant d'être mauvais."
+  },
+  {
+   "texte": "dès que j’affirme je deviens interchangeable et me comporte en objet",
+   "auteur": "Emil Cioran",
+   "oeuvre": "La Chute dans le temps",
+   "lieu": "« Le sceptique et le barbare »",
+   "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "III.2 : nier le recul d’autrui, c’est le traiter en objet."
   }
  ],
  "copy": [
@@ -310,7 +310,7 @@
      "Introduction · la scène"
     ],
     [
-     "Cioran juge l’homme sévèrement : il est « raté ».",
+     "Cioran juge l’homme « raté ».",
      "Introduction · ce que dit le texte : un jugement sévère"
     ],
     [
@@ -461,12 +461,8 @@
      "III.1 La proposition : la cible du rire est la gravité"
     ],
     [
-     "Devant une tombe, « il est absolument impossible de penser qu’exister soit un phénomène sérieux » (Cahiers, 1966) : le rire ôte alors le sérieux, mais l’ami reste cher. Le rire renverse donc la gravité, non la valeur : on peut lui permettre tout, et ce qui compte reste debout.",
+     "Devant une tombe, « il est absolument impossible de penser qu’exister soit un phénomène sérieux » (Cahiers, 1966) : le rire ôte le sérieux à l’existence même, et pourtant nous y tenons. Le rire renverse donc la gravité, non la valeur : on peut lui permettre tout, et ce qui compte reste debout.",
      "III.1 Ce que le rire transgresse : la gravité, non la valeur"
-    ],
-    [
-     "Le rire peut donc tout atteindre : il retire à la chose sa prétention d’être intouchable, non son existence.",
-     "III.2 Ce que la proposition conserve : le rire atteint, sans détruire"
     ],
     [
      "D’où vient alors le tort ? Non de l’objet, on l’a vu ; non de la mesure, car l’excès ne dit pas de quoi il est l’excès. Il faut donc le chercher dans ce qui fait rire.",
@@ -475,10 +471,6 @@
     [
      "Le condamné de Freud le dit en marchant à la potence : « Na, die Woche fängt gut an » (Der Humor, 1927).",
      "III.2 Le cas de tous les jours : le café du lundi, puis le condamné"
-    ],
-    [
-     "La colère et la honte devenaient inutiles : Freud parle d’un « affect épargné » (trad. personnelle).",
-     "III.2 Pourquoi cela fait plaisir : l’affect épargné"
     ],
     [
      "Freud l’explique par une division de la conscience : une part du condamné regarde l’autre d’en haut, et celle-ci lui paraît « minuscule » (trad. personnelle). Sans cette division, on ne rit que des autres, et le rire écrase.",
@@ -493,11 +485,11 @@
      "III.2 Le critère : le tort, quand le recul manque"
     ],
     [
-     "La cible est seule juge : Socrate approuve la servante. Murau, chez Bernhard, décrit avec haine les pulls de Noël de ses sœurs, « les pulls les plus laids que j’aie jamais vus » (trad. personnelle) : nous rions, elles ne rient pas avec lui.",
+     "La cible est seule juge : Socrate approuve la servante. Murau, chez Bernhard, raconte à son élève sa haine de ses sœurs, qui tricotent « les pulls les plus laids que j’aie jamais vus » (trad. personnelle). Elles sont absentes : nous rions à leurs dépens, sans qu’elles puissent rire.",
      "III.2 Le juge compétent : la cible, et le cas témoin placé par le critère"
     ],
     [
-     "Épargner ce qui compte, c’est donc épargner le recul d’autrui, non un objet : la liberté du rire n’y perd rien.",
+     "Rire d’un autre sans lui laisser de recul, c’est le traiter en objet : pour Cioran, « dès que j’affirme je deviens interchangeable et me comporte en objet ». Épargner ce qui compte, c’est donc épargner la conscience d’autrui, non une chose : la liberté du rire n’y perd rien.",
      "III.2 Ce que le critère conserve"
     ],
     [
@@ -530,7 +522,7 @@
      "Conclusion · retour à la scène"
     ],
     [
-     "La servante passe l’épreuve : Socrate, sa cible, juge sa plaisanterie bonne. Rire, c’est exercer sa conscience ; mal rire, c’est la refuser à l’autre. Baudelaire écrit : « Le rire est satanique, il est donc profondément humain ».",
+     "La servante passe l’épreuve : Socrate, sa cible, juge sa plaisanterie bonne. Rire, c’est exercer sa conscience ; mal rire, c’est la refuser à l’autre. Baudelaire écrit : « Le rire est satanique, il est donc profondément humain » : le diable nie, et toute conscience nie aussi.",
      "Conclusion · la philosophie qui rit d’elle-même"
     ],
     [
