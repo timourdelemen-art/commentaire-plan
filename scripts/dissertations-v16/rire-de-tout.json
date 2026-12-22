@@ -10,7 +10,7 @@
   "substitutions_interdites": "rire ≠ se moquer ; rire de ≠ détruire ; tout ≠ n’importe quel moyen.",
   "verrou": "Oui : établir que rien ne rend le rire impossible par son objet. Non : établir que le rire doit laisser debout ce qui compte. Glissements interdits : de « le rire touche » à « le rire détruit » ; de « il transgresse » à « il offense ».",
   "trois_reponses": "Spontanée : oui, on peut rire de tout. Contraire : non, on épargne ce qui blesse pour rester partagé. Conciliation : rire de tout, mais avec tact.",
-  "conciliation_1_8bis": "Partage entre objets et manières. Elle hésite sur le rire de Rosset, qui ne vise personne et n’a pas d’objet épargnable : le tact ne s’y applique pas.",
+  "conciliation_1_8bis": "Partage entre objets et manières. Elle hésite sur le sourire exterminateur de Cioran, qui ne vise personne et n’a pas d’objet épargnable : le tact ne s’y applique pas.",
   "brouillon": {
    "a": "Oui : le rire naît d’un écart, sans objet nommé ; rien n’y échappe.",
    "b": "Non : le rire vit d’un sérieux à transgresser ; il doit laisser debout ce qui compte.",
@@ -36,7 +36,7 @@
   "LB": "Cette règle, qui voulait protéger le sage, lui ôte le rire dont sa sagesse a besoin.",
   "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
   "T2": "Mais comment transgresser ce qui compte sans le défaire, comme la servante avec Thalès, et sans blesser, comme Cioran qui se compte dans le lot ?",
-  "epreuves": "1. Contre-exemple : le bouffon, avec qui personne ne rit plus. 2. Meilleur cas : Thalès. 3. Cas limite : la tombe d’un ami (Cioran 1966) : la gravité tombe, non la valeur. 4. Cumul : « rire avec tact » échoue sur le rire de Rosset. 5. Retour : la plaisanterie de la servante passe l’épreuve du recul, car Socrate, cible, l’approuve.",
+  "epreuves": "1. Contre-exemple : le bouffon, avec qui personne ne rit plus. 2. Meilleur cas : Thalès. 3. Cas limite : la tombe (Cioran 1966) : la gravité tombe, non la valeur. 4. Cumul : « rire avec tact » échoue sur le sourire exterminateur de Cioran. 5. Retour : la plaisanterie de la servante passe l’épreuve du recul, car Socrate, cible, l’approuve.",
   "soupcon_aporie": "indice examiné : le rire a besoin d’un sérieux à transgresser (« tout atteindre » le supprime, « épargner » le prive de liberté) ; maintenu ; III distingue la gravité, transgressée, de la valeur, qui reste debout.",
   "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
   "dictionnaire": "non consulté.",
@@ -50,7 +50,7 @@
    "operation": "abolition partielle d’une composante de Π (rire d’une chose, c’est la détruire) ; critère de frontière (le tort tient au recul confisqué, donc au manque de tact) ; reste (le rire dont la cible est exclue).",
    "III1": "Rire d’une chose ne la détruit pas : il lui retire sa gravité, non sa valeur ; même devant une tombe, ce qui tombe est l’air sérieux de l’existence.",
    "III2": "Conserve XA et XB ; le tort tient à la confiscation du recul (Cioran) : celui qui rit de soi garde la distance, celui qui rit d’un autre peut la lui refuser ; épargner ce qui compte, c’est épargner le recul d’autrui, non un objet.",
-   "III3": "Reste : le rire de Rosset, qui ne garde aucun appui (« tourne court ») ; son prix : il laisse la cible dehors pour toujours.",
+   "III3": "Reste : le sourire exterminateur de Cioran, qui ne garde aucun appui ; son prix : il laisse la cible dehors pour toujours.",
    "tests": "Cas de Thalès (la philosophie continue) ; cas de Cioran (le lecteur s’y reconnaît) ; cas du Titanic (le critère ne tranche pas)."
   },
   "candidats_III": [
@@ -66,7 +66,7 @@
     "operation": "Partage",
     "proposition": "Rire de tout, mais seulement avec ceux que l’on respecte.",
     "verdict": "écartée",
-    "raison": "Échoue sur le rire de Rosset, qui ne vise personne."
+    "raison": "Échoue sur le sourire exterminateur de Cioran, qui ne vise personne."
    },
    {
     "id": "inversion",
