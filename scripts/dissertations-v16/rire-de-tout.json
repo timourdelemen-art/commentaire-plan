@@ -299,6 +299,26 @@
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
    "fonction": "III.2 : nier le recul d’autrui, c’est le traiter en objet."
+  },
+  {
+   "texte": "à la fois signe d’une grandeur infinie et d’une misère infinie",
+   "auteur": "Charles Baudelaire",
+   "oeuvre": "De l’essence du rire",
+   "lieu": "section IV",
+   "edition": "Baudelaire, Curiosités esthétiques (De l’essence du rire, 1855) ; texte relevé sur Wikisource, à confirmer sur l’édition papier",
+   "verification": "phrase lue en ligne (Wikisource) ; à confirmer sur l’exemplaire papier",
+   "regime": "citation littérale",
+   "fonction": "I.2 : le rire suppose une conscience qui conçoit l’absolu et s’en voit loin."
+  },
+  {
+   "texte": "les phénomènes engendrés par la chute deviendront les moyens du rachat",
+   "auteur": "Charles Baudelaire",
+   "oeuvre": "De l’essence du rire",
+   "lieu": "section II",
+   "edition": "Baudelaire, Curiosités esthétiques (De l’essence du rire, 1855) ; texte relevé sur Wikisource, à confirmer sur l’édition papier",
+   "verification": "phrase lue en ligne (Wikisource) ; à confirmer sur l’exemplaire papier",
+   "regime": "citation littérale",
+   "fonction": "Conclusion : le rire né de la chute peut racheter."
   }
  ],
  "copy": [
@@ -308,10 +328,6 @@
     [
      "Cioran écrit de l’homme, dans La Chute dans le temps : « Œuvre d’un virtuose du fiasco, l’homme a été raté sans doute, mais raté magistralement. Il est extraordinaire jusque dans sa médiocrité ».",
      "Introduction · la scène"
-    ],
-    [
-     "Cioran juge l’homme « raté ».",
-     "Introduction · ce que dit le texte : un jugement sévère"
     ],
     [
      "Mais « virtuose » et « fiasco » forment un oxymore : le raté devient une prouesse, et « magistralement » ajoute l’éloge au reproche.",
@@ -355,7 +371,7 @@
      "I.1 Deux passages qui montrent que le rire est surveillé"
     ],
     [
-     "Cette garde prouve, malgré elle, que des hommes de valeur peuvent être vaincus par le rire : on n’interdit que ce qui est possible, et l’on ne craint que ce qui peut arriver.",
+     "Cette garde prouve, malgré elle, que des hommes de valeur peuvent être vaincus par le rire : on n’interdit que ce qui est possible.",
      "I.1 Retourner la preuve : l’interdit suppose la possibilité"
     ],
     [
@@ -375,7 +391,7 @@
      "I.2 Analyse : la gravité fait le rire au lieu de l’empêcher"
     ],
     [
-     "Rire, c’est refuser ce qui est au nom de ce qu’on attendait. Or Cioran définit ainsi la conscience : « Je ne prends conscience de moi-même, je ne suis que lorsque je nie ». Rire, c’est donc exercer sa conscience, et nier n’a pas d’objet réservé : aucun objet n’échappe au rire.",
+     "Or Cioran définit ainsi la conscience : « Je ne prends conscience de moi-même, je ne suis que lorsque je nie ». Baudelaire dit du rire qu’il est « à la fois signe d’une grandeur infinie et d’une misère infinie » : l’homme conçoit l’Être absolu et s’en voit loin. Rire, c’est donc exercer sa conscience, et nier n’a pas d’objet réservé : aucun objet n’échappe au rire.",
      "I.2 Ce que le fondement établit : aucun objet n’échappe"
     ],
     [
@@ -424,10 +440,6 @@
      "II.2 Analyse : la limite se déplace de l’objet vers la mesure"
     ],
     [
-     "Épargner n’est juste que si ce que l’on protège vaut plus que le rire.",
-     "II.2 Ce que le fondement établit : une condition"
-    ],
-    [
      "Appliquons la règle à une plaisanterie célèbre : une servante thrace voit Thalès tomber dans un puits en regardant le ciel, et lui lance, « parfaitement dans la note et bien tournée », qu’il ignore ce qu’il y a à ses pieds.",
      "II.3 Le cas qui l’éprouve : la servante et Thalès"
     ],
@@ -465,7 +477,7 @@
      "III.1 Ce que le rire transgresse : la gravité, non la valeur"
     ],
     [
-     "D’où vient alors le tort ? Non de l’objet, on l’a vu ; non de la mesure, car l’excès ne dit pas de quoi il est l’excès. Il faut donc le chercher dans ce qui fait rire.",
+     "D’où vient alors le tort ? Non de l’objet, on l’a vu ; non de la mesure, car l’excès ne dit pas de quoi il est l’excès. Cherchons-le dans ce qui fait rire.",
      "III.2 La question qui reste : le critère du tort"
     ],
     [
@@ -481,7 +493,7 @@
      "III.2 Le recul se prend sur soi"
     ],
     [
-     "Cioran décrit celui à qui il manque : « Dénué du répit nécessaire à l’exercice de l’auto-ironie », il « n’en devient que plus funeste aux autres » (La Chute dans le temps).",
+     "Cioran : « Dénué du répit nécessaire à l’exercice de l’auto-ironie », il « n’en devient que plus funeste aux autres » (La Chute dans le temps).",
      "III.2 Le critère : le tort, quand le recul manque"
     ],
     [
@@ -514,7 +526,7 @@
    "CONCLUSION",
    [
     [
-     "On peut rire de tout, et ce rire reste une plaisanterie à une condition : que celui qui rit garde un recul que la cible peut prendre aussi. Le rire ne renverse alors que la gravité : on lui permet tout sans lui retirer de quoi transgresser.",
+     "On peut rire de tout, et ce rire reste une plaisanterie à une condition : que celui qui rit garde un recul que la cible peut prendre aussi.",
      "Conclusion · la réponse, avec l’opérateur"
     ],
     [
@@ -522,7 +534,7 @@
      "Conclusion · retour à la scène"
     ],
     [
-     "La servante passe l’épreuve : Socrate, sa cible, juge sa plaisanterie bonne. Rire, c’est exercer sa conscience ; mal rire, c’est la refuser à l’autre. Baudelaire écrit : « Le rire est satanique, il est donc profondément humain » : le diable nie, et toute conscience nie aussi.",
+     "La servante passe l’épreuve : Socrate, sa cible, juge sa plaisanterie bonne. Rire, c’est exercer sa conscience ; mal rire, c’est la refuser à l’autre. Baudelaire écrit : « Le rire est satanique, il est donc profondément humain » : le diable nie, et toute conscience nie aussi. Mais « les phénomènes engendrés par la chute deviendront les moyens du rachat » : le rire rachète quand il laisse un recul.",
      "Conclusion · la philosophie qui rit d’elle-même"
     ],
     [
