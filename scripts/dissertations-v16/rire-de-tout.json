@@ -6,52 +6,52 @@
  "origine": "Sujet de concours : oral de philosophie de l’ENS Ulm (sujet proposé en 2017, 2019 et 2022).",
  "fiche": {
   "operateur": "possibilité (« peut-on ») : le rire peut-il atteindre n’importe quoi (le fait), et le peut-il sans détruire (le droit) ? Conservée dans « exige-t-il qu’on puisse tout atteindre ».",
-  "sens": "rire : réaction à un écart entre une attente et ce qui arrive ; il transgresse une gravité. tout : toute chose, y compris celles qui comptent. plaisanterie : rire dont celui qu’on vise peut voir l’écart ; blessure : rire dont il ne le voit pas.",
+  "sens": "rire : affect qui naît souvent d’un écart entre une attente et ce qui arrive, qui se communique et ne se décide pas. tout : toute chose, y compris celles qui comptent. plaisanterie : rire qui vise une prétention ; blessure : rire qui fait de la personne entière une prétention.",
   "substitutions_interdites": "rire ≠ se moquer ; rire de ≠ détruire ; tout ≠ n’importe quel moyen.",
-  "verrou": "Oui : établir que rien ne rend le rire impossible par son objet. Non : établir que le rire doit laisser debout ce qui compte. Glissements interdits : de « le rire touche » à « le rire détruit » ; de « il transgresse » à « il offense ».",
+  "verrou": "Oui : établir que rien ne rend le rire impossible par son objet. Non : établir que le rire doit laisser debout ce qui compte. Glissements interdits : de « le rire touche » à « le rire détruit » ; de « il vise une prétention » à « il offense ».",
   "trois_reponses": "Spontanée : oui, on peut rire de tout. Contraire : non, on épargne ce qui blesse pour rester partagé. Conciliation : rire de tout, mais avec tact.",
   "conciliation_1_8bis": "Partage entre objets et manières. Elle hésite sur le sourire exterminateur de Cioran, qui ne vise personne et n’a pas d’objet épargnable : le tact ne s’y applique pas.",
   "brouillon": {
-   "a": "Oui : le rire naît d’un écart, sans objet nommé ; rien n’y échappe.",
-   "b": "Non : le rire vit d’un sérieux à transgresser ; il doit laisser debout ce qui compte.",
-   "c": "Il faut dire ce que le rire transgresse, si ce n’est pas la valeur.",
-   "d": "Le rire transgresse la gravité, non la valeur ; il plaisante si la cible peut prendre le même recul.",
-   "e": "Reste le rire dont la cible ne peut pas se reconnaître, et que le critère ne fait pas taire."
+   "a": "Oui : le rire est une force qui s’impose et se communique, et il naît d’un écart ; rien de ce qui promet n’y échappe.",
+   "b": "Non : rire d’une chose lui ôte son sérieux ; il faut épargner ce qui compte.",
+   "c": "Il faut dire ce que le rire ôte, si ce n’est pas la valeur.",
+   "d": "Le rire défait la prétention, non la valeur ni la personne ; il blesse s’il fait de la personne tout entière une prétention.",
+   "e": "Reste le rire sans colère qui ne vise aucune personne et qui tue pourtant ; le critère ne le départage pas."
   },
-  "A": "On peut rire de tout : le rire naît d’un écart, sans objet nommé, et rien ne lui interdit rien.",
-  "FA": "Fait et définition (I.1-I.2). 1. Les interdits du rire supposent qu’il peut atteindre n’importe qui. 2. La définition du rire parle d’une attente, jamais d’un objet. 3. Aucun objet n’échappe.",
+  "A": "On peut rire de tout : rien n’arrête le rire, qui naît d’un écart sans objet nommé, et même les gardiens ne l’arrêtent pas.",
+  "FA": "Fait et définition (I.1-I.2). 1. Les gardiens du rire prouvent sa force. 2. Le rire est un mouvement du corps et de la pensée qui vient d’un écart, non d’un objet. 3. Aucun objet n’échappe.",
   "XA": "Aucun objet n’échappe par lui-même au rire.",
-  "YA": "Que tout permettre laisse au rire de quoi transgresser.",
-  "ZA": "FA ne nomme aucun objet ; mais le rire vit d’un écart avec ce que l’on tient pour grave (Cioran 1972) : si tout est permis, plus rien ne fait écart.",
+  "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
+  "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
   "type_LA": "portée insuffisante",
-  "LA": "S’il en était ainsi, rire de tout n’aurait bientôt plus rien à transgresser, et le récit de Cioran ne ferait plus rire.",
+  "LA": "Si rien n’arrête le rire, plus rien ne reste grave, et le rire n’a plus de quoi rire.",
   "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
   "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
-  "B": "Il faut épargner ce qui compte : rire d’une chose, c’est l’insulter, et l’on n’insulte pas ce qui compte. B conserve XA.",
-  "FB": "Règle (II.1-II.2). 1. Railler, c’est insulter (Aristote). 2. On n’insulte pas ce qui compte. 3. La loi qu’on se donne protège ce qui compte.",
+  "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
+  "FB": "Règle (II.1-II.2). 1. Railler, c’est insulter (Aristote, Molière). 2. Le tort tient à l’affect, non à la chose (Spinoza). 3. La loi qu’on se donne protège ce qui compte.",
   "XB": "Rire d’une chose qui compte, c’est l’insulter ; on s’interdit de l’insulter.",
   "YB": "Que cette règle laisse au rire sa liberté sans condamner Thalès.",
   "ZB": "FB applique la loi jusqu’au bout : Socrate approuve la plaisanterie sur Thalès ; le sage a besoin de rire de lui.",
   "type_LB": "portée insuffisante",
   "LB": "Cette règle, qui voulait protéger le sage, lui ôte le rire dont sa sagesse a besoin.",
   "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
-  "T2": "Mais comment transgresser ce qui compte sans le défaire, comme la servante avec Thalès, et sans blesser, comme Cioran qui se compte parmi les fautifs ?",
-  "epreuves": "1. Contre-exemple : le bouffon, avec qui personne ne rit plus. 2. Meilleur cas : Thalès. 3. Cas limite : la tombe (Cioran 1966) : la gravité tombe, non la valeur. 4. Cumul : « rire avec tact » échoue sur le sourire exterminateur de Cioran. 5. Retour : la plaisanterie de la servante passe l’épreuve du recul, car Socrate, cible, l’approuve.",
-  "soupcon_aporie": "indice examiné : le rire a besoin d’un sérieux à transgresser (« tout atteindre » le supprime, « épargner » le prive de liberté) ; maintenu ; III distingue la gravité, transgressée, de la valeur, qui reste debout.",
+  "T2": "Mais si le rire ne s’arrête pas et ne doit pas ruiner ce qui compte, que peut-on encore lui demander ?",
+  "epreuves": "1. Contre-exemple : le bouffon, avec qui personne ne rit plus. 2. Meilleur cas : Thalès. 3. Cas limite : la tombe (Cioran 1966) : la gravité tombe, non la valeur. 4. Cumul : « rire avec tact » échoue sur le sourire exterminateur de Cioran. 5. Retour : la plaisanterie de la servante vise une prétention (savoir le ciel et ignorer ses pieds) ; Socrate, cible, l’approuve.",
+  "soupcon_aporie": "indice examiné : le rire a besoin d’un sérieux à faire tomber (« tout atteindre » le supprime, « épargner » le prive de liberté) ; maintenu ; III distingue la prétention, que le rire défait, de la valeur et de la personne, qui restent debout.",
   "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
   "dictionnaire": "non consulté.",
-  "phrase_mouvement": "A, parce que le rire naît d’un écart sans objet nommé, établit qu’on peut tout lui permettre ; mais il vit de ce qu’on tient pour grave et perd tout écart si tout est permis. B, parce que railler, c’est insulter, établit qu’on épargne ce qui compte ; mais la règle condamne Thalès et ôte au rire la liberté de viser le sage. Or le rire ne renverse que la gravité, non la valeur, et ne blesse que celui qui ne peut s’en distancier.",
-  "probleme_directeur": "Le rire, qui ne vit que de transgresser, peut-il tout se permettre sans se détruire, et s’interdire quelque chose sans perdre sa liberté ?",
-  "problematique": "Le rire ne vit que de ce qu’il transgresse : peut-on lui permettre tout sans lui retirer de quoi transgresser, ou lui épargner ce qui compte sans lui retirer sa liberté ?",
-  "forme_problematique": "G2 (double fondement, opérateur « peut-on » conservé, « tout » conservé). Reconstruction : « de ce qu’il transgresse » est le rapport ρ ; « permettre tout sans lui retirer de quoi transgresser » est XA et sa limite LA ; « lui épargner ce qui compte sans lui retirer sa liberté » est XB et sa limite LB ; D est de dire ce que le rire renverse sans rien détruire, et à quel moment il blesse.",
-  "critere": "Sur le cas de Cioran racontant la chute et des sœurs de Murau, une solution devra dire si l’on peut rire de tout, conserver que rien n’échappe au rire et que ce qui compte reste debout, dire ce que le rire renverse sans rien détruire, et dire quand il blesse.",
-  "contrainte_scene": "montrer un rire qui transgresse une gravité (le péché originel passe pour grave), qui répète la transgression d’Adam, et dont la force tient au recul de celui qui se range parmi les fautifs.",
+  "phrase_mouvement": "A établit que rien n’arrête le rire, parce qu’il naît d’un écart sans objet nommé ; mais un rire sans rien de grave n’a plus de quoi rire. B établit qu’il faut épargner ce qui compte, parce que railler est insulter ; mais la règle condamne le rire que la cible approuve. III transforme le présupposé que rire d’une chose, c’est lui ôter sa valeur : le rire vise la prétention, non la valeur, et reste légitime tant qu’il épargne la personne ; reste un rire sans colère qui tue pourtant.",
+  "probleme_directeur": "Le rire échappe à la volonté et ne choisit pas son objet, mais rire d’une chose lui ôte son sérieux : comment ce qui compte reste-t-il sérieux ?",
+  "problematique": "Comment ce qui compte peut-il rester sérieux, si rien n’arrête le rire qui lui ôte son sérieux ?",
+  "forme_problematique": "Double fondement, opérateur conservé ; brouillon d’essai pour une seconde copie.",
+  "critere": "Sur le cas de Cioran racontant la chute, et des sœurs de Murau, une solution devra dire ce que le rire ôte à ce qu’il touche, conserver qu’aucun objet n’échappe au rire et que la conscience d’autrui reste debout, et nommer le rire que le recul ne départage pas.",
+  "contrainte_scene": "montrer un rire qui tire la conséquence d’un récit sacré, que rien n’a arrêté, tout en se rangeant parmi les fautifs.",
   "III": {
-   "operation": "abolition partielle d’une composante de Π (rire d’une chose, c’est la détruire) ; critère de frontière (le tort tient au recul confisqué, donc au manque de tact) ; reste (le rire dont la cible est exclue).",
-   "III1": "Rire d’une chose ne la détruit pas : il lui retire sa gravité, non sa valeur ; même devant une tombe, ce qui tombe est l’air sérieux de l’existence.",
-   "III2": "Conserve XA et XB ; le tort tient à la confiscation du recul (Cioran) : celui qui rit de soi garde la distance, celui qui rit d’un autre peut la lui refuser ; épargner ce qui compte, c’est épargner le recul d’autrui, non un objet.",
-   "III3": "Reste : le sourire exterminateur de Cioran, qui ne garde aucun appui ; son prix : il laisse la cible dehors pour toujours.",
-   "tests": "Cas de Thalès (la philosophie continue) ; cas de Cioran (le lecteur s’y reconnaît) ; cas du Titanic (le critère ne tranche pas)."
+   "operation": "transformation d’une composante du présupposé (rire d’une chose, c’est lui ôter sa valeur) ; critère de frontière (le tort tient au passage de la prétention à la personne) ; reste (le rire qui tue sans colère que le recul ne départage pas).",
+   "III1": "Le rire vise la prétention, non la valeur ; celui qui rit de soi garde la dignité (Freud, Nietzsche).",
+   "III2": "Le tort : le rire passe de la prétention à la personne ; Murau et ses sœurs le montrent, Molière nomme ce qui blesse.",
+   "III3": "Reste : le sourire exterminateur de Cioran et le rire qui tue de Zarathoustra, que le critère ne sépare pas ; Zarathoustra y voit pourtant un remède de convalescents.",
+   "tests": "Cas de Thalès ; cas de Cioran ; cas de Murau ; cas limite : Cioran face à Zarathoustra."
   },
   "candidats_III": [
    {
@@ -77,39 +77,19 @@
    }
   ],
   "generateur": "figure : le critère ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B1 ; annonce N1.",
-  "scene": "Cioran, La Chute dans le temps (1964), « L’Arbre de vie » : « Dès qu’Adam goûta au fruit incriminé, Dieu, comprenant enfin à qui il avait affaire, s’affola… il commit une grave imprudence ». Verdict : homologue. Retour : Cioran rend le péché originel comique ; le rire franchit la distance due au sacré, comme Adam franchit l’interdit pour connaître ; Cioran se range parmi les fautifs, et dit par un autre le même récit serait une insulte.",
+  "scene": "Cioran, La Chute dans le temps (1964), « L’Arbre de vie » : Dieu s’affole ; le comique naît de la conséquence tirée du récit.",
   "statut": {
-   "problematique": "reprise le 20 décembre 2026 après audit de cohérence : une seule tension (transgresser) dans la problématique et dans les trois parties",
-   "copie": "révision argumentée I-II-III — audit contradictoire encore requis"
+   "problematique": "brouillon d’essai du 22 décembre 2026 (seconde copie)",
+   "copie": "brouillon d’essai, non publié, audit contradictoire requis"
   },
   "ouvertures_de_pensee": {
-   "I": "Le rire franchit une limite : aucun objet n’y échappe, mais il meurt sans rien à franchir.",
+   "I": "Le rire est une force qui s’impose et se communique : rien de ce qui promet n’y échappe, mais il meurt sans rien de grave.",
    "II": "Le rire vit d’un sérieux : on s’arrête où quelque chose compte.",
-   "III": "Le rire ne renverse que la gravité, non la valeur ; il blesse quand la cible n’a pas de recul ; reste un rire qui ne laisse aucune place à la cible.",
-   "statut": "Test V1.1 : possibilité construite, justification, coût et reste explicités."
+   "III": "Le rire défait la prétention, non la valeur ni la personne ; il blesse quand il fait de la personne entière une prétention ; reste un rire sans colère qui tue pourtant.",
+   "statut": "Test V1.1 : possibilité construite, justification et reste explicités."
   }
  },
  "citations": [
-  {
-   "texte": "inacceptable de représenter des hommes de grande valeur incapables de résister au rire",
-   "auteur": "Platon",
-   "oeuvre": "République",
-   "lieu": "III, 388e-389a",
-   "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "I.1 : montrer que le rire est surveillé, donc possible même pour les meilleurs."
-  },
-  {
-   "texte": "le rire est un affect procédant de la manière dont la tension d’une attente se trouve soudain réduite à néant",
-   "auteur": "Emmanuel Kant",
-   "oeuvre": "Critique de la faculté de juger",
-   "lieu": "§ 54",
-   "edition": "Kant, Critique de la faculté de juger, Flammarion, 2015",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "I.2 : définir le rire par un rapport entre attente et chute, sans objet nommé."
-  },
   {
    "texte": "la raillerie en effet constitue une sorte d’insulte",
    "auteur": "Aristote",
@@ -129,16 +109,6 @@
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
    "fonction": "II.1 : le juste milieu de la plaisanterie ; repris en III.2 (manque de tact)."
-  },
-  {
-   "texte": "s’il est sans excès, il est bon par lui-même",
-   "auteur": "Baruch Spinoza",
-   "oeuvre": "Éthique",
-   "lieu": "IV, 45, scolie du corollaire 2",
-   "edition": "Spinoza, Éthique, traduction en édition Flammarion, 2021",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "II.2 : le rire est un bien, à condition d’être sans excès."
   },
   {
    "texte": "Na, die Woche fängt gut an",
@@ -161,16 +131,6 @@
    "fonction": "I.3 : le rire vit d’un écart, donc rire de tout le prive de ce qu’il transgresse."
   },
   {
-   "texte": "il est absolument impossible de penser qu’exister soit un phénomène sérieux",
-   "auteur": "Emil Cioran",
-   "oeuvre": "Cahiers",
-   "lieu": "1966",
-   "edition": "Cioran, Cahiers 1957-1972, Gallimard (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "III.1 : même devant une tombe, ce qui tombe est la gravité, non la valeur."
-  },
-  {
    "texte": "parfaitement dans la note et bien tournée",
    "auteur": "Platon",
    "oeuvre": "Théétète",
@@ -191,26 +151,6 @@
    "fonction": "II.3 : la plaisanterie vise aussi le philosophe, qui l’approuve."
   },
   {
-   "texte": "Dénué du répit nécessaire à l’exercice de l’auto-ironie",
-   "auteur": "Emil Cioran",
-   "oeuvre": "La Chute dans le temps",
-   "lieu": "« Portrait du civilisé »",
-   "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "III.2 : celui qui n’a pas de recul sur soi."
-  },
-  {
-   "texte": "détruire le sérieux des adversaires par le rire",
-   "auteur": "Aristote (citant Gorgias)",
-   "oeuvre": "Rhétorique",
-   "lieu": "III, 18, 1419b",
-   "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "I.3 : le rire détruit le sérieux, donc rire de tout ôte toute gravité et tout écart."
-  },
-  {
    "texte": "minuscule",
    "auteur": "Sigmund Freud",
    "oeuvre": "Der Humor",
@@ -229,16 +169,6 @@
    "verification": "texte relevé dans l’exemplaire fourni (anglais) ; traduction personnelle",
    "regime": "citation traduite (traduction personnelle)",
    "fonction": "III.2 : un rire de haine dont la cible ne rit pas ; cas témoin placé par le critère."
-  },
-  {
-   "texte": "Je ne prends conscience de moi-même, je ne suis que lorsque je nie",
-   "auteur": "Emil Cioran",
-   "oeuvre": "La Chute dans le temps",
-   "lieu": "« Le sceptique et le barbare »",
-   "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "I.2 : la conscience est un pouvoir de refus ; rire, c’est l’exercer."
   },
   {
    "texte": "la passion de la saveur",
@@ -271,26 +201,6 @@
    "fonction": "Conclusion : le rire né de la chute est humain avant d'être mauvais."
   },
   {
-   "texte": "dès que j’affirme je deviens interchangeable et me comporte en objet",
-   "auteur": "Emil Cioran",
-   "oeuvre": "La Chute dans le temps",
-   "lieu": "« Le sceptique et le barbare »",
-   "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "III.2 : nier le recul d’autrui, c’est le traiter en objet."
-  },
-  {
-   "texte": "à la fois signe d’une grandeur infinie et d’une misère infinie",
-   "auteur": "Charles Baudelaire",
-   "oeuvre": "De l’essence du rire",
-   "lieu": "section IV",
-   "edition": "Baudelaire, Curiosités esthétiques (De l’essence du rire, 1855) ; texte relevé sur Wikisource, à confirmer sur l’édition papier",
-   "verification": "phrase lue en ligne (Wikisource) ; à confirmer sur l’exemplaire papier",
-   "regime": "citation littérale",
-   "fonction": "I.2 : le rire suppose une conscience qui conçoit l’absolu et s’en voit loin."
-  },
-  {
    "texte": "les phénomènes engendrés par la chute deviendront les moyens du rachat",
    "auteur": "Charles Baudelaire",
    "oeuvre": "De l’essence du rire",
@@ -311,14 +221,154 @@
    "fonction": "Introduction : rire de Dieu, transgression du ton dû au sacré."
   },
   {
-   "texte": "Il y céda ? il l’appela plutôt",
+   "texte": "lorsqu’on s’abandonne à un rire violent, la modification que ce rire provoque sera elle aussi violente",
+   "auteur": "Platon",
+   "oeuvre": "République",
+   "lieu": "III, 388e",
+   "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "I.1 : la peur du rire mesure sa force."
+  },
+  {
+   "texte": "Je me presse de rire de tout, de peur d’être obligé d’en pleurer",
+   "auteur": "Beaumarchais",
+   "oeuvre": "Le Barbier de Séville",
+   "lieu": "I, 2",
+   "edition": "Beaumarchais, Le Barbier de Séville (1775) ; édition de référence à préciser",
+   "verification": "texte relevé en ligne dans une édition du domaine public ; à confirmer sur l’édition papier (citation donnée par un recueil de citations avec référence ; à vérifier dans l’édition)",
+   "regime": "citation littérale",
+   "fonction": "I.1 : le rire va jusque dans ce qui fait pleurer."
+  },
+  {
+   "texte": "On souffre aisément des répréhensions ; mais on ne souffre point de la raillerie",
+   "auteur": "Molière",
+   "oeuvre": "Tartuffe ou l’Imposteur, Préface",
+   "lieu": "1669",
+   "edition": "Molière, Tartuffe, Préface (1669), texte du théâtre classique en ligne ; édition papier à préciser",
+   "verification": "texte relevé en ligne dans une édition du domaine public ; à confirmer sur l’édition papier",
+   "regime": "citation littérale",
+   "fonction": "II.1 : la raillerie blesse plus que le blâme."
+  },
+  {
+   "texte": "Mieulx est de ris que de larmes escrire, Pour ce que rire est le propre de l’homme",
+   "auteur": "François Rabelais",
+   "oeuvre": "Gargantua",
+   "lieu": "« Aux lecteurs »",
+   "edition": "Rabelais, Gargantua, « Aux lecteurs » (orthographe ancienne) ; édition à préciser",
+   "verification": "texte relevé en ligne dans une édition du domaine public ; à confirmer sur l’édition papier",
+   "regime": "citation littérale",
+   "fonction": "II.2 : le rire, joie et propre de l’homme."
+  },
+  {
+   "texte": "Si toute l’année n’était que jours de fête, s’amuser serait aussi fastidieux que travailler",
+   "auteur": "William Shakespeare",
+   "oeuvre": "Henri IV, première partie",
+   "lieu": "I, 2 (le prince Hal)",
+   "edition": "Shakespeare, Henry IV, Part 1, texte anglais relevé sur Project Gutenberg ; traduction personnelle",
+   "verification": "texte anglais relevé en ligne ; traduction personnelle",
+   "regime": "citation littérale",
+   "fonction": "I.3 : la fête sans fin perd son plaisir."
+  },
+  {
+   "texte": "Le fait d’imaginer une chose semblable à nous, et que nous n’avons poursuivie d’aucun affect, affectée d’un certain affect, nous affecte par là même d’un affect semblable",
+   "auteur": "Baruch Spinoza",
+   "oeuvre": "Éthique",
+   "lieu": "III, proposition 27",
+   "edition": "Spinoza, Éthique, traduction en édition Flammarion, 2021",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "I.1 : l’imitation des affects fait passer le rire d’un semblable à l’autre."
+  },
+  {
+   "texte": "On veut bien être méchant ; mais on ne veut point être ridicule",
+   "auteur": "Molière",
+   "oeuvre": "Tartuffe ou l’Imposteur, Préface",
+   "lieu": "1669",
+   "edition": "Molière, Tartuffe, Préface (1669), texte du théâtre classique en ligne ; édition papier à préciser",
+   "verification": "texte relevé en ligne dans une édition du domaine public ; à confirmer sur l’édition papier",
+   "regime": "citation littérale",
+   "fonction": "III.2 : ce qu’on ne pardonne pas, c’est d’être ridicule."
+  },
+  {
+   "texte": "Ces femmes sont incapables d’être seules, même dans la salle de bains",
+   "auteur": "Thomas Bernhard",
+   "oeuvre": "Extinction",
+   "lieu": "première partie, le passage sur les sœurs",
+   "edition": "Thomas Bernhard, Extinction, trad. anglaise D. McLintock (Knopf, 1995), exemplaire fourni par le professeur ; traduction personnelle en français (« These women are incapable of being alone, even in the bathroom ») ; édition française à confirmer",
+   "verification": "texte relevé dans l’exemplaire fourni (anglais) ; traduction personnelle",
+   "regime": "citation littérale",
+   "fonction": "III.2 : le rire passe des pulls aux personnes."
+  },
+  {
+   "texte": "Divisés d’avec le réel, divisés d’avec soi",
    "auteur": "Emil Cioran",
    "oeuvre": "La Chute dans le temps",
-   "lieu": "« L’Arbre de vie »",
+   "lieu": "« Le sceptique et le barbare » (à confirmer)",
    "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
-   "fonction": "Introduction : la faute d’Adam est désirée, comme le rire va au-devant de l’interdit."
+   "fonction": "Introduction : savoir, c’est prendre de la distance."
+  },
+  {
+   "texte": "se rapportent à la haine",
+   "auteur": "Baruch Spinoza",
+   "oeuvre": "Éthique",
+   "lieu": "IV, 45, corollaire 1",
+   "edition": "Spinoza, Éthique, traduction en édition Flammarion, 2021",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "II.2 : la moquerie relève de la haine."
+  },
+  {
+   "texte": "le rire, tout comme la plaisanterie, est une pure joie",
+   "auteur": "Baruch Spinoza",
+   "oeuvre": "Éthique",
+   "lieu": "IV, 45, scolie du corollaire 2",
+   "edition": "Spinoza, Éthique, traduction en édition Flammarion, 2021",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "II.2 : le rire est une joie."
+  },
+  {
+   "texte": "Ce n’est pas la colère, c’est le rire qui tue",
+   "auteur": "Friedrich Nietzsche",
+   "oeuvre": "Ainsi parlait Zarathoustra",
+   "lieu": "I (chapitre à confirmer)",
+   "edition": "Nietzsche, exemplaire numérique de la bibliothèque ; traduction, édition et pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "II.2 : tuer sans colère."
+  },
+  {
+   "texte": "Qui de vous sait encore rire, même après avoir atteint la cime ?",
+   "auteur": "Friedrich Nietzsche",
+   "oeuvre": "Ainsi parlait Zarathoustra",
+   "lieu": "I (chapitre à confirmer)",
+   "edition": "Nietzsche, exemplaire numérique de la bibliothèque ; traduction, édition et pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "III.1 : rire de soi une fois en haut."
+  },
+  {
+   "texte": "grave, méticuleux, profond, solennel",
+   "auteur": "Friedrich Nietzsche",
+   "oeuvre": "Ainsi parlait Zarathoustra",
+   "lieu": "I (chapitre à confirmer)",
+   "edition": "Nietzsche, exemplaire numérique de la bibliothèque ; traduction, édition et pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "III.3 : le Diable est la gravité."
+  },
+  {
+   "texte": "inventions de convalescents",
+   "auteur": "Friedrich Nietzsche",
+   "oeuvre": "Ainsi parlait Zarathoustra",
+   "lieu": "IV (chapitre à confirmer)",
+   "edition": "Nietzsche, exemplaire numérique de la bibliothèque ; traduction, édition et pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "III.3 : le rire qui guérit."
   }
  ],
  "copy": [
@@ -330,31 +380,27 @@
      "Introduction · la scène"
     ],
     [
-     "La faute qui a perdu l’humanité devient une bévue de gestionnaire : Dieu s’affole.",
-     "Introduction · le procédé : le renversement de la faute"
+     "Cioran prend le récit au pied de la lettre et en tire la conséquence : si Dieu plante l’arbre au milieu du jardin et le vante, il provoque lui-même la faute, et le péché originel devient une bévue de gestionnaire.",
+     "Introduction · le procédé : tirer la conséquence du récit"
     ],
     [
-     "Ce renversement fait rire parce qu’il franchit la distance due au sacré, et que rien ne s’ensuit. Franchir ainsi une limite sans en payer le prix, c’est transgresser : le rire transgresse.",
-     "Introduction · l’effet : le rire naît d’une transgression"
+     "Savoir, c’est se séparer de ce qu’on sait : « Divisés d’avec le réel, divisés d’avec soi », dit Cioran de nous tous ; cette séparation ouvre un écart entre ce que les choses prétendent être et ce qu’elles sont, et dans cet écart on peut rire de tout, même de Dieu.",
+     "Introduction · première réponse et sa raison : savoir sépare"
     ],
     [
-     "Or la faute racontée est elle-même une transgression : d’Adam, Cioran dit « Il y céda ? il l’appela plutôt ». Il a goûté à la connaissance, donc à la conscience : qui sait peut se mettre à distance de tout, même de Dieu, et rire de tout.",
-     "Introduction · première réponse et sa raison : la conscience prend du recul"
+     "Pourtant ce récit est sacré pour des croyants, et nul interdit n’a retenu ce rire.",
+     "Introduction · analyse de la scène : un rire que rien n’a arrêté"
     ],
     [
-     "Mais Cioran se range parmi les fautifs : dit par un autre, le même récit insulterait les croyants, et le rire peut blesser.",
-     "Introduction · analyse de la scène : le même rire plaisante ou blesse"
+     "Le rire échappe à la volonté et ne choisit pas son objet ; pourtant rire d’une chose, c’est lui ôter son sérieux.",
+     "Introduction · la problématique : les deux propositions"
     ],
     [
-     "Et ce récit ne fait rire que parce que la chute passe pour grave.",
-     "Introduction · analyse de la scène : le rire vit de ce qu’il transgresse"
-    ],
-    [
-     "Le rire ne vit que de ce qu’il transgresse : peut-on lui permettre tout sans lui retirer de quoi transgresser, ou lui épargner ce qui compte sans lui retirer sa liberté ?",
+     "Comment ce qui compte peut-il rester sérieux, si rien n’arrête le rire qui lui ôte son sérieux ?",
      "Introduction · la problématique : une seule question"
     ],
     [
-     "Nous verrons d’abord que rien n’échappe au rire, puis qu’il doit épargner ce qui compte, enfin qu’il ne renverse que la gravité, et ne blesse que celui qui ne peut s’en distancier.",
+     "Nous verrons que rien n’arrête le rire, que ce qui compte demande pourtant qu’on l’épargne, puis qu’un rire peut laisser son sérieux à ce qu’il touche.",
      "Introduction · l’annonce"
     ]
    ]
@@ -363,51 +409,71 @@
    "I. LE RIRE PEUT TOUT ATTEINDRE",
    [
     [
-     "Première réponse : on peut rire de tout. Mais le rire a ses gardiens.",
-     "I.1 Ouvrir la première réponse : on accorde d’abord l’objection"
+     "On peut rire de tout, parce que le rire est une force qui s’impose et qui se communique.",
+     "I.1 Ouvrir la première réponse : le rire est une force"
     ],
     [
-     "Platon juge « inacceptable de représenter des hommes de grande valeur incapables de résister au rire » (République, III, 388e-389a).",
-     "I.1 Deux passages qui montrent que le rire est surveillé"
+     "Platon redoute le rire chez ses gardiens : « lorsqu’on s’abandonne à un rire violent, la modification que ce rire provoque sera elle aussi violente » (République, III, 388e).",
+     "I.1 Un passage : le rire modifie celui qui s’y abandonne"
     ],
     [
-     "Cette garde prouve, malgré elle, que des hommes de valeur peuvent être vaincus par le rire : on n’interdit que ce qui est possible. C’est l’imprudence de Dieu : un interdit désigne ce qu’il faut franchir.",
-     "I.1 Retourner la preuve : l’interdit suppose la possibilité"
+     "Il déplace donc celui qui s’y abandonne.",
+     "I.1 Analyse : le rire change celui qui rit"
     ],
     [
-     "Reste à savoir si le rire peut prendre n’importe quel objet : voyons ce qu’il est.",
-     "I.2 Passer des personnes aux objets"
+     "Spinoza dit pourquoi il se propage : « Le fait d’imaginer une chose semblable à nous, et que nous n’avons poursuivie d’aucun affect, affectée d’un certain affect, nous affecte par là même d’un affect semblable » (Éthique, III, 27).",
+     "I.1 Un second passage : le rire se communique"
     ],
     [
-     "Kant dit que « le rire est un affect procédant de la manière dont la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54).",
-     "I.2 Un passage qui définit le rire"
+     "Voir rire un semblable nous affecte donc d’un affect semblable.",
+     "I.1 Analyse : le rire gagne les autres"
     ],
     [
-     "Cette définition parle d’une attente et d’une chute, jamais d’un objet. La gravité, que les gardiens prenaient pour une limite, mesure la hauteur de l’attente : elle fait le rire au lieu de l’empêcher.",
-     "I.2 Analyse : le rire ne dépend d’aucun objet en particulier"
+     "Une force qui déplace celui qu’elle atteint et qui gagne les autres échappe à l’interdit d’avance : on peut s’y abandonner ou la retenir, non la supprimer.",
+     "I.1 Ce que ces passages établissent : le rire s’impose"
     ],
     [
-     "Qui voit une attente tomber ? Une conscience, et Cioran la définit par le refus : « Je ne prends conscience de moi-même, je ne suis que lorsque je nie ».",
-     "I.2 Analyse : la gravité fait le rire au lieu de l’empêcher"
+     "Voyons une de ses sources.",
+     "I.2 Passer de la force du rire à son étendue"
     ],
     [
-     "Baudelaire dit du rire qu’il est « à la fois signe d’une grandeur infinie et d’une misère infinie » : l’homme conçoit l’Être absolu et s’en voit loin. Rire, c’est donc exercer sa conscience, et nier n’a pas d’objet réservé : aucun objet n’échappe au rire.",
-     "I.2 Ce que le fondement établit : aucun objet n’échappe"
+     "Le rire, dit Kant, est « un affect procédant de la manière dont la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54).",
+     "I.2 Un passage : le rire naît d’une attente déçue"
     ],
     [
-     "Mais rire de tout, c’est tout permettre, et le rire semble alors sans rien à renverser.",
+     "Prenons le Dieu de Cioran, qui « s’affola » et « commit une grave imprudence » : on attendait d’un créateur qu’il prévoie, et l’attente s’effondre.",
+     "I.2 Un cas qui l’explique : le Dieu de Cioran"
+    ],
+    [
+     "Ce rire naît donc d’un écart entre ce qu’une chose promet et ce qu’elle est, et plus elle promet, plus elle en offre.",
+     "I.2 Analyse : l’écart"
+    ],
+    [
+     "Figaro, lui : « Je me presse de rire de tout, de peur d’être obligé d’en pleurer » (Beaumarchais, Le Barbier de Séville, I, 2).",
+     "I.2 Un second passage : le rire va jusque dans ce qui fait pleurer"
+    ],
+    [
+     "Rien de ce qui promet n’est à l’abri de cet écart, même ce qui fait pleurer.",
+     "I.2 Ce que le fondement établit : rien de ce qui promet n’échappe"
+    ],
+    [
+     "Mais permettre tout au rire, c’est le priver de ce qu’il fait tomber.",
      "I.3 Éprouver le fondement : le manque"
     ],
     [
-     "Gorgias voulait « détruire le sérieux des adversaires par le rire » (Aristote, Rhétorique, III, 18) : ce qu’on tenait pour grave cesse de l’être. Si le rire atteint tout, plus rien n’est grave.",
-     "I.3 Ce qu’il ne permet pas : le rire vit d’un écart"
+     "Hal le sait : « Si toute l’année n’était que jours de fête, s’amuser serait aussi fastidieux que travailler » (Shakespeare, Henri IV, première partie, I, 2, traduction personnelle).",
+     "I.3 Un cas qui le montre : la fête sans fin"
     ],
     [
-     "Cioran en tire la suite : « Une trop grande tolérance supprime le rire, puisqu’elle accepte toutes les formes de la dissemblance » (Cahiers, 1972). Sans dissemblance, il n’y a plus de limite à franchir.",
-     "I.3 Le cas qui le montre : un rire qui détruit le sérieux"
+     "Le plaisir perd sa rareté.",
+     "I.3 Ce qu’il ne permet pas : le rire s’use"
     ],
     [
-     "S’il en était ainsi, rire de tout n’aurait bientôt plus rien à transgresser, et le récit de Cioran ne ferait plus rire.",
+     "Cioran en tire la suite : « Une trop grande tolérance supprime le rire, puisqu’elle accepte toutes les formes de la dissemblance » (Cahiers, 1972). Le rire vit donc de dissemblance : sans elle, il n’a plus d’écart à saisir.",
+     "I.3 Le passage qui conclut : la tolérance supprime le rire"
+    ],
+    [
+     "Si rien n’arrête le rire, plus rien ne reste grave, et le rire n’a plus de quoi rire.",
      "I.3 La portée et le manque du premier fondement"
     ],
     [
@@ -420,24 +486,36 @@
    "II. LE RIRE ÉPARGNE CE QUI COMPTE",
    [
     [
-     "Si le rire peut blesser, il doit s’arrêter où quelque chose compte.",
+     "Si le rire ôte son sérieux à ce qu’il touche, il doit s’arrêter où quelque chose compte.",
      "II.1 Ouvrir la seconde réponse : épargner ce qui compte"
     ],
     [
-     "Aristote en donne la règle : « la raillerie en effet constitue une sorte d’insulte », et la personne libérale, qu’il appelle « homme de tact », se l’interdit (Éthique à Nicomaque, IV, 8).",
+     "Aristote en donne la règle : « la raillerie en effet constitue une sorte d’insulte », et l’« homme de tact » se l’interdit (Éthique à Nicomaque, IV, 8).",
      "II.1 Un passage qui pose la règle : railler, c’est insulter"
     ],
     [
-     "Cette règle repose ainsi sur une idée : rire d’une chose, c’est l’insulter, et l’on n’insulte pas ce qui compte. Elle est aussi une défense, et l’on sait ce que valent les défenses.",
+     "Molière confirme : « On souffre aisément des répréhensions ; mais on ne souffre point de la raillerie » (Préface du Tartuffe, 1669).",
+     "II.1 Un second passage : la raillerie blesse plus que le blâme"
+    ],
+    [
+     "Rire d’une chose, c’est l’insulter, et l’on n’insulte pas ce qui compte.",
      "II.1 Ce que cette réponse suppose : railler, c’est insulter"
     ],
     [
-     "Elle a pourtant un coût, car selon Spinoza le rire, « s’il est sans excès, il est bon par lui-même » (Éthique, IV, 45, scolie du corollaire 2).",
-     "II.2 Un passage : le rire est un bien, à condition d’être sans excès"
+     "Cette règle confond pourtant deux choses que Spinoza sépare.",
+     "II.2 Déplacer le critère : de la chose à l’affect"
     ],
     [
-     "La limite ne disparaît pas, elle change de place : elle tient à l’excès du rire, non à l’objet dont on rit.",
-     "II.2 Analyse : la limite se déplace de l’objet vers la mesure"
+     "Pour lui, la moquerie fait partie des affects qui « se rapportent à la haine » (Éthique, IV, 45, corollaire 1), tandis que « le rire, tout comme la plaisanterie, est une pure joie » (scolie du corollaire 2).",
+     "II.2 Un passage : la moquerie et le rire"
+    ],
+    [
+     "Rabelais l’avait mis en tête de son livre : « Mieulx est de ris que de larmes escrire, Pour ce que rire est le propre de l’homme » (Gargantua, « Aux lecteurs »).",
+     "II.2 Un second passage : le rire est une joie, et le propre de l’homme"
+    ],
+    [
+     "Le tort tient donc à la haine qui rit, non à la chose : la limite quitte l’objet pour l’affect.",
+     "II.2 Analyse : la limite change de place"
     ],
     [
      "Appliquons la règle à une plaisanterie célèbre : une servante thrace voit Thalès tomber dans un puits en regardant le ciel, et lui lance, « parfaitement dans la note et bien tournée », qu’il ignore ce qu’il y a à ses pieds.",
@@ -448,7 +526,7 @@
      "II.3 Le jugement de Socrate, lui-même visé"
     ],
     [
-     "Celui qui devrait se croire insulté est le premier à applaudir : cette règle condamne ce que la cible approuve, elle retire au rire sa liberté.",
+     "Celui qui devrait se croire insulté approuve : la règle condamne ce que la cible approuve.",
      "II.3 Ce qu’il ne permet pas : il condamne une bonne plaisanterie"
     ],
     [
@@ -456,69 +534,73 @@
      "II.3 La portée et le manque du second fondement"
     ],
     [
-     "Mais comment transgresser ce qui compte sans le défaire, comme la servante avec Thalès, et sans blesser, comme Cioran qui se compte parmi les fautifs ?",
+     "Mais si le rire ne s’arrête pas et ne doit pas ruiner ce qui compte, que peut-on encore lui demander ?",
      "Transition · Le nouveau travail que la difficulté rend nécessaire"
     ]
    ]
   ],
   [
-   "III. LE RIRE ATTEINT TOUT À UNE CONDITION",
+   "III. LE RIRE VISE LA PRÉTENTION, NON LA VALEUR",
    [
     [
-     "Pourquoi croyait-on que rire d’une chose, c’était la détruire ?",
-     "III.1 Effectuer le déplacement : remettre en cause ce qu’on croyait détruit"
+     "Rire d’une chose n’est pas toujours lui ôter sa valeur : le rire n’atteint que l’écart entre la prétention de cette chose et ce qu’elle est.",
+     "III.1 Effectuer le déplacement : le rire vise la prétention, non la valeur"
     ],
     [
-     "Parce qu’on confondait ce qui rend la chose grave et ce qui la fait compter.",
-     "III.1 La proposition : la cible du rire est la gravité"
+     "Le condamné de Freud dit en marchant à la potence « Na, die Woche fängt gut an », soit « la semaine commence bien » (Der Humor, 1927).",
+     "III.1 Un cas : le condamné"
     ],
     [
-     "Devant une tombe, « il est absolument impossible de penser qu’exister soit un phénomène sérieux » (Cahiers, 1966) : le rire ôte le sérieux à l’existence même, et pourtant nous y tenons. Le rire renverse donc la gravité, non la valeur : on peut lui permettre tout, et ce qui compte reste debout.",
-     "III.1 Ce que le rire transgresse : la gravité, non la valeur"
+     "Il prend du recul sans perdre sa dignité : une part de lui regarde l’autre d’en haut, et celle-ci lui paraît « minuscule » (traduction personnelle).",
+     "III.1 Ce qui se passe : la conscience divisée, le moi vu d’en haut"
     ],
     [
-     "D’où vient alors le tort ? Non de l’objet, on l’a vu ; non de la mesure, car l’excès ne dit pas de quoi il est l’excès.",
-     "III.2 La question qui reste : le critère du tort"
+     "Zarathoustra demande : « Qui de vous sait encore rire, même après avoir atteint la cime ? » (Ainsi parlait Zarathoustra, I). C’est le recul sur soi, celui de Cioran parmi les fautifs : le rire laisse alors son sérieux à ce qui vaut.",
+     "III.1 Ce que le critère établit : le rire laisse son sérieux à ce qui vaut"
     ],
     [
-     "Cherchons-le dans un cas : le condamné de Freud dit en marchant à la potence « Na, die Woche fängt gut an », soit « la semaine commence bien » (Der Humor, 1927).",
-     "III.2 Le cas de tous les jours : le café du lundi, puis le condamné"
+     "Le tort apparaît quand le rire passe de ce que la chose prétend à ce que la personne est.",
+     "III.2 La question du tort : de la prétention à la personne"
     ],
     [
-     "Freud l’explique par une division de la conscience : une part du condamné regarde l’autre d’en haut, et celle-ci lui paraît « minuscule » (trad. personnelle).",
-     "III.2 Ce qui se passe : la conscience divisée, le moi vu d’en haut"
+     "Murau voit d’abord juste : ses sœurs tricotent « les pulls les plus laids que j’aie jamais vus » et les déclarent pourtant réussis (Bernhard, Extinction, traduction personnelle).",
+     "III.2 Un passage : le comique de l’écart"
     ],
     [
-     "Ce recul, on ne le prend que sur soi : à un autre, on ne peut que le laisser ou le refuser.",
-     "III.2 Le recul se prend sur soi"
+     "Puis il généralise : « Ces femmes sont incapables d’être seules, même dans la salle de bains » (traduction personnelle).",
+     "III.2 Un second passage : le rire passe des pulls aux personnes"
     ],
     [
-     "Celui à qui il manque, Cioran le décrit : « Dénué du répit nécessaire à l’exercice de l’auto-ironie », il « n’en devient que plus funeste aux autres ». Sans recul sur soi, on ne rit que des autres, et le rire écrase.",
-     "III.2 Le critère : le tort, quand le recul manque"
+     "Molière sait ce qu’on ne pardonne pas : « On veut bien être méchant ; mais on ne veut point être ridicule » (Préface du Tartuffe).",
+     "III.2 Un passage qui nomme ce qui blesse : être ridicule"
     ],
     [
-     "La cible est seule juge : Socrate approuve la servante. Murau, chez Bernhard, dit sa haine de ses sœurs absentes, qui tricotent « les pulls les plus laids que j’aie jamais vus » (trad. personnelle) : nous rions sans qu’elles puissent rire.",
-     "III.2 Le juge compétent : la cible, et le cas témoin placé par le critère"
+     "Le rire tient quand il vise une prétention ; il blesse quand il fait de la personne tout entière une prétention.",
+     "III.2 Ce que le critère établit"
     ],
     [
-     "Rire d’un autre sans lui laisser de recul, c’est le traiter en objet : « dès que j’affirme je deviens interchangeable et me comporte en objet ». Épargner ce qui compte, c’est donc épargner la conscience d’autrui, non une chose : la liberté du rire n’y perd rien.",
+     "Épargner ce qui compte, c’est donc le distinguer de ce qu’on prétend de lui : le rire peut défaire la prétention, non la valeur ni la personne.",
      "III.2 Ce que le critère conserve"
     ],
     [
-     "Reste un cas que ce critère condamne sans pouvoir le faire taire : un rire qui ne laisse aucun recul à personne.",
-     "III.3 Le reste : un rire que le critère condamne"
+     "Reste un rire sans colère, qui ne vise aucune personne, et qui tue pourtant ce qu’il touche.",
+     "III.3 Le reste : un rire que le critère ne tranche pas"
     ],
     [
-     "Cioran le décrit : quand l’homme n’éprouve plus « la passion de la saveur », « il ne nous reste, dans notre dénuement, que la ressource d’un sourire exterminateur » (La Chute dans le temps).",
-     "III.3 Le reste : deux manières de rire"
+     "Quand l’homme n’éprouve plus « la passion de la saveur », « il ne nous reste, dans notre dénuement, que la ressource d’un sourire exterminateur » (La Chute dans le temps).",
+     "III.3 Le reste : le sourire exterminateur"
     ],
     [
-     "Ce sourire ne tient plus à rien : il nie sans rien voir, chez l’autre comme en lui.",
-     "III.3 Le reste : le rire qui n’en garde aucun"
+     "Nietzsche aussi : « Ce n’est pas la colère, c’est le rire qui tue ». Son Diable est « grave, méticuleux, profond, solennel » (Ainsi parlait Zarathoustra, I).",
+     "III.3 Le reste : le rire qui tue la gravité"
     ],
     [
-     "Ici seulement, le rire éteint la conscience qu’il devait exercer : il peut tout atteindre, mais pas toujours en restant une plaisanterie.",
-     "III.3 Le reste : le seul cas où le rire n’est plus partagé"
+     "Le même rire tue une pose chez Nietzsche et la saveur de tout chez Cioran : le critère ne les distingue pas.",
+     "III.3 Le reste : deux rires que le critère ne sépare pas"
+    ],
+    [
+     "Zarathoustra y voit pourtant des « inventions de convalescents » (Ainsi parlait Zarathoustra, IV) : un rire qui tue serait la ressource de celui qui guérit.",
+     "III.3 Le reste : le rire qui sauve celui qui rit"
     ]
    ]
   ],
@@ -526,19 +608,23 @@
    "CONCLUSION",
    [
     [
-     "On peut rire de tout, et ce rire reste une plaisanterie à une condition : que celui qui rit garde un recul que la cible peut prendre aussi.",
+     "On peut rire de tout, à condition que le rire laisse à ce qui compte son sérieux : il n’ôte que les prétentions, et il épargne les personnes.",
      "Conclusion · la réponse, avec l’opérateur"
     ],
     [
-     "Cioran rit du péché originel en se comptant parmi les fautifs ; Murau rit de sœurs qui ne le peuvent pas : le premier rire reste une plaisanterie, le second écrase.",
+     "Cioran rit du péché originel en se comptant parmi les fautifs ; Murau rit des pulls de ses sœurs, puis de ses sœurs : le premier rit d’une prétention, le second d’une personne.",
      "Conclusion · retour à la scène"
     ],
     [
-     "Rire, c’est exercer sa conscience ; mal rire, c’est la refuser à l’autre. Baudelaire écrit : « Le rire est satanique, il est donc profondément humain » : le diable nie, et toute conscience nie aussi. Et « les phénomènes engendrés par la chute deviendront les moyens du rachat » : le rire rachète quand il laisse un recul.",
-     "Conclusion · la philosophie qui rit d’elle-même"
+     "Baudelaire lie le rire à la chute : « les phénomènes engendrés par la chute deviendront les moyens du rachat ».",
+     "Conclusion · la chute et le rachat"
     ],
     [
-     "Mais le sourire « exterminateur » ne laisse à la cible aucun recul et fait rire quand même : que reste-t-il d’un rire qui n’a plus d’appui ?",
+     "« Le rire est satanique, il est donc profondément humain », écrit Baudelaire ; pour Nietzsche, le diable est la gravité.",
+     "Conclusion · le rire entre le diable et le sage"
+    ],
+    [
+     "Si un rire sans colère, qui ne vise aucune personne, détruit pourtant ce qu’il touche, reste-t-il un humour qui sauve, ou n’est-ce déjà plus que le sourire exterminateur ?",
      "Conclusion · le reste en question"
     ]
    ]
