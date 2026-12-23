@@ -351,16 +351,6 @@
    "fonction": "I.3 : le rire a du goût parce qu’il ne s’exerce pas partout."
   },
   {
-   "texte": "un affect procédant de la manière dont la tension d’une attente se trouve soudain réduite à néant",
-   "auteur": "Emmanuel Kant",
-   "oeuvre": "Critique de la faculté de juger",
-   "lieu": "§ 54",
-   "edition": "Kant, Critique de la faculté de juger, exemplaire numérique de la bibliothèque ; traduction et pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "I.2 : le rire naît d’une attente anéantie, sans comparaison."
-  },
-  {
    "texte": "la subsomption paradoxale, donc inattendue, d’un objet",
    "auteur": "Arthur Schopenhauer",
    "oeuvre": "Le Monde comme volonté et comme représentation (supplément au livre I, chap. VIII)",
@@ -379,6 +369,16 @@
    "verification": "relevé en ligne dans l’anglais",
    "regime": "citation littérale",
    "fonction": "I.2 : le rire suppose de voir un écart."
+  },
+  {
+   "texte": "subjectif, c’est-à-dire qu’il n’existe d’abord que pour soi-même",
+   "auteur": "Arthur Schopenhauer",
+   "oeuvre": "Le Monde comme volonté et comme représentation (supplément au livre I, chap. VIII)",
+   "lieu": "chap. VIII",
+   "edition": "Traduction anglaise Haldane et Kemp, Project Gutenberg n° 40097 ; traduction française personnelle, à confirmer sur une édition papier",
+   "verification": "relevé en ligne dans l’anglais",
+   "regime": "citation littérale",
+   "fonction": "I.2 : l’humour est un rire dirigé vers soi, ce que III reprend."
   }
  ],
  "copy": [
@@ -447,16 +447,8 @@
      "I.2 Ce que l’on cherche"
     ],
     [
-     "Kant décrit un rire sans comparaison : « un affect procédant de la manière dont la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54).",
-     "I.2 Un premier passage : l’attente réduite à néant"
-    ],
-    [
-     "Il ne dit pas d’où l’on rit.",
-     "I.2 Analyse : ce que ce passage laisse ouvert"
-    ],
-    [
-     "Schopenhauer répond que le rire naît de « la subsomption paradoxale, donc inattendue, d’un objet », et qu’il est « l’appréhension soudaine d’une incongruité » (Le Monde comme volonté et comme représentation, supplément au livre I, chapitre VIII, traduction personnelle).",
-     "I.2 Un second passage : l’incongruité"
+     "Schopenhauer donne une autre source : le rire naît de « la subsomption paradoxale, donc inattendue, d’un objet », et il est « l’appréhension soudaine d’une incongruité » (Le Monde comme volonté et comme représentation, supplément au livre I, chapitre VIII, traduction personnelle).",
+     "I.2 Un passage : l’incongruité"
     ],
     [
      "Subsumer, c’est ranger un objet sous un concept : il y a deux termes, donc un écart, et il faut les tenir tous deux sous les yeux pour l’apercevoir.",
@@ -465,6 +457,10 @@
     [
      "Le rieur n’est dans aucun des deux : il reste dehors, même sans comparer.",
      "I.2 Ce que le fondement établit : le dehors tient pour les deux rires"
+    ],
+    [
+     "Il ajoute que l’humour est « subjectif, c’est-à-dire qu’il n’existe d’abord que pour soi-même » : l’écart peut donc se trouver en celui qui rit.",
+     "I.2 Ce qui reste ouvert : l’écart en celui qui rit"
     ],
     [
      "Mais si le dehors est la condition du rire, rien ne fait rire quand il n’y a plus de dehors.",
