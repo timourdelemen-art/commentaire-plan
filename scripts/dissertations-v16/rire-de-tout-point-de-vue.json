@@ -111,14 +111,24 @@
    "fonction": "II.3 : la plaisanterie de la servante est bonne, et Thalès est un sage."
   },
   {
-   "texte": "Une trop grande tolérance supprime le rire, puisqu’elle accepte toutes les formes de la dissemblance",
-   "auteur": "Emil Cioran",
-   "oeuvre": "Cahiers",
-   "lieu": "1972",
-   "edition": "Cioran, Cahiers 1957-1972, Gallimard (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
+   "texte": "le rire, tout comme la plaisanterie, est une pure joie",
+   "auteur": "Baruch Spinoza",
+   "oeuvre": "Éthique",
+   "lieu": "IV, 45, scolie du corollaire 2",
+   "edition": "Spinoza, Éthique, traduction en édition Flammarion, 2021",
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
-   "fonction": "I.3 : le rire vit d’un écart, donc rire de tout le prive de ce qu’il transgresse."
+   "fonction": "II.2 : le rire est une joie."
+  },
+  {
+   "texte": "se rapportent à la haine",
+   "auteur": "Baruch Spinoza",
+   "oeuvre": "Éthique",
+   "lieu": "IV, 45, corollaire 1",
+   "edition": "Spinoza, Éthique, traduction en édition Flammarion, 2021",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "II.2 : la moquerie relève de la haine."
   },
   {
    "texte": "il ne nous reste, dans notre dénuement, que la ressource d’un sourire exterminateur",
@@ -171,16 +181,6 @@
    "fonction": "I.1 : le rire d’en haut est une gloire par comparaison."
   },
   {
-   "texte": "un affect procédant de la manière dont la tension d’une attente se trouve soudain réduite à néant",
-   "auteur": "Emmanuel Kant",
-   "oeuvre": "Critique de la faculté de juger",
-   "lieu": "§ 54",
-   "edition": "Kant, Critique de la faculté de juger, exemplaire numérique de la bibliothèque ; traduction et pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "I.2 : le rire naît d’une attente anéantie (écart sans comparaison)."
-  },
-  {
    "texte": "Aux yeux de Celui qui sait tout et qui peut tout, le comique n’est pas",
    "auteur": "Charles Baudelaire",
    "oeuvre": "De l’essence du rire",
@@ -231,7 +231,7 @@
    "fonction": "III.1 : ce que voient d’abord les yeux ouverts : eux-mêmes."
   },
   {
-   "texte": "Dieu sait que, le jour où vous en mangerez, vos yeux s’ouvriront, et que vous serez comme des dieux, connaissant le bien et le mal",
+   "texte": "vos yeux s’ouvriront, et que vous serez comme des dieux",
    "auteur": "La Bible",
    "oeuvre": "Genèse",
    "lieu": "3, 5",
@@ -349,6 +349,46 @@
    "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
    "regime": "citation littérale",
    "fonction": "I.1 : le calcul des ancêtres replace la gloire dans l’ensemble."
+  },
+  {
+   "texte": "n’est pas de confondre un menteur ou un sot",
+   "auteur": "Emmanuel Kant",
+   "oeuvre": "Critique de la faculté de juger",
+   "lieu": "§ 54",
+   "edition": "Kant, Critique de la faculté de juger, exemplaire numérique de la bibliothèque ; traduction et pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "I.2 : le rire de la perruque ne vient pas d’une supériorité."
+  },
+  {
+   "texte": "avec notre propre méprise concernant un objet qui, au reste, nous est indifférent",
+   "auteur": "Emmanuel Kant",
+   "oeuvre": "Critique de la faculté de juger",
+   "lieu": "§ 54",
+   "edition": "Kant, Critique de la faculté de juger, exemplaire numérique de la bibliothèque ; traduction et pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "I.2 : on joue avec sa méprise sur un objet indifférent, donc depuis un dehors."
+  },
+  {
+   "texte": "prend plaisir à n’importe quoi, avec facilité",
+   "auteur": "Aristote",
+   "oeuvre": "Éthique à Nicomaque",
+   "lieu": "IV, 8",
+   "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "I.3 : celui qui rit de tout est le bouffon, il ne distingue plus."
+  },
+  {
+   "texte": "dans certains cas et non dans d’autres",
+   "auteur": "Aristote",
+   "oeuvre": "Éthique à Nicomaque",
+   "lieu": "IV, 8",
+   "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
+   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+   "regime": "citation littérale",
+   "fonction": "I.3 : le rire a du goût parce qu’il ne s’exerce pas partout."
   }
  ],
  "copy": [
@@ -397,11 +437,11 @@
      "I.1 Un passage : la terre entière"
     ],
     [
-     "Il compte aussi les ancêtres : chacun en a « des dizaines de milliers d’ascendants et d’ancêtres », si bien que le philosophe « rit de gens incapables de faire ce calcul » quand ils vantent leurs aïeux (Théétète, 174e-175b).",
+     "Il compte aussi les ancêtres : chacun en a « des dizaines de milliers d’ascendants et d’ancêtres », et le philosophe « rit de gens incapables de faire ce calcul » (Théétète, 174e-175b).",
      "I.1 Un second passage : le calcul des ancêtres"
     ],
     [
-     "Le calcul replace ce dont on se vante dans l’ensemble dont il n’est qu’une petite part : devant le tout, ce qui se vante rapetisse.",
+     "Le calcul replace ce dont on se vante dans l’ensemble : devant le tout, cela rapetisse.",
      "I.1 Analyse : le même geste dans les deux cas"
     ],
     [
@@ -417,19 +457,23 @@
      "I.2 Éprouver ce trait sur un autre rire"
     ],
     [
-     "Pour Kant, le rire est « un affect procédant de la manière dont la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54).",
-     "I.2 Un passage : le rire naît d’une attente déçue"
+     "Spinoza range la moquerie parmi les affects qui « se rapportent à la haine », mais « le rire, tout comme la plaisanterie, est une pure joie » (Éthique, IV, 45).",
+     "I.2 Un passage : la moquerie et le rire ne sont pas la même chose"
     ],
     [
-     "Dans Cadet d’eau douce, la façade d’une maison s’abat sur Buster Keaton, qui reste debout parce qu’une fenêtre ouverte passe autour de lui : nous attendions l’écrasement, et il ne reste rien.",
-     "I.2 Un exemple : la façade de Keaton"
+     "Il y a donc un rire sans haine, que la gloire ne décrit pas.",
+     "I.2 Analyse : un rire qui n’est pas une comparaison"
     ],
     [
-     "Personne n’y est rapetissé, et pourtant on rit : l’écart naît entre la chute attendue et celle qui n’a pas lieu.",
-     "I.2 Analyse : sans comparaison, il y a encore un écart"
+     "Kant en donne un exemple : la perruque d’un marchand devient grise de chagrin en une nuit ; on attendait des cheveux, et ce qui nous plaît « n’est pas de confondre un menteur ou un sot » (Critique de la faculté de juger, § 54).",
+     "I.2 Un second passage : la perruque grise"
     ],
     [
-     "Mais cet écart se voit depuis la salle, qui sait ce que le héros ne voit pas : le rieur est encore dehors.",
+     "Personne n’est rapetissé : nous jouons « avec notre propre méprise concernant un objet qui, au reste, nous est indifférent ».",
+     "I.2 Analyse : sans comparaison, on joue avec sa méprise"
+    ],
+    [
+     "Un objet indifférent n’engage pas celui qui rit : il reste dehors.",
      "I.2 Ce que le fondement établit : le dehors tient pour les deux rires"
     ],
     [
@@ -445,11 +489,11 @@
      "I.3 Analyse : sans dehors, pas d’écart"
     ],
     [
-     "Cioran le dit de la tolérance : « Une trop grande tolérance supprime le rire, puisqu’elle accepte toutes les formes de la dissemblance » (Cahiers, 1972).",
-     "I.3 Un second passage : la trop grande tolérance"
+     "Aristote le dit de l’homme : celui qui « prend plaisir à n’importe quoi, avec facilité » est un bouffon, alors que l’homme enjoué prend plaisir « dans certains cas et non dans d’autres » (Éthique à Nicomaque, IV, 8).",
+     "I.3 Un second passage : le bouffon"
     ],
     [
-     "Accepter tout, c’est ne plus rien tenir à distance : sans écart, le rire s’éteint.",
+     "Il faut des cas où l’on ne rit pas : sans écart, le rire s’éteint.",
      "I.3 Ce que ces passages établissent : sans écart, pas de rire"
     ],
     [
@@ -466,7 +510,7 @@
    "II. LE RIRE ATTEINT CE QUI PRÉTEND AU TOUT DEPUIS LE CÔTÉ, PARMI D’AUTRES",
    [
     [
-     "Le dehors n’est pas forcément au-dessus : il peut être à côté, parmi d’autres, comme le groupe, qui voit celui qui prétend tout voir.",
+     "Le dehors peut être à côté, parmi d’autres : celui du groupe, qui voit celui qui prétend tout voir.",
      "II.1 Ouvrir la seconde réponse : le regard du côté des autres"
     ],
     [
@@ -494,7 +538,7 @@
      "II.2 Un passage : la tendance et le tiers"
     ],
     [
-     "Le rire du groupe sert donc une tendance, parfois hostile, qui passe par le comique devant un tiers. Écoutons Murau et les tricots de ses sœurs.",
+     "Le rire du groupe sert donc une tendance, parfois hostile, qui passe par le comique devant un tiers. Écoutons Murau parler des tricots de ses sœurs.",
      "II.2 Analyse : un cas pour le voir"
     ],
     [
@@ -502,7 +546,7 @@
      "II.2 Un second passage : les tricots de Noël"
     ],
     [
-     "Murau hait ses sœurs et les rend ridicules dans la même page : la haine passe par le comique, et le lecteur, tiers, rit avec lui.",
+     "Murau hait ses sœurs et les rend ridicules : la haine passe par le comique, et le lecteur, tiers, rit avec lui.",
      "II.2 Ce que le fondement établit : une revanche"
     ],
     [
@@ -539,7 +583,7 @@
      "III.1 Effectuer le déplacement : le dehors dans celui qui rit"
     ],
     [
-     "Le serpent promet le regard sur le tout : « Dieu sait que, le jour où vous en mangerez, vos yeux s’ouvriront, et que vous serez comme des dieux, connaissant le bien et le mal » (Genèse, 3, 5, traduction Louis Segond).",
+     "Le serpent promet que « vos yeux s’ouvriront, et que vous serez comme des dieux » (Genèse, 3, 5, traduction Louis Segond).",
      "III.1 Un passage : la promesse du serpent"
     ],
     [
@@ -579,20 +623,20 @@
      "III.3 Le reste : un rire sans exception qui détruit"
     ],
     [
-     "Pour Cioran, quand le goût du monde disparaît, « il ne nous reste, dans notre dénuement, que la ressource d’un sourire exterminateur » (La Chute dans le temps).",
-     "III.3 Le reste : le sourire exterminateur"
+     "Cioran dit ce que cela coûte à celui qui rit : « il ne nous reste, dans notre dénuement, que la ressource d’un sourire exterminateur » (La Chute dans le temps).",
+     "III.3 Le reste : le rire qui dépouille celui qui rit"
     ],
     [
-     "Ce sourire atteint tout sans plus se réjouir.",
-     "III.3 Analyse : le sourire sans joie"
+     "Il ne lui reste que ce sourire.",
+     "III.3 Analyse : le sourire sans plus rien d’autre"
     ],
     [
-     "Nietzsche aussi veut tuer par le rire : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I).",
+     "Nietzsche dit ce que le rire fait à sa cible : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I).",
      "III.3 Le reste : le rire qui tue"
     ],
     [
-     "Le rire n’a plus besoin de colère.",
-     "III.3 Analyse : le rire sans colère"
+     "Chez Cioran le rire dépouille celui qui rit, chez Nietzsche il tue ce dont on rit : compté dans le tout, on subit l’un et inflige l’autre.",
+     "III.3 Analyse : les deux effets se rejoignent"
     ]
    ]
   ],
