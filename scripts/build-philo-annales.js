@@ -161,6 +161,7 @@ ${all.filter(o=>o.x.type==='dissertation').map(card).join('\n')}
 <a href="philosophie-dissertation-2023-me-paix-justice.html"><strong>Vouloir la paix, est-ce vouloir la justice ?</strong><span>Dissertation annotée · lire le sujet →</span></a>
 <a href="philosophie-dissertation-machine-peut-elle-penser.html"><strong>Une machine peut-elle penser ?</strong><span>Dissertation annotée · lire le sujet →</span></a>
 <a href="philosophie-dissertation-rire-de-tout.html"><strong>Peut-on rire de tout ?</strong><span>Dissertation annotée · lire le sujet →</span></a>
+<a href="philosophie-dissertation-rire-de-tout-point-de-vue.html"><strong>Peut-on rire de tout ?</strong><span>Seconde copie : d’où rit-on ? · dissertation annotée →</span></a>
 </div>
 <h3 class="annales-group">Explications de texte</h3>
 <p><a href="philosophie-explication.html">De la lecture à la copie entière : trois niveaux et modèles annotés →</a></p>
