@@ -24,7 +24,7 @@
     "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
     "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
     "type_LA": "portée insuffisante",
-    "LA": "Mais cette puissance a une limite interne : si tout est constamment tourné en dérision, le rire finit par perdre le contraste qui lui permettait de faire rire.",
+    "LA": "Dans « L’Arbre de vie », Cioran écrit : « Œuvre d’un virtuose du fiasco, l’homme a été raté sans doute, mais raté magistralement. » Le paradoxe tient dans « magistralement » : un ratage devrait désigner une œuvre manquée, mais l’adverbe transforme l’échec en réussite. L’homme serait si parfaitement raté qu’il en deviendrait presque admirable. Cioran ne se contente donc pas d’opposer l’homme à un idéal de perfection ; il retourne l’idée même de réussite. Le ratage peut être si accompli qu’il prend l’allure d’un chef-d’œuvre. Le rire atteint ainsi jusqu’à notre prétention à nous croire supérieurs à notre condition. Mais cette puissance a une limite interne : si tout est constamment tourné en dérision, le rire finit par perdre le contraste qui lui permettait de faire rire.",
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
     "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
@@ -33,7 +33,7 @@
     "YB": "Que cette règle laisse au rire sa liberté sans condamner Thalès.",
     "ZB": "FB applique la loi jusqu’au bout : Socrate approuve la plaisanterie sur Thalès ; le sage a besoin de rire de lui.",
     "type_LB": "portée insuffisante",
-    "LB": "La distinction entre rire et moquerie déplace la limite : ce n’est pas toujours l’objet qui doit être épargné, mais la personne que le rire risque de réduire à son défaut.",
+    "LB": "Pourtant, cette condamnation confond peut-être le rire et la moquerie. Spinoza distingue la moquerie, qui se rapporte à la haine, du rire, qu’il décrit comme « une pure joie » (Éthique, IV, 45, scolie du corollaire 2). On peut donc rire sans souhaiter l’abaissement de celui qui nous fait rire. La limite ne tient pas toujours à l’objet : elle peut tenir à l’affect qui anime celui qui rit. La distinction entre rire et moquerie déplace ainsi la limite : ce n’est pas toujours l’objet qui doit être épargné, mais la personne que le rire risque de réduire à son défaut. Mais si le rire doit laisser quelque chose debout, comment éviter que cette retenue ne devienne à son tour un interdit ?",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T2": "Mais si le rire ne s’arrête pas et ne doit pas ruiner ce qui compte, que peut-on encore lui demander ?",
     "epreuves": "1. Contre-exemple : le bouffon, avec qui personne ne rit plus. 2. Meilleur cas : Thalès. 3. Cas limite : la tombe (Cioran 1966) : la gravité tombe, non la valeur. 4. Cumul : « rire avec tact » échoue sur le sourire exterminateur de Cioran. 5. Retour : la plaisanterie de la servante vise une prétention (savoir le ciel et ignorer ses pieds) ; Socrate, cible, l’approuve.",
@@ -80,7 +80,7 @@
     "scene": "Cioran, La Chute dans le temps (1964), « L’Arbre de vie » : Dieu s’affole ; le comique naît de la conséquence tirée du récit.",
     "statut": {
       "problematique": "nouvelle copie retravaillée le 24 décembre 2026",
-      "copie": "version à relire après publication"
+      "copie": "version à publier après contrôles de génération et de navigation"
     },
     "ouvertures_de_pensee": {
       "I": "Le rire est une force qui s’impose et se communique : rien de ce qui promet n’y échappe, mais il meurt sans rien de grave.",
@@ -95,24 +95,8 @@
       "INTRODUCTION",
       [
         [
-          "Dans La Chute dans le temps, Cioran imagine Dieu découvrant les conséquences de sa propre création : « Dès qu’Adam goûta au fruit incriminé, Dieu, comprenant enfin à qui il avait affaire, s’affola. En plaçant l’arbre de la connaissance au milieu du jardin, en en vantant les mérites et surtout les dangers, il commit une grave imprudence. »",
-          "Introduction · la scène comique"
-        ],
-        [
-          "Cioran prend le récit biblique au pied de la lettre et en tire une conséquence inattendue : celui qui interdit la connaissance semble avoir lui-même provoqué le désir de la transgression. Le péché originel devient une erreur de conception, presque une bévue de gestionnaire. Le rire naît du déplacement : le Créateur se retrouve pris au piège de sa propre décision.",
-          "Introduction · analyse du déplacement"
-        ],
-        [
-          "Cette plaisanterie fait donc apparaître une tension : le rire semble pouvoir atteindre n’importe quoi, mais sa puissance dépend d’un écart, d’une différence entre ce que les choses prétendent être et ce qu’elles sont. Une dérision qui ne laisserait rien subsister supprimerait cet écart même.",
-          "Introduction · faire apparaître la difficulté"
-        ],
-        [
-          "Si tout peut devenir risible, le rire peut-il pour autant se passer de ce qui, en toute chose, résiste à la dérision ?",
-          "Introduction · problématique"
-        ],
-        [
-          "Nous verrons d’abord pourquoi rien ne semble pouvoir échapper au rire, puis pourquoi une dérision sans reste risque de détruire ses propres conditions, avant de chercher comment rire de tout sans tout abolir.",
-          "Introduction · annonce du mouvement"
+          "Dans La Chute dans le temps, Cioran imagine Dieu découvrant les conséquences de sa propre création : « Dès qu’Adam goûta au fruit incriminé, Dieu, comprenant enfin à qui il avait affaire, s’affola. En plaçant l’arbre de la connaissance au milieu du jardin, en en vantant les mérites et surtout les dangers, il commit une grave imprudence. » Cioran prend le récit biblique au pied de la lettre : celui qui interdit la connaissance semble avoir lui-même provoqué le désir de la transgression. Le péché originel devient une erreur de conception, presque une bévue de gestionnaire. Le rire naît de ce déplacement : le Créateur se retrouve pris au piège de sa propre décision. Mais cette plaisanterie fait apparaître une difficulté : le rire semble pouvoir atteindre n’importe quoi, alors que sa puissance dépend d’un écart, d’une différence entre ce que les choses prétendent être et ce qu’elles sont. Une dérision qui ne laisserait rien subsister supprimerait cet écart même. Si tout peut devenir risible, le rire peut-il pour autant se passer de ce qui, en toute chose, résiste à la dérision ? Nous verrons d’abord pourquoi rien ne semble pouvoir lui échapper, puis pourquoi tout tourner en dérision risque de détruire ce qui fait rire, avant de chercher comment rire de tout sans tout abolir.",
+          "Introduction · scène, difficulté et problématique"
         ]
       ]
     ],
@@ -120,32 +104,16 @@
       "I. TOUT SEMBLE POUVOIR DEVENIR RISIBLE",
       [
         [
-          "Kant définit le rire comme « un affect résultant de la transformation soudaine d’une attente tendue en rien » (Critique de la faculté de juger, § 54). « Attente » : nous avons déjà commencé à donner un sens à la situation. « Transformation soudaine » : un élément inattendu renverse cette interprétation. « En rien » : ce que nous attendions perd son objet, au lieu d’être simplement remplacé par son contraire.",
+          "Kant définit le rire comme « un affect résultant de la transformation soudaine d’une attente tendue en rien » (Critique de la faculté de juger, § 54). « Attente » : nous avons déjà commencé à donner un sens à la situation. « Transformation soudaine » : un élément inattendu renverse cette interprétation. « En rien » : ce que nous attendions perd son objet, au lieu d’être simplement remplacé par son contraire. L’exemple de la perruque le montre : nous croyons qu’un homme a blanchi sous le coup du chagrin, puis découvrons qu’il portait une perruque. Nous rions moins d’une simple erreur que de l’effondrement de l’histoire que nous avions commencé à construire. Le plaisir vient de ce que notre propre interprétation, à laquelle nous avions pris part, devient soudain inutile.",
           "I.1 L’attente qui s’effondre"
         ],
         [
-          "L’exemple de la perruque le montre : nous croyons qu’un homme a blanchi sous le coup du chagrin, puis découvrons qu’il portait une perruque. Nous rions moins d’une simple erreur que de l’effondrement de l’histoire que nous avions commencé à construire. Nous avions nous-mêmes prêté à la situation une signification que le dernier détail rend soudain inutile.",
-          "I.1 Le plaisir de voir notre interprétation déjouée"
-        ],
-        [
-          "Dans Le Mot d’esprit et sa relation à l’inconscient (1905), Freud analyse le mot « famillionnaire », forgé par Heine. Il condense « familier » et « millionnaire » : le personnage semble accueilli avec familiarité, mais cette familiarité reste celle d’un millionnaire envers quelqu’un qui ne l’est pas.",
+          "Dans Le Mot d’esprit et sa relation à l’inconscient (1905), Freud analyse le mot « famillionnaire », forgé par Heine. Il condense « familier » et « millionnaire » : le personnage semble accueilli avec familiarité, mais cette familiarité reste celle d’un millionnaire envers quelqu’un qui ne l’est pas. Le mot fait donc entendre en même temps l’égalité affichée et l’inégalité qui la dément. Là où Kant explique comment une attente s’effondre chez celui qui rit, Freud montre comment le trait d’esprit construit lui-même la rencontre de deux significations. Le rire ne se contente pas de surprendre : il peut dévoiler, en un mot, ce qu’une formule polie dissimulait.",
           "I.2 Deux significations dans un même mot"
         ],
         [
-          "Le mot fait donc entendre en même temps l’égalité affichée et l’inégalité qui la dément. Là où Kant explique comment une attente s’effondre chez celui qui rit, Freud montre comment le trait d’esprit construit lui-même la rencontre inattendue de deux significations. Le rire ne se contente pas de surprendre : il peut dévoiler, en un mot, ce qu’une formule polie dissimulait.",
-          "I.2 Ce que le mot d’esprit fait entendre"
-        ],
-        [
-          "Dans « L’Arbre de vie », Cioran écrit : « Œuvre d’un virtuose du fiasco, l’homme a été raté sans doute, mais raté magistralement. » Le paradoxe tient dans « magistralement » : un ratage devrait désigner une œuvre manquée, mais l’adverbe transforme l’échec en réussite. L’homme serait si parfaitement raté qu’il en deviendrait presque admirable.",
+          "Dans « L’Arbre de vie », Cioran écrit : « Œuvre d’un virtuose du fiasco, l’homme a été raté sans doute, mais raté magistralement. » Le paradoxe tient dans « magistralement » : un ratage devrait désigner une œuvre manquée, mais l’adverbe transforme l’échec en réussite. L’homme serait si parfaitement raté qu’il en deviendrait presque admirable. Cioran ne se contente donc pas d’opposer l’homme à un idéal de perfection ; il retourne l’idée même de réussite. Le ratage peut être si accompli qu’il prend l’allure d’un chef-d’œuvre. Le rire atteint ainsi jusqu’à notre prétention à nous croire supérieurs à notre condition. Mais cette puissance a une limite interne : si tout est constamment tourné en dérision, le rire finit par perdre le contraste qui lui permettait de faire rire.",
           "I.3 Le ratage devenu réussite"
-        ],
-        [
-          "Cioran ne se contente donc pas d’opposer l’homme à un idéal de perfection. Il retourne l’idée même de réussite : le ratage peut être si accompli qu’il prend l’allure d’un chef-d’œuvre. Le rire atteint ainsi jusqu’à notre prétention à nous croire supérieurs à notre condition.",
-          "I.3 Le paradoxe retourné"
-        ],
-        [
-          "Mais cette puissance a une limite interne : si tout est constamment tourné en dérision, le rire finit par perdre le contraste qui lui permettait de faire rire.",
-          "I.3 Portée et limite"
         ],
         [
           "Faut-il donc que quelque chose résiste à la dérision pour que le rire puisse continuer ?",
@@ -157,32 +125,16 @@
       "II. TOUT TOURNER EN DÉRISION RISQUE DE DÉTRUIRE CE QUI FAIT RIRE",
       [
         [
-          "Dans Henri IV, première partie (I, 2), Shakespeare fait dire à Hal : « Si toute l’année n’était que jours de fête, s’amuser serait aussi fastidieux que travailler » (traduction personnelle). La fête n’est agréable que parce qu’elle rompt avec les jours ordinaires. Si chaque jour devient fête, elle perd ce qui la rendait désirable.",
+          "Dans Henri IV, première partie (I, 2), Shakespeare fait dire à Hal : « Si toute l’année n’était que jours de fête, s’amuser serait aussi fastidieux que travailler » (traduction personnelle). La fête n’est agréable que parce qu’elle rompt avec les jours ordinaires ; si chaque jour devient fête, elle perd ce qui la rendait désirable. Cioran formule une difficulté analogue dans les Cahiers : « Une trop grande tolérance supprime le rire, puisqu’elle accepte toutes les formes de la dissemblance. » On pourrait croire que tout accepter donne au rire une liberté sans limites. Mais si toutes les différences sont déjà admises, rien ne vient plus surprendre ni déjouer une attente. Le rire a besoin que quelque chose fasse contraste.",
           "II.1 Le plaisir dépend du contraste"
         ],
         [
-          "Cioran formule une difficulté analogue dans les Cahiers : « Une trop grande tolérance supprime le rire, puisqu’elle accepte toutes les formes de la dissemblance. » La formule est paradoxale : on pourrait croire que tout accepter donne au rire une liberté sans limites. Mais si toutes les différences sont déjà admises, rien ne vient plus surprendre ni déjouer une attente. Le rire a besoin que quelque chose fasse contraste.",
-          "II.1 Quand la tolérance efface les différences"
+          "Dans l’Éthique à Nicomaque (IV, 8), Aristote écrit que « la raillerie en effet constitue une sorte d’insulte » et distingue l’homme de tact de celui qui cherche à faire rire à tout prix. Le mot « insulte » importe : une plaisanterie ne révèle pas seulement un défaut, elle peut aussi exposer celui qu’elle vise et l’humilier. Molière précise dans la préface du Tartuffe : « On souffre aisément des répréhensions ; mais on ne souffre point de la raillerie. » Le reproche porte sur une conduite que l’on peut corriger ; la raillerie risque de fixer la personne dans une image ridicule. Elle ne dit plus seulement : « tu as commis une faute », mais menace de faire croire : « tu n’es que cette faute ».",
+          "II.2 Quand le ridicule réduit une personne"
         ],
         [
-          "Dans l’Éthique à Nicomaque (IV, 8), Aristote écrit que « la raillerie en effet constitue une sorte d’insulte » et distingue l’homme de tact de celui qui cherche à faire rire à tout prix. Le mot « insulte » importe : une plaisanterie ne révèle pas seulement un défaut, elle peut aussi exposer celui qu’elle vise et l’humilier.",
-          "II.2 La raillerie comme insulte"
-        ],
-        [
-          "Molière précise dans la préface du Tartuffe : « On souffre aisément des répréhensions ; mais on ne souffre point de la raillerie. » Le reproche porte sur une conduite que l’on peut corriger ; la raillerie risque de fixer la personne dans une image ridicule. Elle ne dit plus seulement : « tu as commis une faute », mais menace de faire croire : « tu n’es que cette faute ».",
-          "II.2 Le ridicule qui fixe une personne"
-        ],
-        [
-          "Pourtant, cette condamnation confond peut-être le rire et la moquerie. Spinoza distingue la moquerie, qui se rapporte à la haine, du rire, qu’il décrit comme « une pure joie » (Éthique, IV, 45, scolie du corollaire 2). On peut donc rire sans souhaiter l’abaissement de celui qui nous fait rire. La limite ne tient pas toujours à l’objet : elle peut tenir à l’affect qui anime celui qui rit.",
-          "II.2 Distinguer la joie de la moquerie"
-        ],
-        [
-          "La distinction entre rire et moquerie déplace la limite : ce n’est pas toujours l’objet qui doit être épargné, mais la personne que le rire risque de réduire à son défaut.",
-          "II.3 Portée et limite"
-        ],
-        [
-          "Mais si le rire doit laisser quelque chose debout, comment éviter que cette retenue ne devienne à son tour un interdit ?",
-          "Transition · question qui ouvre la troisième réponse"
+          "Pourtant, cette condamnation confond peut-être le rire et la moquerie. Spinoza distingue la moquerie, qui se rapporte à la haine, du rire, qu’il décrit comme « une pure joie » (Éthique, IV, 45, scolie du corollaire 2). On peut donc rire sans souhaiter l’abaissement de celui qui nous fait rire. La limite ne tient pas toujours à l’objet : elle peut tenir à l’affect qui anime celui qui rit. La distinction entre rire et moquerie déplace ainsi la limite : ce n’est pas toujours l’objet qui doit être épargné, mais la personne que le rire risque de réduire à son défaut. Mais si le rire doit laisser quelque chose debout, comment éviter que cette retenue ne devienne à son tour un interdit ?",
+          "II.3 Distinguer la joie de la moquerie"
         ]
       ]
     ],
@@ -190,36 +142,16 @@
       "III. RIRE DE TOUT SANS TOUT ABOLIR",
       [
         [
-          "Dans « De l’essence du rire », Baudelaire écrit : « Le rire est satanique, il est donc profondément humain. » Le rapprochement surprend : le rire est « satanique » parce qu’il manifeste une prétention à la supériorité, mais il est « profondément humain » parce que cette prétention appartient à notre condition. Celui qui rit se place au-dessus de ce qu’il raille ; pourtant, il ne sort pas pour autant de la condition qu’il juge.",
-          "III.1 La supériorité du rieur mise en question"
-        ],
-        [
-          "Le rieur ne peut donc pas s’accorder une position d’exception. Il peut déceler l’orgueil d’autrui, mais son rire peut révéler le sien. La lucidité commence lorsqu’il accepte que son propre jugement soit exposé à la même mise à l’épreuve.",
+          "Dans « De l’essence du rire », Baudelaire écrit : « Le rire est satanique, il est donc profondément humain. » Le rapprochement surprend : le rire est « satanique » parce qu’il manifeste une prétention à la supériorité, mais il est « profondément humain » parce que cette prétention appartient à notre condition. Celui qui rit se place au-dessus de ce qu’il raille ; pourtant, il ne sort pas pour autant de la condition qu’il juge. Il peut déceler l’orgueil d’autrui, mais son rire peut révéler le sien. La lucidité commence lorsqu’il accepte que son propre jugement soit exposé à la même mise à l’épreuve.",
           "III.1 Le rieur appartient à ce qu’il juge"
         ],
         [
-          "Dans Extinction, Thomas Bernhard fait observer à Murau les pulls tricotés par ses sœurs : il les trouve « les plus laids que j’aie jamais vus » (traduction personnelle). Le rire naît d’un écart précis : ses sœurs les tiennent pour réussis, tandis que Murau y voit un échec esthétique manifeste. À ce stade, sa remarque vise une prétention limitée.",
-          "III.2 Un défaut devient objet de rire"
-        ],
-        [
-          "Mais Murau généralise et transforme bientôt les habitudes de ses sœurs en portrait total. Son regard devient obsessionnel : l’excès de sa condamnation finit par le rendre lui-même risible. Il ne se contente plus de relever un défaut ; il ne sait plus regarder autre chose que ce défaut.",
-          "III.2 Le jugement qui déborde son objet"
-        ],
-        [
-          "La scène montre la différence entre défaire une prétention et réduire une personne à cette prétention. Le rire peut corriger une illusion sans prétendre que l’illusion épuise celui qui la porte. Lorsqu’il oublie cette distinction, le rieur devient prisonnier de son propre trait.",
+          "Dans Extinction, Thomas Bernhard fait observer à Murau les pulls tricotés par ses sœurs : il les trouve « les plus laids que j’aie jamais vus » (traduction personnelle). Le rire naît d’un écart précis : ses sœurs les tiennent pour réussis, tandis que Murau y voit un échec esthétique manifeste. À ce stade, sa remarque vise une prétention limitée. Mais Murau généralise bientôt et transforme les habitudes de ses sœurs en portrait total. Son regard devient obsessionnel : l’excès de sa condamnation finit par le rendre lui-même risible. Il ne se contente plus de relever un défaut ; il ne sait plus regarder autre chose que ce défaut. La scène montre la différence entre défaire une prétention et réduire une personne à cette prétention. Le rire peut corriger une illusion sans prétendre que l’illusion épuise celui qui la porte.",
           "III.2 Défaire une prétention sans réduire une personne"
         ],
         [
-          "Dans « L’Humour » (1927), Freud rapporte le mot d’un condamné conduit à l’échafaud un lundi : « La semaine commence bien ! » La formule ordinaire appliquée à une situation extrême crée un décalage comique. Pourtant, le condamné ne nie pas ce qui l’attend : l’humour ne supprime ni la condamnation ni la mort.",
-          "III.3 L’humour face à la mort"
-        ],
-        [
-          "Freud y voit une manière pour le moi de ne pas se laisser entièrement écraser par la situation. Le rire ne rend pas la réalité moins réelle ; il transforme la manière dont le sujet s’y rapporte. Il ne détruit donc pas nécessairement ce qui compte : il peut nous aider à supporter ce qui demeure.",
-          "III.3 Prendre distance sans nier la réalité"
-        ],
-        [
-          "On peut ainsi rire de tout sans conclure que tout est insignifiant. Le rire conserve sa liberté lorsqu’il défait les prétentions, mais ne confond pas cette opération avec l’abolition de la valeur ou de la personne.",
-          "III.3 Réponse et reste"
+          "Dans « L’Humour » (1927), Freud rapporte le mot d’un condamné conduit à l’échafaud un lundi : « La semaine commence bien ! » La formule ordinaire appliquée à une situation extrême crée un décalage comique. Pourtant, le condamné ne nie pas ce qui l’attend : l’humour ne supprime ni la condamnation ni la mort. Freud y voit une manière pour le moi de ne pas se laisser entièrement écraser par la situation. Le rire ne rend pas la réalité moins réelle ; il transforme la manière dont le sujet s’y rapporte. On peut ainsi rire de tout sans conclure que tout est insignifiant. Le rire conserve sa liberté lorsqu’il défait les prétentions, mais ne confond pas cette opération avec l’abolition de la valeur ou de la personne.",
+          "III.3 Répondre sans abolir ce qui compte"
         ]
       ]
     ],
@@ -227,16 +159,8 @@
       "CONCLUSION",
       [
         [
-          "On peut rire de tout, parce qu’aucune réalité n’est entièrement à l’abri d’un déplacement qui en révèle le ridicule. Mais cette liberté ne signifie pas que tout doive être ramené au même registre : le rire a besoin de contrastes et peut devenir injuste lorsqu’il réduit une personne à ce qui fait rire d’elle.",
-          "Conclusion · réponse"
-        ],
-        [
-          "Il faut donc distinguer la puissance du rire et la prétention du rieur. Le rire peut mettre toute chose à l’épreuve ; il ne prouve pas pour autant que tout soit sans valeur. Il peut faire tomber une attente, une pose ou une illusion, sans faire disparaître ce qui leur résistait.",
-          "Conclusion · distinction décisive"
-        ],
-        [
-          "La liberté du rire ne consiste pas à tout abolir, mais à ne rien soustraire à l’examen, pas même celui qui rit. Reste alors une question : peut-on rire de tout sans jamais oublier ce qui, dans les choses et dans les personnes, ne se réduit pas au ridicule ?",
-          "Conclusion · ouverture"
+          "On peut rire de tout, parce qu’aucune réalité n’est entièrement à l’abri d’un déplacement qui en révèle le ridicule. Mais cette liberté ne signifie pas que tout doive être ramené au même registre : le rire a besoin de contrastes et peut devenir injuste lorsqu’il réduit une personne à ce qui fait rire d’elle. Il faut donc distinguer la puissance du rire et la prétention du rieur. Le rire peut mettre toute chose à l’épreuve ; il ne prouve pas pour autant que tout soit sans valeur. Sa liberté ne consiste pas à tout abolir, mais à ne rien soustraire à l’examen, pas même celui qui rit. Peut-on rire de tout sans jamais oublier ce qui, dans les choses et dans les personnes, ne se réduit pas au ridicule ?",
+          "Conclusion · réponse et ouverture"
         ]
       ]
     ]
