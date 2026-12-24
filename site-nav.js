@@ -89,6 +89,7 @@ const portals=navigation.map(([href,label,sub,items])=>portal(href,label,sub,ite
   </div>
   <nav id="mobile-nav" class="mobile-nav wrap" aria-label="Navigation mobile" hidden>
     <a href="bac.html"><strong>Bac</strong><span>Français · Philosophie · HLP</span></a>
+    <a href="philosophie-dissertation.html"><strong>Dissertation de philosophie</strong><span>Méthode, plans et copies annotées</span></a>
     <a href="brevet.html"><strong>Brevet</strong><span>Lecture · langue · rédaction</span></a>
     <a href="methodes.html"><strong>Méthodes</strong><span>Lire · penser · écrire</span></a>
     <a href="enseignants.html"><strong>Enseignants</strong><span>Séquences et ressources par niveau</span></a>
