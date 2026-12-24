@@ -7,7 +7,7 @@ const { load, check } = require('./dissertations-v16');
 const C = require('./philo-copie20');
 
 const ROOT = path.resolve(__dirname, '..');
-const STANDALONE = ['2023-me-paix-justice', '2024-an-parler-sans-savoir', '2024-an-rien-dure', '2025-g1-art-voir', '2025-g1-douter-raison', 'machine-peut-elle-penser', 'rire-de-tout', 'rire-de-tout-point-de-vue'];
+const STANDALONE = ['2023-me-paix-justice', '2024-an-parler-sans-savoir', '2024-an-rien-dure', '2025-g1-art-voir', '2025-g1-douter-raison', 'machine-peut-elle-penser', 'rire-de-tout', 'rire-de-tout-point-de-vue', 'rire-de-tout-universalite'];
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 function page(d) {
