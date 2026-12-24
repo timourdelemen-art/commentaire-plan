@@ -2938,3 +2938,8 @@ main :is(.actions,.funnel-actions,.atelier-nav,.chaine-nav){flex-wrap:wrap;row-g
   box-shadow: none !important;
   background-image: none !important;
 }
+
+/* Choix des copies du sujet « Peut-on rire de tout ? » dans le catalogue */
+.rire-copies{position:static;z-index:auto;margin:1rem 0 0}
+.rire-copies a{min-width:0}
+@media(max-width:700px){.rire-copies{grid-auto-flow:row;grid-auto-columns:1fr}.rire-copies [role=tab]{border-right:0;border-bottom:1px solid var(--rule)}.rire-copies [role=tab]:last-child{border-bottom:0}}
