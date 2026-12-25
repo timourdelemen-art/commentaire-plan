@@ -27,7 +27,7 @@ Dans `rire-de-tout-point-de-vue.json`, la notice de Hobbes enregistrait une form
 
 ## Correctif de test indépendant
 
-Le test navigateur de huit pages attendait 16 paragraphes dans le commentaire de « Les Effarés ». La copie publiée en contient 13 : introduction, neuf sous-parties, deux transitions et conclusion. Le nombre de fonctions (47), les 36 vers du poème et la structure en trois onglets restent inchangés. L’assertion du test est donc ramenée à 13, sans modifier la copie de Rimbaud.
+Le test navigateur de huit pages attendait encore 16 paragraphes pour six commentaires, alors que chacun en contient 13 : introduction, neuf sous-parties, deux transitions et conclusion. Les huit pages contrôlées ont maintenant des attentes cohérentes avec leur structure réelle (13 paragraphes chacune). Les nombres de fonctions restent inchangés (39 à 48 selon la page) ; pour Rimbaud, les 36 vers du poème et les trois onglets restent contrôlés. Aucune copie ni aucun poème n'a été modifié.
 
 ## Publication
 
