@@ -19,7 +19,7 @@
       "e": "Reste le rire sans colère qui ne vise aucune personne et qui tue pourtant ; le critère ne le départage pas."
     },
     "A": "On peut rire de tout : rien n’arrête le rire, qui naît d’un écart sans objet nommé, et même les gardiens ne l’arrêtent pas.",
-    "FA": "I.1 établit la force du rire ou la formation de l’écart ; I.2 précise le mécanisme qui rend une chose risible ; I.3 éprouve la limite interne de cette première réponse.",
+    "FA": "Analyse du mécanisme, contre-épreuve par le détail et test de généralisation (III.3). I.1 distingue deux opérations : Kant décrit la décharge produite par l’effondrement d’une attente ; Freud montre la condensation de deux significations dans un mot. I.2 éprouve la théorie sur le détail de la perruque : l’incongruité rend visible l’échec du récit de maîtrise ; Cioran retourne ensuite la prétention humaine à réussir en « virtuosité du fiasco ». I.3 étend la dérision à toute l’année pour tester son ressort : chez Shakespeare, la fête permanente devient aussi fastidieuse que le travail ; chez Cioran, la répétition sans issue éteint l’attente. La thèse se limite elle-même : l’universalité de l’objet ne justifie pas la permanence de la pratique.",
     "XA": "Aucun objet n’échappe par lui-même au rire.",
     "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
     "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
@@ -28,7 +28,7 @@
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
     "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
-    "FB": "II.1 pose la difficulté du rire partagé ou de la dérision ; II.2 distingue le rire de l’hostilité et examine ses effets ; II.3 met le critère à l’épreuve d’un cas précis.",
+    "FB": "Distinguer les effets du rire, puis construire un critère de jugement (III.3). II.1 analyse l’asymétrie du rire de supériorité chez Hobbes et la formule de Hazlitt selon laquelle une plaisanterie a presque toujours une victime. II.2 refuse l’équivalence entre rire et insulte : Aristote identifie le risque de la raillerie ; Spinoza distingue la dérision haineuse de la joie, sans faire du plaisir une preuve d’innocence. II.3 applique le discernement de Shaftesbury à la scène de Thalès : la plaisanterie dévoile une prétention déterminée sans condamner le désir de connaître. Le critère porte sur ce que le rire fait voir et sur la personne qu’il épargne.",
     "XB": "Rire d’une chose qui compte, c’est l’insulter ; on s’interdit de l’insulter.",
     "YB": "Que cette règle laisse au rire sa liberté sans condamner Thalès.",
     "ZB": "FB applique la loi jusqu’au bout : Socrate approuve la plaisanterie sur Thalès ; le sage a besoin de rire de lui.",
@@ -259,15 +259,15 @@
       [
         [
           "Le rire naît souvent d’une attente défaite. Kant le décrit comme un affect produit lorsque « la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54). Freud montre qu’un mot comme « famillionnaire » fait entendre ensemble familiarité et inégalité sociale (Le Mot d’esprit, 1905). Le rire surgit lorsque l’interprétation que nous avions engagée se retourne contre elle-même.",
-          "I.1 — L’attente défaite et l’interprétation renversée"
+          "I.1 — Distinguer l’effondrement d’attente et la condensation du mot d’esprit"
         ],
         [
           "Kant imagine un marchand si accablé par la perte de sa cargaison que « sa perruque en devint grise durant la même nuit ». L’absurdité du détail défait le récit : une perruque ne blanchit pas comme des cheveux. Cioran décrit l’homme comme « l’œuvre d’un virtuose du fiasco » : l’échec devient une réussite magistrale dans l’art de manquer son but (La Chute dans le temps, « L’Arbre de vie »). Le rire atteint ainsi la prétention humaine à maîtriser son existence.",
-          "I.2 — Le détail et le paradoxe font vaciller la prétention"
+          "I.2 — Éprouver la prétention de maîtrise par le détail incongru"
         ],
         [
           "Que toute chose puisse devenir risible ne signifie pas que tout doive être constamment tourné en dérision. Le prince Hal remarque que si toute l’année était fête, s’amuser deviendrait aussi fastidieux que travailler (Shakespeare, Henri IV, I, 2 ; traduction personnelle). Cioran décrit l’« enfoncement dans une répétition sans issue » : lorsque rien n’interrompt le retour du même, l’attente s’éteint. La dérision permanente abolirait ainsi le contraste dont elle tire son effet : à force de rire de tout, on ne rirait bientôt plus de rien.",
-          "I.3 — La dérision permanente détruirait son propre ressort"
+          "I.3 — Généraliser la dérision pour montrer qu’elle détruit son contraste"
         ],
         [
           "Si le rire dépend d’un contraste, faut-il alors protéger ce qui lui résiste, au risque de confondre discernement et interdiction ?",
@@ -280,15 +280,15 @@
       [
         [
           "Le rire n’est pas toujours sans victime. Hobbes explique qu’on rit volontiers d’un défaut chez autrui parce que la comparaison procure une soudaine satisfaction de soi (Léviathan, I, VI). Hazlitt résume cette dissymétrie : « Quelqu’un est presque toujours la victime d’une plaisanterie » (Lectures on the English Comic Writers, I, « On Wit and Humour », 1819 ; traduction personnelle). Le rire peut ainsi grandir le spectateur aux dépens de celui qui subit la plaisanterie.",
-          "II.1 — La plaisanterie peut avoir une victime"
+          "II.1 — Identifier l’asymétrie du rire de supériorité et sa victime"
         ],
         [
           "Aristote avertit que « la raillerie en effet constitue une sorte d’insulte » (Éthique à Nicomaque, IV, 8). Spinoza distingue pourtant la moquerie, liée à la haine, du rire et de la plaisanterie, qui peuvent être « une pure joie » lorsqu’ils ne sont pas excessifs (Éthique, IV, 45, scolie). Tout rire n’est donc pas malveillant ; mais la joie du rieur ne prouve pas que sa cible ne soit pas blessée. Il faut discerner si la plaisanterie révèle quelque chose ou rabaisse seulement celui dont on rit.",
-          "II.2 — Distinguer le rire de l’insulte sans nier le tort"
+          "II.2 — Distinguer l’affect joyeux de la raillerie hostile sans absoudre ses effets"
         ],
         [
           "Shaftesbury distingue la recherche du rire à propos de n’importe quoi du discernement de ce qui mérite justement d’être raillé, et réserve la raillerie à ce qui est difforme plutôt qu’à ce qui est beau et juste (Sensus Communis, IV, I, 1709 ; traduction personnelle). La servante qui rit de Thalès tombé dans un puits révèle la disproportion entre son ambition céleste et son inattention au sol (Platon, Théétète, 174a-b). Le rire atteint ici un sage sans condamner le désir de connaître : il vise une prétention précise. Sa justesse dépend donc de ce qu’il donne à voir, non du seul plaisir du rieur.",
-          "II.3 — Faire du discernement le critère du rire juste"
+          "II.3 — Appliquer le critère de discernement au cas de Thalès"
         ],
         [
           "Le discernement permet de viser une prétention sans condamner une personne ; suffit-il à juger un rire qui semble ôter au monde toute saveur ?",
@@ -301,15 +301,15 @@
       [
         [
           "Le rieur ne se tient pas hors de la condition qu’il juge : Freud rapporte le mot d’un condamné conduit au gibet un lundi, « La semaine commence bien ! » (L’Humour, 1927 ; traduction personnelle). L’homme ne nie pas sa mort ; il déplace son rapport à elle, et l’humour desserre ainsi l’emprise du malheur. Dans « De la lecture et de l’écriture » (Ainsi parlait Zarathoustra, I), Nietzsche écrit : « Ce n’est pas par la colère, mais par le rire que l’on tue » ; il précise qu’il faut tuer « l’esprit de pesanteur ». La formule est rappelée dans « La fête de l’âne » (IV), mais elle apparaît d’abord dans ce chapitre. Chez lui, le rire abat l’esprit de pesanteur : le rieur peut donc appartenir à ce qu’il atteint sans que son rire soit nécessairement bienveillant.",
-          "III.1 — Le rieur appartient à ce qu’il juge"
+          "III.1 — Déplacer le rapport au malheur sans s’excepter de la condition humaine"
         ],
         [
           "Au début du Neveu de Wittgenstein, Bernhard raconte son séjour à l’hôpital et l’irritation que lui cause le bruit répété de la bouteille urinale de son voisin de lit contre la table de nuit. Il lui explique plusieurs fois comment éviter ce bruit ; chaque nouvel incident suscite une nouvelle remontrance. La scène devient comique parce que le narrateur répète à son tour ses consignes et son indignation : celui qui reproche à l’autre son obstination se montre lui-même incapable de lâcher l’affaire. La répétition transforme un détail matériel en événement démesuré et retourne le ridicule contre celui qui juge. Il ne s’agit pas de diagnostiquer le personnage par Freud, mais de décrire un ressort littéraire : l’escalade de l’irritation et son retour sur celui qui l’entretient.",
-          "III.2 — Le ressassement retourne le ridicule contre celui qui juge"
+          "III.2 — Faire de la répétition un ressort qui retourne le ridicule contre le narrateur"
         ],
         [
           "Rosset distingue deux façons de rire. Dans la première, l’ironie détruit une cible en laissant entendre les principes au nom desquels elle la détruit : le grotesque au nom du raisonnable, le scandale au nom du tolérable. Il appelle ce rire « long », car son effet se prolonge dans les raisons qui le justifient. L’autre rire ne donne aucun attendu : il détruit sans explication ni perspective compensatrice, sans pouvoir dire pourquoi ni de quoi il rit ; Rosset le nomme « rire exterminateur » (Logique du pire, « Pratique du pire », p. 473-475). Le plaisir qu’il procure n’est pourtant pas encore l’approbation tragique elle-même : Rosset distingue l’indice sensible de cette approbation de l’approbation accomplie (p. 479-480). Le discernement de Shaftesbury permet de juger une raillerie qui vise une prétention ; il ne suffit plus devant un rire qui ne fournit aucune raison de sa destruction. La liberté du rire ne garantit donc pas sa fécondité : il peut démasquer une prétention, ou dissoudre jusqu’au critère qui permettait de la juger.",
-          "III.3 — Le reste : distinguer le rire qui justifie sa destruction de celui qui n’en donne aucune raison"
+          "III.3 — Le reste : distinguer la destruction justifiée de la destruction sans raison"
         ]
       ]
     ],
