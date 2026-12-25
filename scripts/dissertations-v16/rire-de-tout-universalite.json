@@ -24,7 +24,7 @@
     "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
     "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
     "type_LA": "portée insuffisante",
-    "LA": "Mais que toute chose puisse devenir risible ne signifie pas que tout doive être constamment tourné en dérision. Le prince Hal remarque que si toute l’année était fête, s’amuser deviendrait aussi fastidieux que travailler (Shakespeare, Henri IV, I, 2 ; traduction personnelle). La dérision permanente abolirait le contraste dont elle tire son effet : pour rire, il faut encore que quelque chose ne soit pas déjà uniformément risible.",
+    "LA": "Que toute chose puisse devenir risible ne signifie pas que tout doive être constamment tourné en dérision. Le prince Hal remarque que si toute l’année était fête, s’amuser deviendrait aussi fastidieux que travailler (Shakespeare, Henri IV, I, 2 ; traduction personnelle). Cioran décrit l’« enfoncement dans une répétition sans issue » : lorsque rien n’interrompt le retour du même, l’attente s’éteint. La dérision permanente abolirait donc le contraste dont elle tire son effet. À force de rire de tout, on ne rirait bientôt plus de rien.",
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
     "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
@@ -33,7 +33,7 @@
     "YB": "Que cette règle laisse au rire sa liberté sans condamner Thalès.",
     "ZB": "FB applique la loi jusqu’au bout : Socrate approuve la plaisanterie sur Thalès ; le sage a besoin de rire de lui.",
     "type_LB": "portée insuffisante",
-    "LB": "Shaftesbury oppose la recherche du rire à propos de n’importe quoi au discernement de ce qui mérite justement de faire rire (Sensus Communis, IV, I, 1709 ; traduction personnelle). La servante qui rit de Thalès tombé dans un puits met au jour la disproportion entre son ambition céleste et son inattention au sol (Platon, Théétète, 174a-b). Le rire peut donc atteindre un sage sans condamner le désir de connaître : il vise ici une prétention précise. Le critère ne réside ni dans une liste de sujets interdits ni dans le seul plaisir du rieur, mais dans la justesse de ce que la plaisanterie révèle.",
+    "LB": "Shaftesbury distingue la recherche du rire à propos de n’importe quoi du discernement de ce qui mérite justement d’être raillé (Sensus Communis, IV, I, 1709 ; traduction personnelle). Il ajoute que rien n’est ridicule sinon ce qui est difforme, et que rien ne devrait être soustrait à la raillerie sinon ce qui est beau et juste. La servante qui rit de Thalès tombé dans un puits révèle la disproportion entre son ambition céleste et son inattention au sol (Platon, Théétète, 174a-b). Le rire atteint ici un sage sans condamner le désir de connaître : il vise une prétention précise. Sa justesse dépend de ce qu’il donne à voir, non du seul plaisir du rieur.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T2": "Mais si le rire ne s’arrête pas et ne doit pas ruiner ce qui compte, que peut-on encore lui demander ?",
     "epreuves": "1. Contre-exemple : le bouffon qui rit de tout et finit par ne plus surprendre. 2. Meilleur cas : Thalès et la servante. 3. Cas de répétition : Konrad et les moufles, éclairés par Deleuze. 4. Cas limite : le rire court chez Rosset et la perte de la passion de la saveur chez Cioran.",
@@ -101,7 +101,7 @@
       "fonction": "II.1 : la règle qui épargne ce qui blesse."
     },
     {
-      "texte": "la passion de la saveur",
+      "texte": "passion de la saveur",
       "auteur": "Emil Cioran",
       "oeuvre": "La Chute dans le temps",
       "lieu": "« Les dangers de la sagesse »",
@@ -131,7 +131,7 @@
       "fonction": "Faire entendre en un seul mot la familiarité affichée et l’inégalité sociale qui la contredit."
     },
     {
-      "texte": "Œuvre d’un virtuose du fiasco, l’homme a été raté sans doute, mais raté magistralement",
+      "texte": "virtuose du fiasco",
       "auteur": "Emil Cioran",
       "oeuvre": "La Chute dans le temps",
       "lieu": "« L’Arbre de vie »",
@@ -221,7 +221,7 @@
       "fonction": "I.3 : montrer que la répétition sans nouveauté éteint l’attente et finit par rendre le rire lui-même stérile."
     },
     {
-      "texte": "There is a great difference between seeking how to raise a Laugh from every thing; and seeking, in every thing, what justly may be laugh'd at. For nothing is ridiculous except what is deform'd: Nor is any thing proof against Raillery, except what is handsom and just.",
+      "texte": "ce qui mérite justement d’être raillé",
       "auteur": "Anthony Ashley Cooper, comte de Shaftesbury",
       "oeuvre": "Sensus Communis: An Essay on the Freedom of Wit and Humour",
       "lieu": "Part IV, Section I (1709)",
@@ -231,7 +231,7 @@
       "fonction": "II.3 : distinguer la recherche mécanique du rire du discernement de ce qui mérite justement d’être risible."
     },
     {
-      "texte": "Much laughter at the defects of others is a sign of pusillanimity.",
+      "texte": "une soudaine satisfaction de soi",
       "auteur": "Thomas Hobbes",
       "oeuvre": "Leviathan",
       "lieu": "Part I, chapter VI",
@@ -241,7 +241,7 @@
       "fonction": "II.1 : montrer que le rire aux dépens d’autrui peut procurer au rieur un sentiment de supériorité."
     },
     {
-      "texte": "Some one is generally sure to be the sufferer by a joke. What is sport to one is death to another.",
+      "texte": "ce qui est un jeu pour l’un est une mort pour l’autre",
       "auteur": "William Hazlitt",
       "oeuvre": "On Wit and Humour",
       "lieu": "Lecture I, « Introductory—On Wit and Humour », Lectures on the English Comic Writers (1819)",
@@ -309,7 +309,7 @@
       [
         [
           "Le rire n’est pas toujours sans victime. Hobbes explique qu’on rit volontiers d’un défaut chez autrui parce que la comparaison procure une soudaine satisfaction de soi (Léviathan, I, VI). Hazlitt observe que « ce qui est un jeu pour l’un est une mort pour l’autre » (Lectures on the English Comic Writers, I, « On Wit and Humour », 1819 ; traduction personnelle). Le rire peut ainsi grandir le spectateur aux dépens de celui qui subit la plaisanterie.",
-          "II.1 — Le rire dépend du contraste"
+          "II.1 — La plaisanterie peut avoir une victime"
         ],
         [
           "Aristote avertit que « la raillerie en effet constitue une sorte d’insulte » (Éthique à Nicomaque, IV, 8). Spinoza distingue pourtant la moquerie, liée à la haine, du rire et de la plaisanterie, qui peuvent être « une pure joie » lorsqu’ils ne sont pas excessifs (Éthique, IV, 45, scolie). Tout rire n’est donc pas malveillant ; mais la joie du rieur ne prouve pas que sa cible ne soit pas blessée. Il faut discerner si la plaisanterie révèle quelque chose ou rabaisse seulement celui dont on rit.",
@@ -334,7 +334,7 @@
         ],
         [
           "Deleuze écrit qu’« il y a un tragique et un comique de répétition » (Différence et répétition, chap. II). Le personnage comique répète parce qu’un savoir agit en lui sans qu’il le reconnaisse : « il ne sait pas qu’il sait ». Dans La Plâtrière, Konrad s’exaspère de voir sa femme tricoter des moufles, les défaire à l’approche de l’achèvement et recommencer dans une autre couleur. Il doit pourtant essayer cet ouvrage, alors qu’il déteste les moufles et affirme n’en jamais porter. Mais depuis des années, il prépare lui-même un traité sur l’ouïe qu’il ne parvient pas à écrire. Il dénonce chez sa femme l’obstination qui gouverne son propre travail. Le changement des couleurs devient la manière même de ne pas changer. Le rire atteint l’aveuglement du juge ; ce qui est échec pour Konrad devient réussite pour Bernhard, qui fait de cette répétition le principe de son roman.",
-          "III.2 — Le ridicule retourne contre celui qui juge"
+          "III.2 — Le ridicule se retourne contre celui qui juge"
         ],
         [
           "Rosset distingue le rire long, souvent ironique, qui détruit au nom de principes qu’il laisse subsister, du rire court, plus proche de l’humour, qui ne s’appuie sur aucune valeur stable et ne donne rien en échange de ce qu’il détruit (Logique du pire, p. 174-175). Le premier fait apparaître le grotesque au nom du raisonnable ; le second expose le sens lui-même à la destruction. La « passion de la saveur » que Cioran évoque dans La Chute dans le temps nomme ce qui se trouve alors menacé : le goût même du monde. Le discernement de Shaftesbury permet de juger une raillerie qui vise une prétention ; il ne suffit plus devant un rire qui ne propose aucune valeur de remplacement. La liberté du rire ne garantit donc pas sa fécondité : il peut délivrer d’une illusion, mais aussi ne rien laisser derrière lui.",
@@ -354,7 +354,7 @@
           "Conclusion · dégager le critère et sa limite"
         ],
         [
-          "Rire de tout exige donc de ne pas s’excepter du jugement et de ne pas confondre la critique d’une prétention avec la condamnation d’une existence. Aucune règle ne garantit pourtant que le rire restera du côté de la lucidité : il peut aussi devenir le signe d’un monde auquel on ne trouve plus rien à sauver.",
+          "Rire de tout exige donc de ne pas s’excepter du jugement et de ne pas confondre la critique d’une prétention avec la condamnation d’une existence. Mais comment savoir si le rire demeure lucide lorsqu’il ne laisse plus rien à quoi tenir ?",
           "Conclusion · formuler le reste"
         ]
       ]
