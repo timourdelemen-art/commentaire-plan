@@ -36,7 +36,7 @@
     "LB": "Quand Thalès tombe dans un puits en regardant les astres, la servante thrace rit ; Socrate juge sa plaisanterie « parfaitement dans la note et bien tournée » (Théétète, 174a-b). Shaftesbury distingue le goût de faire rire à tout prix du discernement de ce qui mérite d’être raillé (Sensus Communis, IV, I). La cible n’est pas le désir de connaître, mais la prétention à s’élever si haut qu’on oublie le sol. Le rire est juste s’il dévoile cette disproportion sans réduire le sage à son défaut.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T2": "Mais si le rire ne s’arrête pas et ne doit pas ruiner ce qui compte, que peut-on encore lui demander ?",
-    "epreuves": "1. Contre-exemple : le bouffon, avec qui personne ne rit plus. 2. Meilleur cas : Thalès. 3. Cas limite : la tombe (Cioran 1966) : la gravité tombe, non la valeur. 4. Cumul : « rire avec tact » échoue sur le rire qui accompagne chez Cioran la perte du goût du monde. 5. Retour : la plaisanterie de la servante vise une prétention (savoir le ciel et ignorer ses pieds) ; Socrate, cible, l’approuve.",
+    "epreuves": "1. Contre-exemple : le bouffon, avec qui personne ne rit plus. 2. Meilleur cas : Thalès. 3. Cas limite : le rire exterminateur chez Rosset, qui ne vise pas une personne mais fait apparaître le hasard sous l’ordre supposé. 4. Cumul : le tact ne suffit pas à départager les rires qui conservent un critère et celui qui le met en cause. 5. Retour : la plaisanterie de la servante vise une prétention (savoir le ciel et ignorer ses pieds) ; Socrate, cible, l’approuve.",
     "soupcon_aporie": "indice examiné : le rire a besoin d’un sérieux à faire tomber (« tout atteindre » le supprime, « épargner » le prive de liberté) ; maintenu ; III distingue la prétention, que le rire défait, de la valeur et de la personne, qui restent debout.",
     "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
     "dictionnaire": "non consulté.",
@@ -44,14 +44,15 @@
     "probleme_directeur": "Le rire peut atteindre toute chose ; mais faut-il pour autant transformer toute chose et toute personne en cible ? Comment distinguer ce que le rire peut dévoiler de ce qu’il rabaisse ?",
     "problematique": "Peut-on rire de tout sans faire de tout une cible ?",
     "forme_problematique": "Question directement arrimée au sujet ; l’écart porte sur la différence entre atteindre par le rire et faire une cible de ce que l’on atteint.",
-    "critere": "Sur le cas de Cioran racontant la chute, et des sœurs de Murau, une solution devra dire ce que le rire ôte à ce qu’il touche, conserver qu’aucun objet n’échappe au rire et que la conscience d’autrui reste debout, et nommer le rire que le recul ne départage pas.",
+    "critere": "Sur la scène de Thalès et le cas limite du rire exterminateur chez Rosset, la solution doit conserver qu’aucun objet n’échappe au rire, distinguer la critique d’une prétention de l’atteinte à la personne, et préciser ce qui se passe lorsque le rire met en cause jusqu’au critère qui permettait de juger.",
     "contrainte_scene": "montrer un rire qui tire la conséquence d’un récit sacré, que rien n’a arrêté, tout en se rangeant parmi les fautifs.",
     "III": {
-      "operation": "transformation d’une composante du présupposé (rire d’une chose, c’est lui ôter sa valeur) ; critère de frontière (le tort tient au passage de la prétention à la personne) ; reste (le rire qui tue sans colère que le recul ne départage pas).",
+      "operation": "transformation d’une composante du présupposé (rire d’une chose, c’est lui ôter sa valeur) ; critère de frontière (le tort tient au passage de la prétention à la personne) ; distinction de portée (le rire critique conserve un critère, tandis que le rire exterminateur met en cause l’ordre supposé).",
       "III1": "Le rire vise la prétention, non la valeur ; celui qui rit de soi garde la dignité (Freud, Nietzsche).",
       "III2": "Le tort : le rire passe de la prétention à la personne ; Murau et ses sœurs le montrent, Molière nomme ce qui blesse.",
-      "III3": "Reste : le rire qui accompagne chez Cioran la perte du goût du monde et le rire libérateur de Nietzsche ne produisent pas le même effet.",
-      "tests": "Cas de Thalès ; cas de Cioran ; cas de Murau ; cas limite : Cioran face à Zarathoustra."
+      "III3": "Reste un rire qui ne vise ni une personne ni une prétention déterminée. Nietzsche montre qu’il peut défaire l’esprit de pesanteur ; Rosset radicalise ce geste en décrivant un rire qui fait apparaître le hasard sous l’ordre supposé. Il faut distinguer le rire critique, qui conserve un critère, du rire exterminateur, dont le plaisir indique une approbation sans encore se confondre avec elle.",
+      "tests": "Cas de Thalès ; cas de Murau ; cas limite : le rire exterminateur décrit par Rosset, qui met en cause l’ordre supposé plutôt qu’une personne déterminée.",
+      "III3_operation": "distinction de portée : le rire critique défait une prétention en conservant un critère ; le rire exterminateur met en cause l’ordre et les critères eux-mêmes."
     },
     "candidats_III": [
       {
@@ -99,16 +100,6 @@
       "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
       "regime": "citation littérale",
       "fonction": "II.3 : la plaisanterie de la servante est bonne, et Thalès est un sage."
-    },
-    {
-      "texte": "la passion de la saveur",
-      "auteur": "Emil Cioran",
-      "oeuvre": "La Chute dans le temps",
-      "lieu": "« Les dangers de la sagesse »",
-      "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
-      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-      "regime": "citation littérale",
-      "fonction": "III.3 : caractériser la perte du goût même du monde, que le rire peut accompagner sans viser une personne."
     },
     {
       "texte": "celui qui gravit les plus hautes montagnes rit de toutes les tragédies et de tous les sérieux tragiques",
@@ -159,6 +150,16 @@
       "verification": "Formulation et attribution telles que reproduites dans l’anthologie, p. 278. Une source primaire indépendante du carnet de 1893 n’a pas été retrouvée : conserver explicitement l’attribution de Gross, sans présenter la provenance comme vérifiée.",
       "regime": "traduction personnelle de la formulation anglaise reproduite dans l’anthologie",
       "fonction": "III.3 : distinguer la possibilité de parodier presque toute chose de la réduction de la totalité du réel à une caricature."
+    },
+    {
+      "texte": "le rire exterminateur",
+      "auteur": "Clément Rosset",
+      "oeuvre": "Logique du pire",
+      "lieu": "« Pratique du pire », p. 178-180 et 479-480",
+      "edition": "Clément Rosset, Logique du pire, PUF, collection Quadrige, édition présente dans la bibliothèque.",
+      "verification": "Passage consulté dans l’exemplaire numérique de la bibliothèque. Les pages 179 et 480 sont lisibles dans les extraits ; pagination à contrôler sur l’exemplaire papier.",
+      "regime": "référence conceptuelle, paraphrase",
+      "fonction": "III.3 : distinguer le rire qui corrige une prétention en conservant un critère du rire exterminateur qui fait apparaître le hasard sous l’ordre supposé ; le plaisir en est l’indice, non l’approbation tragique elle-même."
     }
   ],
   "copy": [
@@ -237,8 +238,8 @@
           "III.2 — Distinguer le défaut de la personne"
         ],
         [
-          "Reste un rire qui ne vise aucun individu et semble pourtant atteindre le goût même du monde. Cioran décrit un sourire qui accompagne la perte de « la passion de la saveur », c’est-à-dire la disparition du goût des choses et de la vie (La Chute dans le temps). Il ne s’agit plus de corriger une prétention ni de faire tomber une pose : c’est le rapport au monde lui-même qui paraît s’épuiser. Berenson avertit : « On peut parodier et tourner en ridicule presque tout, sans pour autant transformer l’univers en caricature » (carnet, 1893, selon l’anthologie ; traduction personnelle). Pouvoir rendre chaque chose risible ne signifie donc pas que le réel tout entier se réduise à une caricature.",
-          "III.3 — Le reste : deux rires qui ne détruisent pas la même chose"
+          "Reste un rire qui ne vise ni une personne ni une prétention déterminée. Dans « De la lecture et de l’écriture » (Ainsi parlait Zarathoustra, I), Nietzsche écrit : « Ce n’est pas par la colère, mais par le rire que l’on tue », avant de nommer ce qu’il faut tuer : « l’esprit de pesanteur ». Le rire ne supprime donc pas une personne ; il défait le sérieux qui se présente comme une nécessité. Mais Rosset radicalise la question dans « Pratique du pire » (Logique du pire, p. 178-180 et 479-480) : le rire exterminateur ne corrige pas une illusion au nom d’une vérité plus solide ; il fait apparaître le hasard sous l’ordre que nous avions cru reconnaître. Le plaisir du rire en est l’indice, non encore l’approbation tragique elle-même. Ce rire ne se contente donc pas de démasquer une prétention : il met en cause le cadre même qui permettait de décider ce qui méritait d’être épargné.",
+          "III.3 — Distinguer le rire qui démasque une prétention de celui qui défait notre idée d’un ordre"
         ]
       ]
     ],
