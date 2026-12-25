@@ -121,3 +121,9 @@ La référence à Spinoza joue désormais le rôle d'une limite conceptuelle, no
 
 **Modification enregistrée :** `scripts/dissertations-v16/2024-an-rien-dure.json`. Cette correction porte sur la fonction argumentative des références et la portée de l'inférence, pas seulement sur le style.
 
+## Addendum — diagnostic du contrôle navigateur (26 décembre 2026)
+
+Le contrôle navigateur de la tentative GitHub Actions `51862372658` n'a pas échoué sur l'affichage responsive : les pages contrôlées à 390, 768 et 1280 pixels ont été parcourues sans débordement signalé dans les journaux. L'échec survient ensuite dans `scripts/check-browser-navigation-etudes.cjs` : le test attendait 28 fiches de dissertation alors que le catalogue généré en contient 29 (`29 !== 28`). Les assertions concernées étaient celles du catalogue, de son filtre « Tout afficher » et du mode sans JavaScript.
+
+Le test a été corrigé pour attendre 29 fiches et tenir compte du nouveau total dans le contrôle de recherche. Il s'agit d'une mise à jour de l'attendu du test, pas d'une suppression de contrôle. **Cette correction doit encore être confirmée par une nouvelle exécution complète de la CI** : le succès n'est pas revendiqué tant que GitHub Actions n'a pas rendu son résultat.
+
