@@ -369,6 +369,16 @@
       "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
       "regime": "citation littérale",
       "fonction": "I.2 : le rire peut être une joie pure, non une haine."
+    },
+    {
+      "texte": "What is sport to one, is death to another",
+      "auteur": "William Hazlitt",
+      "oeuvre": "Lectures on the English Comic Writers",
+      "lieu": "1819, première conférence, « On Wit and Humour »",
+      "edition": "William Hazlitt, Lectures on the English Comic Writers (1819), texte anglais ; traduction personnelle : « Ce qui est un jeu pour l’un est une mort pour l’autre ».",
+      "verification": "Formulation anglaise relevée dans le texte de la première conférence ; traduction française personnelle.",
+      "regime": "citation littérale en anglais, suivie d’une traduction personnelle",
+      "fonction": "II.2 : distinguer le plaisir du spectateur de l’humiliation éprouvée par celui qui subit la plaisanterie."
     }
   ],
   "copy": [
@@ -528,6 +538,10 @@
         [
           "Le lecteur, placé en tiers, peut rire avec Murau ; cela ne rend pas pour autant son jugement juste.",
           "II.2 Ce que le fondement établit : une revanche"
+        ],
+        [
+          "Hazlitt remarque : « What is sport to one, is death to another » (Lectures on the English Comic Writers, 1819, « On Wit and Humour », I ; traduction personnelle : « Ce qui est un jeu pour l’un est une mort pour l’autre »). Le spectateur aperçoit le décalage comique ; celui qui le subit éprouve l’humiliation. Le rire partagé ne prouve donc pas que la plaisanterie soit juste : il peut signifier que les uns jouissent d’un spectacle dont un autre paie le prix.",
+          "II.2 Ce que le rire partagé laisse dans l’ombre"
         ],
         [
           "Éprouvons ce rire sur un Dieu qui se prétend le tout.",
