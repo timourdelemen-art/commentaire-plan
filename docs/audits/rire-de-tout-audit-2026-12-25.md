@@ -7,9 +7,9 @@ Dépôt : `timourdelemen-art/commentaire-plan`
 
 | Version | Source | Texte de la copie | Références |
 |---|---|---:|---:|
-| Le rire peut tout atteindre | `rire-de-tout.json` | 1 129 mots | 5 |
-| Trois points de vue | `rire-de-tout-point-de-vue.json` | 1 151 mots | 8 |
-| Universalité du rire | `rire-de-tout-universalite.json` | 1 348 mots | 17 |
+| Le rire peut tout atteindre | `rire-de-tout.json` | 1 084 mots environ | 5 |
+| Trois points de vue | `rire-de-tout-point-de-vue.json` | 1 163 mots environ | 8 |
+| Universalité du rire | `rire-de-tout-universalite.json` | 1 199 mots environ | 17 |
 
 Les trois sources comportent une introduction, trois parties de trois sous-parties et une conclusion. Les références bibliographiques enregistrées correspondent aux formulations effectivement présentes dans les copies. Le contrôle automatisé de présence des citations ne signale plus de référence orpheline.
 
@@ -34,6 +34,7 @@ Le test navigateur de huit pages attendait encore 16 paragraphes pour six commen
 - La sous-partie II.1 de la copie « Trois points de vue » distingue désormais deux fonctions collectives du rire : chez Bergson, une correction sociale qui peut humilier sans être juste ; chez Bakhtine, le rire carnavalesque qui vise aussi les rieurs et renverse les hiérarchies. La notice Bakhtine est une paraphrase, non une citation littérale.
 - Dans les trois copies, la formule de Cioran sur le « sourire exterminateur » est immédiatement expliquée par la perte de la « passion de la saveur » : le rire ne vise pas nécessairement une victime, il peut accompagner l’épuisement du goût même du monde.
 - Dans la copie « Universalité du rire », les étiquettes « rire long » et « rire court » ont été retirées. La distinction de Rosset est exposée directement : l’ironie dénonce au nom de principes qui subsistent ; l’humour peut détruire sans proposer de valeur de remplacement. Cette reformulation a été contrôlée dans l’exemplaire numérique de *Logique du pire*, p. 174-175.
+- La sous-partie sur Konrad et les moufles dans *La Plâtrière* a été condensée : quatre phrases font désormais apparaître le parallélisme entre l’obstination de sa femme et la sienne, puis le retournement du ridicule. Les copies ont été resserrées pour respecter la règle des sous-parties brèves ; les trois textes sont désormais autour de 1 100–1 200 mots.
 
 ## Publication
 
