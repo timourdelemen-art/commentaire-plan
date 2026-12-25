@@ -190,3 +190,31 @@ L'analyse ne réduit pas le passage à une « compulsion de répétition » : el
 
 **Références de contrôle :** Thomas Bernhard, *Das Kalkwerk*, Suhrkamp, 1970, pp. 140-141 ; Edit Kovács, « Das Kalk-Werk und die Studie. Zu Thomas Bernhards Roman », pp. 105-106 ; présentation de l'œuvre par les archives officielles Thomas Bernhard. La notice de source de la copie distingue explicitement le texte allemand, la traduction personnelle et la paraphrase narrative.
 
+## Addendum — Bernhard : faire entendre l'allemand et raconter les situations (26 décembre 2026)
+
+La demande de renforcer les passages de Bernhard a conduit à deux interventions supplémentaires, avec distinction explicite entre fragments allemands vérifiés, traductions personnelles et paraphrase du récit.
+
+### *Wittgensteins Neffe* : la bouteille urinaire n'est pas une anecdote détachée de l'amitié
+
+Dans III.2 de *Universalité du rire*, le passage est maintenant situé dans le récit : le narrateur est hospitalisé dans le service des malades des poumons ; Paul Wittgenstein se trouve dans l'établissement psychiatrique voisin. Leur amitié, leur passion commune pour l'observation et leur marginalité donnent son arrière-plan au livre. La scène nocturne du voisin de lit fait entendre un bruit minuscule, répété, contre la table de nuit. Le narrateur lui a déjà expliqué comment éviter ce bruit, mais le voisin recommence ; le narrateur recommence à son tour ses remontrances.
+
+Fragment allemand : « stieß er meistens mit der Urinflasche an mein Eisennachtkästchen ».
+
+Traduction personnelle : « il heurtait le plus souvent ma petite table de nuit en fer avec la bouteille urinaire ».
+
+Le fragment et la pagination de l'édition allemande (p. 23) sont contrôlés par Olivia Vrabl, *Klangliche Konstituierung des Räumlichen. Musikwissenschaftliche Raumkonzepte in der Prosa Thomas Bernhards*, thèse, Université de Vienne, 2013, chapitre 5.2.5, pp. 111-112. La copie n'invente pas de pagination pour la traduction française. Le ressort est double : disproportion entre le bruit et la colère, puis symétrie des répétitions — le voisin répète son geste, le narrateur son sermon. Le passage est replacé dans le livre sur l'amitié et la mort ; il ne sert pas à faire oublier que le narrateur, par peur, ne rend pas visite à Paul mourant.
+
+### *Extinction* : l'exagération revient sur celui qui l'énonce
+
+Dans III.1 de *D'où rit-on ?*, le passage de Murau et Gambetti est désormais raconté comme une scène d'enseignement : Murau expose à son élève l'art d'exagérer, pousse la formule, puis la reprend dans le mouvement même de son récit ; le rire de Gambetti lui revient comme un écho. Le fragment allemand retenu est : « Um etwas begreiflich zu machen, müssen wir übertreiben ».
+
+Traduction personnelle : « Pour rendre quelque chose intelligible, nous devons exagérer ».
+
+Le texte allemand et le contexte de la scène sont contrôlés dans le dossier éditorial de Suhrkamp, « Wie übersetzt man Thomas Bernhard seiner Natur gemäß? Teil 4 », qui reproduit le passage. L'analyse insiste sur l'auto-retour : Murau ne se place pas au-dessus de son procédé, il en devient lui-même l'objet. La phrase ne doit pas être présentée comme une maxime générale indépendante de la scène ; le récit la relance et la corrige.
+
+### *La Plâtrière* : précision de la source
+
+Le contrôle d'Edit Kovács permet de préciser que la répétition du tricot n'est pas seulement la reprise d'un motif : les couleurs se succèdent, le travail est défait, le même gant doit être essayé des centaines de fois, et la répétition envahit jusqu'aux cauchemars de Konrad. L'article montre aussi que cette activité rythmique détourne Konrad de l'acte qu'il ne parvient pas à accomplir : écrire son étude. Il rapproche enfin l'inachèvement de l'étude de la narration elle-même, qui rassemble des témoignages contradictoires sans résoudre définitivement le meurtre. La copie conserve la scène racontée et la traduction brève, mais le commentaire devra éviter de rabattre toute cette architecture sur la seule « compulsion de répétition ».
+
+**Références de contrôle :** Olivia Vrabl, thèse citée ci-dessus ; édition critique en ligne de *Wittgensteins Neffe* (Österreichische Akademie der Wissenschaften, texte de référence fondé sur l'édition autorisée de 1983) ; Logbuch Suhrkamp, dossier sur la traduction de Bernhard ; Edit Kovács, « Das Kalk-Werk und die Studie. Zu Thomas Bernhards Roman », pp. 105-108.
+
