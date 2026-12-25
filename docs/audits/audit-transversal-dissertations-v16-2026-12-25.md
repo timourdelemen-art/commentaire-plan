@@ -82,3 +82,30 @@ Pour chaque sous-partie, contrôler également que l’ouverture pose une thèse
 ## État de publication
 
 Les corrections sont des modifications de branche, pas une publication sur le domaine public. La fusion et le déploiement ne seront annoncés qu’après réussite des contrôles de construction, du contrôle pédagogique et du parcours navigateur, puis vérification du site public.
+
+## Addendum — contrôle primaire de trois apports de la bibliothèque (26 décembre 2026)
+
+Cette vérification porte sur les exemplaires effectivement présents dans la bibliothèque, et non sur des résumés secondaires.
+
+### « Peut-on parler sans savoir ? » — Marc Angenot
+
+L'exemplaire de *Dialogues de sourds. Traité de rhétorique antilogique* (Mille et une nuits, 2008) a été retrouvé et contrôlé. Dans l'introduction, p. 16 de l'édition imprimée (p. 18 du PDF), Angenot demande si les discours et les « camps » idéologiques relèvent tous de la même raison et des mêmes critères de validité rationnelle. La page précédente formule l'hypothèse de coupures entre logiques argumentatives ; la page 17 poursuit l'analyse des discordances entre familles d'esprits. La paraphrase présente dans III.3 est donc fondée : des interlocuteurs peuvent partager une langue sans partager les présupposés et les critères qui rendent un raisonnement recevable.
+
+**Fonction exacte dans la copie :** limiter l'idée que la transparence du locuteur suffirait à assurer la compréhension. Dire « je ne sais pas » peut être honnête sans garantir que l'autre entende cette réserve comme telle. Angenot ne prouve pas que tout dialogue soit impossible ; il oblige à distinguer la réserve énoncée et les conditions argumentatives de sa réception. La notice demeure explicitement une paraphrase, non une citation littérale.
+
+### « Une machine peut-elle penser ? » — Yuk Hui
+
+L'exemplaire de *Kant Machine: Critical Philosophy after AI* (Bloomsbury Academic, 2026) a été contrôlé au chapitre 1, pp. 40–41. Hui décrit la chambre chinoise de Searle, puis soutient rétrospectivement que l'expérience suppose encore une machine conçue de façon mécanique et linéaire, sans prendre en compte le passage de la machine mécanique à la machine cybernétique et récursive.
+
+**Fonction exacte dans la copie :** cette objection ne réfute pas l'argument de Searle et ne démontre pas que les machines comprennent. Elle en limite la portée : le modèle de machine imaginé dans l'expérience de pensée ne suffit pas à clore la question de toutes les architectures possibles. La copie présente correctement le passage comme une paraphrase de Hui, non comme une citation ; elle doit conserver cette réserve et ne pas transformer « récursivité » en preuve de compréhension.
+
+### « L’art peut-il nous apprendre à voir le monde autrement ? » — Merleau-Ponty
+
+L'exemplaire de *Le monde sensible et le monde de l’expression. Cours au Collège de France, notes de 1953* (texte établi et annoté par Emmanuel de Saint Aubert et Stefan Kristensen, MētisPresses, 2011) a été contrôlé à la p. 120, dixième leçon. Le passage exact est : « des possibilités praxiques uniques, individuelles ou exceptionnelles ». Merleau-Ponty oppose ces possibilités aux possibilités motrices communes et acquises, que les apparences peuvent aussi rendre sensibles.
+
+**Fonction exacte dans la copie :** le passage autorise à dire que l'œuvre plastique rend sensible une possibilité singulière de rapport au monde. Il ne prouve pas à lui seul que le spectateur s'approprie cette possibilité ni qu'il saura la transférer dans sa vie quotidienne. La copie marque cette limite ; la démonstration de l'apprentissage par variation du regard repose ensuite sur son propre raisonnement et sur Nietzsche, non sur une extension abusive de Merleau-Ponty.
+
+### Bilan de cette vérification
+
+Les trois ajouts sont désormais rattachés à des passages consultables dans la bibliothèque. Les deux premiers sont des paraphrases explicitement signalées ; le troisième est un fragment cité mot pour mot. Les limites d'inférence sont indiquées afin que les auteurs n'aient pas à porter une conclusion plus large que leurs textes.
+
