@@ -1,638 +1,638 @@
 {
- "id": "rire-de-tout-point-de-vue",
- "subject": "Peut-on rire de tout ?",
- "notion": "Le devoir",
- "page": "philosophie-dissertation-rire-de-tout-point-de-vue.html",
- "origine": "Sujet de concours : oral de philosophie de l’ENS Ulm (sujet proposé en 2017, 2019 et 2022).",
- "fiche": {
-  "operateur": "possibilité (« peut-on ») : le rire peut-il atteindre n’importe quoi (le fait), et le peut-il sans détruire (le droit) ? Conservée dans « exige-t-il qu’on puisse tout atteindre ».",
-  "sens": "rire : affect né d’un écart entre ce qu’une chose promet et ce qu’elle est, ou d’une tendance qui trouve passage ; il suppose un rieur placé hors de ce dont il rit. tout : chaque chose (distributif) ou l’ensemble de ce qui est (collectif, sans dehors). dehors : la place d’où l’on regarde sans faire partie de l’objet.",
-  "substitutions_interdites": "tout (chaque chose) ≠ tout (l’ensemble) ; dehors ≠ partialité du point de vue ; hauteur ≠ supériorité morale ; inconscient ≠ fait établi (concept freudien à examiner).",
-  "verrou": "Oui : établir que chaque chose, vue du dehors, offre un écart ou un obstacle au rire. Non : établir que le rire du côté des autres atteint la prétention au tout sans atteindre le tout. Glissements interdits : de « chaque chose » à « l’ensemble » ; de « du dehors » à « de nulle part » ; de « point de vue partiel » à « dehors ».",
-  "trois_reponses": "Spontanée : oui, on peut rire de tout. Contraire : non, le rire a besoin d’un dehors et l’ensemble n’en a pas. Conciliation : rire de chaque chose, jamais de l’ensemble.",
-  "conciliation_1_8bis": "Partage entre le distributif et le collectif. Elle hésite sur le rire de soi, qui se tient dans l’ensemble tout en ayant un dehors en lui (surmoi, inconscient).",
-  "brouillon": {
-   "a": "Oui : vu de plus haut, chaque chose promet plus qu’elle n’est ; le rire exige un rieur hors de la chose.",
-   "b": "Non : l’ensemble n’a pas de dehors ; du côté des autres, le rire s’excepte du tout où il se trouve.",
-   "c": "Il faut dire d’où l’on rit quand on rit de l’ensemble.",
-   "d": "Le dehors peut être en celui qui rit : il se divise en deux places (surmoi, moi) et rit de lui-même.",
-   "e": "Reste un rire qui se compte dans l’ensemble et détruit pourtant ce qu’il atteint."
+  "id": "rire-de-tout-point-de-vue",
+  "subject": "Peut-on rire de tout ?",
+  "notion": "Le devoir",
+  "page": "philosophie-dissertation-rire-de-tout-point-de-vue.html",
+  "origine": "Sujet de concours : oral de philosophie de l’ENS Ulm (sujet proposé en 2017, 2019 et 2022).",
+  "fiche": {
+    "operateur": "possibilité (« peut-on ») : le rire peut-il atteindre n’importe quoi (le fait), et le peut-il sans détruire (le droit) ? Conservée dans « exige-t-il qu’on puisse tout atteindre ».",
+    "sens": "rire : affect né d’un écart entre ce qu’une chose promet et ce qu’elle est, ou d’une tendance qui trouve passage ; il suppose un rieur placé hors de ce dont il rit. tout : chaque chose (distributif) ou l’ensemble de ce qui est (collectif, sans dehors). dehors : la place d’où l’on regarde sans faire partie de l’objet.",
+    "substitutions_interdites": "tout (chaque chose) ≠ tout (l’ensemble) ; dehors ≠ partialité du point de vue ; hauteur ≠ supériorité morale ; inconscient ≠ fait établi (concept freudien à examiner).",
+    "verrou": "Oui : établir que chaque chose, vue du dehors, offre un écart ou un obstacle au rire. Non : établir que le rire du côté des autres atteint la prétention au tout sans atteindre le tout. Glissements interdits : de « chaque chose » à « l’ensemble » ; de « du dehors » à « de nulle part » ; de « point de vue partiel » à « dehors ».",
+    "trois_reponses": "Spontanée : oui, on peut rire de tout. Contraire : non, le rire a besoin d’un dehors et l’ensemble n’en a pas. Conciliation : rire de chaque chose, jamais de l’ensemble.",
+    "conciliation_1_8bis": "Partage entre le distributif et le collectif. Elle hésite sur le rire de soi, qui se tient dans l’ensemble tout en ayant un dehors en lui (surmoi, inconscient).",
+    "brouillon": {
+      "a": "Oui : vu de plus haut, chaque chose promet plus qu’elle n’est ; le rire exige un rieur hors de la chose.",
+      "b": "Non : l’ensemble n’a pas de dehors ; du côté des autres, le rire s’excepte du tout où il se trouve.",
+      "c": "Il faut dire d’où l’on rit quand on rit de l’ensemble.",
+      "d": "Le dehors peut être en celui qui rit : il se divise en deux places (surmoi, moi) et rit de lui-même.",
+      "e": "Reste un rire qui se compte dans l’ensemble et détruit pourtant ce qu’il atteint."
+    },
+    "A": "Le rire atteint chaque chose depuis un dehors : vue de plus haut, toute chose qui promet offre un écart.",
+    "FA": "Fait, variation, limite (I.1-I.3). 1. Rapporter ce dont on se vante au plus grand le rapetisse (Platon, Hobbes) : F01, invariant du dehors. 2. Un rire sans comparaison (Keaton, d’après Kant) a encore un spectateur hors de la scène : F08, variation contrôlée du type de rire. 3. Sans dehors, sans dissemblance, pas de rire (Baudelaire, Cioran) : F04, portée quantifiée appliquée à l’ensemble.",
+    "XA": "Aucune chose qui promet n’échappe, vue du dehors, à l’écart ou à l’obstacle dont le rire naît.",
+    "YA": "Que ce dehors existe aussi pour l’ensemble.",
+    "ZA": "FA ne dit pas ce qu’il reste à voir depuis l’ensemble ; or pour Celui qui sait tout, le comique n’est pas (Baudelaire) et une tolérance totale supprime le rire (Cioran).",
+    "type_LA": "portée insuffisante",
+    "LA": "Le rire ne peut atteindre l’ensemble depuis un point extérieur qui n’existe pas ; il lui faut trouver l’écart ailleurs que dans une position de surplomb.",
+    "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Baudelaire, Freud. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
+    "T1": "Le rire doit-il alors venir d’une place qui ne soit pas celle du tout, pour garder du comique à voir ?",
+    "B": "Le rire atteint ce qui prétend au tout, depuis le côté : le groupe rit de qui se croit au-dessus, les dieux rient du Dieu seul.",
+    "FB": "Règle (II.1-II.3). 1. Le groupe ramène par le rire celui qui prétend tout voir (Bergson, Gorgias) : F17, décentrer le point de vue. 2. Le rire du côté des autres sert une tendance qui passe par le comique devant un tiers (Freud, Bernhard) : F10, origine, fonction, justification. 3. Un point de vue parmi d’autres atteint la prétention au tout (Nietzsche, Genèse 3, 22) : meilleur cas.",
+    "XB": "Un rire qui vient d’un point de vue parmi d’autres atteint ce qui prétend être le tout.",
+    "YB": "Que ce rire atteigne aussi l’ensemble où celui qui rit se trouve.",
+    "ZB": "FB applique le point de vue partiel jusqu’au bout : celui qui rit s’excepte de ce qu’il atteint et ignore d’où il rit.",
+    "type_LB": "portée insuffisante",
+    "LB": "Ce rire atteint la prétention au tout, mais pas le tout où celui qui rit se trouve lui-même.",
+    "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : les dieux de Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
+    "T2": "Si le rire du dessus supprime le comique et celui du groupe s’excepte du tout où il se trouve, de quelle place reste-t-il à rire ?",
+    "epreuves": "1. Contre-exemple : Celui qui sait tout, pour qui le comique n’est pas. 2. Meilleur cas : les dieux qui meurent de rire. 3. Cas limite : Murau, qui hait et fait rire. 4. Cumul : le rire de soi échoue sur le sourire exterminateur de Cioran. 5. Retour : le philosophe de Platon qui riait des ancêtres est ri par la servante, et Socrate l’approuve ; Pascal en fait la règle de la philosophie.",
+    "soupcon_aporie": "indice examiné : le rire a besoin d’un dehors, et l’ensemble n’en a pas ; maintenu ; la partie III déplace le présupposé : le dehors est dans celui qui rit (Freud, surmoi et moi).",
+    "chemins_echoues": "Seconde copie publiée (force du rire, prétention contre valeur) : conservée à part ; première version de cette copie (point de vue partiel) : le mot « dehors » est plus précis que « point de vue qui ne voit pas tout », qui mêlait partialité et extériorité.",
+    "dictionnaire": "non consulté.",
+    "phrase_mouvement": "I montre que le rire peut naître d’un regard en surplomb, sans que le rieur sorte réellement du monde ; II déplace ce regard vers le groupe et la pluralité ; III cherche l’écart dans le sujet lui-même, sans confondre distance à soi et innocence du rire.",
+    "probleme_directeur": "Le rire suppose un écart, mais celui qui rit appartient à l’ensemble qu’il juge : cet écart exige-t-il un dehors, ou peut-il se former au sein même de ce dont on rit ?",
+    "problematique": "Si le rire suppose un écart, comment celui qui rit peut-il atteindre l’ensemble dont il fait lui-même partie ?",
+    "forme_problematique": "Double limite (A* : sans dehors, pas de comique ; B* : du côté des autres, le rire s’excepte) ; présupposé commun : le rire a besoin d’un dehors ; matrice : déplacement, avec duplication (moi et surmoi). Brouillon d’essai.",
+    "critere": "Sur le cas de Cioran racontant la chute et sur celui du Dieu seul de Zarathoustra, une solution devra dire d’où l’on rit de l’ensemble, conserver que d’en haut le rire s’éteint et que du côté des autres il s’excepte, et nommer le rire sans exception qui détruit.",
+    "contrainte_scene": "montrer un Dieu censé tout voir qui se conduit en créature, et un rieur pris dans le récit qu’il raille.",
+    "III": {
+      "operation": "déplacement du présupposé (le dehors du rire est hors de celui qui rit) ; duplication (moi et surmoi) ; critère de frontière (accepter d’être ri) ; reste (le rire sans exception qui détruit ce qu’il atteint).",
+      "III1": "Le dehors est dans celui qui rit : il se divise en deux places (Genèse 3, Freud, L’Humour).",
+      "III2": "Se compter dans l’ensemble : Socrate approuve la servante, Pascal fait de la moquerie envers la philosophie une manière de philosopher.",
+      "III3": "Reste : le sourire exterminateur de Cioran et le rire qui tue de Zarathoustra, que le critère ne départage pas.",
+      "tests": "Cas de Thalès ; cas de Cioran ; cas de Murau ; suppression de III.1 (le critère de III.2 perd son dehors) ; suppression de III.2 (III.3 perd son critère) ; cas limite : Cioran face à Zarathoustra."
+    },
+    "candidats_III": [
+      {
+        "id": "retenue",
+        "operation": "Abolition partielle + critère de frontière + reste",
+        "proposition": "Rire d’une chose lui retire sa pose, non son existence ; le tort tient au recul confisqué, donc au manque de tact.",
+        "verdict": "retenue",
+        "raison": "Conserve les deux réponses, explique pourquoi Thalès et le sage rient, désigne le reste."
+      },
+      {
+        "id": "partage",
+        "operation": "Partage",
+        "proposition": "Rire de tout, mais seulement avec ceux que l’on respecte.",
+        "verdict": "écartée",
+        "raison": "Échoue sur le sourire exterminateur de Cioran, qui ne vise personne."
+      },
+      {
+        "id": "inversion",
+        "operation": "Inversion",
+        "proposition": "Le rire est ce qui prouve qu’on tient à une chose.",
+        "verdict": "dominée",
+        "raison": "Dit pourquoi le rire est possible, non quand il fait du tort."
+      }
+    ],
+    "generateur": "figure : le critère ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B1 ; annonce N1.",
+    "scene": "Cioran, La Chute dans le temps (1964), « L’Arbre de vie » : Dieu s’affola ; le comique naît de la conséquence tirée du récit.",
+    "statut": {
+      "problematique": "seconde copie publiée le 23 décembre 2026 à la demande du propriétaire",
+      "copie": "publiée ; à confirmer sur édition papier : Freud (traduction personnelle d’après l’anglais), Hobbes, Bernhard (traduction personnelle d’après l’anglais) ; gag de Keaton cité de mémoire"
+    },
+    "ouvertures_de_pensee": {
+      "I": "Vu du dehors, tout ce qui promet offre un écart ; sans dehors, plus rien ne fait rire.",
+      "II": "D’en bas, le rire atteint la prétention au tout, s’excepte de l’ensemble où il se trouve et ignore d’où il rit.",
+      "III": "Le dehors peut être en celui qui rit ; reste un rire sans exception qui tue pourtant.",
+      "statut": "Test V1.1 : possibilité construite, justification et reste explicités."
+    }
   },
-  "A": "Le rire atteint chaque chose depuis un dehors : vue de plus haut, toute chose qui promet offre un écart.",
-  "FA": "Fait, variation, limite (I.1-I.3). 1. Rapporter ce dont on se vante au plus grand le rapetisse (Platon, Hobbes) : F01, invariant du dehors. 2. Un rire sans comparaison (Keaton, d’après Kant) a encore un spectateur hors de la scène : F08, variation contrôlée du type de rire. 3. Sans dehors, sans dissemblance, pas de rire (Baudelaire, Cioran) : F04, portée quantifiée appliquée à l’ensemble.",
-  "XA": "Aucune chose qui promet n’échappe, vue du dehors, à l’écart ou à l’obstacle dont le rire naît.",
-  "YA": "Que ce dehors existe aussi pour l’ensemble.",
-  "ZA": "FA ne dit pas ce qu’il reste à voir depuis l’ensemble ; or pour Celui qui sait tout, le comique n’est pas (Baudelaire) et une tolérance totale supprime le rire (Cioran).",
-  "type_LA": "portée insuffisante",
-  "LA": "S’il atteignait tout depuis le tout, le rire ne trouverait plus rien de comique à voir.",
-  "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Baudelaire, Freud. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
-  "T1": "Le rire doit-il alors venir d’une place qui ne soit pas celle du tout, pour garder du comique à voir ?",
-  "B": "Le rire atteint ce qui prétend au tout, depuis le côté : le groupe rit de qui se croit au-dessus, les dieux rient du Dieu seul.",
-  "FB": "Règle (II.1-II.3). 1. Le groupe ramène par le rire celui qui prétend tout voir (Bergson, Gorgias) : F17, décentrer le point de vue. 2. Le rire du côté des autres sert une tendance qui passe par le comique devant un tiers (Freud, Bernhard) : F10, origine, fonction, justification. 3. Un point de vue parmi d’autres atteint la prétention au tout (Nietzsche, Genèse 3, 22) : meilleur cas.",
-  "XB": "Un rire qui vient d’un point de vue parmi d’autres atteint ce qui prétend être le tout.",
-  "YB": "Que ce rire atteigne aussi l’ensemble où celui qui rit se trouve.",
-  "ZB": "FB applique le point de vue partiel jusqu’au bout : celui qui rit s’excepte de ce qu’il atteint et ignore d’où il rit.",
-  "type_LB": "portée insuffisante",
-  "LB": "Ce rire atteint la prétention au tout, mais pas le tout où celui qui rit se trouve lui-même.",
-  "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : les dieux de Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
-  "T2": "Si le rire du dessus supprime le comique et celui du groupe s’excepte du tout où il se trouve, de quelle place reste-t-il à rire ?",
-  "epreuves": "1. Contre-exemple : Celui qui sait tout, pour qui le comique n’est pas. 2. Meilleur cas : les dieux qui meurent de rire. 3. Cas limite : Murau, qui hait et fait rire. 4. Cumul : le rire de soi échoue sur le sourire exterminateur de Cioran. 5. Retour : le philosophe de Platon qui riait des ancêtres est ri par la servante, et Socrate l’approuve ; Pascal en fait la règle de la philosophie.",
-  "soupcon_aporie": "indice examiné : le rire a besoin d’un dehors, et l’ensemble n’en a pas ; maintenu ; la partie III déplace le présupposé : le dehors est dans celui qui rit (Freud, surmoi et moi).",
-  "chemins_echoues": "Seconde copie publiée (force du rire, prétention contre valeur) : conservée à part ; première version de cette copie (point de vue partiel) : le mot « dehors » est plus précis que « point de vue qui ne voit pas tout », qui mêlait partialité et extériorité.",
-  "dictionnaire": "non consulté.",
-  "phrase_mouvement": "A établit que chaque chose, vue du dehors, offre un écart ou un obstacle ; mais l’ensemble n’a pas de dehors. B établit que le rire du côté des autres atteint la prétention au tout ; mais il s’excepte de l’ensemble où il se trouve et ignore d’où il rit. III déplace le présupposé que le dehors est hors de celui qui rit : le dehors est en lui (surmoi, moi), il rit de lui-même ; reste un rire sans exception qui détruit ce qu’il atteint.",
-  "probleme_directeur": "Le rire n’atteint une chose que depuis un dehors, et l’ensemble de ce qui est n’a pas de dehors : depuis quelle place l’atteindre ?",
-  "problematique": "Depuis quelle place le rire peut-il alors atteindre l’ensemble de ce qui est ?",
-  "forme_problematique": "Double limite (A* : sans dehors, pas de comique ; B* : du côté des autres, le rire s’excepte) ; présupposé commun : le rire a besoin d’un dehors ; matrice : déplacement, avec duplication (moi et surmoi). Brouillon d’essai.",
-  "critere": "Sur le cas de Cioran racontant la chute et sur celui du Dieu seul de Zarathoustra, une solution devra dire d’où l’on rit de l’ensemble, conserver que d’en haut le rire s’éteint et que du côté des autres il s’excepte, et nommer le rire sans exception qui détruit.",
-  "contrainte_scene": "montrer un Dieu censé tout voir qui se conduit en créature, et un rieur pris dans le récit qu’il raille.",
-  "III": {
-   "operation": "déplacement du présupposé (le dehors du rire est hors de celui qui rit) ; duplication (moi et surmoi) ; critère de frontière (accepter d’être ri) ; reste (le rire sans exception qui détruit ce qu’il atteint).",
-   "III1": "Le dehors est dans celui qui rit : il se divise en deux places (Genèse 3, Freud, L’Humour).",
-   "III2": "Se compter dans l’ensemble : Socrate approuve la servante, Pascal fait de la moquerie envers la philosophie une manière de philosopher.",
-   "III3": "Reste : le sourire exterminateur de Cioran et le rire qui tue de Zarathoustra, que le critère ne départage pas.",
-   "tests": "Cas de Thalès ; cas de Cioran ; cas de Murau ; suppression de III.1 (le critère de III.2 perd son dehors) ; suppression de III.2 (III.3 perd son critère) ; cas limite : Cioran face à Zarathoustra."
-  },
-  "candidats_III": [
-   {
-    "id": "retenue",
-    "operation": "Abolition partielle + critère de frontière + reste",
-    "proposition": "Rire d’une chose lui retire sa pose, non son existence ; le tort tient au recul confisqué, donc au manque de tact.",
-    "verdict": "retenue",
-    "raison": "Conserve les deux réponses, explique pourquoi Thalès et le sage rient, désigne le reste."
-   },
-   {
-    "id": "partage",
-    "operation": "Partage",
-    "proposition": "Rire de tout, mais seulement avec ceux que l’on respecte.",
-    "verdict": "écartée",
-    "raison": "Échoue sur le sourire exterminateur de Cioran, qui ne vise personne."
-   },
-   {
-    "id": "inversion",
-    "operation": "Inversion",
-    "proposition": "Le rire est ce qui prouve qu’on tient à une chose.",
-    "verdict": "dominée",
-    "raison": "Dit pourquoi le rire est possible, non quand il fait du tort."
-   }
+  "citations": [
+    {
+      "texte": "Dès qu’Adam goûta au fruit incriminé, Dieu, comprenant enfin à qui il avait affaire, s’affola. En plaçant l’arbre de la connaissance au milieu du jardin, en en vantant les mérites et surtout les dangers, il commit une grave imprudence",
+      "auteur": "Emil Cioran",
+      "oeuvre": "La Chute dans le temps",
+      "lieu": "« L’Arbre de vie »",
+      "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "Introduction : rire de Dieu, transgression du ton dû au sacré."
+    },
+    {
+      "texte": "il ne nous reste, dans notre dénuement, que la ressource d’un sourire exterminateur",
+      "auteur": "Emil Cioran",
+      "oeuvre": "La Chute dans le temps",
+      "lieu": "« Les dangers de la sagesse »",
+      "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "III.3 : le rire qui n’a plus aucun appui."
+    },
+    {
+      "texte": "Ce n’est pas par la colère, mais par le rire que l’on tue",
+      "auteur": "Friedrich Nietzsche",
+      "oeuvre": "Ainsi parlait Zarathoustra",
+      "lieu": "Partie I, « De la lecture et de l’écriture »",
+      "edition": "Nietzsche, Ainsi parlait Zarathoustra, trad. Henri Albert, édition numérique Bibebook.",
+      "verification": "Formulation retrouvée mot à mot dans le texte numérique, partie I, « De la lecture et de l’écriture », lignes 677-678.",
+      "regime": "citation directe",
+      "fonction": "Montrer que le rire abat l’esprit de pesanteur, non par la colère mais par le rire."
+    },
+    {
+      "texte": "qui a l’habitude de porter son regard sur la terre entière",
+      "auteur": "Platon",
+      "oeuvre": "Théétète",
+      "lieu": "174e",
+      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "I.1 : celui qui voit le tout rapetisse chaque chose."
+    },
+    {
+      "texte": "rit de gens incapables de faire ce calcul",
+      "auteur": "Platon",
+      "oeuvre": "Théétète",
+      "lieu": "175b",
+      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "I.1 : le regard d’en haut rit de ce qui se vante."
+    },
+    {
+      "texte": "le rire n’est rien d’autre qu’une gloire soudaine",
+      "auteur": "Thomas Hobbes",
+      "oeuvre": "De la nature humaine",
+      "lieu": "IX (« Laughter »)",
+      "edition": "Hobbes, De la nature humaine (On Human Nature, 1650), ch. IX ; texte anglais relevé en ligne (extraits, cuny.manifoldapp.org) ; traduction personnelle ; édition à confirmer",
+      "verification": "anglais relevé en ligne : « the passion of laughter is nothing else but a sudden glory arising » ; traduction personnelle",
+      "regime": "citation traduite (traduction personnelle)",
+      "fonction": "I.1 : le rire d’en haut est une gloire par comparaison."
+    },
+    {
+      "texte": "Aux yeux de Celui qui sait tout et qui peut tout, le comique n’est pas",
+      "auteur": "Charles Baudelaire",
+      "oeuvre": "De l’essence du rire",
+      "lieu": "section II",
+      "edition": "Baudelaire, Curiosités esthétiques (De l’essence du rire, 1855) ; texte relevé sur Wikisource, à confirmer sur l’édition papier",
+      "verification": "phrase lue en ligne (Wikisource) ; à confirmer sur l’exemplaire papier",
+      "regime": "citation littérale",
+      "fonction": "I.3 : depuis le tout, il n’y a plus d’écart ni de rire."
+    },
+    {
+      "texte": "notre rire est toujours le rire d’un groupe",
+      "auteur": "Henri Bergson",
+      "oeuvre": "Le Rire",
+      "lieu": "chapitre I",
+      "edition": "Bergson, Le Rire, Félix Alcan (texte relevé sur Wikisource, préface de 1924) ; à confirmer sur l’édition papier",
+      "verification": "phrase relevée en ligne (« Notre rire est toujours le rire d’un groupe ») ; à confirmer sur l’exemplaire papier",
+      "regime": "citation littérale",
+      "fonction": "II.1 : le rire d’en bas est celui d’un groupe."
+    },
+    {
+      "texte": "une espèce de geste social",
+      "auteur": "Henri Bergson",
+      "oeuvre": "Le Rire",
+      "lieu": "chapitre I",
+      "edition": "Bergson, Le Rire, Félix Alcan (texte relevé sur Wikisource, préface de 1924) ; à confirmer sur l’édition papier",
+      "verification": "expression relevée en ligne ; à confirmer sur l’exemplaire papier",
+      "regime": "citation littérale",
+      "fonction": "II.1 : le rire est un geste social."
+    },
+    {
+      "texte": "détruire le sérieux des adversaires par le rire et leur rire par le sérieux",
+      "auteur": "Aristote (citant Gorgias)",
+      "oeuvre": "Rhétorique",
+      "lieu": "III, 18, 1419b",
+      "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "II.1 : le rire comme arme contre le sérieux d’autrui."
+    },
+    {
+      "texte": "Les yeux de l’un et de l’autre s’ouvrirent, ils connurent qu’ils étaient nus",
+      "auteur": "La Bible",
+      "oeuvre": "Genèse",
+      "lieu": "3, 7",
+      "edition": "La Bible, traduction Louis Segond (1910), texte relevé en ligne (bibleserver.com) ; à confirmer sur l’édition papier",
+      "verification": "verset relevé en ligne (Louis Segond, 1910) ; apostrophes typographiques",
+      "regime": "citation littérale (traduction Louis Segond)",
+      "fonction": "III.1 : ce que voient d’abord les yeux ouverts : eux-mêmes."
+    },
+    {
+      "texte": "vos yeux s’ouvriront, et que vous serez comme des dieux",
+      "auteur": "La Bible",
+      "oeuvre": "Genèse",
+      "lieu": "3, 5",
+      "edition": "La Bible, traduction Louis Segond (1910), texte relevé en ligne (bibleserver.com) ; à confirmer sur l’édition papier",
+      "verification": "verset relevé en ligne (Louis Segond, 1910) ; le « mais » initial omis",
+      "regime": "citation littérale (traduction Louis Segond)",
+      "fonction": "III.1 : la promesse du serpent, regard sur le tout."
+    },
+    {
+      "texte": "Il n’y a qu’un seul Dieu",
+      "auteur": "Friedrich Nietzsche",
+      "oeuvre": "Ainsi parlait Zarathoustra",
+      "lieu": "III, « Des apostats » (chapitre à confirmer)",
+      "edition": "Nietzsche, exemplaire numérique de la bibliothèque ; traduction, édition et pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "II.3 : la prétention au tout fait rire les dieux."
+    },
+    {
+      "texte": "Ce qui est divin, n’est-ce pas justement qu’il y ait des dieux, et non un Dieu ?",
+      "auteur": "Friedrich Nietzsche",
+      "oeuvre": "Ainsi parlait Zarathoustra",
+      "lieu": "III, « Des apostats » (chapitre à confirmer)",
+      "edition": "Nietzsche, exemplaire numérique de la bibliothèque ; traduction, édition et pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "II.3 : le rire vient d’un point de vue parmi d’autres."
+    },
+    {
+      "texte": "la même plaisanterie continue d’être bonne",
+      "auteur": "Platon",
+      "oeuvre": "Théétète",
+      "lieu": "174a-b",
+      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "III.2 : Socrate approuve la plaisanterie qui le vise."
+    },
+    {
+      "texte": "Se moquer de la philosophie, c’est vraiment philosopher",
+      "auteur": "Blaise Pascal",
+      "oeuvre": "Pensées",
+      "lieu": "Brunschvicg 4, Lafuma 513",
+      "edition": "Pascal, Pensées, texte relevé en ligne (penseesdepascal.fr) ; graphies variables selon les copies (« vrayement ») ; à confirmer sur l’édition papier",
+      "verification": "phrase relevée en ligne, citée d’après Bossut et Renouard ; mot de Pascal que Rosset rappelle dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "III.2 : se moquer de la philosophie est philosopher."
+    },
+    {
+      "texte": "le rire humain est intimement lié à l’accident d’une chute ancienne",
+      "auteur": "Charles Baudelaire",
+      "oeuvre": "De l’essence du rire",
+      "lieu": "section II",
+      "edition": "Baudelaire, Curiosités esthétiques (De l’essence du rire, 1855) ; texte relevé sur Wikisource, à confirmer sur l’édition papier",
+      "verification": "phrase lue en ligne (Wikisource) ; à confirmer sur l’exemplaire papier",
+      "regime": "citation littérale",
+      "fonction": "Conclusion : le rire et la chute."
+    },
+    {
+      "texte": "À Wolfsegg, la veille de Noël, toute la famille était assise dans les tricots de mes sœurs comme une bande d’estropiés.",
+      "auteur": "Thomas Bernhard",
+      "oeuvre": "Extinction",
+      "lieu": "première partie, le passage sur les sœurs",
+      "edition": "Thomas Bernhard, Extinction, trad. anglaise D. McLintock (Knopf, 1995), exemplaire fourni par le professeur ; traduction personnelle en français (« At Christmas their hideous knitwear was placed under the tree, and we had to perform the most incredible contortions to get into it, and then we had to admire it. At Wolfsegg on Christmas Eve the whole family sat around in my sisters’ knitwear like a bunch of cripples. It is as though my sisters, with their craze for knitting, were determined to make us look ridiculous in their knitwear, after spending weeks and months locked in a kind of unnatural intercourse with the wool. ») ; édition française à confirmer",
+      "verification": "trois phrases consécutives relevées dans l’exemplaire fourni (anglais) ; traduction personnelle",
+      "regime": "citation traduite (traduction personnelle)",
+      "fonction": "II.2 : la haine et le rire mêlés."
+    },
+    {
+      "texte": "une tendance, dont la satisfaction resterait sinon inassouvie, est effectivement satisfaite",
+      "auteur": "Sigmund Freud",
+      "oeuvre": "Le Mot d’esprit et sa relation à l’inconscient",
+      "lieu": "IV (« The Pleasure Mechanism and the Psychogenesis of Wit »)",
+      "edition": "Freud, Le Mot d’esprit et sa relation à l’inconscient (Der Witz, 1905), trad. anglaise A. A. Brill (1916), Project Gutenberg n° 75915, texte anglais relevé en ligne ; traduction personnelle en français ; édition française à confirmer",
+      "verification": "anglais relevé en ligne : « a tendency, whose gratification would otherwise remain unfulfilled, is actually gratified » ; traduction personnelle",
+      "regime": "citation traduite (traduction personnelle)",
+      "fonction": "I.3 : le plaisir du mot d’esprit suppose un obstacle ; un tout permis ne fait pas rire."
+    },
+    {
+      "texte": "un processus psychique entre trois personnes",
+      "auteur": "Sigmund Freud",
+      "oeuvre": "Le Mot d’esprit et sa relation à l’inconscient",
+      "lieu": "V (« The Impulse to Impart Wit »)",
+      "edition": "Freud, Le Mot d’esprit et sa relation à l’inconscient (Der Witz, 1905), trad. anglaise A. A. Brill (1916), Project Gutenberg n° 75915, texte anglais relevé en ligne ; traduction personnelle en français ; édition française à confirmer",
+      "verification": "anglais relevé en ligne : « a psychic process among three persons » ; traduction personnelle",
+      "regime": "citation traduite (traduction personnelle)",
+      "fonction": "II.2 : le mot d’esprit a besoin d’un tiers."
+    },
+    {
+      "texte": "Au surmoi ainsi gonflé, le moi peut paraître minuscule",
+      "auteur": "Sigmund Freud",
+      "oeuvre": "L’Humour",
+      "lieu": "1927",
+      "edition": "Freud, L’Humour (Der Humor, 1927), trad. anglaise Joan Riviere (1928), freudedition.net, texte anglais relevé en ligne ; traduction personnelle en français ; édition française à confirmer",
+      "verification": "anglais relevé en ligne : « To the super-ego, thus inflated, the ego can appear tiny » (allemand : « winzig klein ») ; traduction personnelle",
+      "regime": "citation traduite (traduction personnelle)",
+      "fonction": "III.1 : le rire d’en haut se retourne sur soi : le dehors est dans l’homme."
+    },
+    {
+      "texte": "Voici, l’homme est devenu comme l’un de nous",
+      "auteur": "La Bible",
+      "oeuvre": "Genèse",
+      "lieu": "3, 22",
+      "edition": "La Bible, traduction Louis Segond (1910), texte relevé en ligne (bibleserver.com) ; à confirmer sur l’édition papier",
+      "verification": "verset relevé en ligne (Louis Segond, 1910) ; « Voici, l’homme est devenu comme l’un de nous, pour la connaissance du bien et du mal » ; début du verset : « L’Éternel Dieu dit »",
+      "regime": "citation littérale (traduction Louis Segond)",
+      "fonction": "II.3 : même la Genèse prête à Dieu un « nous » ; un Dieu parmi d’autres."
+    },
+    {
+      "texte": "des dizaines de milliers d’ascendants et d’ancêtres",
+      "auteur": "Platon",
+      "oeuvre": "Théétète",
+      "lieu": "175a",
+      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "I.1 : le calcul des ancêtres replace la gloire dans l’ensemble."
+    },
+    {
+      "texte": "prend plaisir à n’importe quoi, avec facilité",
+      "auteur": "Aristote",
+      "oeuvre": "Éthique à Nicomaque",
+      "lieu": "IV, 8",
+      "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "I.3 : celui qui rit de tout est le bouffon, il ne distingue plus."
+    },
+    {
+      "texte": "dans certains cas et non dans d’autres",
+      "auteur": "Aristote",
+      "oeuvre": "Éthique à Nicomaque",
+      "lieu": "IV, 8",
+      "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "I.3 : le rire a du goût parce qu’il ne s’exerce pas partout."
+    },
+    {
+      "texte": "la subsomption paradoxale, donc inattendue, d’un objet",
+      "auteur": "Arthur Schopenhauer",
+      "oeuvre": "Le Monde comme volonté et comme représentation (supplément au livre I, chap. VIII)",
+      "lieu": "chap. VIII",
+      "edition": "Traduction anglaise Haldane et Kemp, Project Gutenberg n° 40097 ; traduction française personnelle, à confirmer sur une édition papier",
+      "verification": "relevé en ligne dans l’anglais",
+      "regime": "citation littérale",
+      "fonction": "I.2 : le rire naît d’un objet rangé sous un concept qui ne lui convient pas."
+    },
+    {
+      "texte": "l’appréhension soudaine d’une incongruité",
+      "auteur": "Arthur Schopenhauer",
+      "oeuvre": "Le Monde comme volonté et comme représentation (supplément au livre I, chap. VIII)",
+      "lieu": "chap. VIII",
+      "edition": "Traduction anglaise Haldane et Kemp, Project Gutenberg n° 40097 ; traduction française personnelle, à confirmer sur une édition papier",
+      "verification": "relevé en ligne dans l’anglais",
+      "regime": "citation littérale",
+      "fonction": "I.2 : le rire suppose de voir un écart."
+    },
+    {
+      "texte": "le rire, tout comme la plaisanterie, est une pure joie",
+      "auteur": "Baruch Spinoza",
+      "oeuvre": "Éthique",
+      "lieu": "IV, 45, scolie du corollaire 2",
+      "edition": "Spinoza, Éthique, traduction en édition Flammarion, 2021",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "I.2 : le rire peut être une joie pure, non une haine."
+    }
   ],
-  "generateur": "figure : le critère ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B1 ; annonce N1.",
-  "scene": "Cioran, La Chute dans le temps (1964), « L’Arbre de vie » : Dieu s’affola ; le comique naît de la conséquence tirée du récit.",
-  "statut": {
-   "problematique": "seconde copie publiée le 23 décembre 2026 à la demande du propriétaire",
-   "copie": "publiée ; à confirmer sur édition papier : Freud (traduction personnelle d’après l’anglais), Hobbes, Bernhard (traduction personnelle d’après l’anglais) ; gag de Keaton cité de mémoire"
-  },
-  "ouvertures_de_pensee": {
-   "I": "Vu du dehors, tout ce qui promet offre un écart ; sans dehors, plus rien ne fait rire.",
-   "II": "D’en bas, le rire atteint la prétention au tout, s’excepte de l’ensemble où il se trouve et ignore d’où il rit.",
-   "III": "Le dehors peut être en celui qui rit ; reste un rire sans exception qui tue pourtant.",
-   "statut": "Test V1.1 : possibilité construite, justification et reste explicités."
-  }
- },
- "citations": [
-  {
-   "texte": "Dès qu’Adam goûta au fruit incriminé, Dieu, comprenant enfin à qui il avait affaire, s’affola. En plaçant l’arbre de la connaissance au milieu du jardin, en en vantant les mérites et surtout les dangers, il commit une grave imprudence",
-   "auteur": "Emil Cioran",
-   "oeuvre": "La Chute dans le temps",
-   "lieu": "« L’Arbre de vie »",
-   "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "Introduction : rire de Dieu, transgression du ton dû au sacré."
-  },
-  {
-   "texte": "il ne nous reste, dans notre dénuement, que la ressource d’un sourire exterminateur",
-   "auteur": "Emil Cioran",
-   "oeuvre": "La Chute dans le temps",
-   "lieu": "« Les dangers de la sagesse »",
-   "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "III.3 : le rire qui n’a plus aucun appui."
-  },
-  {
-   "texte": "Ce n’est pas la colère, c’est le rire qui tue",
-   "auteur": "Friedrich Nietzsche",
-   "oeuvre": "Ainsi parlait Zarathoustra",
-   "lieu": "I (chapitre à confirmer)",
-   "edition": "Nietzsche, exemplaire numérique de la bibliothèque ; traduction, édition et pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "II.2 : tuer sans colère."
-  },
-  {
-   "texte": "qui a l’habitude de porter son regard sur la terre entière",
-   "auteur": "Platon",
-   "oeuvre": "Théétète",
-   "lieu": "174e",
-   "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "I.1 : celui qui voit le tout rapetisse chaque chose."
-  },
-  {
-   "texte": "rit de gens incapables de faire ce calcul",
-   "auteur": "Platon",
-   "oeuvre": "Théétète",
-   "lieu": "175b",
-   "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "I.1 : le regard d’en haut rit de ce qui se vante."
-  },
-  {
-   "texte": "le rire n’est rien d’autre qu’une gloire soudaine",
-   "auteur": "Thomas Hobbes",
-   "oeuvre": "De la nature humaine",
-   "lieu": "IX (« Laughter »)",
-   "edition": "Hobbes, De la nature humaine (On Human Nature, 1650), ch. IX ; texte anglais relevé en ligne (extraits, cuny.manifoldapp.org) ; traduction personnelle ; édition à confirmer",
-   "verification": "anglais relevé en ligne : « the passion of laughter is nothing else but a sudden glory arising » ; traduction personnelle",
-   "regime": "citation traduite (traduction personnelle)",
-   "fonction": "I.1 : le rire d’en haut est une gloire par comparaison."
-  },
-  {
-   "texte": "Aux yeux de Celui qui sait tout et qui peut tout, le comique n’est pas",
-   "auteur": "Charles Baudelaire",
-   "oeuvre": "De l’essence du rire",
-   "lieu": "section II",
-   "edition": "Baudelaire, Curiosités esthétiques (De l’essence du rire, 1855) ; texte relevé sur Wikisource, à confirmer sur l’édition papier",
-   "verification": "phrase lue en ligne (Wikisource) ; à confirmer sur l’exemplaire papier",
-   "regime": "citation littérale",
-   "fonction": "I.3 : depuis le tout, il n’y a plus d’écart ni de rire."
-  },
-  {
-   "texte": "notre rire est toujours le rire d’un groupe",
-   "auteur": "Henri Bergson",
-   "oeuvre": "Le Rire",
-   "lieu": "chapitre I",
-   "edition": "Bergson, Le Rire, Félix Alcan (texte relevé sur Wikisource, préface de 1924) ; à confirmer sur l’édition papier",
-   "verification": "phrase relevée en ligne (« Notre rire est toujours le rire d’un groupe ») ; à confirmer sur l’exemplaire papier",
-   "regime": "citation littérale",
-   "fonction": "II.1 : le rire d’en bas est celui d’un groupe."
-  },
-  {
-   "texte": "une espèce de geste social",
-   "auteur": "Henri Bergson",
-   "oeuvre": "Le Rire",
-   "lieu": "chapitre I",
-   "edition": "Bergson, Le Rire, Félix Alcan (texte relevé sur Wikisource, préface de 1924) ; à confirmer sur l’édition papier",
-   "verification": "expression relevée en ligne ; à confirmer sur l’exemplaire papier",
-   "regime": "citation littérale",
-   "fonction": "II.1 : le rire est un geste social."
-  },
-  {
-   "texte": "détruire le sérieux des adversaires par le rire et leur rire par le sérieux",
-   "auteur": "Aristote (citant Gorgias)",
-   "oeuvre": "Rhétorique",
-   "lieu": "III, 18, 1419b",
-   "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "II.1 : le rire comme arme contre le sérieux d’autrui."
-  },
-  {
-   "texte": "Les yeux de l’un et de l’autre s’ouvrirent, ils connurent qu’ils étaient nus",
-   "auteur": "La Bible",
-   "oeuvre": "Genèse",
-   "lieu": "3, 7",
-   "edition": "La Bible, traduction Louis Segond (1910), texte relevé en ligne (bibleserver.com) ; à confirmer sur l’édition papier",
-   "verification": "verset relevé en ligne (Louis Segond, 1910) ; apostrophes typographiques",
-   "regime": "citation littérale (traduction Louis Segond)",
-   "fonction": "III.1 : ce que voient d’abord les yeux ouverts : eux-mêmes."
-  },
-  {
-   "texte": "vos yeux s’ouvriront, et que vous serez comme des dieux",
-   "auteur": "La Bible",
-   "oeuvre": "Genèse",
-   "lieu": "3, 5",
-   "edition": "La Bible, traduction Louis Segond (1910), texte relevé en ligne (bibleserver.com) ; à confirmer sur l’édition papier",
-   "verification": "verset relevé en ligne (Louis Segond, 1910) ; le « mais » initial omis",
-   "regime": "citation littérale (traduction Louis Segond)",
-   "fonction": "III.1 : la promesse du serpent, regard sur le tout."
-  },
-  {
-   "texte": "Il n’y a qu’un seul Dieu",
-   "auteur": "Friedrich Nietzsche",
-   "oeuvre": "Ainsi parlait Zarathoustra",
-   "lieu": "III, « Des apostats » (chapitre à confirmer)",
-   "edition": "Nietzsche, exemplaire numérique de la bibliothèque ; traduction, édition et pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "II.3 : la prétention au tout fait rire les dieux."
-  },
-  {
-   "texte": "Ce qui est divin, n’est-ce pas justement qu’il y ait des dieux, et non un Dieu ?",
-   "auteur": "Friedrich Nietzsche",
-   "oeuvre": "Ainsi parlait Zarathoustra",
-   "lieu": "III, « Des apostats » (chapitre à confirmer)",
-   "edition": "Nietzsche, exemplaire numérique de la bibliothèque ; traduction, édition et pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "II.3 : le rire vient d’un point de vue parmi d’autres."
-  },
-  {
-   "texte": "la même plaisanterie continue d’être bonne",
-   "auteur": "Platon",
-   "oeuvre": "Théétète",
-   "lieu": "174a-b",
-   "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "III.2 : Socrate approuve la plaisanterie qui le vise."
-  },
-  {
-   "texte": "Se moquer de la philosophie, c’est vraiment philosopher",
-   "auteur": "Blaise Pascal",
-   "oeuvre": "Pensées",
-   "lieu": "Brunschvicg 4, Lafuma 513",
-   "edition": "Pascal, Pensées, texte relevé en ligne (penseesdepascal.fr) ; graphies variables selon les copies (« vrayement ») ; à confirmer sur l’édition papier",
-   "verification": "phrase relevée en ligne, citée d’après Bossut et Renouard ; mot de Pascal que Rosset rappelle dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "III.2 : se moquer de la philosophie est philosopher."
-  },
-  {
-   "texte": "le rire humain est intimement lié à l’accident d’une chute ancienne",
-   "auteur": "Charles Baudelaire",
-   "oeuvre": "De l’essence du rire",
-   "lieu": "section II",
-   "edition": "Baudelaire, Curiosités esthétiques (De l’essence du rire, 1855) ; texte relevé sur Wikisource, à confirmer sur l’édition papier",
-   "verification": "phrase lue en ligne (Wikisource) ; à confirmer sur l’exemplaire papier",
-   "regime": "citation littérale",
-   "fonction": "Conclusion : le rire et la chute."
-  },
-  {
-   "texte": "À Noël, leurs affreux tricots étaient posés sous le sapin, et nous devions accomplir les contorsions les plus incroyables pour y entrer, puis nous devions les admirer. À Wolfsegg, la veille de Noël, toute la famille était assise dans les tricots de mes sœurs comme une bande d’estropiés. C’est comme si mes sœurs, avec leur manie de tricoter, avaient voulu nous rendre ridicules dans leurs tricots, après des semaines et des mois passés dans une sorte de commerce contre nature avec la laine",
-   "auteur": "Thomas Bernhard",
-   "oeuvre": "Extinction",
-   "lieu": "première partie, le passage sur les sœurs",
-   "edition": "Thomas Bernhard, Extinction, trad. anglaise D. McLintock (Knopf, 1995), exemplaire fourni par le professeur ; traduction personnelle en français (« At Christmas their hideous knitwear was placed under the tree, and we had to perform the most incredible contortions to get into it, and then we had to admire it. At Wolfsegg on Christmas Eve the whole family sat around in my sisters’ knitwear like a bunch of cripples. It is as though my sisters, with their craze for knitting, were determined to make us look ridiculous in their knitwear, after spending weeks and months locked in a kind of unnatural intercourse with the wool. ») ; édition française à confirmer",
-   "verification": "trois phrases consécutives relevées dans l’exemplaire fourni (anglais) ; traduction personnelle",
-   "regime": "citation traduite (traduction personnelle)",
-   "fonction": "II.2 : la haine et le rire mêlés."
-  },
-  {
-   "texte": "une tendance, dont la satisfaction resterait sinon inassouvie, est effectivement satisfaite",
-   "auteur": "Sigmund Freud",
-   "oeuvre": "Le Mot d’esprit et sa relation à l’inconscient",
-   "lieu": "IV (« The Pleasure Mechanism and the Psychogenesis of Wit »)",
-   "edition": "Freud, Le Mot d’esprit et sa relation à l’inconscient (Der Witz, 1905), trad. anglaise A. A. Brill (1916), Project Gutenberg n° 75915, texte anglais relevé en ligne ; traduction personnelle en français ; édition française à confirmer",
-   "verification": "anglais relevé en ligne : « a tendency, whose gratification would otherwise remain unfulfilled, is actually gratified » ; traduction personnelle",
-   "regime": "citation traduite (traduction personnelle)",
-   "fonction": "I.3 : le plaisir du mot d’esprit suppose un obstacle ; un tout permis ne fait pas rire."
-  },
-  {
-   "texte": "un processus psychique entre trois personnes",
-   "auteur": "Sigmund Freud",
-   "oeuvre": "Le Mot d’esprit et sa relation à l’inconscient",
-   "lieu": "V (« The Impulse to Impart Wit »)",
-   "edition": "Freud, Le Mot d’esprit et sa relation à l’inconscient (Der Witz, 1905), trad. anglaise A. A. Brill (1916), Project Gutenberg n° 75915, texte anglais relevé en ligne ; traduction personnelle en français ; édition française à confirmer",
-   "verification": "anglais relevé en ligne : « a psychic process among three persons » ; traduction personnelle",
-   "regime": "citation traduite (traduction personnelle)",
-   "fonction": "II.2 : le mot d’esprit a besoin d’un tiers."
-  },
-  {
-   "texte": "Au surmoi ainsi gonflé, le moi peut paraître minuscule",
-   "auteur": "Sigmund Freud",
-   "oeuvre": "L’Humour",
-   "lieu": "1927",
-   "edition": "Freud, L’Humour (Der Humor, 1927), trad. anglaise Joan Riviere (1928), freudedition.net, texte anglais relevé en ligne ; traduction personnelle en français ; édition française à confirmer",
-   "verification": "anglais relevé en ligne : « To the super-ego, thus inflated, the ego can appear tiny » (allemand : « winzig klein ») ; traduction personnelle",
-   "regime": "citation traduite (traduction personnelle)",
-   "fonction": "III.1 : le rire d’en haut se retourne sur soi : le dehors est dans l’homme."
-  },
-  {
-   "texte": "Voici, l’homme est devenu comme l’un de nous",
-   "auteur": "La Bible",
-   "oeuvre": "Genèse",
-   "lieu": "3, 22",
-   "edition": "La Bible, traduction Louis Segond (1910), texte relevé en ligne (bibleserver.com) ; à confirmer sur l’édition papier",
-   "verification": "verset relevé en ligne (Louis Segond, 1910) ; « Voici, l’homme est devenu comme l’un de nous, pour la connaissance du bien et du mal » ; début du verset : « L’Éternel Dieu dit »",
-   "regime": "citation littérale (traduction Louis Segond)",
-   "fonction": "II.3 : même la Genèse prête à Dieu un « nous » ; un Dieu parmi d’autres."
-  },
-  {
-   "texte": "des dizaines de milliers d’ascendants et d’ancêtres",
-   "auteur": "Platon",
-   "oeuvre": "Théétète",
-   "lieu": "175a",
-   "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "I.1 : le calcul des ancêtres replace la gloire dans l’ensemble."
-  },
-  {
-   "texte": "prend plaisir à n’importe quoi, avec facilité",
-   "auteur": "Aristote",
-   "oeuvre": "Éthique à Nicomaque",
-   "lieu": "IV, 8",
-   "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "I.3 : celui qui rit de tout est le bouffon, il ne distingue plus."
-  },
-  {
-   "texte": "dans certains cas et non dans d’autres",
-   "auteur": "Aristote",
-   "oeuvre": "Éthique à Nicomaque",
-   "lieu": "IV, 8",
-   "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "I.3 : le rire a du goût parce qu’il ne s’exerce pas partout."
-  },
-  {
-   "texte": "la subsomption paradoxale, donc inattendue, d’un objet",
-   "auteur": "Arthur Schopenhauer",
-   "oeuvre": "Le Monde comme volonté et comme représentation (supplément au livre I, chap. VIII)",
-   "lieu": "chap. VIII",
-   "edition": "Traduction anglaise Haldane et Kemp, Project Gutenberg n° 40097 ; traduction française personnelle, à confirmer sur une édition papier",
-   "verification": "relevé en ligne dans l’anglais",
-   "regime": "citation littérale",
-   "fonction": "I.2 : le rire naît d’un objet rangé sous un concept qui ne lui convient pas."
-  },
-  {
-   "texte": "l’appréhension soudaine d’une incongruité",
-   "auteur": "Arthur Schopenhauer",
-   "oeuvre": "Le Monde comme volonté et comme représentation (supplément au livre I, chap. VIII)",
-   "lieu": "chap. VIII",
-   "edition": "Traduction anglaise Haldane et Kemp, Project Gutenberg n° 40097 ; traduction française personnelle, à confirmer sur une édition papier",
-   "verification": "relevé en ligne dans l’anglais",
-   "regime": "citation littérale",
-   "fonction": "I.2 : le rire suppose de voir un écart."
-  },
-  {
-   "texte": "le rire, tout comme la plaisanterie, est une pure joie",
-   "auteur": "Baruch Spinoza",
-   "oeuvre": "Éthique",
-   "lieu": "IV, 45, scolie du corollaire 2",
-   "edition": "Spinoza, Éthique, traduction en édition Flammarion, 2021",
-   "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-   "regime": "citation littérale",
-   "fonction": "I.2 : le rire peut être une joie pure, non une haine."
-  }
- ],
- "copy": [
-  [
-   "INTRODUCTION",
-   [
+  "copy": [
     [
-     "Cioran rend le péché originel comique : « Dès qu’Adam goûta au fruit incriminé, Dieu, comprenant enfin à qui il avait affaire, s’affola. En plaçant l’arbre de la connaissance au milieu du jardin, en en vantant les mérites et surtout les dangers, il commit une grave imprudence » (La Chute dans le temps).",
-     "Introduction · la scène"
+      "INTRODUCTION",
+      [
+        [
+          "Cioran rend le péché originel comique : « Dès qu’Adam goûta au fruit incriminé, Dieu, comprenant enfin à qui il avait affaire, s’affola. En plaçant l’arbre de la connaissance au milieu du jardin, en en vantant les mérites et surtout les dangers, il commit une grave imprudence » (La Chute dans le temps).",
+          "Introduction · la scène"
+        ],
+        [
+          "Cioran fait rire parce que Dieu semble ne pas prévoir les conséquences de sa création.",
+          "Introduction · analyse de la scène : un Dieu qui devrait tout voir"
+        ],
+        [
+          "Mais celui qui rit descend d’Adam : il rit depuis le récit, non depuis un dehors.",
+          "Introduction · analyse de la scène : la place de celui qui rit"
+        ],
+        [
+          "« Tout » désigne chaque chose ou l’ensemble de ce qui est.",
+          "Introduction · le double sens de « tout »"
+        ],
+        [
+          "Le rire semble exiger un écart ; mais l’ensemble ne peut être regardé depuis un dehors.",
+          "Introduction · la problématique : les deux propositions"
+        ],
+        [
+          "Si le rire suppose un écart, comment celui qui rit peut-il atteindre l’ensemble dont il fait lui-même partie ?",
+          "Introduction · la problématique : la question"
+        ],
+        [
+          "Le rieur rit tour à tour au-dessus, à côté ou au-dedans de ce dont il rit.",
+          "Introduction · l’annonce"
+        ]
+      ]
     ],
     [
-     "Cela fait rire parce qu’on prêtait à Dieu un savoir sans reste et qu’il ne voit pas la suite.",
-     "Introduction · analyse de la scène : un Dieu qui devrait tout voir"
+      "I. LE RIRE ATTEINT CHAQUE CHOSE DEPUIS LE DESSUS",
+      [
+        [
+          "Chaque chose peut faire rire, pourvu qu’on la rapporte à plus grand qu’elle.",
+          "I.1 Ouvrir la première réponse : rapporter au plus grand"
+        ],
+        [
+          "Platon décrit le philosophe « qui a l’habitude de porter son regard sur la terre entière » : les dix mille plèthres d’un propriétaire lui semblent minuscules (Théétète, 174e-175b).",
+          "I.1 Un passage : la terre entière"
+        ],
+        [
+          "Il compte aussi les ancêtres : chacun a « des dizaines de milliers d’ascendants et d’ancêtres » ; le philosophe « rit de gens incapables de faire ce calcul ».",
+          "I.1 Un second passage : le calcul des ancêtres"
+        ],
+        [
+          "Le regard replace ainsi la richesse dans un ensemble plus vaste.",
+          "I.1 Analyse : le même geste dans les deux cas"
+        ],
+        [
+          "Hobbes nomme le profit du rieur : « le rire n’est rien d’autre qu’une gloire soudaine » (De la nature humaine, IX, traduction personnelle).",
+          "I.1 Un troisième passage : la gloire soudaine"
+        ],
+        [
+          "Le rire du dessus est donc une comparaison : il prend du recul sur ce qu’il rapetisse. Ce recul ne signifie pas que le rieur sorte réellement du monde.",
+          "I.1 Ce que ces passages établissent : le recul n’est pas un dehors"
+        ],
+        [
+          "Reste à savoir si tout rire est une comparaison.",
+          "I.2 Ce que l’on cherche"
+        ],
+        [
+          "Spinoza écrit : « le rire, tout comme la plaisanterie, est une pure joie » (Éthique, IV, 45). Il précise toutefois qu’elle n’est bonne que sans excès : il nomme l’affect du rire sans le réduire à la supériorité.",
+          "I.2 Un premier passage : la moquerie et le rire"
+        ],
+        [
+          "Le rire est ici décrit comme une joie, non comme une preuve de supériorité.",
+          "I.2 Analyse : un rire qui n’est pas une comparaison"
+        ],
+        [
+          "Schopenhauer cherche d’où vient ce rire : il naît de « la subsomption paradoxale, donc inattendue, d’un objet », et il est « l’appréhension soudaine d’une incongruité » (Le Monde comme volonté et comme représentation, supplément au livre I, chapitre VIII, traduction personnelle).",
+          "I.2 Un passage : l’incongruité"
+        ],
+        [
+          "Subsumer, c’est ranger un objet sous un concept : il y a deux termes, donc un écart, et il faut les tenir tous deux sous les yeux pour l’apercevoir.",
+          "I.2 Analyse : deux termes, un écart"
+        ],
+        [
+          "L’incongruité suppose un écart entre l’objet et le concept ; elle ne prouve pas que le rieur soit hors du monde : il peut saisir cet écart depuis la situation même.",
+          "I.2 Ce que le fondement établit : le dehors tient pour les deux rires"
+        ],
+        [
+          "Mais si le dehors est la condition du rire, rien ne ferait rire sans lui.",
+          "I.3 Pousser le trait à la limite : plus de dehors"
+        ],
+        [
+          "Baudelaire le dit de Dieu : « Aux yeux de Celui qui sait tout et qui peut tout, le comique n’est pas » (De l’essence du rire, II).",
+          "I.3 Un passage : Celui qui sait tout"
+        ],
+        [
+          "Pour Dieu, ce qu’il pense et ce qui est coïncident : rien ne lui échappe.",
+          "I.3 Analyse : sans dehors, pas d’écart"
+        ],
+        [
+          "Aristote le dit de l’homme : celui qui « prend plaisir à n’importe quoi, avec facilité » est un bouffon, alors que l’homme enjoué prend plaisir « dans certains cas et non dans d’autres » (Éthique à Nicomaque, IV, 8).",
+          "I.3 Un second passage : le bouffon"
+        ],
+        [
+          "Il faut que le rire distingue des situations : il a besoin d’un contraste, pas d’un dehors réel.",
+          "I.3 Ce que ces passages établissent : sans écart, pas de rire"
+        ],
+        [
+          "Le rire ne peut atteindre l’ensemble depuis un point extérieur qui n’existe pas ; il lui faut trouver l’écart ailleurs que dans une position de surplomb.",
+          "I.3 La portée et le manque du premier fondement"
+        ],
+        [
+          "Le rire doit-il alors venir d’une place qui ne soit pas celle du tout, pour garder du comique à voir ?",
+          "Transition · Le nouveau travail que la difficulté rend nécessaire"
+        ]
+      ]
     ],
     [
-     "Mais celui qui rit de lui descend d’Adam : il rit depuis le récit, non depuis un dehors du récit.",
-     "Introduction · analyse de la scène : la place de celui qui rit"
+      "II. LE RIRE ATTEINT CE QUI PRÉTEND AU TOUT DEPUIS LE CÔTÉ, PARMI D’AUTRES",
+      [
+        [
+          "Le dehors peut être à côté, parmi d’autres : celui du groupe, qui voit celui qui prétend tout voir.",
+          "II.1 Ouvrir la seconde réponse : le regard du côté des autres"
+        ],
+        [
+          "Pour Bergson, « notre rire est toujours le rire d’un groupe » : il est « une espèce de geste social » (Le Rire, chapitre I).",
+          "II.1 Un passage : le rire du groupe"
+        ],
+        [
+          "Le groupe ramène celui qui se croit au-dessus à sa condition commune : il est un cas parmi d’autres.",
+          "II.1 Analyse : le groupe ramène celui qui prétend"
+        ],
+        [
+          "Gorgias en fait une arme : il faut « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (Aristote, Rhétorique, III, 18, citant Gorgias).",
+          "II.1 Un second passage : le rire arme"
+        ],
+        [
+          "Le rire du groupe détruit ainsi le sérieux de celui qui se croit au-dessus.",
+          "II.1 Ce que ces passages établissent : la force du rire du côté des autres"
+        ],
+        [
+          "Reste à savoir à quoi sert ce rire du groupe.",
+          "II.2 Fonder la seconde réponse : ce que sert le rire du côté des autres"
+        ],
+        [
+          "Freud écrit que le plaisir du mot d’esprit naît quand « une tendance, dont la satisfaction resterait sinon inassouvie, est effectivement satisfaite », dans « un processus psychique entre trois personnes » (Le Mot d’esprit, IV et V, traduction personnelle).",
+          "II.2 Un passage : la tendance et le tiers"
+        ],
+        [
+          "Le rire partagé peut donner issue à une tendance que l’on n’oserait pas satisfaire seul. Chez Bernhard, le lecteur devient le tiers devant lequel Murau expose son hostilité.",
+          "II.2 Analyse : un cas pour le voir"
+        ],
+        [
+          "« À Wolfsegg, la veille de Noël, toute la famille était assise dans les tricots de mes sœurs comme une bande d’estropiés. » (Bernhard, Extinction, traduction personnelle).",
+          "II.2 Un second passage : les tricots de Noël"
+        ],
+        [
+          "Le lecteur, placé en tiers, peut rire avec Murau ; cela ne rend pas pour autant son jugement juste.",
+          "II.2 Ce que le fondement établit : une revanche"
+        ],
+        [
+          "Éprouvons ce rire sur un Dieu qui se prétend le tout.",
+          "II.3 Éprouver la seconde réponse : le Dieu qui se prétend seul"
+        ],
+        [
+          "Les anciens dieux meurent de rire le jour où l’un d’eux proclame : « Il n’y a qu’un seul Dieu » ; tous s’écrièrent : « Ce qui est divin, n’est-ce pas justement qu’il y ait des dieux, et non un Dieu ? » (Ainsi parlait Zarathoustra, III).",
+          "II.3 Un passage : les dieux qui meurent de rire"
+        ],
+        [
+          "La Genèse fait elle aussi entendre un « nous » dans la parole divine : « Voici, l’homme est devenu comme l’un de nous » (3, 22). Ce choix narratif ne démontre pas une doctrine, mais inscrit la voix dans une pluralité.",
+          "II.3 Un second passage : le « nous » de Dieu"
+        ],
+        [
+          "La voix ne parle donc pas depuis un dehors absolu : elle se situe dans un ensemble où d’autres voix existent.",
+          "II.3 Analyse : un point de vue parmi d’autres"
+        ],
+        [
+          "Ce rire atteint la prétention au tout, mais pas le tout où celui qui rit se trouve lui-même.",
+          "II.3 La portée et le manque du second fondement"
+        ],
+        [
+          "Si le surplomb risque d’effacer l’écart et si le groupe ne suffit pas à définir la place du rieur, peut-on trouver cet écart en soi-même ?",
+          "Transition · Le nouveau travail que la difficulté rend nécessaire"
+        ]
+      ]
     ],
     [
-     "« Tout » peut dire chaque chose ou l’ensemble de ce qui est.",
-     "Introduction · le double sens de « tout »"
+      "III. LE RIRE ATTEINT LE TOUT DEPUIS LE DEDANS, QUAND CELUI QUI RIT S’Y COMPTE",
+      [
+        [
+          "Il reste à comprendre si l’écart que le rire exige peut se trouver au cœur même de celui qui rit.",
+          "III.1 Effectuer le déplacement : le dehors dans celui qui rit"
+        ],
+        [
+          "Le serpent promet que « vos yeux s’ouvriront, et que vous serez comme des dieux » (Genèse, 3, 5, traduction Louis Segond).",
+          "III.1 Un passage : la promesse du serpent"
+        ],
+        [
+          "Leurs yeux ouverts voient d’abord eux-mêmes : « Les yeux de l’un et de l’autre s’ouvrirent, ils connurent qu’ils étaient nus » (3, 7).",
+          "III.1 Analyse : ce que voient les yeux ouverts"
+        ],
+        [
+          "Freud décrit ce retournement chez l’humoriste : « Au surmoi ainsi gonflé, le moi peut paraître minuscule » (L’Humour, 1927, traduction personnelle d’après Joan Riviere).",
+          "III.1 Un second passage : le moi minuscule"
+        ],
+        [
+          "La promesse d’être comme des dieux aboutit à la découverte de sa propre condition. Ce n’est pas encore un rire, mais une division du regard : le sujet peut se voir sans se confondre entièrement avec ce qu’il voit.",
+          "III.1 Ce que le déplacement établit : le dehors est en lui"
+        ],
+        [
+          "Reste à savoir si cette distance à soi peut devenir un rire qui accepte de s’appliquer au rieur.",
+          "III.2 La question du critère : accepter d’être ri"
+        ],
+        [
+          "Une servante thrace rit de Thalès tombé dans un puits en regardant le ciel : « la même plaisanterie continue d’être bonne », dit Socrate (Platon, Théétète, 174a-b).",
+          "III.2 Un passage : Socrate approuve la servante"
+        ],
+        [
+          "Thalès devient l’objet du rire de la servante ; Socrate, qui rapporte l’anecdote, juge la plaisanterie bien tournée. Le philosophe n’est donc pas à l’abri du rire.",
+          "III.2 Analyse : le philosophe tombe et le dit"
+        ],
+        [
+          "Pascal en fait la règle : « Se moquer de la philosophie, c’est vraiment philosopher » (Pensées, Brunschvicg 4, Lafuma 513).",
+          "III.2 Un second passage : se moquer de la philosophie"
+        ],
+        [
+          "S’en prendre à la philosophie rappelle que celui qui pense le tout reste lui-même un homme parmi les hommes.",
+          "III.2 Ce que le critère conserve : ne pas s’excepter"
+        ],
+        [
+          "S’inclure dans ce dont on rit ne garantit pourtant ni la justesse ni l’innocence du rire : celui qui rit peut encore dévaluer le monde ou blesser ce qu’il vise.",
+          "III.3 Le reste : un rire sans exception qui détruit"
+        ],
+        [
+          "Cioran dit ce que cela coûte à celui qui rit : « il ne nous reste, dans notre dénuement, que la ressource d’un sourire exterminateur » (La Chute dans le temps).",
+          "III.3 Le reste : le rire qui dépouille celui qui rit"
+        ],
+        [
+          "Nietzsche écrit : « Ce n’est pas par la colère, mais par le rire que l’on tue » (Ainsi parlait Zarathoustra, I).",
+          "III.3 Le reste : le rire qui tue"
+        ],
+        [
+          "Chez Cioran, le sourire exterminateur dépouille le rieur de toute saveur ; chez Nietzsche, le rire tue la gravité visée. Se compter dans le tout ne suffit donc pas à fixer la portée du rire.",
+          "III.3 Analyse : les deux effets se rejoignent"
+        ]
+      ]
     ],
     [
-     "Le rire n’atteint une chose que depuis un dehors ; or l’ensemble de ce qui est n’a pas de dehors.",
-     "Introduction · la problématique : les deux propositions"
-    ],
-    [
-     "Depuis quelle place le rire peut-il alors atteindre l’ensemble de ce qui est ?",
-     "Introduction · la problématique : la question"
-    ],
-    [
-     "Le rieur ne peut se tenir que de trois façons par rapport à ce dont il rit : au-dessus, à côté ou dedans.",
-     "Introduction · l’annonce"
+      "CONCLUSION",
+      [
+        [
+          "Le rire n’a pas besoin d’un dehors réel : un écart suffit, dans les choses, le regard des autres ou le rieur lui-même. Mais il ne garantit pas la justesse.",
+          "Conclusion · la réponse, avec l’opérateur"
+        ],
+        [
+          "Baudelaire écrit que « le rire humain est intimement lié à l’accident d’une chute ancienne » (De l’essence du rire, II).",
+          "Conclusion · retour à la scène : la chute"
+        ],
+        [
+          "Si ce rire détruit pourtant ce qu’il atteint, reste-t-il un humour qui sauve, ou n’est-ce déjà plus que le sourire exterminateur ?",
+          "Conclusion · le reste en question"
+        ]
+      ]
     ]
-   ]
   ],
-  [
-   "I. LE RIRE ATTEINT CHAQUE CHOSE DEPUIS LE DESSUS",
-   [
-    [
-     "Chaque chose peut faire rire, pourvu qu’on la rapporte à plus grand qu’elle.",
-     "I.1 Ouvrir la première réponse : rapporter au plus grand"
-    ],
-    [
-     "Platon décrit un philosophe « qui a l’habitude de porter son regard sur la terre entière » : les dix mille plèthres dont un propriétaire est fier lui semblent minuscules.",
-     "I.1 Un passage : la terre entière"
-    ],
-    [
-     "Il compte aussi les ancêtres : chacun en a « des dizaines de milliers d’ascendants et d’ancêtres », et le philosophe « rit de gens incapables de faire ce calcul » (Théétète, 174e-175b).",
-     "I.1 Un second passage : le calcul des ancêtres"
-    ],
-    [
-     "Le calcul replace ce dont on se vante dans l’ensemble : devant le tout, cela rapetisse.",
-     "I.1 Analyse : le même geste dans les deux cas"
-    ],
-    [
-     "Hobbes nomme le profit du rieur : « le rire n’est rien d’autre qu’une gloire soudaine » (De la nature humaine, IX, traduction personnelle).",
-     "I.1 Un troisième passage : la gloire soudaine"
-    ],
-    [
-     "Le rire du dessus est donc une comparaison, et le rieur se tient hors de ce qu’il rapetisse.",
-     "I.1 Ce que ces passages établissent : le rieur est dehors"
-    ],
-    [
-     "Reste à savoir si tout rire est une comparaison.",
-     "I.2 Ce que l’on cherche"
-    ],
-    [
-     "Spinoza dit du rire : « le rire, tout comme la plaisanterie, est une pure joie » (Éthique, IV, 45).",
-     "I.2 Un premier passage : la moquerie et le rire"
-    ],
-    [
-     "Le rire est ici défini comme une joie, non comme une comparaison.",
-     "I.2 Analyse : un rire qui n’est pas une comparaison"
-    ],
-    [
-     "Schopenhauer cherche d’où vient ce rire : il naît de « la subsomption paradoxale, donc inattendue, d’un objet », et il est « l’appréhension soudaine d’une incongruité » (Le Monde comme volonté et comme représentation, supplément au livre I, chapitre VIII, traduction personnelle).",
-     "I.2 Un passage : l’incongruité"
-    ],
-    [
-     "Subsumer, c’est ranger un objet sous un concept : il y a deux termes, donc un écart, et il faut les tenir tous deux sous les yeux pour l’apercevoir.",
-     "I.2 Analyse : deux termes, un écart"
-    ],
-    [
-     "Le rieur n’est dans aucun des deux : il reste dehors, même sans comparer.",
-     "I.2 Ce que le fondement établit : le dehors tient pour les deux rires"
-    ],
-    [
-     "Mais si le dehors est la condition du rire, rien ne fait rire quand il n’y a plus de dehors.",
-     "I.3 Pousser le trait à la limite : plus de dehors"
-    ],
-    [
-     "Baudelaire le dit de Dieu : « Aux yeux de Celui qui sait tout et qui peut tout, le comique n’est pas » (De l’essence du rire, II).",
-     "I.3 Un passage : Celui qui sait tout"
-    ],
-    [
-     "Chez lui, ce que l’on pense et ce qui est coïncident : rien ne lui échappe, rien ne se tient hors de lui.",
-     "I.3 Analyse : sans dehors, pas d’écart"
-    ],
-    [
-     "Aristote le dit de l’homme : celui qui « prend plaisir à n’importe quoi, avec facilité » est un bouffon, alors que l’homme enjoué prend plaisir « dans certains cas et non dans d’autres » (Éthique à Nicomaque, IV, 8).",
-     "I.3 Un second passage : le bouffon"
-    ],
-    [
-     "Il faut des cas où l’on ne rit pas, donc un dehors : sans lui, le rire s’éteint.",
-     "I.3 Ce que ces passages établissent : sans écart, pas de rire"
-    ],
-    [
-     "S’il atteignait tout depuis le tout, le rire ne trouverait plus rien de comique à voir.",
-     "I.3 La portée et le manque du premier fondement"
-    ],
-    [
-     "Le rire doit-il alors venir d’une place qui ne soit pas celle du tout, pour garder du comique à voir ?",
-     "Transition · Le nouveau travail que la difficulté rend nécessaire"
-    ]
-   ]
-  ],
-  [
-   "II. LE RIRE ATTEINT CE QUI PRÉTEND AU TOUT DEPUIS LE CÔTÉ, PARMI D’AUTRES",
-   [
-    [
-     "Le dehors peut être à côté, parmi d’autres : celui du groupe, qui voit celui qui prétend tout voir.",
-     "II.1 Ouvrir la seconde réponse : le regard du côté des autres"
-    ],
-    [
-     "Pour Bergson, « notre rire est toujours le rire d’un groupe » : il est « une espèce de geste social » (Le Rire, chapitre I).",
-     "II.1 Un passage : le rire du groupe"
-    ],
-    [
-     "Celui qui prétend tout voir se croit hors du groupe : le groupe lui oppose ce qu’il est, un cas parmi d’autres, et le ramène à lui par le rire.",
-     "II.1 Analyse : le groupe ramène celui qui prétend"
-    ],
-    [
-     "Gorgias en fait une arme : il faut « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (Aristote, Rhétorique, III, 18, citant Gorgias).",
-     "II.1 Un second passage : le rire arme"
-    ],
-    [
-     "Le rire du groupe détruit ainsi le sérieux de celui qui se croit au-dessus.",
-     "II.1 Ce que ces passages établissent : la force du rire du côté des autres"
-    ],
-    [
-     "Reste à savoir ce que sert ce rire du groupe.",
-     "II.2 Fonder la seconde réponse : ce que sert le rire du côté des autres"
-    ],
-    [
-     "Freud écrit que le plaisir du mot d’esprit naît quand « une tendance, dont la satisfaction resterait sinon inassouvie, est effectivement satisfaite », dans « un processus psychique entre trois personnes » (Le Mot d’esprit, IV et V, traduction personnelle).",
-     "II.2 Un passage : la tendance et le tiers"
-    ],
-    [
-     "Le rire du groupe sert donc une tendance, parfois hostile, qui passe par le comique devant un tiers. Écoutons Murau parler des tricots de ses sœurs.",
-     "II.2 Analyse : un cas pour le voir"
-    ],
-    [
-     "« À Noël, leurs affreux tricots étaient posés sous le sapin, et nous devions accomplir les contorsions les plus incroyables pour y entrer, puis nous devions les admirer. À Wolfsegg, la veille de Noël, toute la famille était assise dans les tricots de mes sœurs comme une bande d’estropiés. C’est comme si mes sœurs, avec leur manie de tricoter, avaient voulu nous rendre ridicules dans leurs tricots, après des semaines et des mois passés dans une sorte de commerce contre nature avec la laine » (Bernhard, Extinction, traduction personnelle).",
-     "II.2 Un second passage : les tricots de Noël"
-    ],
-    [
-     "Murau hait ses sœurs et les rend ridicules : la haine passe par le comique, et le lecteur, tiers, rit avec lui.",
-     "II.2 Ce que le fondement établit : une revanche"
-    ],
-    [
-     "Éprouvons ce rire sur un Dieu qui se prétend le tout.",
-     "II.3 Éprouver la seconde réponse : le Dieu qui se prétend seul"
-    ],
-    [
-     "Les anciens dieux meurent de rire le jour où l’un d’eux proclame : « Il n’y a qu’un seul Dieu » ; tous s’écrièrent : « Ce qui est divin, n’est-ce pas justement qu’il y ait des dieux, et non un Dieu ? » (Ainsi parlait Zarathoustra, III).",
-     "II.3 Un passage : les dieux qui meurent de rire"
-    ],
-    [
-     "Ce rire vient d’un dieu parmi d’autres, et la Genèse elle-même prête à Dieu un « nous » : « Voici, l’homme est devenu comme l’un de nous » (3, 22).",
-     "II.3 Un second passage : le « nous » de Dieu"
-    ],
-    [
-     "Qui parle ainsi parle au sein d’une pluralité : ces dieux rient de l’ensemble où ils se trouvent, non d’un point extérieur à lui.",
-     "II.3 Analyse : un point de vue parmi d’autres"
-    ],
-    [
-     "Ce rire atteint la prétention au tout, mais pas le tout où celui qui rit se trouve lui-même.",
-     "II.3 La portée et le manque du second fondement"
-    ],
-    [
-     "Si le rire du dessus supprime le comique et celui du groupe s’excepte du tout où il se trouve, de quelle place reste-t-il à rire ?",
-     "Transition · Le nouveau travail que la difficulté rend nécessaire"
-    ]
-   ]
-  ],
-  [
-   "III. LE RIRE ATTEINT LE TOUT DEPUIS LE DEDANS, QUAND CELUI QUI RIT S’Y COMPTE",
-   [
-    [
-     "Il reste à voir si le dehors peut se trouver en celui qui rit.",
-     "III.1 Effectuer le déplacement : le dehors dans celui qui rit"
-    ],
-    [
-     "Le serpent promet que « vos yeux s’ouvriront, et que vous serez comme des dieux » (Genèse, 3, 5, traduction Louis Segond).",
-     "III.1 Un passage : la promesse du serpent"
-    ],
-    [
-     "Leurs yeux ouverts voient d’abord eux-mêmes : « Les yeux de l’un et de l’autre s’ouvrirent, ils connurent qu’ils étaient nus » (3, 7).",
-     "III.1 Analyse : ce que voient les yeux ouverts"
-    ],
-    [
-     "Freud décrit ce retournement chez l’humoriste : « Au surmoi ainsi gonflé, le moi peut paraître minuscule » (L’Humour, 1927, traduction personnelle d’après Joan Riviere).",
-     "III.1 Un second passage : le moi minuscule"
-    ],
-    [
-     "La promesse du tout aboutit à un regard sur soi : l’homme rit de lui-même, et le dehors est en lui.",
-     "III.1 Ce que le déplacement établit : le dehors est en lui"
-    ],
-    [
-     "Reste à savoir quand ce rire de soi est vrai : quand il accepte d’être ri.",
-     "III.2 La question du critère : accepter d’être ri"
-    ],
-    [
-     "Une servante thrace rit de Thalès tombé dans un puits en regardant le ciel : « la même plaisanterie continue d’être bonne », dit Socrate (Platon, Théétète, 174a-b).",
-     "III.2 Un passage : Socrate approuve la servante"
-    ],
-    [
-     "Celui qui riait des autres depuis la terre entière est ri à son tour, et Socrate l’approuve : il est dans le tout qu’il examine.",
-     "III.2 Analyse : le philosophe tombe et le dit"
-    ],
-    [
-     "Pascal en fait la règle : « Se moquer de la philosophie, c’est vraiment philosopher » (Pensées, Brunschvicg 4, Lafuma 513).",
-     "III.2 Un second passage : se moquer de la philosophie"
-    ],
-    [
-     "La philosophie regarde l’ensemble, comme Thalès le ciel : s’en moquer, c’est rire du tout en s’y comptant.",
-     "III.2 Ce que le critère conserve : ne pas s’excepter"
-    ],
-    [
-     "Mais un rire qui se compte dans le tout détruit ce qu’il atteint.",
-     "III.3 Le reste : un rire sans exception qui détruit"
-    ],
-    [
-     "Cioran dit ce que cela coûte à celui qui rit : « il ne nous reste, dans notre dénuement, que la ressource d’un sourire exterminateur » (La Chute dans le temps).",
-     "III.3 Le reste : le rire qui dépouille celui qui rit"
-    ],
-    [
-     "Nietzsche dit ce que le rire fait à sa cible : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I).",
-     "III.3 Le reste : le rire qui tue"
-    ],
-    [
-     "Chez Cioran le rire dépouille celui qui rit, chez Nietzsche il tue ce dont on rit : compté dans le tout, on subit l’un et inflige l’autre.",
-     "III.3 Analyse : les deux effets se rejoignent"
-    ]
-   ]
-  ],
-  [
-   "CONCLUSION",
-   [
-    [
-     "On peut rire de tout à condition d’en faire partie : du dessus le rire s’éteint, du côté il s’excepte, du dedans il atteint l’ensemble.",
-     "Conclusion · la réponse, avec l’opérateur"
-    ],
-    [
-     "Baudelaire écrit que « le rire humain est intimement lié à l’accident d’une chute ancienne » (De l’essence du rire, II).",
-     "Conclusion · retour à la scène : la chute"
-    ],
-    [
-     "Si ce rire détruit pourtant ce qu’il atteint, reste-t-il un humour qui sauve, ou n’est-ce déjà plus que le sourire exterminateur ?",
-     "Conclusion · le reste en question"
-    ]
-   ]
-  ]
- ],
- "titre_variante": "seconde copie : d’où rit-on ?"
+  "titre_variante": "seconde copie : d’où rit-on ?"
 }
