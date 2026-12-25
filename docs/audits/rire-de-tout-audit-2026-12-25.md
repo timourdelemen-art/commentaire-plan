@@ -93,3 +93,18 @@ Ces formulations sont des propositions de travail, non des textes publiés. Avan
 ### Point de publication
 
 La PR 395 dispose d'un Deploy Preview Netlify déclaré prêt. Le contrôle navigateur Playwright sur les largeurs 390, 768 et 1280 px est encore en cours au moment de cet addendum. La PR reste ouverte et non fusionnée ; les trois copies révisées ne sont donc pas encore en production. Les PR distinctes 393 (exercice) et 394 (Verlaine) ne sont pas incluses dans cette livraison et nécessiteront leur propre validation avant publication.
+
+
+## Addendum — réécriture effective des trois problématiques et des passages
+
+Les trois fichiers sources ont été modifiés sur la branche de la PR 395. Les problématiques sont désormais inscrites dans les introductions et dans les fiches de préparation :
+
+- **Le rire peut tout atteindre** : « Peut-on rire de tout sans faire de tout une cible ? » La copie distingue explicitement la liberté des sujets abordables et la transformation de toute personne en cible.
+- **D’où rit-on ?** : « Peut-on rire de tout sans s’excepter soi-même du ridicule ? » L’introduction annonce la difficulté du rieur qui appartient au monde qu’il juge. La partie II distingue désormais explicitement Bergson (rire qui corrige les conduites) et Bakhtine (rire carnavalesque qui renverse aussi la hiérarchie et inclut les rieurs), puis explique les trois places de Freud : auteur, cible, tiers auditeur. Le rire du groupe n’est plus présenté comme une preuve de justice.
+- **Universalité du rire** : « Si tout devient risible, qu’est-ce qui nous fera encore rire ? » La question est reliée au sujet dès l’introduction par le problème du contraste qui rend le rire possible.
+
+Les catégories « rire long » et « rire court » ont été supprimées des éléments de préparation actifs ; la copie formule la distinction de Rosset en termes explicites : ironie qui détruit au nom de principes qui subsistent, humour qui ne propose pas de valeur de remplacement. L’expression « sourire exterminateur » n’est plus utilisée comme catégorie explicative dans les copies : le texte explique concrètement que le sourire chez Cioran accompagne la perte du goût des choses et de la vie, en s’appuyant sur « la passion de la saveur ».
+
+Dans **Universalité du rire**, le passage des moufles de *La Plâtrière* a été remplacé en III.2 par une paraphrase de la scène de la bouteille urinale dans *Le Neveu de Wittgenstein*. Le ressort est explicité : bruit répété, consignes répétées, irritation du narrateur qui devient elle-même répétitive et retourne le ridicule contre celui qui juge. Aucune phrase n’est mise entre guillemets ; la page française n’est pas inventée. La notice bibliographique signale que la page 23 renvoie à l’édition allemande et que la pagination de Jean-Claude Hémery reste à vérifier.
+
+Ces modifications sont enregistrées dans les trois sources JSON et non plus seulement dans le présent rapport. Elles doivent encore passer les contrôles de génération, pédagogiques, HTML, SEO et navigateur avant fusion et publication.
