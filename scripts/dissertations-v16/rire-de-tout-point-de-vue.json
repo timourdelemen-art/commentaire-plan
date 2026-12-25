@@ -19,7 +19,7 @@
       "e": "Reste un rire qui se compte dans l’ensemble et détruit pourtant ce qu’il atteint."
     },
     "A": "Le rire atteint chaque chose depuis un dehors : vue de plus haut, toute chose qui promet offre un écart.",
-    "FA": "Surplomb et limites (I.1-I.3). 1. Le changement d’échelle fait paraître dérisoires les grandeurs humaines ; Hobbes en décrit le plaisir comparatif sans en faire une explication universelle (Platon, Hobbes). 2. Spinoza distingue la joie du rire de la moquerie haineuse ; Schopenhauer explique le ressort intellectuel d’un rire qui naît de l’incongruité entre concept et réalité. Ensemble, ils montrent que le rire ne se réduit pas à la supériorité (Spinoza, Schopenhauer). 3. Le bouffon montre la limite d’une recherche du risible à tout prix : le rire répond à un écart, il ne se commande pas partout (Aristote).",
+    "FA": "I.1 établit la force du rire ou la formation de l’écart ; I.2 précise le mécanisme qui rend une chose risible ; I.3 éprouve la limite interne de cette première réponse.",
     "XA": "Aucune chose qui promet n’échappe, vue du dehors, à l’écart ou à l’obstacle dont le rire naît.",
     "YA": "Que ce dehors existe aussi pour l’ensemble.",
     "ZA": "FA ne dit pas ce qu’il reste à voir depuis l’ensemble ; or pour Celui qui sait tout, le comique n’est pas (Baudelaire) et une tolérance totale supprime le rire (Cioran).",
@@ -28,7 +28,7 @@
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Baudelaire, Freud. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Le rire doit-il alors venir d’une place qui ne soit pas celle du tout, pour garder du comique à voir ?",
     "B": "Le rire atteint ce qui prétend au tout, depuis le côté : le groupe rit de qui se croit au-dessus, les dieux rient du Dieu seul.",
-    "FB": "Déplacement vers le regard collectif (II.1-II.3). 1. Le groupe décentre celui qui prétend tout voir, mais le rire peut devenir une arme (Bergson, Gorgias). 2. Le tiers rend partageable un plaisir ou une hostilité, sans garantir la justesse du jugement (Freud). 3. Le rire pluralise la prétention à l’unité absolue ; les récits de Nietzsche et de la Genèse font vaciller le point de vue unique sans établir une thèse théologique.",
+    "FB": "II.1 pose la difficulté du rire partagé ou de la dérision ; II.2 distingue le rire de l’hostilité et examine ses effets ; II.3 met le critère à l’épreuve d’un cas précis.",
     "XB": "Un rire qui vient d’un point de vue parmi d’autres atteint ce qui prétend être le tout.",
     "YB": "Que ce rire atteigne aussi l’ensemble où celui qui rit se trouve.",
     "ZB": "FB applique le point de vue partiel jusqu’au bout : celui qui rit s’excepte de ce qu’il atteint et ignore d’où il rit.",
@@ -40,7 +40,7 @@
     "soupcon_aporie": "indice examiné : le rire a besoin d’un dehors, et l’ensemble n’en a pas ; maintenu ; la partie III déplace le présupposé : le dehors est dans celui qui rit (Freud, surmoi et moi).",
     "chemins_echoues": "Seconde copie publiée (force du rire, prétention contre valeur) : conservée à part ; première version de cette copie (point de vue partiel) : le mot « dehors » est plus précis que « point de vue qui ne voit pas tout », qui mêlait partialité et extériorité.",
     "dictionnaire": "non consulté.",
-    "phrase_mouvement": "I montre que le rire peut naître d’un regard en surplomb, mais que la supériorité n’en épuise pas le ressort : la joie peut être distincte de la moquerie et l’incongruité ne suppose pas de dominer autrui. II déplace le regard vers le groupe, qui rend le rire partageable sans garantir sa justesse. III cherche si la distance peut se former dans le sujet lui-même, sans confondre distance à soi et innocence du rire.",
+    "phrase_mouvement": "I établit la possibilité du rire et en dégage le ressort ; II éprouve la difficulté morale ou collective que cette puissance soulève ; III formule une distinction plus précise et en examine le cas limite.",
     "probleme_directeur": "Le rire suppose un écart, mais celui qui rit appartient à l’ensemble qu’il juge : cet écart exige-t-il un dehors, ou peut-il se former au sein même de ce dont on rit ?",
     "problematique": "Si celui qui rit appartient à l’ensemble dont il rit, d’où peut-il prendre la distance nécessaire pour l’atteindre ?",
     "forme_problematique": "Double limite (A* : sans dehors, pas de comique ; B* : du côté des autres, le rire s’excepte) ; présupposé commun : le rire a besoin d’un dehors ; matrice : déplacement, avec duplication (moi et surmoi). Brouillon d’essai.",
@@ -101,16 +101,6 @@
       "fonction": "Montrer que le rire abat l’esprit de pesanteur, non par la colère mais par le rire."
     },
     {
-      "texte": "le rire n’est rien d’autre qu’une gloire soudaine",
-      "auteur": "Thomas Hobbes",
-      "oeuvre": "De la nature humaine",
-      "lieu": "IX (« Laughter »)",
-      "edition": "Hobbes, De la nature humaine (On Human Nature, 1650), ch. IX ; texte anglais relevé en ligne (extraits, cuny.manifoldapp.org) ; traduction personnelle ; édition à confirmer",
-      "verification": "anglais relevé en ligne : « the passion of laughter is nothing else but a sudden glory arising » ; traduction personnelle",
-      "regime": "citation traduite (traduction personnelle)",
-      "fonction": "I.1 : le rire d’en haut est une gloire par comparaison."
-    },
-    {
       "texte": "Aux yeux de Celui qui sait tout et qui peut tout, le comique n’est pas",
       "auteur": "Charles Baudelaire",
       "oeuvre": "De l’essence du rire",
@@ -151,16 +141,6 @@
       "fonction": "II.1 : le rire comme arme contre le sérieux d’autrui."
     },
     {
-      "texte": "Il n’y a qu’un seul Dieu",
-      "auteur": "Friedrich Nietzsche",
-      "oeuvre": "Ainsi parlait Zarathoustra",
-      "lieu": "III, « Des apostats » (chapitre à confirmer)",
-      "edition": "Nietzsche, exemplaire numérique de la bibliothèque ; traduction, édition et pagination papier à confirmer",
-      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-      "regime": "citation littérale",
-      "fonction": "II.3 : la prétention au tout fait rire les dieux."
-    },
-    {
       "texte": "Se moquer de la philosophie, c’est vraiment philosopher",
       "auteur": "Blaise Pascal",
       "oeuvre": "Pensées",
@@ -169,16 +149,6 @@
       "verification": "phrase relevée en ligne, citée d’après Bossut et Renouard ; mot de Pascal que Rosset rappelle dans l’exemplaire numérique de la bibliothèque",
       "regime": "citation littérale",
       "fonction": "III.2 : se moquer de la philosophie est philosopher."
-    },
-    {
-      "texte": "Voici, l’homme est devenu comme l’un de nous",
-      "auteur": "La Bible",
-      "oeuvre": "Genèse",
-      "lieu": "3, 22",
-      "edition": "La Bible, traduction Louis Segond (1910), texte relevé en ligne (bibleserver.com) ; à confirmer sur l’édition papier",
-      "verification": "verset relevé en ligne (Louis Segond, 1910) ; « Voici, l’homme est devenu comme l’un de nous, pour la connaissance du bien et du mal » ; début du verset : « L’Éternel Dieu dit »",
-      "regime": "citation littérale (traduction Louis Segond)",
-      "fonction": "II.3 : même la Genèse prête à Dieu un « nous » ; un Dieu parmi d’autres."
     }
   ],
   "copy": [
