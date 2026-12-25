@@ -36,7 +36,7 @@
     "LB": "Shaftesbury distingue la recherche du rire à propos de n’importe quoi du discernement de ce qui mérite justement d’être raillé, et réserve la raillerie à ce qui est difforme plutôt qu’à ce qui est beau et juste (Sensus Communis, IV, I, 1709 ; traduction personnelle). La servante qui rit de Thalès tombé dans un puits révèle la disproportion entre son ambition céleste et son inattention au sol (Platon, Théétète, 174a-b). Le rire atteint ici un sage sans condamner le désir de connaître : il vise une prétention précise. Sa justesse dépend donc de ce qu’il donne à voir, non du seul plaisir du rieur.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T2": "Mais si le rire ne s’arrête pas et ne doit pas ruiner ce qui compte, que peut-on encore lui demander ?",
-    "epreuves": "1. Contre-exemple : le bouffon qui rit de tout et finit par ne plus surprendre. 2. Meilleur cas : Thalès et la servante. 3. Cas de répétition : Konrad et les moufles, éclairés par Deleuze. 4. Cas limite : la dérision qui ne laisse subsister aucune valeur de remplacement et la perte de la passion de la saveur chez Cioran.",
+    "epreuves": "1. Contre-exemple : le bouffon qui rit de tout et finit par ne plus surprendre. 2. Meilleur cas : Thalès et la servante. 3. Cas de répétition : Konrad et les moufles, éclairés par Deleuze. 4. Cas limite : le rire exterminateur chez Rosset, qui détruit sans justification ni perspective compensatrice.",
     "soupcon_aporie": "Le rire a besoin d’un sérieux à faire tomber, mais il peut aussi détruire ce qui rendait le contraste possible. La distinction entre prétention, personne et valeur permet de juger certains rires ; Rosset montre qu’elle ne maîtrise pas toutes les formes de rire.",
     "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
     "dictionnaire": "non consulté.",
@@ -44,29 +44,30 @@
     "probleme_directeur": "Aucune chose ne semble à l’abri du rire ; pourtant, si tout est continuellement tourné en dérision, le contraste qui fait rire disparaît. Comment rire de tout sans épuiser la possibilité même du rire ?",
     "problematique": "Si tout devient risible, qu’est-ce qui nous fera encore rire ?",
     "forme_problematique": "Question brève, concrète et directement issue de « Peut-on rire de tout ? » : elle transforme l’universalité de la cible en épreuve de la persistance du rire.",
-    "critere": "Distinguer la possibilité de rire de tout objet de l’obligation de tout tourner en dérision ; discerner si le rire révèle une prétention, s'il rabaisse une personne ou s'il détruit jusqu'aux valeurs qui pourraient donner sens à sa destruction.",
+    "critere": "Distinguer la possibilité de rire de tout objet de l’obligation de tout tourner en dérision ; discerner si le rire révèle une prétention, rabaisse une personne ou détruit sans donner les raisons de sa destruction. Ne pas confondre le plaisir du rire avec l’approbation tragique elle-même.",
     "contrainte_scene": "montrer un rire qui tire la conséquence d’un récit sacré, que rien n’a arrêté, tout en se rangeant parmi les fautifs.",
     "III": {
-      "operation": "Distinguer ce que le rire défait (attente, prétention, illusion) de ce qu’il ne doit pas réduire (personne, valeur, goût du monde), puis reconnaître le cas-limite d’un rire qui ne laisse rien subsister.",
+      "operation": "Distinguer ce que le rire défait (attente, prétention, illusion) de ce qu’il ne doit pas réduire (personne, valeur), puis reconnaître le cas-limite d’un rire qui détruit sans donner les raisons de sa destruction ; le plaisir qu’il procure n’est que l’indice d’une approbation, non l’approbation tragique elle-même.",
       "III1": "Freud et Nietzsche montrent que le rire peut modifier le rapport du sujet au malheur et à l’esprit de pesanteur, sans placer le rieur hors de la condition humaine.",
       "III2": "Deleuze conceptualise le comique de répétition ; Bernhard en donne une scène où Konrad ne reconnaît pas sa propre obstination.",
-      "III3": "Rosset distingue l’ironie, qui détruit au nom de principes qui subsistent, de l’humour, qui attaque sans proposer de valeur de remplacement ; Cioran en éprouve la portée existentielle.",
-      "tests": "Cas de Thalès ; cas de Cioran ; cas de Konrad et des moufles ; cas limite : Cioran face à Zarathoustra."
+      "III3": "Rosset distingue le rire ironique, qui détruit une cible au nom de principes qu’il laisse subsister, du rire exterminateur, qui détruit sans justification ni perspective compensatrice. Le plaisir de ce dernier est un indice d’approbation, non l’approbation tragique elle-même. Le discernement de Shaftesbury juge le premier ; il ne suffit pas à épuiser le second.",
+      "tests": "Cas de Thalès ; cas de Cioran ; cas de Konrad et des moufles ; cas limite : Cioran face à Zarathoustra.",
+      "III3_operation": "distinction de portée : le rire ironique conserve les principes au nom desquels il détruit ; le rire exterminateur ne donne aucun attendu ni perspective compensatrice, et son plaisir n’est que l’indice d’une approbation."
     },
     "candidats_III": [
       {
         "id": "retenue",
         "operation": "Abolition partielle + critère de frontière + reste",
-        "proposition": "Le rire défait une pose sans abolir l'existence ; mais certains rires ne laissent subsister aucun principe ni aucun goût du monde.",
+        "proposition": "Le rire défait une pose sans abolir l'existence ; mais certains rires détruisent sans laisser subsister les principes qui justifiaient leur attaque.",
         "verdict": "retenue",
-        "raison": "Conserve la liberté du rire, distingue la prétention de la personne et prend au sérieux le cas-limite du rire exterminateur."
+        "raison": "Conserve la liberté du rire, distingue la prétention de la personne et prend au sérieux le cas-limite du rire exterminateur, sans confondre son plaisir avec l’approbation tragique."
       },
       {
         "id": "partage",
         "operation": "Partage",
         "proposition": "Rire de tout, mais seulement avec ceux que l’on respecte.",
         "verdict": "écartée",
-        "raison": "Ne permet pas de juger le rire qui ne vise personne mais accompagne la perte du goût du monde."
+        "raison": "Échoue sur le rire exterminateur de Rosset, qui ne vise pas nécessairement une personne et ne fournit aucun principe pour justifier sa destruction."
       },
       {
         "id": "inversion",
@@ -85,7 +86,7 @@
     "ouvertures_de_pensee": {
       "I": "Le rire est une force qui s’impose et se communique : rien de ce qui promet n’y échappe, mais il meurt sans rien de grave.",
       "II": "Le rire vit d’un sérieux : on s’arrête où quelque chose compte.",
-      "III": "Le rire peut défaire une prétention et retourner le ridicule contre celui qui juge ; mais une dérision qui ne laisse subsister aucune valeur peut détruire jusqu’au goût du monde.",
+      "III": "Le rire peut défaire une prétention et retourner le ridicule contre celui qui juge ; mais certains rires détruisent sans donner les raisons de leur destruction.",
       "statut": "Test V1.2 : possibilité, portée morale, retournement réflexif et cas-limite tragique articulés sans confondre les formes du rire."
     }
   },
@@ -99,16 +100,6 @@
       "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
       "regime": "citation littérale",
       "fonction": "II.1 : la règle qui épargne ce qui blesse."
-    },
-    {
-      "texte": "passion de la saveur",
-      "auteur": "Emil Cioran",
-      "oeuvre": "La Chute dans le temps",
-      "lieu": "« Les dangers de la sagesse »",
-      "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
-      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-      "regime": "citation littérale",
-      "fonction": "III.3 : caractériser ce que le rire exterminateur détruit : le goût même du monde."
     },
     {
       "texte": "Ce n’est pas par la colère, mais par le rire que l’on tue",
@@ -171,16 +162,6 @@
       "fonction": "II.2 : distinguer le rire comme joie de la moquerie liée à la haine."
     },
     {
-      "texte": "l’ironie",
-      "auteur": "Clément Rosset",
-      "oeuvre": "Logique du pire",
-      "lieu": "« Pratique du pire », autour des pages 174-179",
-      "edition": "Clément Rosset, Logique du pire. Éléments pour une philosophie tragique, PUF, coll. Quadrige.",
-      "verification": "Distinction contrôlée dans l’exemplaire numérique de Logique du pire, « Pratique du pire », p. 174-175 : l’ironie détruit des cibles au nom de principes qui subsistent ; l’humour attaque plus généralement sans proposer de terrain de sens de remplacement. La copie formule désormais cette différence en termes concrets, sans les catégories opaques « ironie qui corrige en maintenant un critère » et « dérision qui ne propose aucune valeur de remplacement ».",
-      "regime": "paraphrase conceptuelle, sans citation directe",
-      "fonction": "III.3 : distinguer les effets du rire selon ce qu’il laisse subsister après la destruction."
-    },
-    {
       "texte": "enfoncement dans une répétition sans issue",
       "auteur": "Emil Cioran",
       "oeuvre": "La Chute dans le temps",
@@ -239,6 +220,16 @@
       "verification": "Paraphrase de la scène, sans citation littérale. Le passage allemand est signalé p. 23 dans l’étude d’Olivia Vrabl, Klangliche Konstituierung des Räumlichen (Université de Vienne, 2013), note 254. La page de la traduction française reste à contrôler.",
       "regime": "Repère bibliographique et paraphrase ; aucune citation littérale.",
       "fonction": "III.2 : faire voir le ressassement comique, la disproportion de l’irritation et le retournement du reproche contre le narrateur."
+    },
+    {
+      "texte": "rire exterminateur",
+      "auteur": "Clément Rosset",
+      "oeuvre": "Logique du pire",
+      "lieu": "« Pratique du pire », p. 473-475 et 479-480",
+      "edition": "Clément Rosset, Logique du pire. Éléments pour une philosophie tragique, PUF, coll. Quadrige, exemplaire numérique de la bibliothèque.",
+      "verification": "Distinction contrôlée dans l’exemplaire numérique de la bibliothèque : le rire ironique fournit les raisons de son attaque et laisse subsister des principes ; le rire exterminateur s’en dispense et détruit sans justification ni perspective compensatrice. Rosset distingue en outre le plaisir du rire, indice d’approbation, de l’approbation elle-même.",
+      "regime": "référence conceptuelle, paraphrase",
+      "fonction": "III.3 : distinguer le rire ironique, qui conserve les principes au nom desquels il détruit, du rire exterminateur, qui ne donne aucun attendu ni perspective compensatrice ; préciser que le plaisir n’est que l’indice d’une approbation."
     }
   ],
   "copy": [
@@ -317,8 +308,8 @@
           "III.2 — Le ressassement retourne le ridicule contre celui qui juge"
         ],
         [
-          "Rosset distingue l’ironie, qui dénonce le grotesque au nom du raisonnable, de l’humour qui attaque sans proposer de valeur de remplacement : après son effet, rien ne vient justifier ce qui a été détruit (Logique du pire, p. 174-175). La première corrige une prétention en s’appuyant sur une idée du juste ; le second expose le sens lui-même au risque de disparaître. Cioran appelle « passion de la saveur » ce que cette destruction menace : le goût même du monde. Le discernement de Shaftesbury suffit à juger une raillerie ciblée ; reste à savoir si un rire qui ne ménage plus rien laisse quelque chose à quoi tenir.",
-          "III.3 — Le reste : ce que le rire laisse subsister"
+          "Rosset distingue deux façons de rire. Dans la première, l’ironie détruit une cible en laissant entendre les principes au nom desquels elle la détruit : le grotesque au nom du raisonnable, le scandale au nom du tolérable. Il appelle ce rire « long », car son effet se prolonge dans les raisons qui le justifient. L’autre rire ne donne aucun attendu : il détruit sans explication ni perspective compensatrice, sans pouvoir dire pourquoi ni de quoi il rit ; Rosset le nomme « exterminateur » (Logique du pire, « Pratique du pire », p. 473-475). Le plaisir qu’il procure n’est pourtant pas encore l’approbation tragique elle-même : Rosset distingue l’indice sensible de cette approbation de l’approbation accomplie (p. 479-480). Le discernement de Shaftesbury permet de juger une raillerie qui vise une prétention ; il ne suffit plus devant un rire qui ne fournit aucune raison de sa destruction. La liberté du rire ne garantit donc pas sa fécondité : il peut démasquer une prétention, ou dissoudre jusqu’au critère qui permettait de la juger.",
+          "III.3 — Distinguer le rire qui justifie sa destruction de celui qui n’en donne aucune raison"
         ]
       ]
     ],
