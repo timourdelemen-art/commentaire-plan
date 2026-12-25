@@ -33,14 +33,14 @@
     "YB": "Que cette règle laisse au rire sa liberté sans condamner Thalès.",
     "ZB": "FB applique la loi jusqu’au bout : Socrate approuve la plaisanterie sur Thalès ; le sage a besoin de rire de lui.",
     "type_LB": "portée insuffisante",
-    "LB": "La limite ne se trouve donc pas nécessairement dans l’objet dont on rit, mais dans le passage du défaut à la personne entière. Spinoza permet de distinguer l’affect de haine du rire comme joie ; Aristote et Molière rappellent que la raillerie peut pourtant enfermer quelqu’un dans le ridicule. Il faut juger le geste et son effet, non interdire un objet en bloc.",
+    "LB": "La limite ne se trouve donc pas nécessairement dans l’objet dont on rit, mais dans le passage du défaut à la personne entière. Spinoza empêche de condamner le rire par son seul objet ; Aristote rappelle que la raillerie peut devenir une insulte. Il faut juger le geste et son effet, non interdire un objet en bloc.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T2": "Mais si le rire ne s’arrête pas et ne doit pas ruiner ce qui compte, que peut-on encore lui demander ?",
     "epreuves": "1. Contre-exemple : le bouffon, avec qui personne ne rit plus. 2. Meilleur cas : Thalès. 3. Cas limite : la tombe (Cioran 1966) : la gravité tombe, non la valeur. 4. Cumul : « rire avec tact » échoue sur le sourire exterminateur de Cioran. 5. Retour : la plaisanterie de la servante vise une prétention (savoir le ciel et ignorer ses pieds) ; Socrate, cible, l’approuve.",
     "soupcon_aporie": "indice examiné : le rire a besoin d’un sérieux à faire tomber (« tout atteindre » le supprime, « épargner » le prive de liberté) ; maintenu ; III distingue la prétention, que le rire défait, de la valeur et de la personne, qui restent debout.",
     "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
     "dictionnaire": "non consulté.",
-    "phrase_mouvement": "I explique comment le rire naît d’une attente renversée et d’un mot qui condense deux significations, puis distingue la possibilité de rire de tout de la dérision permanente. II montre que le contraste rend le rire possible et que la raillerie peut blesser, sans confondre rire et haine. III distingue la prétention de la personne et montre comment l’humour transforme le rapport à une réalité qui demeure.",
+    "phrase_mouvement": "I explique comment le rire naît d’une attente renversée et d’un mot qui condense deux significations, puis distingue la possibilité de rire de tout de la dérision permanente. II montre que le contraste rend le rire possible et que la raillerie peut blesser, sans confondre rire et haine. III distingue la prétention de la personne, montre comment l’humour permet de rire de soi, puis laisse ouverte la différence entre le rire qui guérit et le sourire qui extermine.",
     "probleme_directeur": "Aucune chose n’est à l’abri du rire ; pourtant, si la dérision devient notre manière constante de regarder, elle efface le contraste qui la rend possible. Comment rire sans réduire ce que l’on touche à son ridicule ?",
     "problematique": "Si tout peut devenir risible, le rire peut-il pour autant se passer de ce qui, en toute chose, résiste à la dérision ?",
     "forme_problematique": "Double fondement, opérateur conservé ; brouillon d’essai pour une seconde copie.",
@@ -89,7 +89,188 @@
       "statut": "Test V1.1 : possibilité construite, justification et reste explicités."
     }
   },
-  "citations": [],
+  "citations": [
+    {
+      "texte": "Dès qu’Adam goûta au fruit incriminé, Dieu, comprenant enfin à qui il avait affaire, s’affola. En plaçant l’arbre de la connaissance au milieu du jardin, en en vantant les mérites et surtout les dangers, il commit une grave imprudence",
+      "auteur": "Emil Cioran",
+      "oeuvre": "La Chute dans le temps",
+      "lieu": "« L’Arbre de vie »",
+      "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "Introduction : rire de Dieu, transgression du ton dû au sacré."
+    },
+    {
+      "texte": "Une trop grande tolérance supprime le rire, puisqu’elle accepte toutes les formes de la dissemblance",
+      "auteur": "Emil Cioran",
+      "oeuvre": "Cahiers",
+      "lieu": "1972",
+      "edition": "Cioran, Cahiers 1957-1972, Gallimard (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "I.3 : le rire vit d’un écart, donc rire de tout le prive de ce qu’il transgresse."
+    },
+    {
+      "texte": "la raillerie en effet constitue une sorte d’insulte",
+      "auteur": "Aristote",
+      "oeuvre": "Éthique à Nicomaque",
+      "lieu": "IV, 8",
+      "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "II.1 : la règle qui épargne ce qui blesse."
+    },
+    {
+      "texte": "le rire, tout comme la plaisanterie, est une pure joie",
+      "auteur": "Baruch Spinoza",
+      "oeuvre": "Éthique",
+      "lieu": "IV, 45, scolie du corollaire 2",
+      "edition": "Spinoza, Éthique, traduction en édition Flammarion, 2021",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "II.2 : le rire est une joie."
+    },
+    {
+      "texte": "Le rire est satanique, il est donc profondément humain",
+      "auteur": "Charles Baudelaire",
+      "oeuvre": "De l’essence du rire",
+      "lieu": "section IV",
+      "edition": "Baudelaire, Curiosités esthétiques (De l’essence du rire, 1855) ; texte relevé sur Wikisource, à confirmer sur l’édition papier",
+      "verification": "phrase lue en ligne (Wikisource) ; à confirmer sur l’exemplaire papier",
+      "regime": "citation littérale",
+      "fonction": "Conclusion : le rire né de la chute est humain avant d'être mauvais."
+    },
+    {
+      "texte": "Si toute l’année n’était que jours de fête, s’amuser serait aussi fastidieux que travailler",
+      "auteur": "William Shakespeare",
+      "oeuvre": "Henri IV, première partie",
+      "lieu": "I, 2 (le prince Hal)",
+      "edition": "Shakespeare, Henry IV, Part 1, texte anglais relevé sur Project Gutenberg ; traduction personnelle",
+      "verification": "texte anglais relevé en ligne ; traduction personnelle",
+      "regime": "citation littérale",
+      "fonction": "I.3 : la fête sans fin perd son plaisir."
+    },
+    {
+      "texte": "On veut bien être méchant ; mais on ne veut point être ridicule",
+      "auteur": "Molière",
+      "oeuvre": "Tartuffe ou l’Imposteur, Préface",
+      "lieu": "1669",
+      "edition": "Molière, Tartuffe, Préface (1669), texte du théâtre classique en ligne ; édition papier à préciser",
+      "verification": "texte relevé en ligne dans une édition du domaine public ; à confirmer sur l’édition papier",
+      "regime": "citation littérale",
+      "fonction": "III.2 : ce qu’on ne pardonne pas, c’est d’être ridicule."
+    },
+    {
+      "texte": "la passion de la saveur",
+      "auteur": "Emil Cioran",
+      "oeuvre": "La Chute dans le temps",
+      "lieu": "« Les dangers de la sagesse »",
+      "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "III.3 : ce qui manque à celui qui n’a plus que le sourire exterminateur."
+    },
+    {
+      "texte": "il ne nous reste, dans notre dénuement, que la ressource d’un sourire exterminateur",
+      "auteur": "Emil Cioran",
+      "oeuvre": "La Chute dans le temps",
+      "lieu": "« Les dangers de la sagesse »",
+      "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "III.3 : le rire qui n’a plus aucun appui."
+    },
+    {
+      "texte": "Ce n’est pas la colère, c’est le rire qui tue",
+      "auteur": "Friedrich Nietzsche",
+      "oeuvre": "Ainsi parlait Zarathoustra",
+      "lieu": "I (chapitre à confirmer)",
+      "edition": "Nietzsche, exemplaire numérique de la bibliothèque ; traduction, édition et pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "II.2 : tuer sans colère."
+    },
+    {
+      "texte": "Qui de vous sait encore rire, même après avoir atteint la cime ?",
+      "auteur": "Friedrich Nietzsche",
+      "oeuvre": "Ainsi parlait Zarathoustra",
+      "lieu": "I (chapitre à confirmer)",
+      "edition": "Nietzsche, exemplaire numérique de la bibliothèque ; traduction, édition et pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "III.1 : rire de soi une fois en haut."
+    },
+    {
+      "texte": "grave, méticuleux, profond, solennel",
+      "auteur": "Friedrich Nietzsche",
+      "oeuvre": "Ainsi parlait Zarathoustra",
+      "lieu": "I (chapitre à confirmer)",
+      "edition": "Nietzsche, exemplaire numérique de la bibliothèque ; traduction, édition et pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "III.3 : le Diable est la gravité."
+    },
+    {
+      "texte": "inventions de convalescents",
+      "auteur": "Friedrich Nietzsche",
+      "oeuvre": "Ainsi parlait Zarathoustra",
+      "lieu": "IV (chapitre à confirmer)",
+      "edition": "Nietzsche, exemplaire numérique de la bibliothèque ; traduction, édition et pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
+      "regime": "citation littérale",
+      "fonction": "III.3 : le rire qui guérit."
+    },
+    {
+      "texte": "Le rire est un affect procédant de la manière dont la tension d’une attente se trouve soudain réduite à néant",
+      "auteur": "Emmanuel Kant",
+      "oeuvre": "Critique de la faculté de juger",
+      "lieu": "§ 54",
+      "edition": "Kant, Critique de la faculté de juger, trad. Alain Renaut, GF Flammarion, 2015, p. 321 (pagination à confirmer sur l’exemplaire papier).",
+      "verification": "Formulation recoupée dans la traduction française Alain Renaut ; à contrôler sur l’exemplaire papier avant de marquer la citation comme définitivement vérifiée.",
+      "regime": "citation directe",
+      "fonction": "Définir le mécanisme du rire : une attente construite est soudain rendue vaine."
+    },
+    {
+      "texte": "famillionnaire",
+      "auteur": "Heinrich Heine",
+      "oeuvre": "Die Bäder von Lucca (Les Bains de Lucques)",
+      "lieu": "Reisebilder, chap. 8, p. 29 ; exemple repris par Freud dans Le Mot d’esprit et sa relation à l’inconscient (1905).",
+      "edition": "Heine, Reisebilder, « Die Bäder von Lucca » ; texte cité et analysé par Freud, Der Witz und seine Beziehung zum Unbewußten (1905).",
+      "verification": "Le mot figure dans le passage de Heine et dans l’analyse de Freud ; référence recoupée par une bibliographie de Freud, pagination à confirmer dans l’édition retenue.",
+      "regime": "mot cité",
+      "fonction": "Faire entendre en un seul mot la familiarité affichée et l’inégalité sociale qui la contredit."
+    },
+    {
+      "texte": "Œuvre d’un virtuose du fiasco, l’homme a été raté sans doute, mais raté magistralement",
+      "auteur": "Emil Cioran",
+      "oeuvre": "La Chute dans le temps",
+      "lieu": "« L’Arbre de vie »",
+      "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 ; passage également cité dans un article universitaire avec référence à Cioran, Œuvres, 2003, p. 1080.",
+      "verification": "Passage recoupé dans un extrait numérique de La Chute dans le temps et dans une étude universitaire ; pagination de l’édition Gallimard à confirmer.",
+      "regime": "citation directe",
+      "fonction": "Renverser le jugement d’échec en faisant de l’échec une réussite paradoxale."
+    },
+    {
+      "texte": "La semaine commence bien",
+      "auteur": "Sigmund Freud",
+      "oeuvre": "L’Humour (Der Humor)",
+      "lieu": "Exemple du condamné conduit au gibet un lundi, 1927.",
+      "edition": "Freud, « Der Humor » (1927), texte allemand dans Projekt Gutenberg ; traduction personnelle de « Na, die Woche fängt gut an ».",
+      "verification": "Phrase allemande retrouvée dans le texte de 1927 ; traduction française personnelle.",
+      "regime": "traduction personnelle",
+      "fonction": "Montrer comment le sujet transforme son rapport à une situation qui demeure réelle."
+    },
+    {
+      "texte": "au surmoi ainsi gonflé, le moi peut paraître minuscule",
+      "auteur": "Sigmund Freud",
+      "oeuvre": "L’Humour (Der Humor)",
+      "lieu": "Passage sur le déplacement de l’accent psychique du moi vers le surmoi, 1927.",
+      "edition": "Freud, « Der Humor » (1927), texte allemand dans Projekt Gutenberg ; traduction personnelle.",
+      "verification": "Texte allemand retrouvé dans l’édition numérique ; traduction française personnelle à contrôler sur l’édition française.",
+      "regime": "traduction personnelle",
+      "fonction": "Expliquer le déplacement de perspective qui rend possible l’humour face à l’épreuve."
+    }
+  ],
   "copy": [
     [
       "INTRODUCTION",
@@ -120,11 +301,11 @@
       "I. TOUT SEMBLE POUVOIR DEVENIR RISIBLE",
       [
         [
-          "Kant définit le rire comme « un affect résultant de la transformation soudaine d’une attente tendue en rien » (Critique de la faculté de juger, § 54). « Attente » : nous avons déjà commencé à donner un sens à la situation. « Transformation soudaine » : un élément inattendu renverse cette interprétation. « En rien » : ce que nous attendions perd son objet, au lieu d’être simplement remplacé par son contraire.",
+          "Kant définit le rire ainsi : « Le rire est un affect procédant de la manière dont la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54, trad. Alain Renaut). « Tension » : une interprétation se forme ; « soudain » : elle est brusquement défaite ; « réduite à néant » : l’attente perd son objet. Le rire suppose donc une attente construite, puis rendue vaine.",
           "I.1 — L’attente soudain défaite"
         ],
         [
-          "L’inattendu seul ne suffit donc pas : il faut d’abord qu’une interprétation se forme. L’exemple de la perruque le montre : nous croyons qu’un homme a blanchi de chagrin, puis découvrons qu’il portait une perruque. Ce détail ne remplace pas simplement une explication par une autre ; il rend vaine l’histoire que nous avions commencé à construire.",
+          "Kant imagine un marchand qui, après avoir perdu sa cargaison dans une tempête, est si accablé que sa perruque aurait blanchi en une nuit. Ce détail rend l’histoire absurde : une perruque ne blanchit pas comme des cheveux. Le rire vient de l’effondrement de l’explication que nous avions commencé à accepter.",
           "I.1 — Le plaisir de voir s’effondrer un sens"
         ],
         [
@@ -161,7 +342,7 @@
           "II.1 — Le plaisir suppose une rupture"
         ],
         [
-          "Cioran formule une difficulté analogue dans les Cahiers : « Une trop grande tolérance supprime le rire, puisqu’elle accepte toutes les formes de la dissemblance. » Il ne s’ensuit pas que les différences doivent disparaître : si tout est admis d’avance, elles cessent simplement de faire contraste. Le rire a besoin d’une rupture perceptible, non d’une liste d’objets interdits.",
+          "Cioran formule une difficulté analogue dans les Cahiers : « Une trop grande tolérance supprime le rire, puisqu’elle accepte toutes les formes de la dissemblance. » Les différences ne disparaissent pas ; elles cessent de faire contraste. Le rire a besoin d’une rupture perceptible, non d’une liste d’objets interdits.",
           "II.1 — Le contraste comme condition du rire"
         ],
         [
@@ -169,15 +350,11 @@
           "II.2 — La raillerie peut devenir une insulte"
         ],
         [
-          "Molière précise dans la préface du Tartuffe : « On souffre aisément des répréhensions ; mais on ne souffre point de la raillerie. » Le reproche porte sur une conduite ; la raillerie risque de fixer la personne dans une image ridicule. Elle suggère : tu n’es que cette faute.",
+          "Spinoza distingue la moquerie, qui se rapporte à la haine, du rire, qu’il décrit ainsi : « le rire, tout comme la plaisanterie, est une pure joie » (Éthique, IV, 45, scolie du corollaire 2). Cette distinction empêche d’assimiler tout rire à une attaque. Mais la joie du rieur ne garantit pas que celui qu’il vise ne soit pas blessé : il faut examiner ce que la plaisanterie fait à la personne.",
           "II.2 — Quand le ridicule enferme une personne"
         ],
         [
-          "Spinoza distingue la moquerie, qui se rapporte à la haine, du rire, qu’il décrit comme « une pure joie » (Éthique, IV, 45, scolie du corollaire 2). Cette distinction empêche d’assimiler tout rire à une attaque. Mais la joie du rieur ne suffit pas à garantir que celui qu’il vise ne soit pas blessé : il faut encore examiner ce que la plaisanterie fait à la personne.",
-          "II.2 — L’intention distingue le rire de la moquerie"
-        ],
-        [
-          "La limite ne se trouve donc pas nécessairement dans l’objet dont on rit, mais dans le passage du défaut à la personne entière. Spinoza permet de distinguer l’affect de haine du rire comme joie ; Aristote et Molière rappellent que la raillerie peut pourtant enfermer quelqu’un dans le ridicule. Il faut juger le geste et son effet, non interdire un objet en bloc.",
+          "La limite ne se trouve donc pas nécessairement dans l’objet dont on rit, mais dans le passage du défaut à la personne entière. Spinoza empêche de condamner le rire par son seul objet ; Aristote rappelle que la raillerie peut devenir une insulte. Il faut juger le geste et son effet, non interdire un objet en bloc.",
           "II.3 — La retenue ne doit pas devenir un interdit"
         ],
         [
@@ -190,35 +367,39 @@
       "III. RIRE DE TOUT SANS TOUT ABOLIR",
       [
         [
-          "Dans « De l’essence du rire », Baudelaire écrit : « Le rire est satanique, il est donc profondément humain. » Le rire manifeste une supériorité que l’homme se prête ; mais cette prétention appartient elle-même à la condition humaine. Le rieur ne sort donc pas de ce qu’il juge : sa supériorité proclamée révèle aussi sa propre misère. Il peut déceler l’orgueil d’autrui, mais son rire peut révéler le sien.",
+          "Dans « De l’essence du rire », Baudelaire écrit : « Le rire est satanique, il est donc profondément humain. » Le rire manifeste une supériorité que l’homme se prête ; mais cette prétention appartient elle-même à la condition humaine. Le rieur ne sort donc pas de ce qu’il juge : sa supériorité révèle aussi sa propre misère.",
           "III.1 — Le rieur appartient à ce qu’il juge"
         ],
         [
-          "Le rieur ne peut donc s’accorder une position d’exception. Il dénonce l’orgueil d’autrui, mais son rire peut révéler le sien. La lucidité commence lorsqu’il accepte que son jugement soit soumis à la même épreuve.",
+          "Dans « L’Humour » (1927), Freud rapporte le mot d’un condamné conduit au gibet un lundi : « La semaine commence bien ! » Le condamné ne nie pas sa mort. Freud explique ce mouvement par le surmoi : « au surmoi ainsi gonflé, le moi peut paraître minuscule » (traduction personnelle). La situation ne change pas ; le sujet déplace la position depuis laquelle il la regarde.",
           "III.1 — Soumettre son propre jugement à l’épreuve"
         ],
         [
-          "Dans Extinction, Murau juge les pulls tricotés par ses sœurs « les plus laids que j’aie jamais vus » (traduction personnelle). Le rire naît d’un écart précis : elles les tiennent pour réussis, lui les trouve laids. Son trait vise alors une prétention limitée.",
+          "Nietzsche demande : « Qui de vous sait encore rire, même après avoir atteint la cime ? » (Ainsi parlait Zarathoustra, I). La hauteur ne dispense pas de rire de soi : elle se reconnaît à ne pas s’excepter de son propre jugement.",
+          "III.1 — Le rieur ne s’excepte pas"
+        ],
+        [
+          "Dans Extinction, Murau juge les pulls tricotés par ses sœurs « les plus laids que j’aie jamais vus » (traduction personnelle). Elles les tiennent pour réussis ; lui les trouve laids. Son rire vise d’abord une prétention limitée.",
           "III.2 — Un défaut n’est pas une personne"
         ],
         [
-          "Mais Murau généralise bientôt et transforme les habitudes de ses sœurs en portrait total. Son acharnement devient obsessionnel : l’excès de sa condamnation finit par le rendre lui-même risible.",
+          "Mais Murau généralise : il transforme les habitudes de ses sœurs en portrait total. Son acharnement finit par le rendre lui-même risible.",
           "III.2 — L’excès du jugement se retourne contre lui"
         ],
         [
-          "La scène distingue deux gestes : défaire une prétention et réduire une personne à cette prétention. Le rire peut corriger une illusion sans prétendre qu’elle épuise celui qui la porte.",
+          "Molière formule ce qui blesse : « On veut bien être méchant ; mais on ne veut point être ridicule. » La raillerie ne corrige plus une conduite ; elle enferme la personne dans une image.",
           "III.2 — Distinguer la prétention de la personne"
         ],
         [
-          "Dans « L’Humour » (1927), Freud rapporte le mot d’un condamné conduit à l’échafaud un lundi : « La semaine commence bien ! » L’expression banale appliquée à une situation extrême crée un décalage. Pourtant, le condamné ne nie ni sa condamnation ni sa mort.",
+          "Cioran décrit un homme qui n’éprouve plus « la passion de la saveur » : « il ne nous reste, dans notre dénuement, que la ressource d’un sourire exterminateur » (La Chute dans le temps). Ce sourire ne corrige aucune prétention : il atteint la possibilité même de goûter le monde.",
           "III.3 — L’humour face à l’épreuve"
         ],
         [
-          "Freud explique cet humour par la position que prend le surmoi : il regarde le moi de haut et le fait paraître minuscule. La situation ne change pas ; c’est l’échelle depuis laquelle le sujet la considère qui se déplace. L’humour ne rend donc pas la réalité moins réelle : il empêche qu’elle occupe toute la place dans le rapport du sujet à lui-même. Il peut ainsi aider à supporter ce qui demeure.",
+          "Nietzsche écrit : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I). Son Diable est « grave, méticuleux, profond, solennel » : le rire abat aussi la gravité qui se croit supérieure.",
           "III.3 — Transformer son rapport à la réalité"
         ],
         [
-          "On peut donc rire de tout sans conclure que tout est insignifiant. Le rire défait les prétentions, mais ne confond pas cette opération avec l’abolition de la valeur ou de la personne.",
+          "Chez Cioran, le sourire marque l’épuisement de toute saveur ; chez Nietzsche, le rire tue la gravité, mais Zarathoustra y voit des « inventions de convalescents » (IV). Le critère de la prétention ne sépare donc pas le rire qui détruit de celui qui guérit.",
           "III.3 — Reste : rire sans abolir ce qui compte"
         ]
       ]
@@ -231,7 +412,7 @@
           "Conclusion · réponse"
         ],
         [
-          "Il faut distinguer la puissance du rire et ses effets : il peut faire tomber une attente, une pose ou une prétention sans abolir la valeur de ce qu’il atteint. Mais il peut aussi devenir injuste lorsqu’il enferme une personne dans son défaut.",
+          "Le rire peut défaire une attente ou une prétention sans abolir la valeur de ce qu’il atteint. Il devient injuste lorsqu’il enferme une personne dans son défaut ; exterminateur lorsqu’il ne laisse plus rien avoir de saveur.",
           "Conclusion · distinction décisive"
         ],
         [
