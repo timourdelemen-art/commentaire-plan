@@ -49,9 +49,9 @@
     "III": {
       "operation": "transformation d’une composante du présupposé (rire d’une chose, c’est lui ôter sa valeur) ; critère de frontière (le tort tient au passage de la prétention à la personne) ; distinction de portée (le rire critique conserve un critère, tandis que le rire exterminateur met en cause l’ordre supposé).",
       "III1": "Le rire vise la prétention, non la valeur ; celui qui rit de soi garde la dignité (Freud, Nietzsche).",
-      "III2": "Le tort : le rire passe de la prétention à la personne ; Murau et ses sœurs le montrent, Molière nomme ce qui blesse.",
+      "III2": "Le rire peut retourner le jugement contre celui qui juge : Konrad et les moufles rendent visible la symétrie des obstinations.",
       "III3": "Reste un rire qui ne vise ni une personne ni une prétention déterminée. Nietzsche montre qu’il peut défaire l’esprit de pesanteur ; Rosset radicalise ce geste en décrivant un rire qui fait apparaître le hasard sous l’ordre supposé. Il faut distinguer le rire critique, qui conserve un critère, du rire exterminateur, dont le plaisir indique une approbation sans encore se confondre avec elle.",
-      "tests": "Cas de Thalès ; cas de Murau ; cas limite : le rire exterminateur décrit par Rosset, qui met en cause l’ordre supposé plutôt qu’une personne déterminée.",
+      "tests": "Cas de Thalès ; cas de Konrad et des moufles dans La Plâtrière ; cas limite : le rire exterminateur décrit par Rosset, qui met en cause l’ordre supposé plutôt qu’une personne déterminée.",
       "III3_operation": "distinction de portée : le rire critique défait une prétention en conservant un critère ; le rire exterminateur met en cause l’ordre et les critères eux-mêmes."
     },
     "candidats_III": [
@@ -122,16 +122,6 @@
       "fonction": "III.2 : le ridicule enferme la personne dans une image qu’elle ne veut pas endosser."
     },
     {
-      "texte": "compulsion de répétition",
-      "auteur": "Sigmund Freud",
-      "oeuvre": "Au-delà du principe de plaisir",
-      "lieu": "1920, chapitre V : « La contrainte de répétition. Obstacle au principe du plaisir »",
-      "edition": "Freud, Essais de psychanalyse, trad. S. Jankélévitch, Payot, 1968, p. 7-82 ; pagination précise du passage à vérifier dans l’édition utilisée.",
-      "verification": "Référence de l’essai et intitulé du chapitre vérifiés dans l’édition numérique UQAM ; la dissertation paraphrase le mécanisme et ne lui attribue pas de citation littérale.",
-      "regime": "référence conceptuelle, paraphrase",
-      "fonction": "III.2 : éclairer le ressassement de Murau comme tentative de maîtrise qui révèle aussi son emprise."
-    },
-    {
       "texte": "Aussi sot est celui qui rit de tout que celui qui se désole de tout",
       "auteur": "Baltasar Gracián",
       "oeuvre": "The Art of Worldly Wisdom (Oráculo manual y arte de prudencia)",
@@ -158,7 +148,8 @@
       "edition": "François Roustang, Comment faire rire un paranoïaque ?, Odile Jacob, 2010 (exemplaire numérique de la bibliothèque).",
       "regime": "paraphrase et citation brève",
       "verification": "Passage consulté dans le PDF de la bibliothèque. Roustang décrit le rire de soi comme ce qui réduit la prétention et rapporte le thérapeute qui accepte de rire de ses propres convictions. La pagination du PDF est repérée ; la pagination imprimée doit être contrôlée avant toute référence page définitive.",
-      "fonction": "III.1 : déplacer la cible du patient vers la prétention de maîtrise du thérapeute ; limite clinique explicitée, sans en faire une loi générale du rire."
+      "fonction": "III.1 : déplacer la cible du patient vers la prétention de maîtrise du thérapeute ; limite clinique explicitée, sans en faire une loi générale du rire.",
+      "texte": "réduit la prétention"
     },
     {
       "auteur": "Emil Cioran",
@@ -167,7 +158,8 @@
       "edition": "E. M. Cioran, La Chute dans le temps, Gallimard, 1964 ; exemplaire numérique présent dans la bibliothèque.",
       "regime": "paraphrase de la scène, sans citation littérale",
       "verification": "La scène de Dieu qui s'affole après la faute d'Adam est repérée dans « L'Arbre de vie » de l'exemplaire numérique de la bibliothèque. La copie actuelle la paraphrase ; si une citation directe est réintroduite, vérifier mot à mot sa formulation et sa pagination dans l'édition retenue.",
-      "fonction": "Introduction : construire le renversement comique de l'autorité créatrice prise dans les conséquences de son propre récit."
+      "fonction": "Introduction : construire le renversement comique de l'autorité créatrice prise dans les conséquences de son propre récit.",
+      "texte": "celui qui interdit la connaissance"
     },
     {
       "auteur": "Sigmund Freud",
@@ -176,7 +168,8 @@
       "edition": "Sigmund Freud, « Der Humor » (1927), texte allemand ; traduction française de travail.",
       "regime": "traduction personnelle d'un exemple, sans citation littérale française d'édition",
       "verification": "La formule allemande « Na, die Woche fängt gut an » est repérée dans le texte de 1927. La version française « La semaine commence bien ! » est une traduction personnelle ; elle ne doit pas être présentée comme une citation d'une traduction publiée.",
-      "fonction": "III.1 : montrer comment l'humour modifie le rapport du sujet à une situation qui demeure réelle, sans nier le malheur."
+      "fonction": "III.1 : montrer comment l'humour modifie le rapport du sujet à une situation qui demeure réelle, sans nier le malheur.",
+      "texte": "La semaine commence bien !"
     },
     {
       "auteur": "Thomas Bernhard",
@@ -185,7 +178,8 @@
       "edition": "Thomas Bernhard, Das Kalkwerk, Suhrkamp, 1970, pp. 140-141 ; trad. Louise Servicen, La Plâtrière, Gallimard, 1974.",
       "regime": "paraphrase, sans citation littérale",
       "verification": "Le passage allemand décrit la paire unique de moufles que l'épouse de Konrad détricote et recommence, la nécessité pour Konrad de les essayer à répétition, son aversion pour les moufles et le fait qu'il feint de les apprécier. Le texte allemand est repéré p. 140-141 ; la pagination de la traduction française Louise Servicen n'a pas été vérifiée. La copie paraphrase la scène et ne donne donc pas de citation littérale française.",
-      "fonction": "III.2 : faire apparaître la symétrie entre le tricot sans fin de l'épouse et l'étude de Konrad, elle aussi indéfiniment recommencée ; le retournement comique porte sur l'obstination du narrateur et son mensonge, non sur un diagnostic psychologique."
+      "fonction": "III.2 : faire apparaître la symétrie entre le tricot sans fin de l'épouse et l'étude de Konrad, elle aussi indéfiniment recommencée ; le retournement comique porte sur l'obstination du narrateur et son mensonge, non sur un diagnostic psychologique.",
+      "texte": "une seule paire de moufles"
     }
   ],
   "copy": [
@@ -277,7 +271,7 @@
           "Conclusion · répondre sans confondre possibilité et légitimité"
         ],
         [
-          "La scène de Cioran faisait rire de l’imprudence du Créateur ; l’exemple de Thalès montrait qu’une plaisanterie peut atteindre un sage sans détruire sa valeur. Murau rappelle au contraire que le jugement déborde parfois sa cible et devient mépris des personnes.",
+          "La scène de Cioran faisait rire de l’imprudence du Créateur ; l’exemple de Thalès montrait qu’une plaisanterie peut atteindre un sage sans détruire sa valeur. Konrad rappelle que le ridicule peut revenir vers celui qui juge lorsqu’il se croit exempt de l’obstination qu’il dénonce.",
           "Conclusion · reprendre les épreuves du raisonnement"
         ],
         [
