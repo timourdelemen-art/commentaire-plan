@@ -27,7 +27,7 @@
     "LA": "Porté à sa limite, le surplomb deviendrait incompatible avec le rire : celui qui saurait tout ne serait plus surpris par rien. Aristote distingue l’homme enjoué du bouffon qui cherche à faire rire à tout prix sans se soucier de ce qui convient (Éthique à Nicomaque, IV, 8). Shaftesbury formule une distinction voisine entre provoquer le rire à propos de n’importe quoi et discerner ce qui mérite justement d’être risible (Sensus Communis, IV, I). Rire de chaque chose ne signifie donc pas chercher du risible partout : le rire suppose un écart, et sa recherche systématique risque de l’abolir.",
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Baudelaire, Freud. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Le rire doit-il alors venir d’une place qui ne soit pas celle du tout, pour garder du comique à voir ?",
-    "B": "Le rire atteint ce qui prétend au tout, depuis le côté : le groupe rit de qui se croit au-dessus, les dieux rient du Dieu seul.",
+    "B": "Le groupe peut faire du rire une correction des conduites (Bergson), mais aussi retourner le rire contre l’ordre établi et contre ceux qui rient (Bakhtine) : le collectif ne produit donc pas un seul type de distance.",
     "FB": "II.1 pose la difficulté du rire partagé ou de la dérision ; II.2 distingue le rire de l’hostilité et examine ses effets ; II.3 met le critère à l’épreuve d’un cas précis.",
     "XB": "Un rire qui vient d’un point de vue parmi d’autres atteint ce qui prétend être le tout.",
     "YB": "Que ce rire atteigne aussi l’ensemble où celui qui rit se trouve.",
@@ -131,16 +131,6 @@
       "fonction": "II.1 : le rire est un geste social."
     },
     {
-      "texte": "détruire le sérieux des adversaires par le rire et leur rire par le sérieux",
-      "auteur": "Aristote (citant Gorgias)",
-      "oeuvre": "Rhétorique",
-      "lieu": "III, 18, 1419b",
-      "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
-      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-      "regime": "citation littérale",
-      "fonction": "II.1 : le rire comme arme contre le sérieux d’autrui."
-    },
-    {
       "texte": "Se moquer de la philosophie, c’est vraiment philosopher",
       "auteur": "Blaise Pascal",
       "oeuvre": "Pensées",
@@ -169,6 +159,16 @@
       "verification": "Le texte original définit le rire comme « Sudden Glory » et précise qu’il peut naître de la comparaison avec une chose difforme chez autrui ; la copie traduit l’expression par « gloire soudaine ».",
       "regime": "traduction personnelle de « Sudden Glory » ; paraphrase du mécanisme hobbesien",
       "fonction": "I.1 : expliquer le surplomb du rieur et la comparaison qui peut nourrir son sentiment de supériorité."
+    },
+    {
+      "texte": "rire carnavalesque collectif et ambivalent",
+      "auteur": "Mikhaïl Bakhtine",
+      "oeuvre": "L’Œuvre de François Rabelais et la culture populaire au Moyen Âge et sous la Renaissance",
+      "lieu": "Introduction, « Présentation du problème » ; développement sur le carnaval et le rire populaire",
+      "edition": "Mikhaïl Bakhtine, L’Œuvre de François Rabelais et la culture populaire au Moyen Âge et sous la Renaissance, trad. Andrée Robel, Gallimard, 1970.",
+      "verification": "La copie paraphrase la thèse, sans citation littérale : le rire carnavalesque est collectif, atteint tous les participants y compris ceux qui rient, et rabaisse les hiérarchies pour ouvrir un renouvellement. La caractérisation est recoupée avec la présentation éditoriale de MIT Press et une étude universitaire consacrée au livre.",
+      "regime": "paraphrase conceptuelle, sans citation directe",
+      "fonction": "II.1 : opposer au rire bergsonien qui corrige les écarts un rire collectif qui inclut les rieurs et renverse l’ordre établi."
     }
   ],
   "copy": [
@@ -218,8 +218,8 @@
       "II. LE RIRE ATTEINT CE QUI PRÉTEND AU TOUT DEPUIS LE CÔTÉ, PARMI D’AUTRES",
       [
         [
-          "Le dehors peut être relatif : le groupe voit comme un cas parmi d’autres celui qui prétend tout voir. Bergson écrit que « notre rire est toujours le rire d’un groupe » et qu’il est « une espèce de geste social » (Le Rire, I). Gorgias transforme cette pluralité en arme : il faut « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (Aristote, Rhétorique, III, 18). Le rire rassemble ceux qui reconnaissent un décalage, mais il peut aussi devenir une contre-attaque collective ; être plusieurs à rire ne suffit donc pas à avoir raison.",
-          "II.1 — Décentrer le rieur par le groupe"
+          "Bergson ne dit pas seulement que le rire se propage : « notre rire est toujours le rire d’un groupe ». Il suppose une complicité et sert de correction sociale : le groupe sanctionne les raideurs qui gênent la vie commune. Mais cette correction humilie, et Bergson reconnaît qu’elle ne frappe pas toujours juste. Bakhtine oppose à ce rire qui remet chacun à sa place le rire carnavalesque : la foule tourne en dérision les autorités, les hiérarchies et elle-même ; nul ne conserve la position du juge. Le groupe peut donc discipliner ses membres ou renverser l’ordre auquel ils appartiennent.",
+          "II.1 — Le groupe corrige ou renverse l’ordre commun"
         ],
         [
           "Freud montre comment le mot d’esprit permet au tiers de partager un plaisir ou une hostilité que le sujet exprimerait moins aisément seul (Le Mot d’esprit, 1905). Hazlitt souligne que le spectateur et celui qui subit une humiliation ne rient pas de la même façon : ce qui amuse l’un peut faire souffrir l’autre (« On Wit and Humour », 1819). Le groupe rend donc le rire possible et efficace ; mais il peut aussi renforcer une hostilité. Le tiers partage le plaisir sans garantir la justice du jugement.",
