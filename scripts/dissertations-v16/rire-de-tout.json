@@ -24,7 +24,7 @@
     "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
     "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
     "type_LA": "portée insuffisante",
-    "LA": "Le rire peut même atteindre ce qui fait souffrir : Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2). Mais le prince Hal remarque que si toute l’année était fête, le plaisir deviendrait aussi fastidieux que le travail (Shakespeare, Henri IV, I, 2). Le rire peut déplacer la peine ; il dépend pourtant d’un contraste et s’émousse si la dérision devient une habitude uniforme.",
+    "LA": "Le rire peut même atteindre ce qui fait souffrir : Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2). Le prince Hal remarque que si toute l’année était fête, le plaisir deviendrait aussi fastidieux que le travail (Shakespeare, Henri IV, I, 2) ; Gracián formule le même avertissement : « Aussi sot est celui qui rit de tout que celui qui se désole de tout » (Oráculo manual, § 209, 1647 ; traduction personnelle). Le rire peut déplacer la peine, mais la dérision uniforme abolit le contraste et le discernement dont elle dépend.",
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
     "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
@@ -111,13 +111,13 @@
       "fonction": "III.3 : ce qui manque à celui qui n’a plus que le sourire exterminateur."
     },
     {
-      "texte": "Ce n’est pas par la colère, mais par le rire que l’on tue",
+      "texte": "celui qui gravit les plus hautes montagnes rit de toutes les tragédies et de tous les sérieux tragiques",
       "auteur": "Friedrich Nietzsche",
       "oeuvre": "Ainsi parlait Zarathoustra",
       "lieu": "Partie I, « De la lecture et de l’écriture »",
       "edition": "Nietzsche, Ainsi parlait Zarathoustra, trad. Henri Albert, édition numérique Bibebook.",
-      "verification": "Le texte allemand donne : « Wer auf den höchsten Bergen steigt, der lacht über alle Trauer-Spiele und Trauer-Ernste. » La copie en propose une traduction personnelle ; le passage est bien situé dans « De la lecture et de l’écriture ».",
-      "regime": "citation directe",
+      "verification": "La copie paraphrase le passage allemand « Wer auf den höchsten Bergen steigt, der lacht über alle Trauer-Spiele und Trauer-Ernste ». La formule française « Ce n’est pas par la colère, mais par le rire que l’on tue » appartient à un autre passage de la quatrième partie et n’est pas citée dans cette copie.",
+      "regime": "paraphrase conceptuelle du texte allemand, sans citation directe",
       "fonction": "Montrer que le rire abat l’esprit de pesanteur, non par la colère mais par le rire."
     },
     {
