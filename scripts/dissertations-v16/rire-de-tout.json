@@ -19,7 +19,7 @@
       "e": "Reste le rire sans colère qui ne vise aucune personne et qui tue pourtant ; le critère ne le départage pas."
     },
     "A": "On peut rire de tout : rien n’arrête le rire, qui naît d’un écart sans objet nommé, et même les gardiens ne l’arrêtent pas.",
-    "FA": "I.1 établit la force du rire ou la formation de l’écart ; I.2 précise le mécanisme qui rend une chose risible ; I.3 éprouve la limite interne de cette première réponse.",
+    "FA": "Effet et mécanisme (III.3). I.1 part des effets du rire sur l’âme chez Platon et de l’imitation des affects chez Spinoza : il établit comment un rire se communique avant tout jugement réfléchi. I.2 change de question : Kant décrit la chute soudaine d’une attente ; Freud analyse la condensation de deux significations dans le mot d’esprit. Ces deux analyses expliquent des mécanismes distincts, non une même formule vague de « décalage ». I.3 éprouve l’extension de la thèse : Figaro montre que le rire peut répondre à la peine ; Shakespeare teste la dérision permanente par la répétition de la fête ; Gracián refuse symétriquement le rire de tout et le chagrin de tout. L’argument établit que l’objet n’interdit pas en lui-même le rire, mais que son usage uniforme détruit le contraste qui le rend possible.",
     "XA": "Aucun objet n’échappe par lui-même au rire.",
     "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
     "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
@@ -28,7 +28,7 @@
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
     "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
-    "FB": "II.1 pose la difficulté du rire partagé ou de la dérision ; II.2 distingue le rire de l’hostilité et examine ses effets ; II.3 met le critère à l’épreuve d’un cas précis.",
+    "FB": "Distinction des effets et examen d’un cas (III.3). II.1 part de l’analyse aristotélicienne de la raillerie comme insulte, puis Molière précise son effet social : être rendu ridicule fixe quelqu’un dans une image qu’il ne veut pas endosser. II.2 sépare chez Spinoza la dérision hostile du rire comme joie, puis Rabelais sert de contre-exemple à l’assimilation de tout rire à l’hostilité. II.3 éprouve le critère sur Thalès : le rire vise la disproportion entre ambition céleste et inattention au sol ; Shaftesbury fournit la règle de discernement des prétentions. La conclusion ne porte donc pas sur le seul plaisir du rieur, mais sur la cible effectivement atteinte.",
     "XB": "Rire d’une chose qui compte, c’est l’insulter ; on s’interdit de l’insulter.",
     "YB": "Que cette règle laisse au rire sa liberté sans condamner Thalès.",
     "ZB": "FB applique la loi jusqu’au bout : Socrate approuve la plaisanterie sur Thalès ; le sage a besoin de rire de lui.",
@@ -179,15 +179,15 @@
       [
         [
           "Le rire ne commence pas toujours par un jugement : il peut nous saisir et se communiquer. Dans la République, Platon redoute que les gardiens s’abandonnent à un rire violent, dont l’effet sur l’âme sera lui-même violent (III, 388e). Spinoza permet de comprendre cette contagion : l’image d’un être semblable affecté nous affecte à notre tour (Éthique, III, 27). Le rire possède donc une force avant même que nous ayons décidé s’il convient de rire.",
-          "I.1 — Le rire s’impose et se communique"
+          "I.1 — Établir la contagion du rire par ses effets sur l’âme"
         ],
         [
           "Cette force ne suffit pas à expliquer pourquoi des situations si différentes font rire. Kant situe le comique dans l’effondrement soudain d’une attente (Critique de la faculté de juger, § 54). Freud montre qu’un mot comme « famillionnaire » condense deux significations qui se contredisent : la familiarité affichée et l’inégalité qui la dément (Le Mot d’esprit, 1905). Dans les deux cas, le rire naît d’un écart qui défait l’interprétation en cours.",
-          "I.2 — Comprendre ce qui rend une chose risible"
+          "I.2 — Distinguer la chute d’attente et la condensation du mot d’esprit"
         ],
         [
           "Le rire peut même atteindre ce qui fait souffrir : Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2). Le prince Hal remarque que si toute l’année était fête, le plaisir deviendrait aussi fastidieux que le travail (Shakespeare, Henri IV, I, 2) ; Gracián formule le même avertissement : « Aussi sot est celui qui rit de tout que celui qui se désole de tout » (Oráculo manual, § 209, 1647 ; traduction personnelle). Le rire peut déplacer la peine, mais la dérision uniforme abolit le contraste et le discernement dont elle dépend.",
-          "I.3 — Étendre la possibilité et en éprouver la limite"
+          "I.3 — Éprouver la dérision permanente par le contraste qu’elle détruit"
         ],
         [
           "Mais si le rire peut blesser sans être nécessairement hostile, comment distinguer la critique juste de la réduction d’une personne à son défaut ?",
@@ -200,15 +200,15 @@
       [
         [
           "La raillerie n’est pas un geste neutre. Aristote la décrit comme une forme d’insulte (Éthique à Nicomaque, IV, 8) ; Molière observe que l’on supporte plus aisément le reproche que la raillerie : « On veut bien être méchant ; mais on ne veut point être ridicule » (Préface du Tartuffe, 1669). Le rire peut donc blesser lorsqu’il fixe quelqu’un dans une image dégradante.",
-          "II.1 — Comprendre pourquoi la raillerie peut blesser"
+          "II.1 — Déterminer comment le ridicule fixe une personne dans son défaut"
         ],
         [
           "Mais cette règle confondrait rire et moquerie si elle les déclarait identiques. Spinoza distingue la dérision, liée à la haine, du rire et du badinage, qui sont une joie lorsqu’ils ne sont pas excessifs (Éthique, IV, 45, scolie du corollaire 2). Rabelais célèbre cette joie contre le sérieux qui enferme : « Mieulx est de ris que de larmes escrire » (Gargantua, « Aux lecteurs »). Le plaisir de rire n’est donc pas en lui-même une hostilité ; il ne garantit pas non plus que ses effets soient innocents.",
-          "II.2 — Distinguer la joie de l’hostilité"
+          "II.2 — Séparer la joie du rire de l’hostilité de la dérision"
         ],
         [
           "Quand Thalès tombe dans un puits en regardant les astres, la servante thrace rit ; Socrate juge sa plaisanterie « parfaitement dans la note et bien tournée » (Théétète, 174a-b). Shaftesbury distingue le goût de faire rire à tout prix du discernement de ce qui mérite d’être raillé (Sensus Communis, IV, I). La cible n’est pas le désir de connaître, mais la prétention à s’élever si haut qu’on oublie le sol. Le rire est juste s’il dévoile cette disproportion sans réduire le sage à son défaut.",
-          "II.3 — Distinguer la personne de sa prétention"
+          "II.3 — Tester le discernement sur la chute de Thalès"
         ],
         [
           "Si le rire doit viser une prétention plutôt qu’une personne, ce critère suffit-il encore lorsque le rire semble détruire toute valeur ?",
@@ -221,15 +221,15 @@
       [
         [
           "Le rire peut déplacer le regard sans nier le réel. Dans L’Humour (1927), Freud décrit le sujet qui prend de la distance à l’égard de son propre malheur ; le condamné conduit au gibet un lundi peut ainsi lancer : « La semaine commence bien ! » (traduction personnelle). Nietzsche écrit que celui qui gravit les plus hautes montagnes rit de toutes les tragédies et de tous les sérieux tragiques (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture ») : la hauteur véritable suppose de ne pas s’excepter du regard qui démasque les prétentions humaines.",
-          "III.1 — Déplacer le regard sans s’excepter"
+          "III.1 — Déplacer le rapport au malheur sans s’en excepter"
         ],
         [
           "Dans Extinction, Murau revient sans cesse sur les pulls tricotés par ses sœurs : il répète défauts, essayages et obligation familiale de les admirer, en grossissant chaque fois son grief. Freud nomme compulsion de répétition le fait de rejouer ce qu’on n’a pas réussi à maîtriser lorsqu’on l’a subi (Au-delà du principe de plaisir, 1920, chap. V). Sans diagnostiquer Murau, le rapprochement éclaire le ressassement : son récit transforme l’irritation en matière comique, mais le montre prisonnier de ce qu’il dénonce. À force de vouloir rendre ses sœurs ridicules, il rend visible sa propre démesure.",
-          "III.2 — Distinguer le défaut de la personne"
+          "III.2 — Faire revenir le ressassement contre celui qui juge"
         ],
         [
           "Reste un rire qui ne vise ni une personne ni une prétention déterminée. Dans « De la lecture et de l’écriture » (Ainsi parlait Zarathoustra, I), Nietzsche écrit : « Ce n’est pas par la colère, mais par le rire que l’on tue », avant de nommer ce qu’il faut tuer : « l’esprit de pesanteur ». Le rire ne supprime donc pas une personne ; il défait le sérieux qui se présente comme une nécessité. Mais Rosset radicalise la question dans « Pratique du pire » (Logique du pire, p. 473-475 et 479-480) : le rire exterminateur ne corrige pas une illusion au nom d’une vérité plus solide ; il fait apparaître le hasard sous l’ordre que nous avions cru reconnaître. Le plaisir du rire en est l’indice, non encore l’approbation tragique elle-même. Ce rire ne se contente donc pas de démasquer une prétention : il met en cause le cadre même qui permettait de décider ce qui méritait d’être épargné.",
-          "III.3 — Le reste : distinguer le rire qui démasque une prétention de celui qui défait notre idée d’un ordre"
+          "III.3 — Le reste : distinguer la critique d’une prétention de la destruction de tout critère"
         ]
       ]
     ],
