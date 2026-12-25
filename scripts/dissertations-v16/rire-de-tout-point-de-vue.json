@@ -24,7 +24,7 @@
     "YA": "Que ce dehors existe aussi pour l’ensemble.",
     "ZA": "FA ne dit pas ce qu’il reste à voir depuis l’ensemble ; or pour Celui qui sait tout, le comique n’est pas (Baudelaire) et une tolérance totale supprime le rire (Cioran).",
     "type_LA": "portée insuffisante",
-    "LA": "Porté à sa limite, le surplomb deviendrait incompatible avec le rire : celui qui saurait tout ne serait plus surpris par rien. Aristote distingue l’homme enjoué du bouffon qui cherche à faire rire à tout prix sans se soucier de ce qui convient (Éthique à Nicomaque, IV, 8). Shaftesbury formule une distinction voisine entre provoquer le rire à propos de n’importe quoi et discerner ce qui mérite justement d’être risible (Sensus Communis, IV, I). Rire de chaque chose ne signifie donc pas chercher du risible partout : le rire suppose un écart, et sa recherche systématique risque de l’abolir.",
+    "LA": "Mais cette surprise suppose-t-elle que le rieur conserve une position de surplomb ? Aristote ne définit pas l’homme enjoué par sa supériorité : il le distingue du bouffon par son discernement dans l’usage de la plaisanterie. Le bouffon cherche le rire à tout prix, même lorsque le propos devient inconvenant ou blessant ; l’homme enjoué sait plaisanter sans perdre de vue ce qui convient à la situation (Éthique à Nicomaque, IV, 8). Shaftesbury déplace la question du tact vers l’examen critique : il ne s’agit pas de tirer un rire de n’importe quoi, mais de soumettre les prétentions au test du ridicule pour voir lesquelles ne résistent pas à l’examen (Sensus Communis, IV, I). Les deux auteurs ne disent donc pas que le rire disparaît dès qu’on cherche partout à rire. Ils distinguent plutôt le rire automatique, indifférent à sa cible et à ses effets, du rire qui sait ce qu’il met à l’épreuve. La question n’est plus seulement d’où l’on rit, mais ce que notre rire permet de discerner.",
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Baudelaire, Freud. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Le rire doit-il alors venir d’une place qui ne soit pas celle du tout, pour garder du comique à voir ?",
     "B": "Le groupe peut faire du rire une correction des conduites (Bergson), mais aussi retourner le rire contre l’ordre établi et contre ceux qui rient (Bakhtine) : le collectif ne produit donc pas un seul type de distance.",
@@ -50,7 +50,8 @@
       "operation": "Déplacement du présupposé (le dehors du rire peut être dans celui qui rit) ; duplication (moi et surmoi) ; retournement du jugement (accepter d’être ri) ; critère de portée (distinguer la destruction d’une cible au nom d’un principe de l’anéantissement sans critère).",
       "III1": "Le dehors est dans celui qui rit : le moi se regarde depuis le surmoi et relativise sa propre importance (Freud, L’Humour).",
       "III2": "Se compter dans l’ensemble : Socrate approuve la servante, Pascal fait de la moquerie envers la philosophie une manière de philosopher.",
-      "tests": "Cas de Thalès ; cas du tiers chez Freud ; cas limite de Nietzsche : tuer l’esprit de pesanteur et la prétention à l’unicité divine ; distinction de Rosset entre rire qui détruit au nom d’un principe et rire exterminateur sans justification ; suppression de III.1 (le critère de III.2 perd son dehors) ; suppression de III.2 (III.3 perd son critère)."
+      "tests": "Cas de Thalès ; cas du tiers chez Freud ; cas limite de Nietzsche : tuer l’esprit de pesanteur et la prétention à l’unicité divine ; distinction de Rosset entre rire qui détruit au nom d’un principe et rire exterminateur sans justification ; suppression de III.1 (le critère de III.2 perd son dehors) ; suppression de III.2 (III.3 perd son critère).",
+      "III3": "Reste : l’autodérision ne suffit pas ; il faut juger ce que le rire détruit et au nom de quoi. La distinction de Rosset permet de séparer la critique d’une prétention de l’anéantissement sans critère."
     },
     "candidats_III": [
       {
@@ -259,7 +260,7 @@
         ],
         [
           "Se compter parmi les êtres risibles ne suffit pourtant pas à rendre le rire juste : il faut encore savoir ce qu’il détruit. Dans « De la lecture et de l’écriture » (Ainsi parlait Zarathoustra, I), Nietzsche écrit : « Ce n’est pas par la colère, mais par le rire que l’on tue », avant d’appeler à tuer « l’esprit de pesanteur ». Il ne s’agit pas de supprimer une personne, mais de défaire le sérieux qui alourdit l’existence et interdit la danse. Dans « Le Réveil » (IV), les anciens dieux meurent de rire lorsqu’un dieu jaloux prétend être le seul : le rire atteint alors la prétention à l’exclusivité divine. Mais toute destruction n’est pas libératrice. Dans Logique du pire (p. 474-475 et 478-480), Clément Rosset distingue le rire qui attaque une cible déterminée au nom d’un principe — faire apparaître le grotesque au nom du raisonnable — du rire exterminateur, qui détruit sans justification et n’épargne aucun critère. Le premier démasque une prétention ; le second risque d’emporter jusqu’à ce qui permettrait de juger cette destruction. Se compter parmi ceux dont on rit ne suffit donc pas : il faut encore pouvoir répondre de ce que le rire détruit et de ce qu’il laisse debout.",
-          "III.3 — Distinguer la destruction qui libère de celle qui abolit tout critère"
+          "III.3 Le reste : distinguer la destruction qui libère de celle qui abolit tout critère"
         ]
       ]
     ],
