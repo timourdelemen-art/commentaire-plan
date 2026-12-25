@@ -29,6 +29,12 @@ Dans `rire-de-tout-point-de-vue.json`, la notice de Hobbes enregistrait une form
 
 Le test navigateur de huit pages attendait encore 16 paragraphes pour six commentaires, alors que chacun en contient 13 : introduction, neuf sous-parties, deux transitions et conclusion. Les huit pages contrôlées ont maintenant des attentes cohérentes avec leur structure réelle (13 paragraphes chacune). Les nombres de fonctions restent inchangés (39 à 48 selon la page) ; pour Rimbaud, les 36 vers du poème et les trois onglets restent contrôlés. Aucune copie ni aucun poème n'a été modifié.
 
+## Améliorations éditoriales ajoutées après le premier contrôle
+
+- La sous-partie II.1 de la copie « Trois points de vue » distingue désormais deux fonctions collectives du rire : chez Bergson, une correction sociale qui peut humilier sans être juste ; chez Bakhtine, le rire carnavalesque qui vise aussi les rieurs et renverse les hiérarchies. La notice Bakhtine est une paraphrase, non une citation littérale.
+- Dans les trois copies, la formule de Cioran sur le « sourire exterminateur » est immédiatement expliquée par la perte de la « passion de la saveur » : le rire ne vise pas nécessairement une victime, il peut accompagner l’épuisement du goût même du monde.
+- Dans la copie « Universalité du rire », les étiquettes « rire long » et « rire court » ont été retirées. La distinction de Rosset est exposée directement : l’ironie dénonce au nom de principes qui subsistent ; l’humour peut détruire sans proposer de valeur de remplacement. Cette reformulation a été contrôlée dans l’exemplaire numérique de *Logique du pire*, p. 174-175.
+
 ## Publication
 
 Ce rapport constate l'audit éditorial et les corrections ci-dessus. Il ne déclare pas les contrôles CI réussis ni la mise en production accomplie : ces deux points doivent être confirmés par les workflows et le déploiement Netlify de cette branche, puis par la vérification des pages publiques.
