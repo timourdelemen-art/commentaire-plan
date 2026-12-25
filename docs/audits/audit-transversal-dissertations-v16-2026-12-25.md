@@ -109,3 +109,15 @@ L'exemplaire de *Le monde sensible et le monde de l’expression. Cours au Coll�
 
 Les trois ajouts sont désormais rattachés à des passages consultables dans la bibliothèque. Les deux premiers sont des paraphrases explicitement signalées ; le troisième est un fragment cité mot pour mot. Les limites d'inférence sont indiquées afin que les auteurs n'aient pas à porter une conclusion plus large que leurs textes.
 
+## Addendum — révision de l'argument sur l'éternité dans « Comment être heureux, si rien ne dure ? » (26 décembre 2026)
+
+La relecture de III.2 a révélé un risque de glissement : la référence à Spinoza (Éthique, V, 23, scolie) pouvait être comprise comme un renfort direct à l'idée que les joies temporelles demeurent ou deviennent éternelles. Ce n'est pas ce que le passage établit.
+
+La copie a donc été révisée pour distinguer explicitement deux plans :
+- Nietzsche (§ 341 du *Gai Savoir*) fournit une épreuve existentielle : pourrais-je vouloir de nouveau cette vie, dans son ensemble ?
+- Spinoza ne promet pas la conservation indéfinie des moments ; il distingue l'éternité de toute durée, même prolongée sans fin.
+
+La référence à Spinoza joue désormais le rôle d'une limite conceptuelle, non d'une preuve de la thèse nietzschéenne. Le paragraphe précise aussi que l'épreuve de l'éternel retour ne rend pas toute souffrance acceptable : vouloir revivre une joie ne signifie pas vouloir à nouveau la mort d'un proche. La copie évite ainsi de transformer une exigence philosophique en consolation morale.
+
+**Modification enregistrée :** `scripts/dissertations-v16/2024-an-rien-dure.json`. Cette correction porte sur la fonction argumentative des références et la portée de l'inférence, pas seulement sur le style.
+
