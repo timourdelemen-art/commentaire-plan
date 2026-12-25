@@ -131,3 +131,18 @@ La sous-partie III.3 de `rire-de-tout-point-de-vue.json` a été réécrite apr�
 La notice de Nietzsche a été corrigée et une notice de Rosset ajoutée. Le total de références de cette copie passe de huit à neuf. Le passage de Cioran a été retiré de cette sous-partie : son « sourire » et la « passion de la saveur » ne suffisaient pas à soutenir une théorie du rire. Cette suppression ne tranche pas la valeur de Cioran ailleurs ; elle évite seulement de lui faire jouer ici un rôle démonstratif qu’on ne peut établir à partir du passage mobilisé.
 
 Cette modification est enregistrée sur la branche de la PR 395 ; elle n’est ni fusionnée ni publiée. Les contrôles doivent être relancés sur le nouveau commit.
+
+
+## Addendum — I.2 et I.3 de « D’où rit-on ? » : rendre les opérations lisibles
+
+Les deux paragraphes ont été réécrits dans `rire-de-tout-point-de-vue.json`. Le défaut n'était pas seulement stylistique : les références étaient juxtaposées sans que le lecteur voie assez nettement le déplacement accompli par chacune.
+
+- **I.2 — Spinoza : distinction affective.** La dérision est rapportée à la haine et au mépris ; le rire et le badinage modérés à la joie. La conséquence est limitée : rire dirigé vers quelqu'un ne signifie pas automatiquement hostilité.
+- **I.2 — Schopenhauer : déplacement du lieu du comique.** Le décalage n'est plus nécessairement situé dans une victime ou dans son défaut, mais dans la discordance soudaine entre l'intuition et le concept abstrait sous lequel nous avions rangé ce que nous percevons. Le sujet du rire peut ainsi découvrir l'insuffisance de son propre classement.
+- **I.3 — Aristote : distinction des usages.** L'homme enjoué et le bouffon ne se distinguent pas par leur degré de supériorité, mais par la mesure et la convenance de leurs plaisanteries. Le bouffon cherche le rire sans égard suffisant à la situation.
+- **I.3 — Shaftesbury : déplacement du tact vers l'épreuve critique.** Le ridicule ne sert pas seulement à amuser ; il peut éprouver une prétention et révéler si elle résiste à l'examen.
+- **Correction logique :** l'ancienne conclusion (« celui qui saurait tout ne serait plus surpris » ; « la recherche systématique du risible risque d'abolir l'écart ») allait au-delà de ce que ces références établissent. Elle a été retirée. Aristote et Shaftesbury ne démontrent pas que la recherche du rire abolit nécessairement la surprise.
+
+Les titres des deux sous-parties ont été remplacés afin d'annoncer l'opération réellement accomplie : « Déplacer le comique de la cible vers notre manière de comprendre » ; « Distinguer le rire automatique du rire qui met à l'épreuve ».
+
+La révision est enregistrée sur la branche de la PR 395 ; elle n'est pas fusionnée ni publiée.
