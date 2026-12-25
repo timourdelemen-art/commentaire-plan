@@ -147,3 +147,17 @@ La notice de source a été complétée pour Roustang, dont le passage de l'avan
 
 La notice de la copie indique désormais explicitement que la page française du passage des pulls n'a pas été vérifiée et qu'aucune citation littérale ni pagination ne doit être ajoutée avant consultation de l'édition primaire. Le passage hospitalier du *Neveu de Wittgenstein* reste également une paraphrase dont la pagination française est à contrôler. Les trois scènes ne doivent pas être fusionnées sous l'étiquette générale de « répétition » : chacune a son mécanisme et son effet propres.
 
+## Addendum — rectification historique de l'exemple de L'Aquila (26 décembre 2026)
+
+La relecture de *Peut-on parler sans savoir ?* a conduit à préciser l'exemple d'ouverture. La formulation précédente (« les experts sont condamnés, puis acquittés en appel, sauf celui qui avait rassuré la ville ») était trop sommaire : elle pouvait laisser croire que les sept personnes étaient des scientifiques et omettait l'issue définitive de la procédure.
+
+La copie distingue maintenant :
+- la réunion de la Commission nationale italienne des grands risques, le 31 mars 2009, après plusieurs semaines de secousses ;
+- le séisme du 6 avril 2009 et ses 309 morts ;
+- la condamnation en première instance des sept personnes mises en cause ;
+- l'acquittement en appel des six scientifiques, tandis que Bernardo De Bernardinis, responsable de la communication à la Protection civile, voit sa condamnation réduite à deux ans ; cette condamnation est confirmée par la Cour de cassation le 20 novembre 2015.
+
+Le point philosophique est également rectifié : le procès ne portait pas sur l'incapacité de prédire exactement la date d'un séisme, mais sur l'évaluation du risque et sa communication. La scène ne doit donc pas servir à condamner l'ignorance scientifique ; elle met à l'épreuve la différence entre annoncer une incertitude et rassurer comme si le risque était écarté.
+
+**Sources de contrôle :** OCDE, *Scientific Advice for Policy Making* (2015), encadré « The L'Aquila Case », pp. 27-28 ; *Nature Geoscience*, « Communication at risk » (31 janvier 2013) ; David Alexander, « Reflections on the L’Aquila trial and the social dimensions of disaster risk », *Disaster Prevention and Management*, 28/4 (2019). Ces sources sont consignées dans `source_checks` de la copie.
+
