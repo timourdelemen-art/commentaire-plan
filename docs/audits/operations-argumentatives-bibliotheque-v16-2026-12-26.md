@@ -150,3 +150,8 @@ Cette vérification ajoute une intégration effective d'Angenot à la copie sur 
 - **Opération :** éprouver une expérience de pensée en examinant le modèle de machine qu'elle présuppose ; distinguer la critique d'un modèle déterminé de la réfutation de toute pensée artificielle.
 - **Modification :** ajout dans II.3 de *Une machine peut-elle penser ?*. La copie ne conclut pas que Yuk Hui réfute Searle : elle borne la portée de l'objection et maintient la différence entre calcul, compréhension et conscience.
 - **Limite :** il s'agit d'une lecture philosophique contemporaine de Searle et Turing, non d'une preuve empirique que les machines actuelles comprennent.
+
+
+## Contrôle automatisé des notices de citation sur les neuf copies autonomes
+
+Après les intégrations d'Angenot et de Yuk Hui, une vérification complémentaire a été effectuée sur les neuf JSON autonomes publiés par le générateur : chaque entrée de `citations[].texte` est retrouvée dans le texte de la copie correspondante. Aucun champ de citation manquant n'a été détecté dans ce contrôle. Les deux nouvelles notices sont qualifiées explicitement de **paraphrases**, et non de citations littérales ; leur formulation correspond désormais au passage effectivement présent dans le paragraphe. Ce contrôle vérifie la cohérence mécanique entre notice et copie, pas à lui seul l'exactitude historique ou philologique de chaque référence.
