@@ -141,3 +141,12 @@ La lecture du chapitre « Du terrorisme en philosophie » confirme une distincti
 ### Portée de cette passe
 
 Cette vérification ajoute une intégration effective d'Angenot à la copie sur la parole, et confirme le statut et les limites de citations déjà présentes chez Merleau-Ponty, Roustang et Gombrowicz. Elle ne constitue pas encore une vérification exhaustive des six autres dissertations autonomes, ni des textes de Bernhard et Queneau dont les fichiers n'ont pas été retrouvés dans les résultats consultables. Ces absences de résultat ne prouvent pas que les ouvrages ne figurent nulle part dans la bibliothèque.
+
+
+### Yuk Hui, *Kant Machine: Critical Philosophy after AI* (2026)
+
+- **Passage contrôlé :** chapitre 1, pp. 40-41 de l'édition Bloomsbury Academic.
+- **Résultat :** Yuk Hui soutient que la chambre chinoise de Searle conserve une représentation linéaire et mécanique de la machine, et rappelle la réponse de Turing : attribuer une pensée seulement à un être dont on pourrait éprouver soi-même l'expérience risque de conduire au solipsisme.
+- **Opération :** éprouver une expérience de pensée en examinant le modèle de machine qu'elle présuppose ; distinguer la critique d'un modèle déterminé de la réfutation de toute pensée artificielle.
+- **Modification :** ajout dans II.3 de *Une machine peut-elle penser ?*. La copie ne conclut pas que Yuk Hui réfute Searle : elle borne la portée de l'objection et maintient la différence entre calcul, compréhension et conscience.
+- **Limite :** il s'agit d'une lecture philosophique contemporaine de Searle et Turing, non d'une preuve empirique que les machines actuelles comprennent.
