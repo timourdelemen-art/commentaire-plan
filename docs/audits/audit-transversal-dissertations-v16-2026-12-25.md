@@ -127,3 +127,23 @@ Le contrôle navigateur de la tentative GitHub Actions `51862372658` n'a pas éc
 
 Le test a été corrigé pour attendre 29 fiches et tenir compte du nouveau total dans le contrôle de recherche. Il s'agit d'une mise à jour de l'attendu du test, pas d'une suppression de contrôle. **Cette correction doit encore être confirmée par une nouvelle exécution complète de la CI** : le succès n'est pas revendiqué tant que GitHub Actions n'a pas rendu son résultat.
 
+## Addendum — contrôle des répétitions et séparation des sources de Bernhard (26 décembre 2026)
+
+### « Une machine peut-elle penser ? »
+
+La relecture intégrale a repéré une répétition réelle dans II : le paragraphe d'analyse du *Sophiste* était reproduit presque mot pour mot dans le paragraphe suivant, auquel était accolée l'objection de Yuk Hui. La correction distingue désormais trois gestes :
+- Platon : proposer le modèle d'une pensée qui se reprend dans un dialogue intérieur, sans en faire la preuve que les machines en seraient incapables ;
+- Turing : rappeler la difficulté d'accéder à la pensée d'autrui et demander pourquoi on appliquerait aux machines un critère d'accès intérieur qu'on ne peut satisfaire pour les autres humains ;
+- Yuk Hui : demander si le modèle linéaire et mécanique de machine présupposé par la chambre chinoise épuise les formes possibles d'organisation artificielle.
+
+La répétition a été supprimée, le titre de II a été ajusté à son véritable objet (« Comprendre, ce n'est pas seulement manipuler des signes »), et la notice de Turing précise maintenant ses deux fonctions. L'objection de Hui demeure une limite de portée, non une démonstration de compréhension artificielle.
+
+### « Peut-on rire de tout ? » : deux scènes de Bernhard à ne pas confondre
+
+La notice de source a été complétée pour Roustang, dont le passage de l'avant-propos est effectivement mobilisé en III.1. Pour Bernhard, il faut distinguer :
+- dans *Extinction*, le ressassement de Murau autour des pulls tricotés par ses sœurs, utilisé en III.2 pour montrer comment le grief se retourne contre celui qui le répète ;
+- dans le même roman, le passage distinct sur l'« art de l'exagération » et le rire de Gambetti (repères p. 385-386), qui n'est pas le passage des pulls ;
+- dans *Le Neveu de Wittgenstein*, la scène hospitalière de la bouteille urinale, qui constitue encore un autre ressort comique.
+
+La notice de la copie indique désormais explicitement que la page française du passage des pulls n'a pas été vérifiée et qu'aucune citation littérale ni pagination ne doit être ajoutée avant consultation de l'édition primaire. Le passage hospitalier du *Neveu de Wittgenstein* reste également une paraphrase dont la pagination française est à contrôler. Les trois scènes ne doivent pas être fusionnées sous l'étiquette générale de « répétition » : chacune a son mécanisme et son effet propres.
+
