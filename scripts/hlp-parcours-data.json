@@ -1461,145 +1461,145 @@
               "La pitié est naturelle, mais l’inattention ou l’habitude de la cruauté peut empêcher son développement."
             ],
             [
-              "Analysez en trois phrases le rapport entre exercice, attention et souffrance d’autrui.",
-              "L’exercice ne se réduit pas à apprendre une définition.",
-              "Éduquer rend la souffrance perceptible et entretient la possibilité d’y répondre ; la disposition doit devenir une attention réelle."
+              "Expliquez en trois phrases le rapport entre la pitié naturelle et l’apprentissage.",
+              "Le texte distingue l’apparition d’une disposition et la capacité à la reconnaître.",
+              "Condorcet affirme que la pitié apparaît avec la représentation d’un individu ; l’éducation apprend à l’apercevoir, à la reconnaître et à la distinguer."
             ],
             [
-              "Expliquez en trois phrases le passage de la morale à la politique.",
-              "Repérez les conséquences de la férocité pour la liberté.",
-              "L’insensibilité peut rendre acceptables l’oppression et des lois inégales ; former la pitié soutient donc les conditions d’une vie commune juste."
+              "Expliquez en trois phrases le rôle de l’exemple des animaux.",
+              "Suivez le lien entre le principe commun de la pitié et l’habitude de voir souffrir.",
+              "Condorcet soutient que l’indifférence habituelle envers la souffrance animale affaiblit aussi la sensibilité envers les hommes."
             ],
             [
               "Ordonnez les raisons en deux ou trois étapes. Justifiez leur lien en une phrase.",
-              "Distinguez la fragilité de la disposition, son effet moral et son enjeu collectif.",
-              "La nécessité de l’exercice se comprend par le risque de perte et par ce que cette perte rend possible."
+              "Distinguez le fondement sensible, la conséquence morale et l’enjeu politique.",
+              "La nécessité de l’exercice se comprend par la fragilité de la pitié, puis par les effets de sa perte sur la moralité et la liberté."
             ],
             [
-              "Rédigez un paragraphe de six à dix phrases qui explique une raison de l’exercice.",
-              "Ne confondez pas émotion, règle morale et soumission. Le nombre de phrases est un repère pour cet entraînement, pas une règle de l’épreuve.",
-              "Le paragraphe doit expliquer ce que la pitié apporte à la conduite et pourquoi son développement demande une formation."
+              "Rédigez un paragraphe de six à dix phrases qui explique le passage de la sensibilité à la moralité.",
+              "Ne présentez pas le mécanisme psychologique comme une expérience démontrée ; expliquez pourquoi Condorcet en tire une exigence éducative.",
+              "Le paragraphe relie la pitié comme disposition fragile à la moralité comme conduite qui ne se réduit pas au calcul d’intérêt."
             ]
           ],
           "criteria": [
-            "Je réponds à « pourquoi faut-il » avec les raisons du texte.",
-            "Je distingue disposition naturelle et développement assuré.",
-            "Je relie formation sensible, jugement moral et liberté politique."
+            "Je reconstruis le lien entre pitié, moralité et liberté politique.",
+            "J’explique le rôle de l’habitude et l’exemple de la souffrance animale.",
+            "Je distingue la thèse psychologique avancée par Condorcet et la conclusion normative qu’il en tire."
           ],
           "model": [
             {
               "sentences": [
                 {
-                  "text": "Il faut exercer les enfants à la pitié parce qu’une disposition naturelle à partager la souffrance d’autrui peut s’affaiblir si elle n’est pas entretenue.",
-                  "function": "Répondre par la fragilité d’une disposition naturelle qui doit être entretenue."
+                  "text": "Il faut exercer les enfants à la pitié parce que Condorcet la tient pour une disposition naturelle, mais fragile, dont dépendent la moralité et la liberté commune.",
+                  "function": "Répondre en réunissant le caractère naturel de la pitié, sa fragilité et ses enjeux."
                 },
                 {
-                  "text": "Pour Condorcet, cette fragilité engage davantage qu’une qualité affective : la perte de la pitié menace la conduite morale et rend plus acceptable l’oppression.",
-                  "function": "Élargir la raison de l’exercice à ses conséquences morales et politiques."
+                  "text": "L’éducation ne crée donc pas ce sentiment à partir de rien : elle doit l’entretenir et empêcher les habitudes de l’étouffer.",
+                  "function": "Préciser le sens de l’exercice demandé."
                 },
                 {
-                  "text": "L’exercice protège ainsi une ressource de la justice.",
-                  "function": "Dégager la fin commune de ces raisons : soutenir la justice."
+                  "text": "Le raisonnement va de la formation d’une sensibilité à ses conséquences morales, puis politiques.",
+                  "function": "Annoncer la progression de l’argument."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "Le texte présente la pitié comme une capacité sensible : la souffrance d’un autre peut nous affecter.",
-                  "function": "Expliquer la pitié comme capacité d’être affecté par la souffrance d’autrui."
+                  "text": "Condorcet présente d’abord la pitié pour les hommes et les animaux parmi les premiers sentiments à exercer.",
+                  "function": "Situer la pitié dans la formation affective des enfants."
                 },
                 {
-                  "text": "Mais cette possibilité ne produit pas mécaniquement une attention effective.",
-                  "function": "Distinguer cette capacité et son exercice effectif."
+                  "text": "Ces sentiments sont, selon lui, de tous les âges et reposent sur des motifs simples, proches des sensations de plaisir et de peine.",
+                  "function": "Expliquer pourquoi Condorcet les présente comme naturels."
                 },
                 {
-                  "text": "Il faut apprendre à reconnaître les signes de la peine et ne pas détourner systématiquement le regard.",
-                  "function": "Préciser le rôle de l’apprentissage dans l’attention à la peine."
+                  "text": "Il ajoute qu’ils apparaissent dès que l’enfant peut se représenter distinctement un individu ; il suffit alors de l’avertir pour qu’il apprenne à les apercevoir, à les reconnaître et à les distinguer.",
+                  "function": "Analyser le rôle de l’attention et de l’apprentissage."
                 },
                 {
-                  "text": "L’image d’une disposition fragile fait comprendre pourquoi l’éducation ne crée pas toute sensibilité à partir de rien : elle aide ce qui existe à se développer et empêche ce qui pourrait le détruire.",
-                  "function": "Expliquer pourquoi former consiste à développer et protéger une disposition existante."
+                  "text": "L’éducation développe ainsi une disposition déjà présente en la rendant perceptible et reconnaissable.",
+                  "function": "Dégager ce que signifie ici « exercer » la sensibilité."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "La cruauté envers les animaux fournit un cas décisif.",
-                  "function": "Introduire l’exemple décisif de la cruauté envers les animaux."
+                  "text": "La pitié pour les animaux permet ensuite à Condorcet d’établir un lien avec la pitié envers les hommes.",
+                  "function": "Introduire l’exemple décisif des animaux."
                 },
                 {
-                  "text": "Une pratique répétée peut rendre indifférent à une souffrance qui devrait être perçue.",
-                  "function": "Expliquer l’effet de la répétition sur l’indifférence à la souffrance."
+                  "text": "Il leur attribue un même principe : une « douleur irréfléchie et presque organique » que provoque la vue ou le souvenir de la souffrance d’un autre être sensible.",
+                  "function": "Expliquer le fondement commun des deux formes de pitié."
                 },
                 {
-                  "text": "L’enjeu dépasse donc le plaisir ou le déplaisir éprouvé sur le moment : une habitude transforme durablement la manière de répondre à un être vulnérable.",
-                  "function": "Distinguer une sensation passagère et une transformation durable de la conduite."
+                  "text": "Or habituer un enfant à regarder souffrir les animaux avec indifférence ou plaisir affaiblit, selon lui, le germe de la sensibilité naturelle, y compris envers les hommes.",
+                  "function": "Reconstituer la conséquence que Condorcet tire de l’habitude de la cruauté."
                 },
                 {
-                  "text": "Exercer la pitié consiste notamment à ne pas laisser cette insensibilité devenir normale.",
-                  "function": "Déduire ce que l’exercice doit empêcher de s’installer."
+                  "text": "La métaphore de la plante faible, qu’un instant peut flétrir, souligne la vulnérabilité de cette disposition.",
+                  "function": "Analyser la métaphore qui justifie la vigilance éducative."
                 },
                 {
-                  "text": "Le sentiment naturel n’est pas un bien que l’on posséderait sans pouvoir le perdre.",
-                  "function": "Revenir à la fragilité du naturel pour justifier l’éducation."
+                  "text": "Condorcet affirme ainsi un mécanisme psychologique général ; l’extrait l’énonce, mais ne le démontre pas par une enquête expérimentale.",
+                  "function": "Distinguer la thèse avancée par l’auteur d’une preuve expérimentale absente du passage."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "Condorcet précise aussi ce qui manquerait à une morale privée de pitié.",
-                  "function": "Introduire la raison morale de préserver la pitié."
+                  "text": "La pitié est aussi présentée comme une condition de la moralité.",
+                  "function": "Passer de la formation sensible à la portée morale."
                 },
                 {
-                  "text": "Le calcul de l’intérêt peut recommander certains comportements, mais il ne donne pas nécessairement une attention à celui qui souffre lorsque cette attention ne rapporte rien.",
-                  "function": "Expliquer la limite du calcul d’intérêt face à une souffrance sans bénéfice pour soi."
+                  "text": "Sans cette sensibilité naturelle, la vertu ne serait plus qu’un « calcul d’intérêt » ou une « froide combinaison de la raison ».",
+                  "function": "Analyser l’opposition entre sensibilité et calcul."
                 },
                 {
-                  "text": "La pitié fait entrer la souffrance d’autrui parmi les raisons d’agir.",
-                  "function": "Préciser ce que la pitié ajoute aux raisons d’agir."
+                  "text": "Condorcet ne condamne pas la raison : il soutient qu’un calcul ne suffit pas à faire de la souffrance d’autrui une raison d’agir.",
+                  "function": "Préciser la portée de l’opposition sans faire de Condorcet un adversaire de la raison."
                 },
                 {
-                  "text": "Cela n’abolit pas la réflexion : cela lui évite de ne compter que les avantages du sujet qui calcule.",
-                  "function": "Distinguer cet apport et une suppression de la réflexion rationnelle."
-                },
-                {
-                  "text": "La formation sensible prépare ainsi une conduite qui ne ramène pas tout à soi.",
-                  "function": "Dégager la possibilité d’une conduite qui ne rapporte pas tout à son intérêt."
+                  "text": "La pitié donne ainsi à la conduite morale un ressort qui ne se réduit pas à l’avantage de celui qui agit.",
+                  "function": "Formuler la fonction morale de la sensibilité."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "Enfin, le texte donne à cet exercice une portée politique.",
-                  "function": "Introduire la portée politique de la formation sensible."
+                  "text": "Enfin, Condorcet élargit son argument à la vie politique.",
+                  "function": "Introduire le dernier mouvement du texte."
                 },
                 {
-                  "text": "L’habitude de la dureté développe une férocité que les tyrans peuvent invoquer pour excuser leur domination et des lois inégales.",
-                  "function": "Expliquer comment la férocité fournit un prétexte à la tyrannie."
+                  "text": "Les travaux grossiers peuvent émousser la sensibilité et ramener l’individu à ses sentiments personnels ; l’habitude de la dureté produit alors une disposition à la férocité.",
+                  "function": "Expliquer le passage de l’endurcissement individuel à la férocité."
                 },
                 {
-                  "text": "Former la pitié aide donc à préserver les dispositions sans lesquelles la liberté du peuple devient plus vulnérable.",
-                  "function": "Relier la formation sensible aux conditions de la liberté collective."
+                  "text": "Cette férocité devient le plus grand ennemi des vertus et de la liberté du peuple, ainsi qu’une « excuse » des tyrans et un prétexte aux lois inégales.",
+                  "function": "Analyser la portée politique des derniers termes."
                 },
                 {
-                  "text": "L’éducation à la pitié n’est pas une préparation à l’obéissance : elle combat ce qui peut servir à justifier l’oppression.",
-                  "function": "Distinguer le soutien de la liberté et l’apprentissage de la soumission."
+                  "text": "Former la pitié revient donc à préserver une disposition dont dépend aussi la résistance à l’oppression.",
+                  "function": "Relier l’éducation sensible à la liberté politique."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "L’exercice est nécessaire parce que la pitié est à la fois naturelle, vulnérable et décisive pour la vie commune.",
-                  "function": "Rassembler les raisons qui rendent l’exercice nécessaire."
+                  "text": "L’exercice est nécessaire parce que la pitié est naturelle sans être assurée : l’habitude peut l’entretenir ou la détruire.",
+                  "function": "Répondre directement à la question en reprenant la distinction centrale."
                 },
                 {
-                  "text": "Former l’âme des enfants revient à faire durer une attention à autrui, dont la disparition priverait la morale d’un ressort et la liberté d’un soutien.",
-                  "function": "Conclure sur les deux enjeux de l’attention à autrui : moralité et liberté."
+                  "text": "Sa formation soutient la moralité en empêchant que l’action se réduise au calcul d’intérêt, et la liberté en combattant l’endurcissement qui favorise la férocité.",
+                  "function": "Réunir les deux conséquences établies dans le texte."
+                },
+                {
+                  "text": "Le devoir d’éduquer à la pitié repose ainsi sur l’idéal moral et politique de Condorcet : conserver une sensibilité sans laquelle la vertu et la liberté deviennent plus vulnérables.",
+                  "function": "Conclure en rendant explicite le présupposé normatif du raisonnement."
                 }
               ]
             }
@@ -1788,6 +1788,18 @@
               ]
             }
           ]
+        }
+      ],
+      "source_checks": [
+        {
+          "claim": "Condorcet présente la pitié envers les humains et les animaux comme une disposition naturelle fondée sur la souffrance d’un autre être sensible.",
+          "source": "Condorcet, Cinq mémoires sur l’instruction publique (1791), extrait reproduit dans le sujet officiel HLP, session 2025, métropole, jour 1, pp. 1–2 du sujet.",
+          "verification": "Le texte dit que les deux formes de pitié ont le même principe et naissent d’une douleur irréfléchie et presque organique, provoquée par la vue ou le souvenir de la souffrance d’un autre être sensible."
+        },
+        {
+          "claim": "Le raisonnement relie l’habitude de la cruauté envers les animaux à l’affaiblissement de la sensibilité humaine, puis à la moralité et à la liberté politique.",
+          "source": "Condorcet, Cinq mémoires sur l’instruction publique (1791), extrait reproduit dans le sujet officiel HLP, session 2025, métropole, jour 1, pp. 1–2 ; registre de vérification HLP, entrée HLP-05.",
+          "verification": "Le registre de travail rappelle que le mécanisme psychologique est affirmé, non démontré expérimentalement dans l’extrait, et que le passage du fait à l’obligation éducative suppose un idéal moral."
         }
       ]
     },
