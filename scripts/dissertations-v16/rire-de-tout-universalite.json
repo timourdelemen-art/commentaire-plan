@@ -19,7 +19,7 @@
       "e": "Reste le rire sans colère qui ne vise aucune personne et qui tue pourtant ; le critère ne le départage pas."
     },
     "A": "On peut rire de tout : rien n’arrête le rire, qui naît d’un écart sans objet nommé, et même les gardiens ne l’arrêtent pas.",
-    "FA": "Possibilité et condition du risible (I.1-I.3). 1. Le rire peut naître de l’effondrement soudain d’une attente (Kant). 2. Le récit de la perruque et le mot « famillionnaire » montrent comment un détail ou une condensation verbale révèle un écart (Kant, Freud). 3. La prétention à la réussite se retourne en fiasco, puis la dérision permanente menace d’abolir le contraste dont elle dépend (Cioran).",
+    "FA": "I.1 établit la force du rire ou la formation de l’écart ; I.2 précise le mécanisme qui rend une chose risible ; I.3 éprouve la limite interne de cette première réponse.",
     "XA": "Aucun objet n’échappe par lui-même au rire.",
     "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
     "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
@@ -28,7 +28,7 @@
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
     "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
-    "FB": "Contraste, tort et discernement (II.1-II.3). 1. Le rire suppose une rupture avec l’ordinaire, non l’exclusion de certaines personnes (Shakespeare, Cioran). 2. La raillerie peut insulter, mais le rire n’est pas nécessairement haineux ; la joie du rieur ne suffit pas à innocenter ses effets (Aristote, Spinoza). 3. Shaftesbury distingue la recherche du rire à tout prix du discernement de ce qui mérite justement de faire rire ; l’épisode de Thalès en fournit une épreuve concrète (Shaftesbury, Platon).",
+    "FB": "II.1 pose la difficulté du rire partagé ou de la dérision ; II.2 distingue le rire de l’hostilité et examine ses effets ; II.3 met le critère à l’épreuve d’un cas précis.",
     "XB": "Rire d’une chose qui compte, c’est l’insulter ; on s’interdit de l’insulter.",
     "YB": "Que cette règle laisse au rire sa liberté sans condamner Thalès.",
     "ZB": "FB applique la loi jusqu’au bout : Socrate approuve la plaisanterie sur Thalès ; le sage a besoin de rire de lui.",
@@ -40,7 +40,7 @@
     "soupcon_aporie": "indice examiné : le rire a besoin d’un sérieux à faire tomber (« tout atteindre » le supprime, « épargner » le prive de liberté) ; maintenu ; III distingue la prétention, que le rire défait, de la valeur et de la personne, qui restent debout.",
     "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
     "dictionnaire": "non consulté.",
-    "phrase_mouvement": "I explique comment le rire naît d’une attente renversée et d’un mot qui condense deux significations, puis distingue la possibilité de rire de tout de la dérision permanente. II montre que le contraste rend le rire possible et que la raillerie peut blesser, sans confondre rire et haine. III distingue la prétention de la personne, montre comment l’humour permet de rire de soi, puis laisse ouverte la différence entre le rire qui guérit et le sourire qui extermine.",
+    "phrase_mouvement": "I établit la possibilité du rire et en dégage le ressort ; II éprouve la difficulté morale ou collective que cette puissance soulève ; III formule une distinction plus précise et en examine le cas limite.",
     "probleme_directeur": "Aucune chose n’est à l’abri du rire ; pourtant, si la dérision devient notre manière constante de regarder, elle efface le contraste qui la rend possible. Comment rire sans réduire ce que l’on touche à son ridicule ?",
     "problematique": "Si tout peut devenir risible, le rire peut-il pour autant se passer de ce qui, en toute chose, résiste à la dérision ?",
     "forme_problematique": "Double fondement, opérateur conservé ; brouillon d’essai pour une seconde copie.",
@@ -101,26 +101,6 @@
       "fonction": "II.1 : la règle qui épargne ce qui blesse."
     },
     {
-      "texte": "Si toute l’année n’était que jours de fête, s’amuser serait aussi fastidieux que travailler",
-      "auteur": "William Shakespeare",
-      "oeuvre": "Henri IV, première partie",
-      "lieu": "I, 2 (le prince Hal)",
-      "edition": "Shakespeare, Henry IV, Part 1, texte anglais relevé sur Project Gutenberg ; traduction personnelle",
-      "verification": "texte anglais relevé en ligne ; traduction personnelle",
-      "regime": "citation littérale",
-      "fonction": "I.3 : la fête sans fin perd son plaisir."
-    },
-    {
-      "texte": "On veut bien être méchant ; mais on ne veut point être ridicule",
-      "auteur": "Molière",
-      "oeuvre": "Tartuffe ou l’Imposteur, Préface",
-      "lieu": "1669",
-      "edition": "Molière, Tartuffe, Préface (1669), texte du théâtre classique en ligne ; édition papier à préciser",
-      "verification": "texte relevé en ligne dans une édition du domaine public ; à confirmer sur l’édition papier",
-      "regime": "citation littérale",
-      "fonction": "III.2 : ce qu’on ne pardonne pas, c’est d’être ridicule."
-    },
-    {
       "texte": "la passion de la saveur",
       "auteur": "Emil Cioran",
       "oeuvre": "La Chute dans le temps",
@@ -179,16 +159,6 @@
       "verification": "Passage retrouvé dans le §54, p. 322 de la traduction Alain Renaut ; l’exemple du marchand et de la perruque suit immédiatement la définition du rire.",
       "regime": "citation directe",
       "fonction": "Donner un exemple précis de l’attente qui s’effondre par un détail absurde."
-    },
-    {
-      "texte": "seeking how to raise a Laugh from every thing",
-      "auteur": "Anthony Ashley Cooper, comte de Shaftesbury",
-      "oeuvre": "Sensus Communis: An Essay on the Freedom of Wit and Humour",
-      "lieu": "Part IV, Section I, 1709",
-      "edition": "London, printed for Egbert Sanger, 1709",
-      "verification": "Texte original consulté dans la transcription English Philosophical Texts Online et recoupé avec le fac-similé de l’édition de 1709.",
-      "regime": "Citation littérale en anglais, suivie d’une traduction personnelle.",
-      "fonction": "II.3 : distinguer la recherche systématique du risible du discernement du rire juste."
     },
     {
       "texte": "une pure joie",
