@@ -64,3 +64,46 @@ Les champs de fondement I et II de la fiche de production et les intitulés de s
 ## Contrôle à poursuivre sur l'ensemble du site
 
 Les six autres copies autonomes et les sources du générateur doivent être relues avec le même test, sans leur imposer artificiellement les gestes des copies sur le rire. Une opération ne sera retenue que si elle est exigée par la question et si son application à une situation produit une inférence déterminée. Les références, traductions, éditions et pages restent soumises à une vérification textuelle indépendante : cette révision des opérations ne vaut pas certification de toutes les citations.
+
+
+## Deuxième fonds consulté : bibliothèque ChatGPT (26 décembre 2026)
+
+Cette seconde passe ne se limite pas aux documents de méthode du site. Elle exploite des ouvrages littéraires et philosophiques présents dans la bibliothèque personnelle de l'utilisateur.
+
+### François Roustang, *Comment faire rire un paranoïaque ?*
+
+- **Passage vérifié :** avant-propos, p. 7-10 du PDF / pagination imprimée à confirmer sur l'édition.
+- **Opération extraite :** distinguer le rire dirigé contre autrui du rire de soi ; déplacer la cible du patient vers la prétention de maîtrise de celui qui intervient.
+- **Situation précise :** Roustang décrit le thérapeute qui accepte de rire de ses propres convictions au lieu de défendre ses certitudes contre les attaques de son interlocuteur.
+- **Inférence permise :** le rire de soi peut desserrer une position qui se croyait intouchable sans réduire l'autre à un objet de ridicule.
+- **Limite :** il s'agit d'une analyse clinique et relationnelle, pas d'une loi générale du rire ni d'une preuve que l'autodérision soit toujours bénéfique.
+- **Modification faite :** ajout dans III.1 de *Peut-on rire de tout ?*, en articulation avec Freud et Nietzsche.
+
+### Witold Gombrowicz, *Cours de philosophie en six heures un quart*
+
+- **Passage vérifié :** préface de Francesco M. Cataluccio, p. 14-17 du PDF.
+- **Opération extraite :** déplacer le problème du « moi » vers la forme sociale à travers laquelle chacun se présente ; distinguer l'intériorité supposée du rôle effectivement joué.
+- **Situation précise :** le texte présente la « forme » comme masque imposé par autrui et comme comportement auquel nous nous conformons pour être acceptés ; il rappelle la formule de Gombrowicz sur l'homme comme acteur.
+- **Inférence permise :** le rire de soi ne dévoile pas nécessairement un moi pur caché sous le masque ; il peut rendre visible la forme sociale à laquelle nous participons.
+- **Limite :** ne pas transformer cette analyse de la forme en thèse selon laquelle toute conduite serait pure comédie ; la source consultée ici est la préface de Cataluccio, qui cite et commente Gombrowicz.
+- **Modification faite :** ajout dans III.1 de *D'où rit-on ?*, avec attribution explicite de la médiation à Cataluccio.
+
+### John Gross (éd.), *The Oxford Book of Aphorisms*
+
+- **Passages vérifiés :** introduction, p. vii-viii du PDF ; rubriques « The Human Comedy », p. 288, « Wisdom & Folly », p. 252, « Criticism, Judgement, Taste », p. 317.
+- **Opération méthodologique extraite :** ne pas traiter l'aphorisme comme une maxime interchangeable ou une preuve autosuffisante. Gross insiste sur sa singularité d'auteur, son travail de formulation, son caractère souvent subversif et sa capacité à retourner une idée reçue.
+- **Conséquence pour les copies :** chaque aphorisme doit être analysé comme un geste verbal précis (restriction, renversement, paradoxe, changement d'échelle, pointe) ; on doit expliciter ce qu'il fait au raisonnement avant de l'utiliser.
+- **Limite :** un aphorisme qui frappe n'établit pas à lui seul une proposition générale. Il faut reconstruire sa situation, son présupposé et la portée exacte de sa pointe.
+- **Modification éditoriale :** ce principe est ajouté au protocole d'exploitation du fonds ; aucune citation isolée de l'anthologie n'est introduite dans les copies sans analyse et vérification supplémentaires.
+
+### Clément Rosset, *Logique du pire*
+
+La lecture du chapitre « Du terrorisme en philosophie » confirme une distinction utile pour le chantier du rire : défaire un ordre apparent n'est pas encore établir que tout ordre est illusoire ; la critique doit identifier la portée de sa destruction. Le passage sur la philosophie qui « répare » ce que la littérature a défait aide aussi à formuler une question de méthode : la dissertation ne doit ni neutraliser le tragique littéraire, ni confondre intensité littéraire et démonstration. La copie sur le rire conserve donc Rosset comme cas-limite, non comme autorité qui dispenserait d'argumenter.
+
+### État des modifications et contrôles
+
+- *Peut-on rire de tout ?* : ajout de Roustang dans III.1.
+- *D'où rit-on ?* : ajout de Gombrowicz dans III.1, en précisant que le passage est médiatisé par la préface de Cataluccio.
+- *Universalité du rire* : pas de citation ajoutée à ce stade ; l'anthologie de Gross sert à renforcer le contrôle de l'usage des aphorismes, et non à multiplier les citations.
+- Les contrôles CI ont été relancés sur le commit `b39b597c7a2d4a7e311d8c8c2e8350bc98932f9f`. Leur état au moment de ce rapport est encore « queued » ou « in_progress » : aucune réussite n'est revendiquée.
+- Cette passe ne vaut pas vérification exhaustive des éditions, traductions et références de toutes les citations déjà présentes dans les trois copies.
