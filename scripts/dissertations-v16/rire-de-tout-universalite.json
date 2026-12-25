@@ -36,7 +36,7 @@
     "LB": "Shaftesbury oppose la recherche du rire à propos de n’importe quoi au discernement de ce qui mérite justement de faire rire (Sensus Communis, IV, I, 1709 ; traduction personnelle). La servante qui rit de Thalès tombé dans un puits met au jour la disproportion entre son ambition céleste et son inattention au sol (Platon, Théétète, 174a-b). Le rire peut donc atteindre un sage sans condamner le désir de connaître : il vise ici une prétention précise. Le critère ne réside ni dans une liste de sujets interdits ni dans le seul plaisir du rieur, mais dans la justesse de ce que la plaisanterie révèle.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T2": "Mais si le rire ne s’arrête pas et ne doit pas ruiner ce qui compte, que peut-on encore lui demander ?",
-    "epreuves": "1. Contre-exemple : le bouffon, avec qui personne ne rit plus. 2. Meilleur cas : Thalès. 3. Cas limite : la tombe (Cioran 1966) : la gravité tombe, non la valeur. 4. Cumul : « rire avec tact » échoue sur le sourire exterminateur de Cioran. 5. Retour : la plaisanterie de la servante vise une prétention (savoir le ciel et ignorer ses pieds) ; Socrate, cible, l’approuve.",
+    "epreuves": "1. Contre-exemple : le bouffon, avec qui personne ne rit plus. 2. Meilleur cas : Thalès. 3. Cas de répétition : Konrad et les moufles, éclairés par Deleuze. 4. Cas limite : Cioran et le sourire exterminateur, éclairés par Rosset. 5. Retour : la plaisanterie de la servante vise une prétention ; Socrate, cible, l'approuve.",
     "soupcon_aporie": "indice examiné : le rire a besoin d’un sérieux à faire tomber (« tout atteindre » le supprime, « épargner » le prive de liberté) ; maintenu ; III distingue la prétention, que le rire défait, de la valeur et de la personne, qui restent debout.",
     "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
     "dictionnaire": "non consulté.",
@@ -44,22 +44,22 @@
     "probleme_directeur": "Aucune chose n’est à l’abri du rire ; pourtant, si la dérision devient notre manière constante de regarder, elle efface le contraste qui la rend possible. Comment rire sans réduire ce que l’on touche à son ridicule ?",
     "problematique": "Si tout peut devenir risible, le rire peut-il pour autant se passer de ce qui, en toute chose, résiste à la dérision ?",
     "forme_problematique": "Double fondement, opérateur conservé ; brouillon d’essai pour une seconde copie.",
-    "critere": "Sur le cas de Cioran racontant la chute et des moufles de la femme de Konrad, une solution devra dire ce que le rire ôte à ce qu’il touche, conserver qu’aucun objet n’échappe au rire et que la personne reste debout, et nommer le rire que le recul ne départage pas.",
+    "critere": "Sur les cas de Thalès, de Konrad et du sourire exterminateur de Cioran, la solution doit distinguer la prétention que le rire défait de la personne et de la valeur qui doivent rester debout, puis reconnaître qu'un rire peut détruire jusqu'à ce qui permettait de juger sa destruction.",
     "contrainte_scene": "montrer un rire qui tire la conséquence d’un récit sacré, que rien n’a arrêté, tout en se rangeant parmi les fautifs.",
     "III": {
-      "operation": "Distinguer ce que le rire défait (attente, prétention, gravité) de ce qu’il ne doit pas abolir (personne, valeur, goût du monde), puis examiner le reste que ce critère ne tranche pas.",
-      "III1": "Le rire vise la prétention, non la valeur ; celui qui rit de soi garde la dignité (Freud, Nietzsche).",
-      "III2": "Le ridicule retourne contre celui qui juge : Molière formule la puissance de la raillerie ; Bernhard montre Konrad dénonçant chez sa femme une obstination que son propre traité inachevé reproduit.",
-      "III3": "Reste un rire qui ne vise aucun individu et semble pourtant détruire toute valeur : le sourire exterminateur de Cioran et le rire libérateur de Nietzsche ne produisent pas le même effet.",
+      "operation": "Distinguer ce que le rire défait (attente, prétention, gravité) de ce qu’il ne doit pas abolir (personne, valeur, goût du monde), puis examiner le rire qui détruit jusqu'à la possibilité d'une valeur.",
+      "III1": "Le rieur ne s’excepte pas de la condition humaine : Freud et Nietzsche montrent comment le rire desserre le malheur ou l’esprit de pesanteur.",
+      "III2": "Le ridicule retourne contre celui qui juge : Deleuze décrit le comique de répétition et Bernhard en donne une scène où Konrad ne reconnaît pas sa propre obstination.",
+      "III3": "Rosset distingue le rire qui détruit au nom de principes et celui qui ne laisse rien derrière lui ; Cioran permet d’éprouver le rire exterminateur.",
       "tests": "Cas de Thalès ; cas de Cioran ; cas de Konrad et des moufles ; cas limite : Cioran face à Zarathoustra."
     },
     "candidats_III": [
       {
         "id": "retenue",
         "operation": "Abolition partielle + critère de frontière + reste",
-        "proposition": "Rire d’une chose lui retire sa pose, non son existence ; le tort tient au recul confisqué, donc au manque de tact.",
+        "proposition": "Le rire défait une pose sans abolir l'existence ; mais certains rires ne laissent subsister aucun principe ni aucun goût du monde.",
         "verdict": "retenue",
-        "raison": "Conserve les deux réponses, explique pourquoi Thalès et le sage rient, désigne le reste."
+        "raison": "Conserve la liberté du rire, distingue la prétention de la personne et prend au sérieux le cas-limite du rire exterminateur."
       },
       {
         "id": "partage",
@@ -77,7 +77,7 @@
       }
     ],
     "generateur": "figure : le critère ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B1 ; annonce N1.",
-    "scene": "Cioran, La Chute dans le temps (1964), « L’Arbre de vie » : Dieu s’affole ; le comique naît de la conséquence tirée du récit.",
+    "scene": "Cioran, La Chute dans le temps (1964), « L’Arbre de vie » : Dieu s’affole ; le comique naît de la conséquence tirée du récit sacré.",
     "statut": {
       "problematique": "troisième copie retravaillée le 24 décembre 2026",
       "copie": "copie complète intégrée au générateur V16 ; publication à confirmer par le déploiement Netlify"
@@ -85,7 +85,7 @@
     "ouvertures_de_pensee": {
       "I": "Le rire est une force qui s’impose et se communique : rien de ce qui promet n’y échappe, mais il meurt sans rien de grave.",
       "II": "Le rire vit d’un sérieux : on s’arrête où quelque chose compte.",
-      "III": "Le rire défait la prétention, non la valeur ni la personne ; il blesse quand il fait de la personne entière une prétention ; reste un rire sans colère qui tue pourtant.",
+      "III": "Le rire défait la prétention, non la valeur ni la personne ; il peut retourner le ridicule contre celui qui juge ; mais le rire court peut ne rien laisser derrière lui.",
       "statut": "Test V1.1 : possibilité construite, justification et reste explicités."
     }
   },
@@ -108,7 +108,7 @@
       "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
       "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
       "regime": "citation littérale",
-      "fonction": "III.3 : ce qui manque à celui qui n’a plus que le sourire exterminateur."
+      "fonction": "III.3 : caractériser ce que le rire exterminateur détruit : le goût même du monde."
     },
     {
       "texte": "Ce n’est pas par la colère, mais par le rire que l’on tue",
@@ -118,7 +118,7 @@
       "edition": "Nietzsche, Ainsi parlait Zarathoustra, trad. Henri Albert, édition numérique Bibebook.",
       "verification": "Formulation retrouvée mot à mot dans le texte numérique, partie I, « De la lecture et de l’écriture », lignes 677-678.",
       "regime": "citation directe",
-      "fonction": "Montrer que le rire abat l’esprit de pesanteur, non par la colère mais par le rire."
+      "fonction": "III.1 : montrer que le rire peut abattre l’esprit de pesanteur sans passer par la colère."
     },
     {
       "texte": "famillionnaire",
@@ -148,7 +148,7 @@
       "edition": "Freud, « Der Humor » (1927), texte allemand dans Projekt Gutenberg ; traduction personnelle de « Na, die Woche fängt gut an ».",
       "verification": "Phrase allemande retrouvée dans le texte de 1927 ; traduction française personnelle.",
       "regime": "traduction personnelle",
-      "fonction": "Montrer comment le sujet transforme son rapport à une situation qui demeure réelle."
+      "fonction": "III.1 : montrer comment l’humour transforme le rapport du sujet à une situation qui demeure réelle."
     },
     {
       "texte": "sa perruque en devint grise durant la même nuit",
@@ -178,17 +178,47 @@
       "edition": "Thomas Bernhard, Das Kalkwerk, Suhrkamp, 1970 ; traduction française de Louise Servicen, Gallimard, 1974. La pagination française n’est pas indiquée ici.",
       "verification": "Passage allemand et parallélisme entre le tricot et l’étude corroborés par l’étude universitaire d’Edit Kovács. Le paragraphe paraphrase la scène et ne présente aucune traduction de travail comme citation publiée.",
       "regime": "repère bibliographique du passage ; paraphrase, sans citation littérale",
-      "fonction": "III.2 : faire revenir le ridicule sur celui qui juge ; le recommencement des moufles rend visible le mécanisme de l'échec de Konrad."
+      "fonction": "III.2 : mettre en scène la répétition comique et le retournement du ridicule sur Konrad, qui dénonce chez sa femme sa propre obstination."
     },
     {
-      "texte": "On veut bien être méchant, mais on ne veut point être ridicule.",
-      "auteur": "Molière",
-      "oeuvre": "Le Tartuffe",
-      "lieu": "Préface (1669)",
-      "edition": "Molière, Le Tartuffe ou l’Imposteur, Préface ; texte établi et reproduit par Molière 21, CNRS.",
-      "verification": "Formulation vérifiée dans la préface du Tartuffe sur le site Molière 21 (CNRS) et dans la transcription de l’édition de 1669.",
+      "texte": "Il y a un tragique et un comique de répétition.",
+      "auteur": "Gilles Deleuze",
+      "oeuvre": "Différence et répétition",
+      "lieu": "Chapitre II, « La répétition pour elle-même »",
+      "edition": "Gilles Deleuze, Différence et répétition, PUF, coll. Épiméthée, 2015.",
+      "verification": "Phrase retrouvée mot à mot dans l’exemplaire numérique de la bibliothèque ; le développement qui suit distingue le savoir refoulé du personnage comique et du personnage tragique.",
       "regime": "citation littérale",
-      "fonction": "III.2 : établir la puissance de la raillerie et préparer le retournement du ridicule sur celui qui juge."
+      "fonction": "III.2 : conceptualiser le mécanisme de répétition que Bernhard met en scène chez Konrad."
+    },
+    {
+      "texte": "il ne sait pas qu’il sait",
+      "auteur": "Gilles Deleuze",
+      "oeuvre": "Différence et répétition",
+      "lieu": "Chapitre II, « La répétition pour elle-même »",
+      "edition": "Gilles Deleuze, Différence et répétition, PUF, coll. Épiméthée, 2015.",
+      "verification": "Formulation relevée mot à mot dans le passage sur le savoir caché qui agit dans le personnage sans être reconnu.",
+      "regime": "citation littérale brève",
+      "fonction": "III.2 : caractériser l’aveuglement de Konrad devant la répétition de son propre échec."
+    },
+    {
+      "texte": "rire long ; rire court",
+      "auteur": "Clément Rosset",
+      "oeuvre": "Logique du pire",
+      "lieu": "« Pratique du pire », autour des pages 174-179",
+      "edition": "Clément Rosset, Logique du pire. Éléments pour une philosophie tragique, PUF, coll. Quadrige.",
+      "verification": "Distinction vérifiée dans l’exemplaire numérique de la bibliothèque : le rire long laisse apparaître des principes au nom desquels il détruit ; le rire court ne donne rien en échange.",
+      "regime": "notions de l’auteur, sans citation développée",
+      "fonction": "III.3 : distinguer les effets du rire selon ce qu’il laisse subsister après la destruction."
+    },
+    {
+      "texte": "enfoncement dans une répétition sans issue",
+      "auteur": "Emil Cioran",
+      "oeuvre": "La Chute dans le temps",
+      "lieu": "Extrait « La chute dans le temps », reproduit dans Une Anthologie.",
+      "edition": "E. M. Cioran, La Chute dans le temps, Gallimard, 1964 ; extrait consulté dans Une Anthologie, 2006, p. 171.",
+      "verification": "Formulation relevée mot à mot dans l’extrait de la bibliothèque ; la pagination de l’édition Gallimard reste à confirmer.",
+      "regime": "citation littérale brève",
+      "fonction": "I.3 : montrer que la répétition sans nouveauté éteint l’attente et finit par rendre le rire lui-même stérile."
     }
   ],
   "copy": [
@@ -225,7 +255,7 @@
           "I.2 — Le détail et le paradoxe font vaciller la prétention"
         ],
         [
-          "Mais que toute chose puisse devenir risible ne signifie pas que tout doive être constamment tourné en dérision. Le prince Hal remarque que si toute l’année était fête, s’amuser deviendrait aussi fastidieux que travailler (Shakespeare, Henri IV, I, 2 ; traduction personnelle). La dérision permanente abolirait le contraste dont elle tire son effet : pour rire, il faut encore que quelque chose ne soit pas déjà uniformément risible.",
+          "Mais que toute chose puisse devenir risible ne signifie pas que tout doive être constamment tourné en dérision. Le prince Hal remarque que si toute l’année était fête, s’amuser deviendrait aussi fastidieux que travailler (Shakespeare, Henri IV, I, 2 ; traduction personnelle). Cioran décrit, dans La Chute dans le temps, l’« enfoncement dans une répétition sans issue » : lorsque rien ne vient interrompre le retour du même, l’attente elle-même s’éteint. La dérision permanente abolirait ainsi le contraste dont elle tire son effet : à force de rire de tout, on ne rirait bientôt plus de rien.",
           "I.3 — La dérision permanente détruirait son propre ressort"
         ],
         [
@@ -259,15 +289,15 @@
       "III. RIRE DE TOUT SANS TOUT ABOLIR",
       [
         [
-          "Le rieur ne peut se croire absolument supérieur à ce qu’il juge : il appartient lui-même à la condition humaine. Baudelaire écrit que « le rire est satanique, il est donc profondément humain » (De l’essence du rire, IV). Freud rapporte le mot d’un condamné au gibet : « La semaine commence bien ! » (L’Humour, 1927 ; traduction personnelle). Le condamné ne nie pas sa mort ; il déplace son rapport à elle. Le rire peut ainsi desserrer l’emprise d’un malheur sans prétendre le supprimer.",
+          "Le rieur ne se tient pas hors de la condition qu’il juge. Freud rapporte le mot d’un condamné conduit au gibet un lundi : « La semaine commence bien ! » (L’Humour, 1927 ; traduction personnelle). Le condamné ne nie pas sa mort ; il déplace son rapport à elle. Nietzsche écrit de même : « Ce n’est pas par la colère, mais par le rire que l’on tue » (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Chez l’un, l’humour desserre l’emprise du malheur ; chez l’autre, le rire abat l’esprit de pesanteur. Il ne supprime pas la condition humaine : il empêche qu’elle ait le dernier mot.",
           "III.1 — Le rieur appartient à ce qu’il juge"
         ],
         [
-          "Molière observe que « On veut bien être méchant, mais on ne veut point être ridicule. » (Préface du Tartuffe, 1669) : la raillerie atteint celui qu’elle vise en lui faisant voir ce qu’il ne voulait pas reconnaître. Dans La Plâtrière, Konrad raconte avec exaspération que sa femme tricote pendant des mois une paire de moufles, qu’elle défait lorsqu’elle approche de son achèvement pour recommencer dans une autre couleur. Il doit pourtant essayer sans cesse cet ouvrage, alors même qu’il déteste les moufles et affirme n’en jamais porter. Mais la scène se retourne contre lui : depuis des années, Konrad prépare un traité sur l’ouïe qu’il ne parvient pas à écrire. Il dénonce chez sa femme une obstination dont son propre travail reproduit le mécanisme. Le rire ne vise donc plus seulement celle qui recommence ; il atteint l’aveuglement de celui qui croyait pouvoir la juger. La raillerie devient ici une épreuve de lucidité : celui qui expose le ridicule d’autrui découvre qu’il n’en est pas indemne.",
+          "Deleuze écrit qu’« il y a un tragique et un comique de répétition » (Différence et répétition, chap. II). Le personnage comique répète parce qu’il est séparé d’un savoir qui agit en lui sans qu’il le reconnaisse : « il ne sait pas qu’il sait ». Dans La Plâtrière, Konrad raconte avec exaspération que sa femme tricote pendant des mois une paire de moufles, la défait à l’approche de l’achèvement et recommence dans une autre couleur. Il doit pourtant essayer sans cesse cet ouvrage, alors même qu’il déteste les moufles et affirme n’en jamais porter. Mais la scène se retourne contre lui : depuis des années, il prépare un traité sur l’ouïe qu’il ne parvient pas à écrire. Il dénonce chez sa femme une obstination dont son propre travail reproduit le mécanisme. Le lecteur voit alors ce que Konrad ne voit pas : le changement des couleurs ne produit aucun progrès, pas plus que les reprises de son étude. Le rire ne vise donc plus seulement celle qui recommence ; il atteint l’aveuglement de celui qui croyait pouvoir la juger. Ce qui est échec pour le personnage devient réussite pour l’écrivain : Bernhard fait de cette répétition le principe même de son roman.",
           "III.2 — Le ridicule retourne contre celui qui juge"
         ],
         [
-          "Reste un rire qui ne vise aucun individu et semble pourtant détruire toute valeur. Cioran évoque « la ressource d’un sourire exterminateur », liée à la perte de « la passion de la saveur » (La Chute dans le temps). Nietzsche écrit au contraire : « Ce n’est pas par la colère, mais par le rire que l’on tue » (Ainsi parlait Zarathoustra, I). Chez Cioran, le sourire marque l’épuisement du goût ; chez Nietzsche, le rire libère de l’esprit de pesanteur. La distance critique ne suffit donc pas : encore faut-il savoir si le rire rend le monde plus habitable ou s’il en retire toute saveur.",
+          "Reste un rire qui ne vise aucun individu et semble pourtant détruire toute valeur. Rosset distingue un rire « long », dont la destruction laisse encore apparaître les principes au nom desquels on riait, et un rire « court », qui ôte sans rien donner en échange (Logique du pire, « Pratique du pire »). Cette distinction éclaire le « sourire exterminateur » évoqué par Cioran, lié à la perte de « la passion de la saveur » (La Chute dans le temps). Le problème n’est plus seulement de savoir si le rire atteint une chose, mais ce qui demeure après son passage. Une raillerie peut défaire une prétention et laisser subsister le goût du monde ; le rire exterminateur, lui, ne laisse même plus de valeur au nom de laquelle rire. On peut donc rire de tout, mais tous les rires ne se valent pas : certains libèrent, d’autres épuisent jusqu’à la possibilité même de l’approbation.",
           "III.3 — Le reste : le rire peut libérer ou exterminer"
         ]
       ]
@@ -280,7 +310,7 @@
           "Conclusion · répondre à la question"
         ],
         [
-          "Le rire peut défaire une attente ou une prétention sans abolir la valeur de ce qu’il atteint. Il devient injuste lorsqu’il enferme une personne dans son défaut ; il devient exterminateur lorsqu’il ôte au monde toute saveur.",
+          "Le rire peut défaire une attente ou une prétention sans abolir la valeur de ce qu’il atteint. Deleuze aide à comprendre pourquoi il retourne parfois contre celui qui juge : le personnage répète ce qu’il ne sait pas reconnaître. Mais Rosset en révèle la limite : le rire peut aussi détruire sans laisser de principe intact, jusqu’à faire perdre au monde sa saveur.",
           "Conclusion · dégager le critère et sa limite"
         ],
         [
