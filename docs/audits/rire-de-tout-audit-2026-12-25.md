@@ -117,3 +117,17 @@ Le premier audit global a signalé plusieurs incohérences créées par la réé
 ## Addendum — précision de la lecture de Pascal
 
 Dans la copie « D’où rit-on ? », le passage de Pascal a été resserré et replacé dans son contexte. La formule « Se moquer de la philosophie, c’est vraiment philosopher » appartient au fragment « Géométrie-Finesse » (*Pensées*, Lafuma 513 ; Brunschvicg 4 ; Sellier 671). Elle suit les remarques sur la vraie éloquence, la vraie morale, la morale du jugement et la distinction entre finesse et géométrie. La copie ne l’interprète donc ni comme un rejet de la philosophie ni comme une simple invitation à ridiculiser les philosophes : le rire met à l’épreuve le savoir qui s’enferme dans ses règles et son prestige, au nom d’un jugement capable de revenir au réel. La répétition de la citation dans deux sous-parties a été supprimée ; Pascal intervient désormais une seule fois, dans la sous-partie consacrée au retournement du jugement contre le rieur et le philosophe.
+
+
+## Addendum — III.3 de « D’où rit-on ? » : préciser ce que Nietzsche fait mourir
+
+La sous-partie III.3 de `rire-de-tout-point-de-vue.json` a été réécrite après contrôle du texte de Nietzsche et lecture de *Logique du pire* dans la bibliothèque.
+
+- **Correction philologique :** la formule « Ce n’est pas par la colère, mais par le rire que l’on tue » vient de la partie I, « De la lecture et de l’écriture » (*Von Lesen und Schreiben*), où elle est immédiatement suivie de l’appel à tuer « l’esprit de pesanteur ». Dans la partie IV, « La fête de l’âne », l’homme le plus hideux la rappelle à Zarathoustra. Il ne faut donc pas attribuer son origine à la seule scène de la fête de l’âne.
+- **Analyse de situation :** le verbe « tuer » ne désigne pas ici le meurtre d’une personne. Son complément est l’esprit de pesanteur : le sérieux qui fait tomber les choses, alourdit l’existence et s’oppose à la danse. Dans « Le Réveil » (IV), un autre épisode met en scène les anciens dieux qui meurent de rire lorsqu’un dieu jaloux proclame qu’il est le seul. Le rire y défait la prétention à l’exclusivité divine. Ces deux scènes rendent visibles des cibles déterminées : la pesanteur et l’autorité qui refuse tout partage.
+- **Opération argumentative :** Rosset permet de passer de l’exemple à un critère. Dans *Logique du pire*, « Pratique du pire », p. 474-475, le rire ironique détruit une cible au nom d’un principe qui demeure (faire apparaître le grotesque au nom du raisonnable) ; le rire exterminateur, développé p. 478-480, détruit sans justification ni compensation et peut emporter jusqu’au critère qui permettrait de juger la destruction. La copie ne confond plus ces deux gestes.
+- **Conclusion locale :** l’autodérision et l’acceptation d’être risible ne suffisent pas à rendre le rire juste. Il faut encore pouvoir répondre de sa cible, de la raison de l’attaque et de ce qu’elle laisse debout.
+
+La notice de Nietzsche a été corrigée et une notice de Rosset ajoutée. Le total de références de cette copie passe de huit à neuf. Le passage de Cioran a été retiré de cette sous-partie : son « sourire » et la « passion de la saveur » ne suffisaient pas à soutenir une théorie du rire. Cette suppression ne tranche pas la valeur de Cioran ailleurs ; elle évite seulement de lui faire jouer ici un rôle démonstratif qu’on ne peut établir à partir du passage mobilisé.
+
+Cette modification est enregistrée sur la branche de la PR 395 ; elle n’est ni fusionnée ni publiée. Les contrôles doivent être relancés sur le nouveau commit.
