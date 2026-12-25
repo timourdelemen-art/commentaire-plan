@@ -161,3 +161,16 @@ Le point philosophique est également rectifié : le procès ne portait pas sur 
 
 **Sources de contrôle :** OCDE, *Scientific Advice for Policy Making* (2015), encadré « The L'Aquila Case », pp. 27-28 ; *Nature Geoscience*, « Communication at risk » (31 janvier 2013) ; David Alexander, « Reflections on the L’Aquila trial and the social dimensions of disaster risk », *Disaster Prevention and Management*, 28/4 (2019). Ces sources sont consignées dans `source_checks` de la copie.
 
+## Addendum — réintégration de la scène des moufles de *La Plâtrière* (26 décembre 2026)
+
+La recherche a retrouvé le passage demandé dans *Das Kalkwerk* : la femme de Konrad tricote pendant des mois une seule paire de moufles, défait le travail presque achevé, change de couleur et recommence ; Konrad doit les essayer des centaines de fois, tout en prétendant les aimer alors qu'il les déteste. Le passage est repéré dans l'édition allemande Suhrkamp, pp. 140-141. Une étude universitaire reproduit et référence le texte allemand à cette pagination ; la pagination de la traduction française de Louise Servicen (Gallimard, 1974) n'a pas encore été contrôlée.
+
+La scène remplace désormais, dans III.2 de *Peut-on rire de tout ?*, le passage insuffisamment vérifié des pulls de Murau dans *Extinction*. Le geste littéraire est plus précis : le tricot et l'étude de Konrad sur l'ouïe sont deux entreprises interminables qui se recommencent ; Konrad reproche à sa femme une obstination qu'il partage, tout en dissimulant son aversion pour les moufles. Le comique tient à cette symétrie, à la répétition et au mensonge qui la prolonge. Il ne faut pas réduire la scène à une simple « compulsion de répétition » freudienne ni en tirer un diagnostic clinique.
+
+Les trois scènes de Bernhard sont désormais réparties selon des fonctions distinctes :
+- *La Plâtrière* : répétition matérielle, symétrie des deux entreprises et mensonge de Konrad ;
+- *Extinction* : art de l'exagération et retournement du discours de Murau sous le rire de Gambetti ;
+- *Le Neveu de Wittgenstein* : répétition sonore dans la chambre d'hôpital et escalade de l'irritation du narrateur.
+
+La copie principale paraphrase le passage des moufles et ne donne aucune citation française ni pagination française non vérifiée. La notice de source signale explicitement cette réserve.
+
