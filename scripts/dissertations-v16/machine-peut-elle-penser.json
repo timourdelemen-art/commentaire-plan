@@ -135,6 +135,16 @@
       "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
       "regime": "citation exacte",
       "fonction": "II.2 : penser, c’est se parler à soi-même."
+    },
+    {
+      "texte": "la chambre chinoise suppose que les machines fonctionnent mécaniquement et linéairement, sans prendre en compte le passage de la machine mécanique à la machine cybernétique et récursive",
+      "auteur": "Yuk Hui",
+      "oeuvre": "Kant Machine: Critical Philosophy after AI",
+      "lieu": "chapitre 1, pp. 40-41",
+      "edition": "Bloomsbury Academic, 2026",
+      "verification": "Passage retrouvé dans l'exemplaire PDF de la bibliothèque, p. 40-41 ; paraphrase, non citation littérale. Yuk Hui rapporte également l'objection solipsiste formulée par Turing.",
+      "regime": "paraphrase fidèle, non citation littérale",
+      "fonction": "II.3 : éprouver la portée de l'argument de la chambre chinoise en demandant si son modèle de machine est suffisamment général. Cette objection ne prouve pas qu'une machine comprenne ; elle empêche seulement de tenir l'expérience de pensée pour une réfutation définitive de toute pensée artificielle."
     }
   ],
   "copy": [
@@ -240,7 +250,7 @@
           "II.2 Analyse : penser suppose un discours que l’on se tient"
         ],
         [
-          "L'objection éclaire la limite du succès de Deep Blue : le calcul de coups ne démontre aucune compréhension vécue de la partie.",
+          "Penser ne serait donc pas seulement produire des réponses, mais se tenir un discours dont on est à la fois l’auteur et l’auditeur : ce que la machine imite, sans que l’on sache qui l’écoute. Yuk Hui objecte toutefois que la chambre chinoise suppose encore une machine linéaire, réduite à l’application mécanique de règles ; Turing lui oppose le risque solipsiste de n’attribuer une pensée qu’à l’être dont on pourrait éprouver soi-même l’expérience (Kant Machine, 2026, pp. 40-41). L’objection de Searle oblige à distinguer calcul et compréhension, mais ne clôt donc pas la question.",
           "II.3 Éprouver sur le même cas"
         ],
         [
