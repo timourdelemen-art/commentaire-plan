@@ -10,7 +10,7 @@
     "substitutions_interdites": "rire ≠ se moquer ; rire de ≠ détruire ; tout ≠ n’importe quel moyen.",
     "verrou": "Oui : établir que rien ne rend le rire impossible par son objet. Non : établir que le rire doit laisser debout ce qui compte. Glissements interdits : de « le rire touche » à « le rire détruit » ; de « il vise une prétention » à « il offense ».",
     "trois_reponses": "Spontanée : oui, on peut rire de tout. Contraire : non, on épargne ce qui blesse pour rester partagé. Conciliation : rire de tout, mais avec tact.",
-    "conciliation_1_8bis": "Partage entre objets et manières. Elle hésite sur le sourire exterminateur de Cioran, qui ne vise personne et n’a pas d’objet épargnable : le tact ne s’y applique pas.",
+    "conciliation_1_8bis": "La distinction entre cible et manière ne suffit pas pour le rire qui ne vise personne mais accompagne la perte du goût du monde : il faut examiner ce qu’il détruit, non lui appliquer mécaniquement une règle de tact.",
     "brouillon": {
       "a": "Oui : le rire est une force qui s’impose et se communique, et il naît d’un écart ; rien de ce qui promet n’y échappe.",
       "b": "Non : rire d’une chose lui ôte son sérieux ; il faut épargner ce qui compte.",
@@ -36,7 +36,7 @@
     "LB": "Shaftesbury distingue la recherche du rire à propos de n’importe quoi du discernement de ce qui mérite justement d’être raillé, et réserve la raillerie à ce qui est difforme plutôt qu’à ce qui est beau et juste (Sensus Communis, IV, I, 1709 ; traduction personnelle). La servante qui rit de Thalès tombé dans un puits révèle la disproportion entre son ambition céleste et son inattention au sol (Platon, Théétète, 174a-b). Le rire atteint ici un sage sans condamner le désir de connaître : il vise une prétention précise. Sa justesse dépend donc de ce qu’il donne à voir, non du seul plaisir du rieur.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T2": "Mais si le rire ne s’arrête pas et ne doit pas ruiner ce qui compte, que peut-on encore lui demander ?",
-    "epreuves": "1. Contre-exemple : le bouffon qui rit de tout et finit par ne plus surprendre. 2. Meilleur cas : Thalès et la servante. 3. Cas de répétition : Konrad et les moufles, éclairés par Deleuze. 4. Cas limite : le rire court chez Rosset et la perte de la passion de la saveur chez Cioran.",
+    "epreuves": "1. Contre-exemple : le bouffon qui rit de tout et finit par ne plus surprendre. 2. Meilleur cas : Thalès et la servante. 3. Cas de répétition : Konrad et les moufles, éclairés par Deleuze. 4. Cas limite : la dérision qui ne laisse subsister aucune valeur de remplacement et la perte de la passion de la saveur chez Cioran.",
     "soupcon_aporie": "Le rire a besoin d’un sérieux à faire tomber, mais il peut aussi détruire ce qui rendait le contraste possible. La distinction entre prétention, personne et valeur permet de juger certains rires ; Rosset montre qu’elle ne maîtrise pas toutes les formes de rire.",
     "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
     "dictionnaire": "non consulté.",
@@ -66,7 +66,7 @@
         "operation": "Partage",
         "proposition": "Rire de tout, mais seulement avec ceux que l’on respecte.",
         "verdict": "écartée",
-        "raison": "Échoue sur le sourire exterminateur de Cioran, qui ne vise personne."
+        "raison": "Ne permet pas de juger le rire qui ne vise personne mais accompagne la perte du goût du monde."
       },
       {
         "id": "inversion",
@@ -85,7 +85,7 @@
     "ouvertures_de_pensee": {
       "I": "Le rire est une force qui s’impose et se communique : rien de ce qui promet n’y échappe, mais il meurt sans rien de grave.",
       "II": "Le rire vit d’un sérieux : on s’arrête où quelque chose compte.",
-      "III": "Le rire peut défaire une prétention et retourner le ridicule contre celui qui juge ; mais le rire court peut détruire jusqu’aux valeurs au nom desquelles on riait.",
+      "III": "Le rire peut défaire une prétention et retourner le ridicule contre celui qui juge ; mais une dérision qui ne laisse subsister aucune valeur peut détruire jusqu’au goût du monde.",
       "statut": "Test V1.2 : possibilité, portée morale, retournement réflexif et cas-limite tragique articulés sans confondre les formes du rire."
     }
   },
@@ -206,7 +206,7 @@
       "oeuvre": "Logique du pire",
       "lieu": "« Pratique du pire », autour des pages 174-179",
       "edition": "Clément Rosset, Logique du pire. Éléments pour une philosophie tragique, PUF, coll. Quadrige.",
-      "verification": "Distinction contrôlée dans l’exemplaire numérique de Logique du pire, « Pratique du pire », p. 174-175 : l’ironie détruit des cibles au nom de principes qui subsistent ; l’humour attaque plus généralement sans proposer de terrain de sens de remplacement. La copie expose directement cette différence sans reprendre les étiquettes « rire long » et « rire court ».",
+      "verification": "Distinction contrôlée dans l’exemplaire numérique de Logique du pire, « Pratique du pire », p. 174-175 : l’ironie détruit des cibles au nom de principes qui subsistent ; l’humour attaque plus généralement sans proposer de terrain de sens de remplacement. La copie formule désormais cette différence en termes concrets, sans les catégories opaques « rire long » et « rire court ».",
       "regime": "paraphrase conceptuelle, sans citation directe",
       "fonction": "III.3 : distinguer les effets du rire selon ce qu’il laisse subsister après la destruction."
     },
