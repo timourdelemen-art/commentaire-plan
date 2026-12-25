@@ -16,48 +16,48 @@
       "d": "Nous transformons la langue de l’intérieur ; mais toujours avec d’autres mots, et seulement si d’autres reprennent nos mots.",
       "e": "Les deux supposent qu’être libre, ce serait penser hors du langage ; il reste à examiner ce présupposé."
     },
-    "A": "Nous sommes prisonniers du langage : nous ne pensons qu’avec des mots reçus.",
-    "FA": "Condition de possibilité (III.3). 1. Penser distinctement, c’est distinguer de façon durable (E). 2. On ne fixe une distinction qu’en la fixant dans des signes (E : sans signe, ni rétention ni communication). 3. Ces signes viennent d’une langue que nous n’avons pas faite (E : fait). Donc notre pensée dépend de ressources qu’elle n’a pas produites.",
-    "XA": "Notre pensée dépend des ressources d’une langue reçue.",
+    "A": "Nous sommes dépendants du langage : une part essentielle de notre pensée conceptuelle se forme avec des mots que nous n’avons pas choisis.",
+    "FA": "Condition de possibilité (III.3). 1. Une pensée conceptuelle doit pouvoir maintenir et reprendre des distinctions (E). 2. Les signes permettent de fixer ces distinctions, de les comparer et de les communiquer (E). 3. Ces signes appartiennent à une langue reçue que les locuteurs n’ont pas individuellement faite (E : fait). Donc notre pensée conceptuelle dépend de ressources communes qu’elle n’a pas produites.",
+    "XA": "Notre pensée conceptuelle dépend des ressources d’une langue reçue.",
     "YA": "Que nous soyons enfermés dans ces ressources.",
     "ZA": "FA prouve une condition ; une condition dit sans quoi l’on ne peut penser, non ce qu’on ne peut pas penser.",
     "type_LA": "distinction indispensable (dépendre / être enfermé)",
-    "LA": "La dépendance de la pensée à l’égard des mots ne permet donc pas encore d’établir que nous soyons enfermés, parce que dépendre d’une condition n’est pas être retenu par elle.",
+    "LA": "La dépendance de la pensée conceptuelle à l’égard des mots ne permet donc pas encore d’établir que nous soyons enfermés, parce que dépendre d’une condition n’est pas être retenu par elle.",
     "six_LA": "Mesure : XA écrit. Filiation : la conclusion de FA est une condition nécessaire ; la clôture exigerait une prémisse de plus que FA ne contient. Meilleur cas : même la langue la plus pauvre (le novlangue) doit être pensée dans une autre. Absorption : FA dirait « la langue fixe aussi ce qu’on peut penser » ; c’est une thèse nouvelle, non démontrée. Non-lacune : oui. Calibration : oui.",
-    "T1": "Nous avons établi que nous pensons avec des mots reçus ; mais cela ne prouve pas une prison, parce qu’une condition n’est pas une clôture ; il faut donc examiner ce que nous faisons de cette condition (W : le sens que la distinction isole, III.5).",
-    "B": "Nous ne sommes pas prisonniers : nous travaillons nos mots. B conserve XA.",
-    "FB": "Imputabilité et genèse (III.3). 1. Toute langue a été faite par ceux qui la parlent (E : chaque mot fut un emploi nouveau). 2. Ce que des locuteurs ont fait, des locuteurs peuvent le refaire (E). 3. Une langue est un usage, qui se modifie en s’exerçant (E : néologismes, sens nouveaux). Indépendance : vaut sans LA. Principe propre : l’imputabilité de la langue à ses locuteurs.",
-    "XB": "Nous pouvons modifier la langue de l’intérieur.",
+    "T1": "Nous avons établi que notre pensée conceptuelle se forme avec des mots reçus ; mais cela ne prouve pas une prison, parce qu’une condition n’est pas une clôture ; il faut donc examiner ce que nous faisons de cette condition (W : le sens que la distinction isole, III.5).",
+    "B": "Nous ne sommes pas entièrement prisonniers : les locuteurs peuvent contribuer à transformer les usages de leur langue. B conserve XA : cette transformation s’exerce à partir des mots reçus et dépend de leur reprise collective.",
+    "FB": "Genèse et transformation des usages (III.3). 1. Les langues se transforment au cours des pratiques de leurs locuteurs (E : évolution des usages, déplacements de sens, néologismes). 2. Un locuteur peut proposer un emploi nouveau ou déplacer un sens (E). 3. Cette proposition ne devient une transformation de la langue commune que si d’autres la comprennent et la reprennent (E). Donc les locuteurs peuvent participer à la transformation de leur langue, mais aucun ne la modifie souverainement à lui seul. Indépendance : vaut sans LA. Principe propre : la transformation collective des usages.",
+    "XB": "Les locuteurs peuvent contribuer à transformer la langue de l’intérieur, sans en disposer individuellement.",
     "YB": "Que nous sortions du langage.",
-    "ZB": "FB fonde ce pouvoir sur l’usage des locuteurs ; un usage est commun : on ne transforme qu’avec d’autres mots, et la transformation n’existe que reprise.",
+    "ZB": "FB fonde ce pouvoir sur les usages des locuteurs ; or un usage est commun : une innovation ne transforme la langue que si elle est comprise et reprise par d’autres.",
     "type_LB": "condition non établie (la reprise par d’autres)",
-    "LB": "Le pouvoir de transformer nos mots ne permet donc pas encore d’établir que nous sortions du langage, parce que toute transformation se fait avec lui et ne vaut que reprise par d’autres.",
+    "LB": "Le pouvoir de proposer et de faire reprendre de nouveaux usages ne permet donc pas d’établir que nous sortions du langage, parce que toute transformation s’effectue avec ses ressources et dépend d’une reprise collective.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 3 (l’usage). Meilleur cas : même le poète le plus inventif écrit avec des mots. Absorption : FB dirait « on peut inventer seul » ; un mot que nul ne comprend n’est pas encore langue. Non-lacune : oui. Calibration : oui. Geste : prise au mot (l’usage), différent de I.3.",
-    "T2": "Bilan : XA, XB. ρ : présupposé commun — les deux réponses supposent qu’être libre à l’égard du langage serait pouvoir penser hors de lui (A conclut à la prison parce qu’on ne sort pas ; B montre une liberté qui ne sort pas, et bute là). Preuve : sans ce présupposé, LA ne conclurait pas à la prison, LB ne serait pas une insuffisance. D : examiner si l’absence de dehors fait de la dépendance une captivité. Cumul : « prisonniers de la langue, libres par la parole » garde le présupposé, donc les deux arrêts. Classe : décision. Soupçon d’aporie : non, le présupposé ne rend pas les deux limites impossibles.",
+    "T2": "Bilan : XA, XB. ρ : présupposé commun — les deux réponses supposent qu’être libre à l’égard du langage serait pouvoir penser hors de lui (A conclut à la prison parce qu’on ne sort pas ; B montre une transformation qui ne sort pas, et bute là). Preuve : sans ce présupposé, LA ne conclurait pas à la prison, LB ne serait pas une insuffisance. D : examiner si l’absence de dehors fait de la dépendance une captivité. Cumul : « dépendants de la langue, libres par la parole » garde le présupposé, donc les deux arrêts. Classe : décision.",
     "epreuves": "1. Contre-exemple : la pensée sans mots (images, musique) ; elle ne se fixe ni ne se corrige comme un jugement : ne lève pas LA. 2. Meilleur cas : survit. 3. Cumul : échec écrit. 4. Antériorité : l’obstacle comme condition (Kant, la colombe) est une opération réelle : candidat de III, transposé.",
     "soupcon_aporie": "aucun indice suffisant : le présupposé commun ne rend pas les limites solidaires au point qu’on ne puisse lever l’une sans l’autre ; régime ordinaire.",
     "chemins_echoues": "Chemin aporétique de l’ancienne copie (se dire prisonnier suppose un dehors / se dire libre suppose une pensée sans mots) : forme P2 imposée sans module ; écarté.",
     "dictionnaire": "non consulté.",
     "phrase_mouvement": "A, parce qu’on ne fixe une pensée qu’avec des signes reçus, établit la dépendance ; mais pas la clôture, parce qu’une condition n’enferme pas ; il faut donc examiner ce que nous faisons des mots. B, parce que la langue est un usage fait par ses locuteurs, établit que nous la transformons ; mais pas que nous en sortions. Or toutes deux supposent que la liberté serait un dehors ; il reste à examiner ce présupposé.",
-    "probleme_directeur": "Sommes-nous prisonniers du langage, si nous ne pouvons ni penser sans lui ni le transformer hors de lui ?",
-    "problematique": "Sommes-nous prisonniers du langage parce que nous ne pensons qu’avec des mots reçus, alors que dépendre n’est pas être enfermé, ou libres parce que nous les transformons, alors que nous ne le faisons jamais qu’avec d’autres mots ?",
+    "probleme_directeur": "Sommes-nous prisonniers du langage, si notre pensée conceptuelle dépend de mots reçus et si nous ne les transformons qu’en nous appuyant sur eux ?",
+    "problematique": "Sommes-nous prisonniers du langage parce que notre pensée conceptuelle se forme avec des mots reçus, alors que dépendre n’est pas être enfermé, ou libres parce que nous transformons leurs usages, alors que nous ne le faisons jamais qu’avec d’autres mots ?",
     "forme_problematique": "G2 (deux raisons, chacune avec sa borne ; « sommes-nous » conservé). Reconstruction : on part de la dépendance, on bute sur la différence avec la clôture, on passe à la transformation, on bute sur l’absence de dehors ; la III doit dire si cette absence fait une prison. Relecture : aucune radicalisation.",
-    "critere": "Sur le projet du novlangue, une solution devra dire si nous sommes prisonniers du langage, conserver la dépendance et la transformation, expliquer pourquoi la dépendance ne prouvait pas la clôture et pourquoi la transformation ne sortait pas de la langue, et dire ce que vaut l’absence de dehors.",
+    "critere": "Sur le projet du novlangue, une solution devra dire si nous sommes prisonniers du langage, conserver la dépendance de la pensée conceptuelle et la possibilité de transformer les usages, expliquer pourquoi la première ne prouve pas la clôture et pourquoi la seconde ne permet pas de sortir du langage, et dire ce que vaut l’absence de dehors.",
     "contrainte_scene": "montrer un projet fondé sur la dépendance de la pensée aux mots, et ce qui lui résiste.",
     "III": {
       "operation": "transformation d’un présupposé (III.7 a) : la liberté n’est pas un dehors, le langage est une résistance qui porte.",
-      "III1": "Une pensée non verbale existe ; mais l’image de la prison confond dépendance et enfermement : une pensée conceptuelle a besoin de signes pour se fixer, se corriger et se communiquer.",
-      "III2": "Le langage est pour la pensée ce que l’air est à la colombe : ce qui gêne porte. Conserve XA et XB ; explique LA (dépendance de l’aile, non du prisonnier) et LB (la transformation n’avait pas à sortir).",
-      "III3": "Nous ne sommes pas prisonniers du langage par le seul fait d’en dépendre : cette dépendance rend possible une pensée que nous pouvons travailler, corriger et transformer. Le novlangue échouerait tant que les locuteurs pourraient encore faire jouer les mots les uns contre les autres. Reste : ce travail suppose une communauté qui accueille les mots changés.",
-      "tests": "Cas témoin : la III dit pourquoi le novlangue échouerait tant que les locuteurs travaillent la langue, ce que ni A ni B ne disaient. Second cas : la notation mathématique, qui permet de penser ce qu’on ne pensait pas sans elle. Restitution : oui. Rechute : le reste (la communauté qui accueille) ne redit pas LB : il porte sur une condition sociale que la III fait apparaître, non sur l’absence de dehors. Test propre : prémisse précisée (la pensée non verbale n’est pas niée ; la pensée conceptuelle a besoin de signes pour se fixer et se corriger) ; illusion expliquée (l’image du vol dans le vide). Report : non. Acquis nouveau : la distinction entre condition qui gêne et clôture ; nécessaire à la décision. Contrôle renforcé : Comparer « évasion hors des mots », « jeu interne libre » et « pouvoir réel de modifier les usages en commun » ; réfuter l'analogie naïve selon laquelle toute dépendance serait libératrice. Audit : gestes C9, D7, O9, X12, F17. Alternatives : Prison des mots (dépendance pas enfermement) / création souveraine de mots (néglige compréhension commune) / liberté de modifier les usages avec les autres (retenue)."
+      "III1": "Il ne faut pas un dehors du langage pour n’en être pas prisonnier : l’image de la prison confond dépendance et enfermement. Une pensée non verbale existe ; mais une pensée conceptuelle qui veut maintenir, comparer et corriger ses distinctions a besoin de signes partageables.",
+      "III2": "Le langage peut être comparé à l’air qui résiste au vol de la colombe : ce qui semble gêner le mouvement en est aussi la condition. L’analogie éclaire l’erreur qui consiste à croire que supprimer toute résistance libérerait nécessairement la pensée ; elle ne prouve pas que toute contrainte linguistique soit féconde ni que toute pensée soit verbale. La résistance de la langue gêne parfois celui qui cherche à dire du nouveau, mais elle lui fournit aussi les distinctions grâce auxquelles sa découverte peut devenir intelligible. La langue n'est donc pas seulement ce qui limite la pensée : ses mots donnent aussi les prises nécessaires pour contester leurs usages. Quand un mot ne suffit pas, nous pouvons le comparer à d'autres, le préciser, parfois proposer un emploi nouveau. Mais ce pouvoir n'appartient pas au locuteur isolé : l’innovation doit être comprise, discutée et reprise par d'autres. Dans un régime qui interdit cette discussion, la langue peut devenir une véritable prison : ce n'est pas le besoin de mots qui enferme, mais l'impossibilité de les transformer ensemble.",
+      "III3": "Nous ne sommes pas prisonniers du langage par le seul fait que notre pensée conceptuelle en dépende : cette dépendance rend possible une pensée que nous pouvons travailler, corriger et transformer avec d’autres. Le novlangue échouerait tant que ses locuteurs pourraient encore faire jouer les mots les uns contre les autres. Reste : ce travail suppose une communauté qui accueille les mots changés.",
+      "tests": "Cas témoin : la III dit pourquoi le novlangue échouerait tant que les locuteurs peuvent discuter et transformer les usages, ce que ni A ni B ne disaient. Second cas : la notation mathématique, qui permet de fixer et de manipuler des distinctions qui resteraient autrement difficiles à maintenir. Restitution : oui. Rechute : le reste (la communauté qui accueille) ne redit pas LB : il porte sur une condition sociale que la III fait apparaître, non sur l’absence de dehors. Test propre : prémisse précisée (la pensée non verbale n’est pas niée ; la pensée conceptuelle a besoin de signes pour se fixer et se corriger) ; analogie limitée (Kant ne parle pas du langage et ne prouve pas que toute résistance linguistique soit féconde). Report : non. Acquis nouveau : la distinction entre condition qui gêne et clôture ; nécessaire à la décision. Contrôle renforcé : comparer « évasion hors des mots », « jeu interne libre » et « pouvoir réel de modifier les usages en commun » ; réfuter l’analogie naïve selon laquelle toute dépendance serait libératrice. Alternatives : prison des mots (dépendance pas enfermement) / création souveraine de mots (néglige compréhension commune) / liberté de modifier les usages avec les autres (retenue)."
     },
     "candidats_III": [
       {
         "id": "retenue",
         "operation": "Transformation du présupposé",
-        "proposition": "Être libre à l’égard du langage n’est pas en sortir : il est la résistance qui porte la pensée, et l’on est libre en le travaillant.",
+        "proposition": "Être libre à l’égard du langage n’est pas en sortir : ses signes rendent possible la pensée conceptuelle et les locuteurs peuvent en transformer collectivement les usages.",
         "verdict": "retenue",
-        "raison": "Conserve dépendance et transformation, explique pourquoi la prison paraissait réelle."
+        "raison": "Conserve la dépendance et le pouvoir de transformation, explique pourquoi la prison paraissait réelle, sans faire de toute contrainte une condition libératrice."
       },
       {
         "id": "frontiere",
@@ -88,9 +88,9 @@
       "copie": "révision argumentée I-II-III — audit contradictoire encore requis"
     },
     "ouvertures_de_pensee": {
-      "I": "Une pensée distincte doit pouvoir maintenir ses différences dans des signes reçus d'une langue : le langage n'exprime donc pas seulement une pensée déjà faite, il participe aux distinctions dont elle dispose.",
-      "II": "Le mot « ordinateur », créé pour un usage nouveau, montre qu'un locuteur peut transformer les ressources reçues d'une langue sans se placer en dehors d'elle.",
-      "III": "La langue n'est plus seulement ce qui limite la pensée : ses mots donnent aussi les prises nécessaires pour contester leurs usages. Quand un mot ne suffit pas, nous pouvons le comparer à d'autres, le préciser, parfois en inventer un nouveau. La difficulté rencontrée dans la langue fournit alors l'occasion de la travailler de l'intérieur. Portée : Critique interne et invention collective des usages possibles sous conditions sociales.",
+      "I": "Une pensée conceptuelle doit pouvoir maintenir ses différences dans des signes reçus d'une langue : le langage n'exprime donc pas seulement une pensée déjà faite, il participe aux distinctions dont elle dispose.",
+      "II": "Le mot « ordinateur », créé pour un usage nouveau, montre qu'un locuteur peut proposer une transformation des ressources reçues d'une langue ; sa diffusion suppose toutefois que d'autres locuteurs le comprennent et le reprennent.",
+      "III": "La langue n'est plus seulement ce qui limite la pensée : ses mots donnent aussi les prises nécessaires pour contester leurs usages. Quand un mot ne suffit pas, nous pouvons le comparer à d'autres, le préciser, parfois en proposer un nouveau. La difficulté rencontrée dans la langue fournit alors l'occasion de la travailler de l'intérieur. Portée : critique interne et invention collective des usages possibles, sous condition de reprise.",
       "statut": "Test V1.1 : possibilité construite, justification, coût et reste explicités."
     }
   },
@@ -103,7 +103,7 @@
       "edition": "trad. Alain Renaut, GF-Flammarion",
       "verification": "Citation retrouvée mot pour mot dans la traduction GF-Flammarion ; repère canonique confirmé : A 5 / B 9.",
       "regime": "citation exacte, transfert justifié : Kant parle de la raison et de l’expérience ; l’opération (l’obstacle comme condition) est transposée au langage",
-      "fonction": "III.2 : faire voir l’illusion qui fait prendre la condition pour une prison ; la prémisse (une pensée sans signes ne se fixe pas) est établie sans elle."
+      "fonction": "III.2 : éclairer, par une analogie explicitement limitée, l’erreur qui consiste à croire que supprimer le milieu résistant libérerait nécessairement la pensée. Kant parle de la raison et de l’expérience, non du langage ; cette citation n’est pas une preuve de la dépendance linguistique, établie séparément en I."
     }
   ],
   "copy": [
@@ -127,15 +127,15 @@
           "Introduction · les mots du sujet"
         ],
         [
-          "Nous pensons avec des mots que nous n’avons pas choisis : c’est une dépendance, non encore une prison. Mais transformer ces mots ne signifie pas penser hors d’eux.",
+          "Notre pensée conceptuelle se forme avec des mots que nous n’avons pas choisis : c’est une dépendance, non encore une prison. Mais transformer ces mots ne signifie pas penser hors d’eux.",
           "Introduction · les deux réponses, leur raison, ce qu’elles ne permettent pas encore"
         ],
         [
-          "Sommes-nous prisonniers du langage parce que nous ne pensons qu’avec des mots reçus, alors que dépendre n’est pas être enfermé, ou libres parce que nous les transformons, alors que nous ne le faisons jamais qu’avec d’autres mots ?",
+          "Sommes-nous prisonniers du langage parce que notre pensée conceptuelle se forme avec des mots reçus, alors que dépendre n’est pas être enfermé, ou libres parce que nous transformons leurs usages, alors que nous ne le faisons jamais qu’avec d’autres mots ?",
           "Introduction · la problématique : une seule question, qui garde « sommes-nous »"
         ],
         [
-          "Nous examinerons notre dépendance aux mots, notre pouvoir de les transformer, puis ce que signifie être libre sans sortir du langage.",
+          "Nous examinerons la dépendance de notre pensée conceptuelle aux mots reçus, notre pouvoir collectif de transformer leurs usages, puis ce que signifie être libre sans sortir du langage.",
           "Introduction · l’annonce"
         ]
       ]
@@ -144,11 +144,11 @@
       "I. NOUS PENSONS AVEC DES MOTS REÇUS",
       [
         [
-          "Nous sommes prisonniers du langage, car une grande part de notre pensée se forme avec des mots que nous n’avons pas choisis.",
+          "Nous dépendons du langage : une part essentielle de notre pensée conceptuelle se forme avec des mots que nous n’avons pas choisis.",
           "I.1 Ouvrir une première manière de penser"
         ],
         [
-          "Cette réponse sauve une vérité qu’on oublie : la langue maternelle découpe le monde pour nous avant que nous ayons rien décidé.",
+          "Cette réponse sauve une vérité qu’on oublie : la langue maternelle fournit à notre pensée conceptuelle des distinctions et des signes que nous n’avons pas individuellement choisis.",
           "I.1 Ce qu’elle sauve"
         ],
         [
@@ -185,7 +185,7 @@
       "II. NOUS TRAVAILLONS NOS MOTS",
       [
         [
-          "Nous pouvons travailler nos mots, et c’est pourquoi nous ne sommes pas prisonniers du langage : nous corrigeons une expression, inventons un mot, déplaçons un sens.",
+          "Nous pouvons contribuer à transformer les usages de nos mots, et c’est pourquoi la dépendance n’est pas une captivité : nous corrigeons une expression, proposons un mot, déplaçons un sens.",
           "II.1 Ouvrir une autre manière de penser"
         ],
         [
@@ -197,7 +197,7 @@
           "II.2 La fonder : la langue est l’œuvre de ses locuteurs"
         ],
         [
-          "La liberté d’inventer est donc une liberté de proposer, non de décréter le sens.",
+          "La liberté d’inventer est une liberté de proposer un usage, non de décréter le sens : une innovation ne transforme la langue commune que si d’autres la comprennent et la reprennent.",
           "II.2 L’inférence décisive"
         ],
         [
@@ -238,11 +238,11 @@
           "III.1 La prémisse qui le ruine, établie en I.2"
         ],
         [
-          "Kant fait voir cette illusion sur un autre objet : « La colombe légère, quand, dans son libre vol, elle fend l’air dont elle sent la résistance, pourrait se représenter qu’elle réussirait encore bien mieux dans l’espace vide d’air. »",
+          "Kant fait voir cette illusion sur un autre objet : « La colombe légère, quand, dans son libre vol, elle fend l’air dont elle sent la résistance, pourrait se représenter qu’elle réussirait encore bien mieux dans l’espace vide d’air. » Il parle de la raison et de l’expérience, non du langage : son image éclaire l’erreur qui consiste à croire que supprimer un milieu résistant libérerait nécessairement la pensée, mais elle ne prouve pas que toute contrainte linguistique soit féconde.",
           "III.2 Citation transposée : elle fait voir l’illusion"
         ],
         [
-          "La résistance du langage peut donc jouer deux rôles : elle gêne celui qui cherche à dire du nouveau, mais elle lui fournit aussi les distinctions grâce auxquelles sa découverte sera intelligible. Supprimer toute résistance ne libérerait pas la pensée : cela lui ôterait son moyen de se préciser.",
+          "La résistance de la langue peut gêner celui qui cherche à dire du nouveau, mais elle lui fournit aussi les distinctions grâce auxquelles sa découverte peut devenir intelligible. Supprimer toute résistance ne libérerait pas nécessairement la pensée : cela pourrait lui ôter un moyen de se préciser.",
           "III.2 L’inférence décisive"
         ],
         [
@@ -271,11 +271,11 @@
       "CONCLUSION",
       [
         [
-          "Nous ne sommes pas prisonniers du langage, mais nous ne pensons qu’en lui, et notre liberté consiste à le travailler du dedans.",
+          "Nous ne sommes pas prisonniers du langage par le seul fait que notre pensée conceptuelle en dépende ; notre liberté consiste à travailler ses usages avec d’autres.",
           "Conclusion · la réponse, avec l’opérateur"
         ],
         [
-          "Le philologue d’Orwell se trompait sur ce qu’il faut supprimer : ce ne sont pas les mots qui rendent la pensée libre, c’est le pouvoir de les faire jouer les uns contre les autres.",
+          "Le philologue d’Orwell se trompait sur ce qu’il faut supprimer : ce ne sont pas les mots qui rendent la pensée libre, c’est la possibilité collective de les faire jouer les uns contre les autres.",
           "Conclusion · retour à la scène"
         ],
         [
