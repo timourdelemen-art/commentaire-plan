@@ -33,7 +33,7 @@
     "YB": "Que cette règle laisse au rire sa liberté sans condamner Thalès.",
     "ZB": "FB applique la loi jusqu’au bout : Socrate approuve la plaisanterie sur Thalès ; le sage a besoin de rire de lui.",
     "type_LB": "portée insuffisante",
-    "LB": "La limite ne tient donc ni à une liste d’objets intouchables ni au seul plaisir du rieur : elle dépend de ce que la plaisanterie révèle et de la portée de son jugement. Une prétention peut être défaite sans que la personne entière soit réduite à son défaut. Mais qui garantit que le rieur ne prend pas son propre jugement pour mesure du juste ?",
+    "LB": "Shaftesbury distingue « seeking how to raise a Laugh from every thing » et « seeking, in every thing, what justly may be laugh’d at » (Sensus Communis, IV, I, 1709 ; traduction personnelle : chercher à provoquer le rire à propos de n’importe quoi, ou discerner en toute chose ce qui mérite justement de prêter à rire). La différence est décisive : le rire juste ne précède pas le jugement, il découvre une prétention ou une contradiction qui mérite d’être éprouvée. La servante qui rit de Thalès tombé dans un puits met au jour la disproportion entre son ambition céleste et son inattention au sol (Platon, Théétète, 174a-b). Le rire peut donc atteindre un sage sans condamner le désir de connaître ; il vise ici une prétention précise.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T2": "Mais si le rire ne s’arrête pas et ne doit pas ruiner ce qui compte, que peut-on encore lui demander ?",
     "epreuves": "1. Contre-exemple : le bouffon, avec qui personne ne rit plus. 2. Meilleur cas : Thalès. 3. Cas limite : la tombe (Cioran 1966) : la gravité tombe, non la valeur. 4. Cumul : « rire avec tact » échoue sur le sourire exterminateur de Cioran. 5. Retour : la plaisanterie de la servante vise une prétention (savoir le ciel et ignorer ses pieds) ; Socrate, cible, l’approuve.",
@@ -179,6 +179,26 @@
       "verification": "Passage retrouvé dans le §54, p. 322 de la traduction Alain Renaut ; l’exemple du marchand et de la perruque suit immédiatement la définition du rire.",
       "regime": "citation directe",
       "fonction": "Donner un exemple précis de l’attente qui s’effondre par un détail absurde."
+    },
+    {
+      "texte": "seeking how to raise a Laugh from every thing",
+      "auteur": "Anthony Ashley Cooper, comte de Shaftesbury",
+      "oeuvre": "Sensus Communis: An Essay on the Freedom of Wit and Humour",
+      "lieu": "Part IV, Section I, 1709",
+      "edition": "London, printed for Egbert Sanger, 1709",
+      "verification": "Texte original consulté dans la transcription English Philosophical Texts Online et recoupé avec le fac-similé de l’édition de 1709.",
+      "regime": "Citation littérale en anglais, suivie d’une traduction personnelle.",
+      "fonction": "II.3 : distinguer la recherche systématique du risible du discernement du rire juste."
+    },
+    {
+      "texte": "une pure joie",
+      "auteur": "Baruch Spinoza",
+      "oeuvre": "Éthique",
+      "lieu": "IV, 45, scolie du corollaire 2",
+      "edition": "Spinoza, Éthique, partie IV, proposition 45, scolie du corollaire 2.",
+      "verification": "Citation vérifiée dans le texte de l’Éthique ; formulation française reprise dans la traduction citée.",
+      "regime": "Citation littérale courte.",
+      "fonction": "II.2 : distinguer le rire comme joie de la moquerie liée à la haine."
     }
   ],
   "copy": [
@@ -240,7 +260,7 @@
           "II.2 — Distinguer le rire de l’insulte sans nier le tort"
         ],
         [
-          "Shaftesbury distingue « chercher à provoquer le rire à propos de n’importe quoi » et chercher « en toute chose, ce qui peut justement prêter à rire » (Sensus Communis, IV, I, 1709 ; traduction personnelle). La différence est décisive : le rire juste ne précède pas le jugement, il découvre une prétention ou une contradiction qui mérite d’être éprouvée. La servante qui rit de Thalès tombé dans un puits met au jour la disproportion entre son ambition céleste et son inattention au sol (Platon, Théétète, 174a-b). Le rire peut donc atteindre un sage sans condamner le désir de connaître ; il vise ici une prétention précise.",
+          "Shaftesbury distingue « seeking how to raise a Laugh from every thing » et « seeking, in every thing, what justly may be laugh’d at » (Sensus Communis, IV, I, 1709 ; traduction personnelle : chercher à provoquer le rire à propos de n’importe quoi, ou discerner en toute chose ce qui mérite justement de prêter à rire). La différence est décisive : le rire juste ne précède pas le jugement, il découvre une prétention ou une contradiction qui mérite d’être éprouvée. La servante qui rit de Thalès tombé dans un puits met au jour la disproportion entre son ambition céleste et son inattention au sol (Platon, Théétète, 174a-b). Le rire peut donc atteindre un sage sans condamner le désir de connaître ; il vise ici une prétention précise.",
           "II.3 — Faire du discernement le critère du rire juste"
         ],
         [
