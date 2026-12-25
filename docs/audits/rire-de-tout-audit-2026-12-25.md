@@ -66,3 +66,30 @@ Le premier relevé de travail avait attribué à Hazlitt la formule « What is s
 ### Bilan éditorial
 
 Le recueil n’est pas utilisé comme un réservoir de jolies phrases. Les quatre apports retenus remplissent quatre fonctions différentes : limiter le rire sans discernement (Gracián), distinguer la cible locale et la totalité du réel (Berenson), rendre visible la dissymétrie entre le plaisir et la souffrance (Hazlitt), et montrer le retournement du rire contre son auteur (Cervantes). Les références de traduction et les limites de provenance restent explicites dans les notices de production.
+
+
+## Addendum — contrôle du passage hospitalier de Bernhard et audit des problématiques
+
+### Le passage de l'urinal est retrouvé
+
+Le souvenir concerne bien *Le Neveu de Wittgenstein. Une amitié* (*Wittgensteins Neffe*, 1982), et non *La Plâtrière*. Le mot allemand est **Urinflasche** : il s'agit d'une bouteille urinale utilisée par le voisin de lit, pas d'un urinoir fixe.
+
+Dans le passage, le voisin heurte à plusieurs reprises la bouteille contre la table de nuit métallique. Le narrateur lui a pourtant expliqué plusieurs fois comment la tenir sans faire de bruit ; chaque nouvel incident déclenche de sa part une nouvelle remontrance furieuse. Le texte allemand est référencé p. 23 de l'édition Suhrkamp consultée par Olivia Vrabl, *Klangliche Konstituierung des Räumlichen* (thèse, Université de Vienne, 2013), note 254. La page française de la traduction Jean-Claude Hémery n'est pas encore contrôlée : ne pas reporter automatiquement la pagination allemande dans la bibliographie française.
+
+**Fonction comique à retenir :** le détail corporel et sonore est minuscule au regard de la situation hospitalière, où des malades meurent dans les chambres voisines ; pourtant il devient pour le narrateur une affaire capitale. Surtout, sa répétition n'est pas seulement celle du voisin : le narrateur répète ses consignes et ses « conférences » furieuses. Il devient à son tour prisonnier du bruit qu'il prétend corriger. Le rire vient de la disproportion, de la répétition et du retournement du reproche contre celui qui le formule. Il ne faut pas réduire la scène à une simple « compulsion de répétition » freudienne : le ressort littéraire est aussi l'escalade de l'irritation et l'auto-exposition involontaire du narrateur.
+
+La scène est une candidate sérieuse pour la copie sur l'universalité du rire, mais elle ne doit pas être ajoutée comme une quatrième illustration. Elle peut remplacer ou resserrer un exemple si l'on choisit de faire de l'auto-ridiculisation du juge le cœur de la sous-partie sur Bernhard. Le passage des moufles dans *La Plâtrière* conserve une autre fonction : Konrad reproche à sa femme une obstination qu'il manifeste lui-même dans son étude. Les deux scènes ne sont donc pas interchangeables.
+
+### Diagnostic éditorial des trois problématiques
+
+1. **« Le rire peut tout atteindre »** — La distinction entre possibilité et légitimité est pertinente, mais « ce qui compte » et « la valeur de ce qu'il met en jeu » sont abstraits. Formulation à tester : **« Peut-on rire de tout sans faire de tout une cible ? »** Elle garde le sujet dans ses termes, tout en introduisant la différence entre rendre risible et réduire à une cible.
+
+2. **« D'où rit-on ? »** — La problématique actuelle (« Si celui qui rit appartient à l'ensemble dont il rit, d'où peut-il prendre la distance nécessaire pour l'atteindre ? ») est séduisante mais déplace le sujet vers une question du point de vue extérieur et de la totalité. Le pronom « l'atteindre » reste en outre équivoque. Formulation à tester : **« Peut-on rire de tout sans s'excepter soi-même du ridicule ? »** Elle conserve le problème du surplomb, rend le groupe philosophiquement nécessaire et ramène le sujet à l'épreuve du rieur.
+
+3. **« Universalité du rire »** — La problématique actuelle (« Si tout peut devenir risible, le rire peut-il pour autant se passer de ce qui, en toute chose, résiste à la dérision ? ») est la plus claire dans sa progression, mais « ce qui résiste » reste conceptuel et la question peut sembler porter sur une condition abstraite du rire. Formulation à tester : **« Si tout devient risible, qu'est-ce qui nous fera encore rire ? »** Cette pointe conserve le sujet et fait apparaître le paradoxe de la dérision généralisée.
+
+Ces formulations sont des propositions de travail, non des textes publiés. Avant remplacement, chaque introduction, annonce de plan, transition et conclusion devra être réalignée sur la formulation retenue ; les trois copies ne doivent pas recevoir mécaniquement la même problématique sous trois variantes.
+
+### Point de publication
+
+La PR 395 dispose d'un Deploy Preview Netlify déclaré prêt. Le contrôle navigateur Playwright sur les largeurs 390, 768 et 1280 px est encore en cours au moment de cet addendum. La PR reste ouverte et non fusionnée ; les trois copies révisées ne sont donc pas encore en production. Les PR distinctes 393 (exercice) et 394 (Verlaine) ne sont pas incluses dans cette livraison et nécessiteront leur propre validation avant publication.
