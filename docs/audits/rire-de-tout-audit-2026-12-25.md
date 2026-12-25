@@ -112,3 +112,8 @@ Ces modifications sont enregistrées dans les trois sources JSON et non plus seu
 ### Correctifs issus du premier passage des audits
 
 Le premier audit global a signalé plusieurs incohérences créées par la réécriture : question intermédiaire en trop dans deux introductions, fin de conclusion de la première copie qui n'était plus interrogative, paragraphe II.3 de « D'où rit-on ? » différent de son énoncé de contrôle, et anciennes notices de citations encore présentes après remplacement du passage de *La Plâtrière*. Ces points ont été corrigés dans les trois JSON. La citation de Bergson « une espèce de geste social » a été rétablie dans sa forme exacte. Les notices devenues sans objet sur Deleuze et *La Plâtrière* ont été retirées de la copie où la scène des moufles a été remplacée. Le contrôle doit être relancé sur le dernier commit.
+
+
+## Addendum — précision de la lecture de Pascal
+
+Dans la copie « D’où rit-on ? », le passage de Pascal a été resserré et replacé dans son contexte. La formule « Se moquer de la philosophie, c’est vraiment philosopher » appartient au fragment « Géométrie-Finesse » (*Pensées*, Lafuma 513 ; Brunschvicg 4 ; Sellier 671). Elle suit les remarques sur la vraie éloquence, la vraie morale, la morale du jugement et la distinction entre finesse et géométrie. La copie ne l’interprète donc ni comme un rejet de la philosophie ni comme une simple invitation à ridiculiser les philosophes : le rire met à l’épreuve le savoir qui s’enferme dans ses règles et son prestige, au nom d’un jugement capable de revenir au réel. La répétition de la citation dans deux sous-parties a été supprimée ; Pascal intervient désormais une seule fois, dans la sous-partie consacrée au retournement du jugement contre le rieur et le philosophe.
