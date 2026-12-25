@@ -301,16 +301,6 @@
       "fonction": "III.2 : le rire passe des pulls aux personnes."
     },
     {
-      "texte": "Divisés d’avec le réel, divisés d’avec soi",
-      "auteur": "Emil Cioran",
-      "oeuvre": "La Chute dans le temps",
-      "lieu": "« Le sceptique et le barbare » (à confirmer)",
-      "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
-      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-      "regime": "citation littérale",
-      "fonction": "Introduction : savoir, c’est prendre de la distance."
-    },
-    {
       "texte": "se rapportent à la haine",
       "auteur": "Baruch Spinoza",
       "oeuvre": "Éthique",
@@ -369,6 +359,16 @@
       "verification": "Phrase retrouvée dans le texte numérique, Partie IV, « Le convalescent » ; Zarathoustra dit du chant qu’il s’est inventé qu’il est sa guérison.",
       "regime": "citation littérale",
       "fonction": "III.3 : le rire qui guérit."
+    },
+    {
+      "texte": "Le rire est un affect procédant de la manière dont la tension d’une attente se trouve soudain réduite à néant",
+      "auteur": "Emmanuel Kant",
+      "oeuvre": "Critique de la faculté de juger",
+      "lieu": "§ 54, p. 321",
+      "edition": "Kant, Critique de la faculté de juger, trad. Alain Renaut, GF Flammarion, 2015.",
+      "verification": "Formulation recoupée dans la traduction française Alain Renaut, §54, p. 321.",
+      "regime": "citation directe",
+      "fonction": "Définir le mécanisme du rire : une attente construite est soudain rendue vaine."
     }
   ],
   "copy": [
@@ -384,7 +384,7 @@
           "Introduction · le procédé : tirer la conséquence du récit"
         ],
         [
-          "Cioran ajoute : « Divisés d’avec le réel, divisés d’avec soi » ; le savoir ouvre l’écart où le rire prend place.",
+          "Cette scène suggère que la connaissance nous sépare du réel et de nous-mêmes : elle ouvre l’écart où le rire prend place.",
           "Introduction · première réponse et sa raison : savoir sépare"
         ],
         [
@@ -437,7 +437,7 @@
           "I.2 Passer de la force du rire à son étendue"
         ],
         [
-          "Le rire, dit Kant, est « un affect procédant de la manière dont la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54).",
+          "Pour Kant, « Le rire est un affect procédant de la manière dont la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54).",
           "I.2 Un passage : le rire naît d’une attente déçue"
         ],
         [
