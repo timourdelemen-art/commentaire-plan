@@ -125,6 +125,16 @@
       "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
       "regime": "citation exacte",
       "fonction": "I.2 : l’aveu d’ignorance donne l’envie de chercher."
+    },
+    {
+      "texte": "les règles mêmes de l’argumentation et les présupposés fondamentaux quant à ce qui est « rationnel », « évident », « démontrable », « connaissable » ne forment pas ou ne forment plus un terrain commun",
+      "auteur": "Marc Angenot",
+      "oeuvre": "Dialogues de sourds. Traité de rhétorique antilogique",
+      "lieu": "Introduction, pp. 15-17",
+      "edition": "Mille et une nuits, 2008",
+      "verification": "Passage retrouvé dans l'exemplaire PDF de la bibliothèque, p. 16-17 ; citation légèrement resserrée, coupure signalée par le contexte.",
+      "regime": "citation exacte, fragment",
+      "fonction": "III.3 : limiter l'idée qu'une parole honnête suffit à garantir l'intercompréhension ; distinguer la réserve énoncée du sens effectivement reçu. La difficulté ne vient pas toujours d'un défaut d'attention, mais parfois de prémisses argumentatives non partagées."
     }
   ],
   "copy": [
@@ -295,7 +305,7 @@
           "III.3 La réponse vérifiée sur le cas"
         ],
         [
-          "Reste que celui qui écoute n’entend pas toujours la réserve, et retient la certitude qu’il espérait.",
+          "Reste que celui qui écoute n’entend pas toujours la réserve, et retient la certitude qu’il espérait. Marc Angenot montre que certains désaccords ne viennent pas d’un simple malentendu : les interlocuteurs peuvent parler la même langue sans partager les règles de ce qui leur paraît rationnel ou démontrable (Dialogues de sourds, 2008, p. 15-17). Dire clairement « je ne sais pas » ne suffit donc pas toujours : il faut encore vérifier ce que l’autre croit entendre et sur quelles prémisses il s’appuie.",
           "III.3 Le reste : ce qui demande encore à être pensé"
         ]
       ]
