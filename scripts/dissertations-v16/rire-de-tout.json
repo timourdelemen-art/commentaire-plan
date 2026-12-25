@@ -10,7 +10,7 @@
     "substitutions_interdites": "rire ≠ se moquer ; rire de ≠ détruire ; tout ≠ n’importe quel moyen.",
     "verrou": "Oui : établir que rien ne rend le rire impossible par son objet. Non : établir que le rire doit laisser debout ce qui compte. Glissements interdits : de « le rire touche » à « le rire détruit » ; de « il vise une prétention » à « il offense ».",
     "trois_reponses": "Spontanée : oui, on peut rire de tout. Contraire : non, on épargne ce qui blesse pour rester partagé. Conciliation : rire de tout, mais avec tact.",
-    "conciliation_1_8bis": "Partage entre objets et manières. Elle hésite sur le sourire exterminateur de Cioran, qui ne vise personne et n’a pas d’objet épargnable : le tact ne s’y applique pas.",
+    "conciliation_1_8bis": "La distinction entre cible et manière ne suffit pas pour le rire qui ne vise personne mais accompagne la perte du goût du monde : il faut examiner ce qu’il détruit, non lui appliquer mécaniquement une règle de tact.",
     "brouillon": {
       "a": "Oui : le rire est une force qui s’impose et se communique, et il naît d’un écart ; rien de ce qui promet n’y échappe.",
       "b": "Non : rire d’une chose lui ôte son sérieux ; il faut épargner ce qui compte.",
@@ -36,7 +36,7 @@
     "LB": "Quand Thalès tombe dans un puits en regardant les astres, la servante thrace rit ; Socrate juge sa plaisanterie « parfaitement dans la note et bien tournée » (Théétète, 174a-b). Shaftesbury distingue le goût de faire rire à tout prix du discernement de ce qui mérite d’être raillé (Sensus Communis, IV, I). La cible n’est pas le désir de connaître, mais la prétention à s’élever si haut qu’on oublie le sol. Le rire est juste s’il dévoile cette disproportion sans réduire le sage à son défaut.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T2": "Mais si le rire ne s’arrête pas et ne doit pas ruiner ce qui compte, que peut-on encore lui demander ?",
-    "epreuves": "1. Contre-exemple : le bouffon, avec qui personne ne rit plus. 2. Meilleur cas : Thalès. 3. Cas limite : la tombe (Cioran 1966) : la gravité tombe, non la valeur. 4. Cumul : « rire avec tact » échoue sur le sourire exterminateur de Cioran. 5. Retour : la plaisanterie de la servante vise une prétention (savoir le ciel et ignorer ses pieds) ; Socrate, cible, l’approuve.",
+    "epreuves": "1. Contre-exemple : le bouffon, avec qui personne ne rit plus. 2. Meilleur cas : Thalès. 3. Cas limite : la tombe (Cioran 1966) : la gravité tombe, non la valeur. 4. Cumul : « rire avec tact » échoue sur le rire qui accompagne chez Cioran la perte du goût du monde. 5. Retour : la plaisanterie de la servante vise une prétention (savoir le ciel et ignorer ses pieds) ; Socrate, cible, l’approuve.",
     "soupcon_aporie": "indice examiné : le rire a besoin d’un sérieux à faire tomber (« tout atteindre » le supprime, « épargner » le prive de liberté) ; maintenu ; III distingue la prétention, que le rire défait, de la valeur et de la personne, qui restent debout.",
     "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
     "dictionnaire": "non consulté.",
@@ -50,7 +50,7 @@
       "operation": "transformation d’une composante du présupposé (rire d’une chose, c’est lui ôter sa valeur) ; critère de frontière (le tort tient au passage de la prétention à la personne) ; reste (le rire qui tue sans colère que le recul ne départage pas).",
       "III1": "Le rire vise la prétention, non la valeur ; celui qui rit de soi garde la dignité (Freud, Nietzsche).",
       "III2": "Le tort : le rire passe de la prétention à la personne ; Murau et ses sœurs le montrent, Molière nomme ce qui blesse.",
-      "III3": "Reste : le sourire exterminateur de Cioran et le rire libérateur de Nietzsche ne produisent pas le même effet.",
+      "III3": "Reste : le rire qui accompagne chez Cioran la perte du goût du monde et le rire libérateur de Nietzsche ne produisent pas le même effet.",
       "tests": "Cas de Thalès ; cas de Cioran ; cas de Murau ; cas limite : Cioran face à Zarathoustra."
     },
     "candidats_III": [
@@ -66,7 +66,7 @@
         "operation": "Partage",
         "proposition": "Rire de tout, mais seulement avec ceux que l’on respecte.",
         "verdict": "écartée",
-        "raison": "Échoue sur le sourire exterminateur de Cioran, qui ne vise personne."
+        "raison": "Ne permet pas de juger le rire qui ne vise personne mais accompagne la perte du goût du monde."
       },
       {
         "id": "inversion",
@@ -108,7 +108,7 @@
       "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
       "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
       "regime": "citation littérale",
-      "fonction": "III.3 : ce qui manque à celui qui n’a plus que le sourire exterminateur."
+      "fonction": "III.3 : caractériser la perte du goût même du monde, que le rire peut accompagner sans viser une personne."
     },
     {
       "texte": "celui qui gravit les plus hautes montagnes rit de toutes les tragédies et de tous les sérieux tragiques",
@@ -237,7 +237,7 @@
           "III.2 — Distinguer le défaut de la personne"
         ],
         [
-          "Reste un rire qui ne vise aucun individu et semble pourtant atteindre le goût même du monde. Cioran évoque « la ressource d’un sourire exterminateur » : l’expression désigne ici un sourire qui ne corrige plus une prétention précise, mais accompagne la perte de « la passion de la saveur », c’est-à-dire du goût de vivre et des choses. Berenson avertit : « On peut parodier et tourner en ridicule presque tout, sans pour autant transformer l’univers en caricature » (carnet, 1893, selon l’anthologie ; traduction personnelle). Pouvoir rendre chaque chose risible ne signifie donc pas que le réel tout entier se réduise à une caricature.",
+          "Reste un rire qui ne vise aucun individu et semble pourtant atteindre le goût même du monde. Cioran décrit un sourire qui accompagne la perte de « la passion de la saveur », c’est-à-dire la disparition du goût des choses et de la vie (La Chute dans le temps). Il ne s’agit plus de corriger une prétention ni de faire tomber une pose : c’est le rapport au monde lui-même qui paraît s’épuiser. Berenson avertit : « On peut parodier et tourner en ridicule presque tout, sans pour autant transformer l’univers en caricature » (carnet, 1893, selon l’anthologie ; traduction personnelle). Pouvoir rendre chaque chose risible ne signifie donc pas que le réel tout entier se réduise à une caricature.",
           "III.3 — Le reste : deux rires qui ne détruisent pas la même chose"
         ]
       ]
