@@ -174,3 +174,19 @@ Les trois scènes de Bernhard sont désormais réparties selon des fonctions dis
 
 La copie principale paraphrase le passage des moufles et ne donne aucune citation française ni pagination française non vérifiée. La notice de source signale explicitement cette réserve.
 
+## Addendum — *La Plâtrière* : raconter le roman et traduire les moufles depuis l'allemand (26 décembre 2026)
+
+La version précédente de III.2 mentionnait la paire de moufles comme une anecdote isolée. C'était insuffisant : le comique ne devient intelligible qu'à l'intérieur de l'intrigue et de la forme narrative du roman.
+
+La copie raconte désormais le cadre : le meurtre de l'épouse de Konrad, clouée à un fauteuil roulant ; l'enquête menée par un représentant d'assurance auprès de ceux qui ont connu le couple ; les témoignages contradictoires ; le retrait des époux dans une ancienne usine à chaux ; le projet d'une étude totale sur l'ouïe, poursuivi pendant plus de vingt ans sans parvenir à être écrit. La scène du tricot est ainsi replacée dans le dispositif du roman : la femme défait et recommence les moufles, tandis que Konrad accumule et reprend sans fin les matériaux de son étude.
+
+Deux fragments allemands sont maintenant donnés avec traduction française personnelle :
+- « sie strickt und strickt und trennt auf und strickt wieder und trennt wieder auf » : « elle tricote, tricote encore, défait, retricote, puis défait de nouveau » ;
+- « obwohl ich die Fäustlinge hasse » : « alors que je déteste les moufles ».
+
+Les fragments sont reproduits par Edit Kovács, « Das Kalk-Werk und die Studie. Zu Thomas Bernhards Roman », pp. 105-106, qui renvoie à l'édition allemande de *Das Kalkwerk*, Suhrkamp 1970, pp. 140-141. Les traductions françaises sont les nôtres, et non des citations de la traduction publiée par Louise Servicen. La pagination française n'est pas affirmée.
+
+L'analyse ne réduit pas le passage à une « compulsion de répétition » : elle décrit la symétrie formelle entre le tricot et l'étude, puis le retournement du jugement de Konrad contre lui-même. Elle garde enfin la dissymétrie essentielle : la répétition est comique, mais elle s'inscrit dans un huis clos violent qui conduit au meurtre. Le rire ne doit donc pas effacer la gravité du roman.
+
+**Références de contrôle :** Thomas Bernhard, *Das Kalkwerk*, Suhrkamp, 1970, pp. 140-141 ; Edit Kovács, « Das Kalk-Werk und die Studie. Zu Thomas Bernhards Roman », pp. 105-106 ; présentation de l'œuvre par les archives officielles Thomas Bernhard. La notice de source de la copie distingue explicitement le texte allemand, la traduction personnelle et la paraphrase narrative.
+
