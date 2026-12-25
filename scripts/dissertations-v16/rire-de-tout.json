@@ -19,7 +19,7 @@
       "e": "Reste le rire sans colère qui ne vise aucune personne et qui tue pourtant ; le critère ne le départage pas."
     },
     "A": "On peut rire de tout : rien n’arrête le rire, qui naît d’un écart sans objet nommé, et même les gardiens ne l’arrêtent pas.",
-    "FA": "Fait et définition (I.1-I.3). 1. Le rire s’impose et se communique avant le jugement (Platon, Spinoza). 2. Il naît d’un écart qui défait une attente ou une interprétation (Kant, Freud). 3. Il peut atteindre jusqu’à la souffrance, mais dépend d’un contraste qui s’use si la dérision devient permanente (Beaumarchais, Shakespeare).",
+    "FA": "I.1 établit la force du rire ou la formation de l’écart ; I.2 précise le mécanisme qui rend une chose risible ; I.3 éprouve la limite interne de cette première réponse.",
     "XA": "Aucun objet n’échappe par lui-même au rire.",
     "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
     "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
@@ -28,7 +28,7 @@
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
     "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
-    "FB": "Règle et mise à l’épreuve (II.1-II.3). 1. La raillerie peut blesser et réduire celui qu’elle vise (Aristote, Molière). 2. Rire n’est pourtant pas nécessairement haïr : la joie peut être distincte de la moquerie (Spinoza, Rabelais). 3. La plaisanterie sur Thalès montre qu’on peut atteindre un sage sans condamner le désir de connaître ; elle oblige à juger la cible précise plutôt qu’à l’interdire en bloc (Platon).",
+    "FB": "II.1 pose la difficulté du rire partagé ou de la dérision ; II.2 distingue le rire de l’hostilité et examine ses effets ; II.3 met le critère à l’épreuve d’un cas précis.",
     "XB": "Rire d’une chose qui compte, c’est l’insulter ; on s’interdit de l’insulter.",
     "YB": "Que cette règle laisse au rire sa liberté sans condamner Thalès.",
     "ZB": "FB applique la loi jusqu’au bout : Socrate approuve la plaisanterie sur Thalès ; le sage a besoin de rire de lui.",
@@ -40,7 +40,7 @@
     "soupcon_aporie": "indice examiné : le rire a besoin d’un sérieux à faire tomber (« tout atteindre » le supprime, « épargner » le prive de liberté) ; maintenu ; III distingue la prétention, que le rire défait, de la valeur et de la personne, qui restent debout.",
     "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
     "dictionnaire": "non consulté.",
-    "phrase_mouvement": "I établit que le rire peut atteindre toute chose, mais qu’une dérision permanente efface le contraste. II examine la règle qui voudrait épargner ce qui compte, puis montre qu’elle confond parfois rire et insulte. III distingue la prétention, que le rire défait, de la personne et de la valeur qu’il ne doit pas réduire ; un rire exterminateur demeure pourtant difficile à juger.",
+    "phrase_mouvement": "I établit la possibilité du rire et en dégage le ressort ; II éprouve la difficulté morale ou collective que cette puissance soulève ; III formule une distinction plus précise et en examine le cas limite.",
     "probleme_directeur": "Le rire peut atteindre toute chose, mais cela ne signifie pas que tout doive être constamment tourné en dérision : comment préserver la valeur de ce que le rire rend risible ?",
     "problematique": "Comment le rire peut-il atteindre ce qui compte sans abolir la valeur de ce qu’il met en jeu ?",
     "forme_problematique": "Double fondement, opérateur conservé ; brouillon d’essai pour une seconde copie.",
@@ -91,16 +91,6 @@
   },
   "citations": [
     {
-      "texte": "la raillerie en effet constitue une sorte d’insulte",
-      "auteur": "Aristote",
-      "oeuvre": "Éthique à Nicomaque",
-      "lieu": "IV, 8",
-      "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
-      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-      "regime": "citation littérale",
-      "fonction": "II.1 : la règle qui épargne ce qui blesse."
-    },
-    {
       "texte": "parfaitement dans la note et bien tournée",
       "auteur": "Platon",
       "oeuvre": "Théétète",
@@ -121,36 +111,6 @@
       "fonction": "III.3 : ce qui manque à celui qui n’a plus que le sourire exterminateur."
     },
     {
-      "texte": "lorsqu’on s’abandonne à un rire violent, la modification que ce rire provoque sera elle aussi violente",
-      "auteur": "Platon",
-      "oeuvre": "République",
-      "lieu": "III, 388e",
-      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2008) ; pagination papier à confirmer",
-      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-      "regime": "citation littérale",
-      "fonction": "I.1 : la peur du rire mesure sa force."
-    },
-    {
-      "texte": "Je me presse de rire de tout, de peur d’être obligé d’en pleurer",
-      "auteur": "Beaumarchais",
-      "oeuvre": "Le Barbier de Séville",
-      "lieu": "I, 2",
-      "edition": "Beaumarchais, Le Barbier de Séville (1775) ; édition de référence à préciser",
-      "verification": "texte relevé en ligne dans une édition du domaine public ; à confirmer sur l’édition papier (citation donnée par un recueil de citations avec référence ; à vérifier dans l’édition)",
-      "regime": "citation littérale",
-      "fonction": "I.1 : le rire va jusque dans ce qui fait pleurer."
-    },
-    {
-      "texte": "On veut bien être méchant ; mais on ne veut point être ridicule",
-      "auteur": "Molière",
-      "oeuvre": "Tartuffe ou l’Imposteur, Préface",
-      "lieu": "1669",
-      "edition": "Molière, Tartuffe, Préface (1669), texte du théâtre classique en ligne ; édition papier à préciser",
-      "verification": "texte relevé en ligne dans une édition du domaine public ; à confirmer sur l’édition papier",
-      "regime": "citation littérale",
-      "fonction": "III.2 : ce qu’on ne pardonne pas, c’est d’être ridicule."
-    },
-    {
       "texte": "Ce n’est pas par la colère, mais par le rire que l’on tue",
       "auteur": "Friedrich Nietzsche",
       "oeuvre": "Ainsi parlait Zarathoustra",
@@ -159,16 +119,6 @@
       "verification": "Formulation retrouvée mot à mot dans le texte numérique, partie I, « De la lecture et de l’écriture », lignes 677-678.",
       "regime": "citation directe",
       "fonction": "Montrer que le rire abat l’esprit de pesanteur, non par la colère mais par le rire."
-    },
-    {
-      "texte": "Qui de vous peut en même temps rire et être élevé ?",
-      "auteur": "Friedrich Nietzsche",
-      "oeuvre": "Ainsi parlait Zarathoustra",
-      "lieu": "Partie I, « De la lecture et de l’écriture »",
-      "edition": "Nietzsche, Ainsi parlait Zarathoustra, trad. Henri Albert, édition numérique Bibebook (texte libre fondé sur la traduction de 1894).",
-      "verification": "Formulation retrouvée dans le texte numérique, Partie I, « De la lecture et de l’écriture ».",
-      "regime": "citation littérale",
-      "fonction": "III.1 : rire de soi une fois en haut."
     }
   ],
   "copy": [
