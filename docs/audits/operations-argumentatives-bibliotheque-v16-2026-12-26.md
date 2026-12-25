@@ -107,3 +107,37 @@ La lecture du chapitre « Du terrorisme en philosophie » confirme une distincti
 - *Universalité du rire* : pas de citation ajoutée à ce stade ; l'anthologie de Gross sert à renforcer le contrôle de l'usage des aphorismes, et non à multiplier les citations.
 - Les contrôles CI ont été relancés sur le commit `b39b597c7a2d4a7e311d8c8c2e8350bc98932f9f`. Leur état au moment de ce rapport est encore « queued » ou « in_progress » : aucune réussite n'est revendiquée.
 - Cette passe ne vaut pas vérification exhaustive des éditions, traductions et références de toutes les citations déjà présentes dans les trois copies.
+
+
+## Vérifications complémentaires dans les textes de la bibliothèque
+
+### Marc Angenot, *Dialogues de sourds. Traité de rhétorique antilogique* (2008)
+
+- **Passage contrôlé :** introduction, p. 15-17 de l'édition Mille et une nuits.
+- **Résultat :** Angenot distingue le simple malentendu des désaccords où les interlocuteurs ne partagent pas les mêmes règles de l'argumentable, du connaissable et du démontrable. La même langue ne garantit donc pas un terrain commun.
+- **Opération :** limiter une thèse trop simple (« il suffit d'annoncer son ignorance pour être compris ») en distinguant la réserve formulée de la réserve effectivement reçue.
+- **Modification :** ajout dans III.3 de *Peut-on parler sans savoir ?*. La copie ne conclut pas que tout dialogue est impossible : elle ajoute un contrôle des présupposés et de ce que l'auditeur entend.
+- **Limite :** Angenot analyse des controverses publiques et des coupures de logiques argumentatives ; son analyse ne doit pas servir à diagnostiquer toute incompréhension ordinaire.
+
+### Maurice Merleau-Ponty, *Le monde sensible et le monde de l'expression* (cours de 1953)
+
+- **Passage contrôlé :** dixième leçon, p. 120 de l'édition MētisPresses 2011, texte établi et annoté par Emmanuel de Saint Aubert et Stefan Kristensen.
+- **Résultat :** les apparences visuelles ou sonores peuvent devenir les emblèmes de possibilités praxiques « uniques, individuelles ou exceptionnelles » ; Merleau-Ponty précise qu'il s'agit de la grande œuvre d'art plastique, peinture ou film.
+- **Opération :** distinguer la possibilité singulière ouverte par l'œuvre de l'acquisition effective d'une capacité par le spectateur.
+- **Contrôle de la copie :** cette limite est déjà explicitée dans la notice de citation de *L’art peut-il nous apprendre à voir le monde autrement ?* : le passage établit ce que l'œuvre rend sensible, pas le transfert automatique de cette possibilité dans la vie du spectateur. Aucune nouvelle citation n'a été ajoutée, car le passage est déjà correctement employé et borné.
+
+### François Roustang, *Comment faire rire un paranoïaque ?* (2010)
+
+- **Passages contrôlés :** avant-propos, pp. 7-10 du PDF fourni.
+- **Résultat :** Roustang définit le rire de soi comme ce qui « réduit la prétention » sans juger ni imposer de règle ; il décrit ensuite le thérapeute qui accepte de rire de ses propres convictions. Le rire de soi ne signifie donc pas simplement « rire de soi-même » comme posture psychologique : il retire à une certitude sa protection contre la mise en question.
+- **Contrôle :** la copie sur le rire conserve cette référence avec sa limite clinique explicite ; elle n'en fait pas une loi générale du rire.
+
+### Witold Gombrowicz, *Cours de philosophie en six heures un quart*
+
+- **Passages contrôlés :** préface de Francesco M. Cataluccio, pp. 12-15 du PDF fourni.
+- **Résultat :** les développements sur l'immaturité et la Forme précisent que les conduites sont façonnées par la présence d'autrui ; la formule « être homme veut dire être acteur » se trouve dans cette présentation, qui cite Gombrowicz.
+- **Contrôle :** la copie « D'où rit-on ? » doit maintenir l'attribution médiatisée à Cataluccio et ne pas présenter cette préface comme un passage direct du cours de Gombrowicz.
+
+### Portée de cette passe
+
+Cette vérification ajoute une intégration effective d'Angenot à la copie sur la parole, et confirme le statut et les limites de citations déjà présentes chez Merleau-Ponty, Roustang et Gombrowicz. Elle ne constitue pas encore une vérification exhaustive des six autres dissertations autonomes, ni des textes de Bernhard et Queneau dont les fichiers n'ont pas été retrouvés dans les résultats consultables. Ces absences de résultat ne prouvent pas que les ouvrages ne figurent nulle part dans la bibliothèque.
