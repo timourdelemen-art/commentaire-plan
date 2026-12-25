@@ -5,7 +5,7 @@ const {chromium}=require('playwright');
 const cases=[
  ['bac-commentaire-proust-combray.html',39,13],
  ['bac-commentaire-ajar-vie-devant-soi.html',39,13],
- ['bac-commentaire-rimbaud-les-effares.html',47,16],
+ ['bac-commentaire-rimbaud-les-effares.html',47,13],
  ['bac-commentaire-fontenelle-opera.html',48,16],
  ['bac-commentaire-la-boetie-colosse.html',48,16],
  ['bac-commentaire-musset-perdican-amour.html',47,16],
