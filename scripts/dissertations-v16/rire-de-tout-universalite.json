@@ -49,7 +49,7 @@
     "III": {
       "operation": "Distinguer ce que le rire défait (attente, prétention, gravité) de ce qu’il ne doit pas abolir (personne, valeur, goût du monde), puis examiner le reste que ce critère ne tranche pas.",
       "III1": "Le rire vise la prétention, non la valeur ; celui qui rit de soi garde la dignité (Freud, Nietzsche).",
-      "III2": "Le ridicule retourne contre celui qui juge : Konrad dénonce l’obstination de sa femme alors que son propre traité inachevé en reproduit le mécanisme ; Freud éclaire la répétition sans réduire le roman à un cas clinique.",
+      "III2": "Le ridicule retourne contre celui qui juge : Molière formule la puissance de la raillerie ; Bernhard montre Konrad dénonçant chez sa femme une obstination que son propre traité inachevé reproduit.",
       "III3": "Reste un rire qui ne vise aucun individu et semble pourtant détruire toute valeur : le sourire exterminateur de Cioran et le rire libérateur de Nietzsche ne produisent pas le même effet.",
       "tests": "Cas de Thalès ; cas de Cioran ; cas de Konrad et des moufles ; cas limite : Cioran face à Zarathoustra."
     },
@@ -178,7 +178,7 @@
       "edition": "Freud, Essais de psychanalyse, trad. S. Jankélévitch, Payot, 1968, p. 7-82 ; pagination précise du passage à vérifier dans l’édition utilisée.",
       "verification": "Référence de l’essai et intitulé du chapitre vérifiés dans l’édition numérique UQAM ; la dissertation paraphrase le mécanisme et ne lui attribue pas de citation littérale.",
       "regime": "référence conceptuelle, paraphrase",
-      "fonction": "III.2 : éclairer par comparaison le recommencement qui se poursuit sans résolution, sans transformer Konrad en cas clinique."
+      "fonction": "Réserve théorique pour approfondir le mécanisme de répétition ; non mobilisée dans le paragraphe publié sur Bernhard, afin de ne pas surcharger l'analyse."
     },
     {
       "texte": "La Plâtrière",
@@ -188,7 +188,17 @@
       "edition": "Thomas Bernhard, Das Kalkwerk, Suhrkamp, 1970 ; traduction française de Louise Servicen, Gallimard, 1974. La pagination française n’est pas indiquée ici.",
       "verification": "Passage allemand et parallélisme entre le tricot et l’étude corroborés par l’étude universitaire d’Edit Kovács. Le paragraphe paraphrase la scène et ne présente aucune traduction de travail comme citation publiée.",
       "regime": "repère bibliographique du passage ; paraphrase, sans citation littérale",
-      "fonction": "III.2 : faire revenir le ridicule sur celui qui juge ; le recommencement des moufles rend visible le mécanisme de l’échec de Konrad."
+      "fonction": "III.2 : faire revenir le ridicule sur celui qui juge ; le recommencement des moufles rend visible le mécanisme de l'échec de Konrad."
+    },
+    {
+      "texte": "On veut bien être méchant, mais on ne veut point être ridicule.",
+      "auteur": "Molière",
+      "oeuvre": "Le Tartuffe",
+      "lieu": "Préface (1669)",
+      "edition": "Molière, Le Tartuffe ou l’Imposteur, Préface ; texte établi et reproduit par Molière 21, CNRS.",
+      "verification": "Formulation vérifiée dans la préface du Tartuffe sur le site Molière 21 (CNRS) et dans la transcription de l’édition de 1669.",
+      "regime": "citation littérale",
+      "fonction": "III.2 : établir la puissance de la raillerie et préparer le retournement du ridicule sur celui qui juge."
     }
   ],
   "copy": [
@@ -263,7 +273,7 @@
           "III.1 — Le rieur appartient à ce qu’il juge"
         ],
         [
-          "Dans La Plâtrière, Konrad rapporte avec exaspération que sa femme tricote pendant des mois une seule paire de moufles, qu’elle défait lorsqu’elle est presque achevée pour recommencer dans une autre couleur. Il lui faut pourtant essayer sans cesse cet ouvrage, alors même qu’il déteste les moufles et affirme n’en jamais porter. La scène semble d’abord livrer sa femme au ridicule d’une obstination sans fin ; mais elle se retourne contre celui qui la raconte : depuis des années, Konrad prépare un traité sur l’ouïe qu’il ne parvient pas à écrire. Le recommencement de sa femme rend ainsi visible, sous une forme grotesque, le mécanisme de son propre échec. La compulsion de répétition analysée par Freud éclaire cette reprise qui se poursuit sans résolution, mais ne suffit pas à expliquer la scène : chez Bernhard, elle devient aussi un procédé comique. Le rire atteint alors moins la femme que l’aveuglement de Konrad : il découvre dans l’autre le ridicule qu’il ne reconnaît pas en lui-même.",
+          "Molière observe que « On veut bien être méchant, mais on ne veut point être ridicule » (Préface du Tartuffe, 1669) : la raillerie atteint celui qu’elle vise en lui faisant voir ce qu’il ne voulait pas reconnaître. Dans La Plâtrière, Konrad raconte avec exaspération que sa femme tricote pendant des mois une paire de moufles, qu’elle défait lorsqu’elle approche de son achèvement pour recommencer dans une autre couleur. Il doit pourtant essayer sans cesse cet ouvrage, alors même qu’il déteste les moufles et affirme n’en jamais porter. Mais la scène se retourne contre lui : depuis des années, Konrad prépare un traité sur l’ouïe qu’il ne parvient pas à écrire. Il dénonce chez sa femme une obstination dont son propre travail reproduit le mécanisme. Le rire ne vise donc plus seulement celle qui recommence ; il atteint l’aveuglement de celui qui croyait pouvoir la juger. La raillerie devient ici une épreuve de lucidité : celui qui expose le ridicule d’autrui découvre qu’il n’en est pas indemne.",
           "III.2 — Le ridicule retourne contre celui qui juge"
         ],
         [
