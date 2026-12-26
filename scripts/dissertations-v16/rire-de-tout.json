@@ -24,7 +24,7 @@
     "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
     "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
     "type_LA": "portée insuffisante",
-    "LA": "Le rire peut même atteindre ce qui fait souffrir : Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2). Le prince Hal remarque que si toute l’année était fête, le plaisir deviendrait aussi fastidieux que le travail (Shakespeare, Henri IV, I, 2) ; Gracián formule le même avertissement : « Aussi sot est celui qui rit de tout que celui qui se désole de tout » (Oráculo manual, § 209, 1647 ; traduction personnelle). Le rire peut déplacer la peine ; mais rire de tout menace d’abord le rire lui-même, car sans contraste il n’a plus rien à renverser.",
+    "LA": "Le rire peut même atteindre ce qui fait souffrir : Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2). Mais rire de tout n’est pas rire sans cible : Gorgias voulait « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (cité par Aristote, Rhétorique, III, 18). Le rire est une arme qu’on pointe vers quelqu’un ; croire qu’il atteint tout, et que plus rien ne serait grave, est une vue de l’esprit. Gracián formule l’avertissement inverse : « Aussi sot est celui qui rit de tout que celui qui se désole de tout » (Oráculo manual, § 209, 1647 ; traduction personnelle). Le rire peut déplacer la peine ; mais rire de tout menace d’abord le rire lui-même, car sans contraste il n’a plus rien à renverser.",
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
     "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
@@ -201,6 +201,16 @@
       "verification": "Passage relevé dans l’exemplaire de la bibliothèque : les bouffons sont « traquant le ridicule de toutes les manières » et visent plus à faire pouffer qu’à ne pas faire de peine à celui qu’ils moquent. Pagination imprimée à confirmer.",
       "regime": "citation directe brève",
       "fonction": "II.3 : distinguer l’enjoué du bouffon, à la place d’un auteur jugé trop faible."
+    },
+    {
+      "texte": "détruire le sérieux des adversaires par le rire et leur rire par le sérieux",
+      "auteur": "Gorgias (cité par Aristote)",
+      "oeuvre": "Rhétorique",
+      "lieu": "III, 18 (1419b)",
+      "edition": "Aristote, Rhétorique, exemplaire numérique de la bibliothèque (traducteur et pagination à préciser).",
+      "verification": "Phrase relevée dans l’exemplaire de la bibliothèque : « comme le disait Gorgias à juste titre, “détruire le sérieux des adversaires par le rire et leur rire par le sérieux” ». Aristote la rapporte à propos des plaisanteries dans les procès ; la formule est de Gorgias, citée par Aristote.",
+      "regime": "citation directe brève",
+      "fonction": "I.3 : montrer que le rire est une arme pointée vers une cible, donc que « le rire atteint tout » est une vue de l’esprit."
     }
   ],
   "copy": [
@@ -237,7 +247,7 @@
           "I.2 — Distinguer la chute d’attente et la condensation du mot d’esprit"
         ],
         [
-          "Le rire peut même atteindre ce qui fait souffrir : Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2). Le prince Hal remarque que si toute l’année était fête, le plaisir deviendrait aussi fastidieux que le travail (Shakespeare, Henri IV, I, 2) ; Gracián formule le même avertissement : « Aussi sot est celui qui rit de tout que celui qui se désole de tout » (Oráculo manual, § 209, 1647 ; traduction personnelle). Le rire peut déplacer la peine ; mais rire de tout menace d’abord le rire lui-même, car sans contraste il n’a plus rien à renverser.",
+          "Le rire peut même atteindre ce qui fait souffrir : Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2). Mais rire de tout n’est pas rire sans cible : Gorgias voulait « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (cité par Aristote, Rhétorique, III, 18). Le rire est une arme qu’on pointe vers quelqu’un ; croire qu’il atteint tout, et que plus rien ne serait grave, est une vue de l’esprit. Gracián formule l’avertissement inverse : « Aussi sot est celui qui rit de tout que celui qui se désole de tout » (Oráculo manual, § 209, 1647 ; traduction personnelle). Le rire peut déplacer la peine ; mais rire de tout menace d’abord le rire lui-même, car sans contraste il n’a plus rien à renverser.",
           "I.3 — Éprouver la dérision permanente par le contraste qu’elle détruit"
         ],
         [
