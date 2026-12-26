@@ -246,3 +246,8 @@ Sur les derniers heads, tous les contrôles autres que navigateur sont désormai
 ### Deleuze — correction de l'articulation comique / tragique
 
 La relecture du chapitre II de *Différence et répétition* dans l'édition PUF fournie a permis de corriger un raccourci : Deleuze ne distingue pas simplement une répétition mécanique comique d'une répétition consciente ou cachée tragique. Les deux supposent un savoir qui agit sans être reconnu ; la différence tient à la nature du savoir dont le personnage est séparé : donnée immédiate du sens commun dans le comique, savoir terrible et énigmatique dans le tragique. La sous-partie de la version « universalité » a été réécrite en conséquence et applique cette distinction au geste répété du voisin et aux consignes répétées du narrateur dans *Wittgensteins Neffe*.
+
+
+### Réserve Bernhard à ne pas confondre
+
+Le fragment de *Wittgensteins Neffe* utilisé dans la PR #417 est celui de la bouteille urinaire, p. 23, transcrit par Olivia Vrabl. Il s'agit d'un passage distinct du passage d'ouverture du sanatorium que l'utilisateur souhaitait retrouver dans les pages 7 à 15. Ces pages d'ouverture ne sont pas encore collationnées sur le texte primaire ; aucun extrait non vérifié n'y est ajouté. La PR #417 reste donc en brouillon et ne doit pas être considérée comme ayant achevé cette recherche.
