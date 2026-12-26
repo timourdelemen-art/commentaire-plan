@@ -146,3 +146,30 @@ Les deux paragraphes ont été réécrits dans `rire-de-tout-point-de-vue.json`.
 Les titres des deux sous-parties ont été remplacés afin d'annoncer l'opération réellement accomplie : « Déplacer le comique de la cible vers notre manière de comprendre » ; « Distinguer le rire automatique du rire qui met à l'épreuve ».
 
 La révision est enregistrée sur la branche de la PR 395 ; elle n'est pas fusionnée ni publiée.
+
+
+## Addendum — Deleuze : distinguer le tragique, le comique de répétition et le rire affirmatif (26 décembre 2026)
+
+La relecture a révélé un défaut conceptuel : le mot « tragique » apparaissait dans la copie sans que son rapport au rire soit reconstruit. Deux usages de Deleuze doivent être distingués, et ne pas être rabattus l'un sur l'autre.
+
+### 1. *Nietzsche et la philosophie* : pourquoi le rire peut être tragique
+
+Dans le chapitre I, § 8 (« L'essence du tragique »), Deleuze explique que le tragique nietzschéen n'est ni la souffrance prise isolément, ni sa compensation, sa sublimation ou sa justification morale. Il désigne la joie de l'affirmation multiple : affirmer la vie jusque dans ce qui fait souffrir, sans faire de la souffrance une accusation contre la vie. Au chapitre IV, § 13 (« Dionysos et Zarathoustra »), Deleuze associe explicitement le rire à une puissance affirmative : le rire transmue la souffrance en joie et affirme le multiple.
+
+**Conséquence pour les copies :** le rire tragique n'est pas le rire aux dépens d'une victime, ni le rire qui nie la douleur. Il ne consiste pas à prendre de la hauteur pour oublier le malheur ; il transforme le rapport à ce qui arrive sans prétendre que cela n'arrive pas. Cette précision a été ajoutée à III.1 de *Peut-on rire de tout ?* et à III.3 de *D'où rit-on ?*.
+
+### 2. *Différence et répétition* : pourquoi la répétition peut être comique ou tragique
+
+Dans le chapitre II, Deleuze distingue le comique et le tragique de répétition selon la nature du savoir que le personnage ne parvient pas à reconnaître : savoir ordinaire et immédiat dans le comique, savoir terrible et énigmatique dans le tragique. Le personnage met en acte ce qu'il ne sait pas qu'il sait. L'analyse deleuzienne porte sur la répétition théâtrale ; son emploi pour Bernhard doit donc rester une analogie explicitement contrôlée, et non une attribution à Deleuze d'une analyse de *Le Neveu de Wittgenstein*.
+
+**Conséquence pour la copie :** dans la scène de la bouteille urinaire, le voisin répète son geste, mais le narrateur répète surtout ses remontrances. Il ne reconnaît pas que son irritation reproduit l'obstination qu'il reproche à l'autre. Le comique vient de ce savoir ordinaire déjà disponible mais non intégré. Le contexte de maladie, d'amitié et de mort ne devient pas pour autant une farce : le ridicule quotidien coexiste avec le tragique de la situation.
+
+### 3. Ne pas confondre Deleuze et Rosset
+
+Le « tragique » de Deleuze, lecteur de Nietzsche, nomme la joie affirmative du multiple. L'« approbation tragique » chez Rosset désigne l'assentiment au réel jusque dans son hasard, sans recours à un ordre moral ou à une justification supérieure. Les deux pensées se rencontrent dans leur refus de racheter la vie par le négatif, mais leurs concepts ne sont pas interchangeables. Chez Rosset, le plaisir du rire est l'indice sensible d'une approbation possible, non sa preuve ni son accomplissement. Cette distinction a été introduite dans III.3 de *Universalité du rire*.
+
+### Contrôle philologique et limite
+
+Les passages de *Nietzsche et la philosophie* ont été contrôlés dans l'exemplaire numérique de la bibliothèque : chapitre I, § 8, et chapitre IV, § 13. Le passage de *Différence et répétition* a été contrôlé dans le chapitre II ; aucun numéro de page n'est avancé tant que la pagination de l'édition consultée n'a pas été vérifiée. Les citations courtes sont distinguées des paraphrases et l'application de la théorie théâtrale de Deleuze à Bernhard est signalée comme analogique.
+
+Les trois JSON concernés ont été modifiés dans la branche de la PR #395. Ces modifications ne sont ni fusionnées ni publiées ; les contrôles doivent être relancés sur le nouveau commit.
