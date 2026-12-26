@@ -173,3 +173,10 @@ Le « tragique » de Deleuze, lecteur de Nietzsche, nomme la joie affirmative du
 Les passages de *Nietzsche et la philosophie* ont été contrôlés dans l'exemplaire numérique de la bibliothèque : chapitre I, § 8, et chapitre IV, § 13. Le passage de *Différence et répétition* a été contrôlé dans le chapitre II ; aucun numéro de page n'est avancé tant que la pagination de l'édition consultée n'a pas été vérifiée. Les citations courtes sont distinguées des paraphrases et l'application de la théorie théâtrale de Deleuze à Bernhard est signalée comme analogique.
 
 Les trois JSON concernés ont été modifiés dans la branche de la PR #395. Ces modifications ne sont ni fusionnées ni publiées ; les contrôles doivent être relancés sur le nouveau commit.
+
+
+### Précision complémentaire — Rosset, l'approbation et les Grandes Dionysies
+
+La lecture directe de *Logique du pire*, p. 480, impose une précision supplémentaire. Rosset écrit que l'approbation tragique n'est pas « rire de la mort », mais « fête devant la mort ». Il rapporte cette approbation aux Grandes Dionysies, où se rejoignent le culte des morts et celui de Dionysos, dieu du vin et de l'ivresse : les jeux de la vie, de la mort et du hasard y sont célébrés ensemble. Il faut donc distinguer trois niveaux : le rire exterminateur, dont le plaisir est seulement l'indice d'une approbation possible ; l'approbation tragique elle-même, qui est une fête devant la mort ; et, chez Deleuze lisant Nietzsche, le tragique comme joie affirmative du multiple, dont le rire est une puissance de transmutation. Le rapprochement est philosophiquement fécond, mais les trois niveaux ne sont pas synonymes.
+
+La copie *Universalité du rire*, III.3, a été resserrée autour de cette articulation. La formule de Rosset « fête devant la mort » est ajoutée comme citation brève et référencée à la page 480. Le lien avec les Grandes Dionysies est désormais explicité ; il ne s'agit pas de rire des morts ni de réduire le tragique à une tonalité joyeuse.
