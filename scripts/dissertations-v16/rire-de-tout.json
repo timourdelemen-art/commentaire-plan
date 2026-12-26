@@ -19,13 +19,13 @@
       "e": "Reste le rire sans colère qui ne vise aucune personne et qui tue pourtant ; le critère ne le départage pas."
     },
     "A": "On peut rire de tout : rien n’arrête le rire, qui naît d’un écart sans objet nommé, et même les gardiens ne l’arrêtent pas.",
-    "FA": "Effet et mécanisme (III.3). I.1 part des effets du rire sur l’âme chez Platon et de l’imitation des affects chez Spinoza : il établit comment un rire se communique avant tout jugement réfléchi. I.2 change de question : Kant décrit la chute soudaine d’une attente ; Freud analyse la condensation de deux significations dans le mot d’esprit. Ces deux analyses expliquent des mécanismes distincts, non une même formule vague de « décalage ». I.3 éprouve l’extension de la thèse : Figaro montre que le rire peut répondre à la peine ; Shakespeare teste la dérision permanente par la répétition de la fête ; Gracián refuse symétriquement le rire de tout et le chagrin de tout. L’argument établit que l’objet n’interdit pas en lui-même le rire, mais que son usage uniforme détruit le contraste qui le rend possible.",
-    "XA": "Aucun objet n’échappe par lui-même au rire.",
-    "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
-    "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
+    "FA": "Effet, déplacement et limite de portée (III.3). I.1 établit comment le rire se communique avant le jugement ; I.2 distingue deux mécanismes, la chute d’attente chez Kant et la condensation du mot d’esprit chez Freud. I.3 déplace la question de l’objet risible vers le rapport du sujet à ce qui le fait souffrir : Figaro rit pour ne pas être réduit aux pleurs. Berenson empêche de transformer cette liberté en thèse sur le monde entier : pouvoir parodier presque toute chose ne signifie pas que l’univers soit lui-même une caricature. La sous-partie établit ainsi que le rire peut atteindre ce qui fait souffrir sans que tout soit pour autant dévalué ou rendu dérisoire.",
+    "XA": "Le rire peut répondre à ce qui fait souffrir, sans que la souffrance devienne plaisante.",
+    "YA": "Que cette liberté de rire n’implique pas que le réel tout entier soit une caricature.",
+    "ZA": "La réponse de Figaro déplace la question vers le sujet ; elle ne permet pas de conclure que tout ce qui existe est dérisoire. Berenson formule précisément cette limite.",
     "type_LA": "portée insuffisante",
-    "LA": "Le rire peut même atteindre ce qui fait souffrir : Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2). Mais rire de tout n’est pas rire sans cible : Gorgias voulait « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (cité par Aristote, Rhétorique, III, 18). Le rire est une arme qu’on pointe vers quelqu’un ; croire qu’il atteint tout, et que plus rien ne serait grave, est une vue de l’esprit. Gracián formule l’avertissement inverse : « Aussi sot est celui qui rit de tout que celui qui se désole de tout » (Oráculo manual, § 209, 1647 ; traduction personnelle). Le rire peut déplacer la peine ; mais rire de tout menace d’abord le rire lui-même, car sans contraste il n’a plus rien à renverser.",
-    "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
+    "LA": "Figaro ne prétend pas que le malheur est plaisant : il dit se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2). Le rire ne porte donc pas seulement sur un objet ; il transforme aussi la manière dont le sujet répond à ce qui lui arrive. Mais cette liberté ne signifie pas que le monde entier soit risible au même titre. Bernard Berenson remarque qu’on peut parodier presque n’importe quoi sans transformer pour autant l’univers en caricature (aphorisme reproduit par John Gross, The Oxford Book of Aphorisms, 2003, p. 278 ; traduction et reformulation de travail). Beaumarchais déplace la question vers la résistance du sujet au malheur ; Berenson limite la portée de cette liberté : pouvoir rire d’une chose ne prouve pas que le réel tout entier soit dérisoire. Le rire peut donc atteindre ce qui fait souffrir sans abolir la différence entre une prétention risible et une réalité qui conserve sa gravité.",
+    "six_LA": "Mesure : XA écrit. Filiation : le rire comme réponse du sujet au malheur. Meilleur cas : Figaro, qui rit pour ne pas pleurer. Absorption : dire que tout est risible au même titre confond liberté de la parodie et jugement sur le réel entier. Non-lacune : oui. Calibration : la peine peut nourrir ou appeler le rire sans être niée.",
     "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
     "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
     "FB": "Distinction des effets et examen d’un cas (III.3). II.1 part de l’analyse aristotélicienne de la raillerie comme insulte, puis Molière précise son effet social : être rendu ridicule fixe quelqu’un dans une image qu’il ne veut pas endosser. II.2 sépare chez Spinoza la dérision hostile du rire comme joie, puis Rabelais sert de contre-exemple à l’assimilation de tout rire à l’hostilité. II.3 éprouve le critère sur Thalès : le rire vise la disproportion entre ambition céleste et inattention au sol ; Aristote fournit la règle de discernement : l’enjoué plaisante sans faire de peine, le bouffon traque le ridicule de toutes les manières. La conclusion ne porte donc pas sur le seul plaisir du rieur, mais sur la cible effectivement atteinte.",
@@ -123,16 +123,6 @@
       "fonction": "III.2 : le ridicule enferme la personne dans une image qu’elle ne veut pas endosser."
     },
     {
-      "texte": "Aussi sot est celui qui rit de tout que celui qui se désole de tout",
-      "auteur": "Baltasar Gracián",
-      "oeuvre": "The Art of Worldly Wisdom (Oráculo manual y arte de prudencia)",
-      "lieu": "§ 209, « Librarse de las necedades comunes » (1647)",
-      "edition": "Texte espagnol de l’Oráculo manual y arte de prudencia, § 209 ; formulation anglaise reproduite dans The Oxford Book of Aphorisms, choisi par John Gross, Oxford University Press, 2003, p. 278.",
-      "verification": "Aphorisme reproduit dans l’anthologie de John Gross, p. 278, et recoupé avec le texte espagnol du § 209. Traduction française de travail : « Aussi sot est celui qui rit de tout que celui qui se désole de tout » ; le verbe espagnol est littéralement plus imagé (« se pudre »), ce qui invite à conserver la mention de traduction personnelle.",
-      "regime": "traduction personnelle de l’original espagnol, contrôlée avec la version de l’anthologie",
-      "fonction": "I.3 : distinguer la liberté de rire de tout et l’incapacité de discerner ; l’excès du rire n’est pas plus sage que l’excès du chagrin."
-    },
-    {
       "texte": "hasard sous l’ordre que nous avions projeté sur le réel",
       "auteur": "Clément Rosset",
       "oeuvre": "Logique du pire",
@@ -203,16 +193,6 @@
       "fonction": "II.3 : distinguer l’enjoué du bouffon, à la place d’un auteur jugé trop faible."
     },
     {
-      "texte": "détruire le sérieux des adversaires par le rire et leur rire par le sérieux",
-      "auteur": "Gorgias (cité par Aristote)",
-      "oeuvre": "Rhétorique",
-      "lieu": "III, 18 (1419b)",
-      "edition": "Aristote, Rhétorique, exemplaire numérique de la bibliothèque (traducteur et pagination à préciser).",
-      "verification": "Phrase relevée dans l’exemplaire de la bibliothèque : « comme le disait Gorgias à juste titre, “détruire le sérieux des adversaires par le rire et leur rire par le sérieux” ». Aristote la rapporte à propos des plaisanteries dans les procès ; la formule est de Gorgias, citée par Aristote.",
-      "regime": "citation directe brève",
-      "fonction": "I.3 : montrer que le rire est une arme pointée vers une cible, donc que « le rire atteint tout » est une vue de l’esprit."
-    },
-    {
       "texte": "La source secrète de l’humour lui-même n’est pas la joie, mais le chagrin. Il n’y a pas d’humour au paradis",
       "auteur": "Mark Twain",
       "oeuvre": "Following the Equator",
@@ -220,7 +200,16 @@
       "edition": "Original anglais relevé dans The Oxford Book of Aphorisms (éd. John Gross, Oxford University Press), chapitre « The Human Comedy », exemplaire numérique de la bibliothèque ; traduction personnelle. Ouvrage source non consulté (citation de seconde main).",
       "verification": "Anglais relevé : « The secret source of Humour itself is not joy but sorrow. There is no humour in heaven. ». Attribution et date telles que données par Gross ; texte original non consulté.",
       "regime": "traduction personnelle d’une citation de seconde main",
-      "fonction": "III.1 : le rire naît du chagrin humain ; il n’y a pas de rire au paradis (lien avec la chute)."
+      "fonction": "III.1 : montrer que le chagrin humain peut être la source de l’humour, et non seulement son obstacle ; cette thèse est distincte de la réponse de Figaro au malheur."
+    },
+    {
+      "auteur": "Bernard Berenson",
+      "oeuvre": "Carnet (1893 selon John Gross)",
+      "lieu": "Aphorisme reproduit dans « The Human Comedy », p. 278",
+      "edition": "John Gross (éd.), The Oxford Book of Aphorisms, Oxford University Press, 2003, p. 278. La provenance primaire du carnet n’a pas été retrouvée.",
+      "regime": "paraphrase d’un aphorisme anglais, sans citation littérale française",
+      "verification": "Formulation anglaise reproduite par Gross : “You can parody and make fun of almost anything, but that does not turn the universe into a caricature.” La copie reformule l’idée en français et attribue explicitement la transmission à l’anthologie ; elle ne présente pas la traduction comme une citation publiée.",
+      "fonction": "I.3 : limiter l’inférence tirée de la liberté du rire ; pouvoir parodier presque toute chose ne signifie pas que le réel tout entier soit une caricature."
     }
   ],
   "copy": [
@@ -257,8 +246,8 @@
           "I.2 — Distinguer la chute d’attente et la condensation du mot d’esprit"
         ],
         [
-          "Le rire peut même atteindre ce qui fait souffrir : Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2). Mais rire de tout n’est pas rire sans cible : Gorgias voulait « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (cité par Aristote, Rhétorique, III, 18). Le rire est une arme qu’on pointe vers quelqu’un ; croire qu’il atteint tout, et que plus rien ne serait grave, est une vue de l’esprit. Gracián formule l’avertissement inverse : « Aussi sot est celui qui rit de tout que celui qui se désole de tout » (Oráculo manual, § 209, 1647 ; traduction personnelle). Le rire peut déplacer la peine ; mais rire de tout menace d’abord le rire lui-même, car sans contraste il n’a plus rien à renverser.",
-          "I.3 — Éprouver la dérision permanente par le contraste qu’elle détruit"
+          "Figaro ne prétend pas que le malheur est plaisant : il dit se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2). Le rire ne porte donc pas seulement sur un objet ; il transforme aussi la manière dont le sujet répond à ce qui lui arrive. Mais cette liberté ne signifie pas que le monde entier soit risible au même titre. Bernard Berenson remarque qu’on peut parodier presque n’importe quoi sans transformer pour autant l’univers en caricature (aphorisme reproduit par John Gross, The Oxford Book of Aphorisms, 2003, p. 278 ; traduction et reformulation de travail). Beaumarchais déplace la question vers la résistance du sujet au malheur ; Berenson limite la portée de cette liberté : pouvoir rire d’une chose ne prouve pas que le réel tout entier soit dérisoire. Le rire peut donc atteindre ce qui fait souffrir sans abolir la différence entre une prétention risible et une réalité qui conserve sa gravité.",
+          "I.3 — Déplacer le rire vers le rapport au malheur, puis en limiter la portée"
         ],
         [
           "Mais si le rire peut blesser sans être nécessairement hostile, comment distinguer la critique juste de la réduction d’une personne à son défaut ?",
