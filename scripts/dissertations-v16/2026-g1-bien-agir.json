@@ -152,6 +152,16 @@
       "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
       "regime": "citation exacte",
       "fonction": "III.1 : l’ignorance des circonstances excuse."
+    },
+    {
+      "auteur": "National Transportation Safety Board",
+      "oeuvre": "Aircraft Accident Report, US Airways Flight 1549, DCA09MA026",
+      "lieu": "§ 1.17.2.2, p. 50 et note 89 ; analyse en § 2.3.1, p. 87",
+      "texte": "huit essais sur quinze",
+      "edition": "NTSB, Aircraft Accident Report, DCA09MA026, 2010.",
+      "verification": "Le rapport distingue les essais avec virage immédiat (8 réussites sur 15) de l'unique essai avec un délai de 35 secondes, qui échoue. La note 89 précise que ce délai représente le temps nécessaire pour reconnaître l'étendue de la perte de poussée et décider ; il ne s'agit pas d'une mesure exacte du temps de réaction du pilote réel. Le rapport indique séparément que l'équipage réel a consacré environ 30 à 40 secondes aux tentatives de redémarrage.",
+      "regime": "reformulation factuelle d'un rapport d'enquête",
+      "fonction": "II.3 et III.1 : corriger l'usage des simulations ; distinguer la connaissance immédiate imposée aux pilotes de simulateur et le délai de reconnaissance et de décision que l'enquête cherche à réintroduire."
     }
   ],
   "copy": [
@@ -269,7 +279,7 @@
           "II.3 L’éprouver : ce que la seconde raison établit"
         ],
         [
-          "Les pilotes du simulateur pouvaient rejoindre la piste lorsqu'ils savaient d'avance que les moteurs étaient perdus. Lorsqu'on leur rendit les trente-cinq secondes nécessaires pour comprendre la panne, la même manœuvre échoua. Ils ne choisissaient plus à partir du même savoir.",
+          "Dans les simulations de retour vers un aéroport, huit essais sur quinze réussissent lorsque le virage est immédiat. Un seul essai introduit un délai de trente-cinq secondes, destiné à représenter le temps nécessaire pour reconnaître l’étendue de la perte de poussée et choisir une conduite ; cet essai échoue. Le délai n’est pas une mesure exacte du temps de réflexion du pilote réel : il réintroduit dans la simulation ce que les essais immédiats effacent, à savoir une décision prise sans connaître d’emblée toute la situation.",
           "II.3 Le cas qui éprouve le fondement : un autre geste qu’en I.3"
         ],
         [
@@ -294,7 +304,7 @@
           "III.1 Un passage : l’ignorance des circonstances excuse"
         ],
         [
-          "Le pilote qui ignore, pendant trente-cinq secondes, ce qu’est la panne n’est donc pas jugé sur ce que le simulateur sait déjà.",
+          "Le délai de trente-cinq secondes ne prouve donc pas que le pilote réel ait attendu exactement ce temps avant de comprendre. Il sert à réintroduire dans le simulateur le temps nécessaire pour reconnaître l’étendue de la perte de poussée et décider. Le jugement doit porter sur les informations et les possibilités qui lui étaient alors accessibles, non sur la connaissance acquise après l’accident.",
           "III.1 Analyse : on juge le pilote sur ce qu’il pouvait savoir"
         ],
         [
