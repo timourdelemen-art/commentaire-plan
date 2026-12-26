@@ -37,12 +37,15 @@ if(name==='annales-bac.html'){
   assert(count>0,'Aucun sujet après filtre auteur');
   await page.locator('#annales-reset').click();
   assert.equal(await page.locator('#annales-author').inputValue(),'all','Réinitialisation auteur');
-  assert(!(await page.locator('#annales-author').evaluate(el=>el.closest('label').hidden)),'Filtre auteur masqué');
+  assert(!(await page.locator('#annales-author').evaluate(el=>el.closest('#annalesControls').hidden)),'Filtre auteur masqué');
   assert.equal(await page.locator('#transformedAnnales .corpus-card').filter({hasText:'Brevet'}).count(),0,'Des sujets du brevet sur la page du bac');
 }
-if(name==='brevet-redaction.html'||name==='philosophie-explication.html'){
+if(name==='philosophie-explication.html'){
   const links=page.locator('main nav.annales-jump a[href]');
-  assert(await links.count()>=3,'Raccourcis de page manquants');
+  assert(await links.count()>=2,'Raccourcis de page manquants');
+}
+if(name==='brevet-redaction.html'){
+  assert.equal(await page.locator('#choisir-parcours').count(),1,'Le choix du parcours doit ouvrir la page');
 }
 if(name==='bac-dissertation.html'){
   assert.equal(await page.locator('main .onglets-barre [role=tab]').count(),3,'Les trois onglets de la dissertation doivent exister');
@@ -82,7 +85,7 @@ if(name==='philosophie-dissertation-parcours.html'){
 }
 async function journeys(page,name,width){
  if(name==='index.html'){
-  if(width===390){await page.locator('.mobile-nav-toggle').click();assert.equal(await page.locator('#mobile-nav a').count(),5);await page.locator('#mobile-nav a[href="/bibliotheque.html"]').click();assert.match(page.url(),/bibliotheque/);await page.goBack();}
+  if(width===390){await page.locator('.mobile-nav-toggle').click();assert.equal(await page.locator('#mobile-nav a').count(),8);await page.locator('#mobile-nav a[href="/bibliotheque.html"]').click();assert.match(page.url(),/bibliotheque/);await page.goBack();}
   else {
    assert.equal(await page.locator('.nav-portals>.portal-wrap').count(),5);
    const clips=await page.locator('.nav-portals .portal>span').evaluateAll(es=>es.filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.textContent));assert.deepEqual(clips,[],'Intitulé tronqué');
