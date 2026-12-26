@@ -233,3 +233,12 @@ Cette scène d'*Extinction* est distincte de *La Plâtrière* (*Das Kalkwerk*) :
 **Publication pédagogique.** Une page de commentaire littéraire d'entraînement a été créée : bac-commentaire-bernhard-extinction.html, reliée depuis bac-commentaire.html. Elle donne la référence de l'extrait (p. 100), le contexte romanesque, une problématique, trois mouvements et un commentaire rédigé. Le texte de Bernhard n'y est pas reproduit ; l'élève doit travailler avec son exemplaire.
 
 **Référence de contrôle en ligne :** Ersel Kayaoglu, thèse de master, dépôt de l'Université d'Istanbul, p. 87, note 201, reproduisant le passage et renvoyant à *Auslöschung*, p. 100.
+
+
+## Addendum — correction de l'exploitation de Deleuze (26 décembre 2026)
+
+La remarque selon laquelle Deleuze était cité sans que le lien entre rire et tragique soit suffisamment expliqué était fondée. Les trois copies ont été reprises : le tragique deleuzien est désormais défini comme affirmation joyeuse du multiple, et le rire est décrit comme puissance de transmutation de la souffrance en joie, sans négation ni consolation. La distinction avec l'approbation tragique de Rosset est explicitée ; les deux notions ne sont plus confondues.
+
+Dans la copie sur Bernhard, l'application de *Différence et répétition* à la scène de la bouteille urinaire est expressément limitée : la répétition comique est lue dans le redoublement du geste du voisin et du sermon du narrateur ; la maladie et la mort de Paul forment le contexte tragique du roman, mais ne suffisent pas à établir une répétition tragique au sens technique de Deleuze.
+
+Le détail des contrôles, des références et des modifications figure dans `docs/audits/operations-argumentatives-bibliotheque-v16-2026-12-26.md`.
