@@ -49,10 +49,10 @@
     "III": {
       "operation": "Distinguer ce que le rire défait (attente, prétention, illusion) de ce qu’il ne doit pas réduire (personne, valeur), puis reconnaître le cas-limite d’un rire qui détruit sans donner les raisons de sa destruction ; le plaisir qu’il procure n’est que l’indice d’une approbation, non l’approbation tragique elle-même.",
       "III1": "Freud montre que l’humour peut déplacer le rapport à la mort sans la nier ; Shaw rappelle que le comique ne supprime pas le sérieux.",
-      "III2": "Deleuze ne dit pas que toute répétition douloureuse est tragique : au théâtre, le personnage répète parce qu'un savoir agit en lui sans être reconnu ; comique et tragique se distinguent selon que ce savoir relève du sens commun ou d'un savoir terrible et énigmatique. Dans Le Neveu de Wittgenstein, l'application est analogique : le voisin répète son geste, le narrateur répète ses remontrances. Le comique vient du redoublement et du retournement contre celui qui prétend interrompre la répétition. La maladie et la mort de Paul sont le contexte douloureux, non une preuve de répétition tragique au sens technique de Deleuze.",
-      "III3": "Distinguer le tragique deleuzien — joie affirmative du multiple, rire qui transmue la souffrance sans la nier — de l’approbation tragique chez Rosset — assentiment au réel jusque dans son hasard. Les deux notions ne sont pas synonymes : chez Deleuze, le rire est une puissance affirmative ; chez Rosset, l’approbation porte sur le réel et ne se prouve pas par le seul plaisir du rire.",
+      "III2": "Deleuze distingue le comique et le tragique de répétition par la nature du savoir dont le héros est séparé : donnée du sens commun ou savoir terrible et énigmatique. Bernhard fait sentir la répétition d’un savoir qui agit sans être reconnu.",
+      "III3": "Baudelaire dévoile la supériorité imaginaire du rieur ; Rosset révèle le hasard sous l’apparence de l’ordre. Distinguer destruction d’une personne, critique d’une posture et dissolution d’un principe d’ordre.",
       "tests": "Cas de Thalès ; cas de Cioran ; cas de Konrad et des moufles ; cas limite : Cioran face à Zarathoustra.",
-      "III3_operation": "distinction conceptuelle : Deleuze analyse le rire comme puissance affirmative du multiple et transmutation de la souffrance ; Rosset interroge l’approbation du réel jusque dans son hasard. Ne pas déduire l’approbation du seul plaisir de rire."
+      "III3_operation": "Baudelaire dévoile la supériorité imaginaire du rieur ; Rosset révèle le hasard sous l’apparence de l’ordre. Le rire ne détruit pas nécessairement une personne : il peut viser une posture ou dissoudre une prétention à l’ordre."
     },
     "candidats_III": [
       {
@@ -230,6 +230,16 @@
       "verification": "Anglais relevé : « Life does not cease to be funny when people die any more than it ceases to be serious when people laugh. ». Attribution et date telles que données par Gross ; texte original non consulté.",
       "regime": "traduction personnelle d’une citation de seconde main",
       "fonction": "III.1 : le rire ne supprime pas la gravité ; il coexiste avec elle."
+    },
+    {
+      "auteur": "Gilles Deleuze",
+      "oeuvre": "Différence et répétition",
+      "lieu": "Chapitre II, « La répétition pour elle-même », passage sur le tragique et le comique de répétition",
+      "texte": "Il y a un tragique et un comique de répétition",
+      "edition": "Gilles Deleuze, Différence et répétition, Presses Universitaires de France, coll. « Épiméthée », 2015.",
+      "verification": "Passage contrôlé dans l’édition PDF fournie, chapitre II. Deleuze distingue la répétition comique, où le savoir caché relève du sens commun, et la répétition tragique, où il s’agit d’un savoir terrible et énigmatique.",
+      "regime": "citation littérale brève",
+      "fonction": "III.2 : distinguer la répétition comique de la répétition tragique selon la nature du savoir dont le héros est séparé ; la répétition ne se réduit pas à une mécanique identique."
     }
   ],
   "copy": [
@@ -304,11 +314,11 @@
           "III.1 — Déplacer le rapport au malheur sans s’excepter de la condition humaine"
         ],
         [
-          "Dans Le Neveu de Wittgenstein (1982), le narrateur est hospitalisé ; son ami Paul se trouve dans l’établissement psychiatrique voisin. Une nuit, son voisin de lit heurte sa table avec la bouteille urinaire. Bernhard écrit : « stieß er meistens mit der Urinflasche an mein Eisennachtkästchen » (« il heurtait le plus souvent ma table de nuit en fer avec la bouteille urinaire », ma traduction, p. 23 de l’édition allemande citée par Olivia Vrabl). Le narrateur lui explique comment éviter le bruit ; le voisin recommence, et le narrateur recommence ses remontrances. Son sermon se répète exactement comme le geste qu’il condamne : le juge devient prisonnier de la répétition qu’il reproche. La maladie de Paul rend la scène douloureuse ; elle n’en retire pas le comique, et le ridicule revient vers celui qui juge.",
+          "Deleuze formule le point de départ : « Il y a un tragique et un comique de répétition » ; au théâtre, le héros répète parce qu’un savoir agit en lui sans être reconnu : « il ne sait pas qu’il sait » (Différence et répétition, chap. II). Le comique se produit lorsque ce savoir caché relève du sens commun ; le tragique, lorsqu’il est terrible et énigmatique. Le rire de Bernhard ne relève donc pas de la simple répétition mécanique : il fait sentir l’écart entre ce que le personnage croit maîtriser et ce qui agit en lui.",
           "III.2 — Faire de la répétition un ressort qui retourne le ridicule contre le narrateur"
         ],
         [
-          "Reste à distinguer ce que le rire détruit. Chez Nietzsche, une posture, non une personne. Baudelaire décrit le danger inverse : « Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais ! » (De l’essence du rire, III). L’autre devient une marche pour s’élever, et le rire cesse de partager une expérience pour désigner quelqu’un. Rosset décrit un cas limite : on rit de l’orateur qui éternue au moment le plus pathétique de son discours, parce que l’éternuement fait tomber d’un coup la solennité qui prétendait l’immuniser contre le corps et l’accident (Logique du pire, p. 179). Ce rire ne vise personne, mais il ne laisse rien debout. Le critère reste donc simple : rit-on d’une prétention que chacun peut reconnaître, rieur compris, ou de quelqu’un qui ne peut plus répondre ?",
+          "Reste à distinguer ce que le rire détruit. Baudelaire décrit le danger d’un rire de supériorité : le rieur se croit au-dessus de celui qui chute et transforme l’autre en marche. Rosset décrit un autre cas limite : le rire révèle le hasard sous l’ordre que nous avions projeté sur le réel (Logique du pire, p. 179). Il ne vise plus personne, mais il laisse sans appui ce qui tenait au sérieux. Le critère reste donc simple : rit-on d’une prétention que chacun peut reconnaître, rieur compris, ou de quelqu’un qui ne peut plus répondre ?",
           "III.3 — Le reste : distinguer la destruction justifiée de la destruction sans raison"
         ]
       ]
