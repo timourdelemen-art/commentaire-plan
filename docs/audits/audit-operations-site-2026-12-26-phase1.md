@@ -241,3 +241,8 @@ La référence de la bouteille urinaire dans *Wittgensteins Neffe* est bien p. 2
 ### État CI — dernière actualisation
 
 Sur les derniers heads, tous les contrôles autres que navigateur sont désormais réussis pour les douze PR de modification. Le contrôle navigateur est terminé avec succès pour #407 à #413 ; il est encore en cours pour #405, #414, #415, #416 et #417. Aucun échec automatisé n'est signalé.
+
+
+### Deleuze — correction de l'articulation comique / tragique
+
+La relecture du chapitre II de *Différence et répétition* dans l'édition PUF fournie a permis de corriger un raccourci : Deleuze ne distingue pas simplement une répétition mécanique comique d'une répétition consciente ou cachée tragique. Les deux supposent un savoir qui agit sans être reconnu ; la différence tient à la nature du savoir dont le personnage est séparé : donnée immédiate du sens commun dans le comique, savoir terrible et énigmatique dans le tragique. La sous-partie de la version « universalité » a été réécrite en conséquence et applique cette distinction au geste répété du voisin et aux consignes répétées du narrateur dans *Wittgensteins Neffe*.
