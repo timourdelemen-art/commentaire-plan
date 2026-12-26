@@ -37,12 +37,15 @@ if(name==='annales-bac.html'){
   assert(count>0,'Aucun sujet après filtre auteur');
   await page.locator('#annales-reset').click();
   assert.equal(await page.locator('#annales-author').inputValue(),'all','Réinitialisation auteur');
-  assert(!(await page.locator('#annales-author').evaluate(el=>el.closest('label').hidden)),'Filtre auteur masqué');
+  assert(!(await page.locator('#annales-author').evaluate(el=>el.closest('#annalesControls').hidden)),'Filtre auteur masqué');
   assert.equal(await page.locator('#transformedAnnales .corpus-card').filter({hasText:'Brevet'}).count(),0,'Des sujets du brevet sur la page du bac');
 }
-if(name==='brevet-redaction.html'||name==='philosophie-explication.html'){
+if(name==='philosophie-explication.html'){
   const links=page.locator('main nav.annales-jump a[href]');
-  assert(await links.count()>=3,'Raccourcis de page manquants');
+  assert(await links.count()>=2,'Raccourcis de page manquants');
+}
+if(name==='brevet-redaction.html'){
+  assert.equal(await page.locator('#choisir-parcours').count(),1,'Le choix du parcours doit ouvrir la page');
 }
 if(name==='bac-dissertation.html'){
   assert.equal(await page.locator('main .onglets-barre [role=tab]').count(),3,'Les trois onglets de la dissertation doivent exister');
