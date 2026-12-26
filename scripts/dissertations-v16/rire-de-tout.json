@@ -52,7 +52,7 @@
       "III2": "Le rire peut retourner le jugement contre celui qui juge : Konrad et les moufles rendent visible la symétrie des obstinations.",
       "III3": "Reste un rire qui ne vise ni une personne ni une prétention déterminée. Nietzsche montre qu’il peut défaire l’esprit de pesanteur ; Rosset radicalise ce geste en décrivant un rire qui fait apparaître le hasard sous l’ordre supposé. Il faut distinguer le rire critique, qui conserve un critère, du rire exterminateur, dont le plaisir indique une approbation sans encore se confondre avec elle.",
       "tests": "Cas de Thalès ; cas de Konrad et des moufles dans La Plâtrière ; cas limite : le rire exterminateur décrit par Rosset, qui met en cause l’ordre supposé plutôt qu’une personne déterminée.",
-      "III3_operation": "distinction de portée : le rire critique défait une prétention en conservant un critère ; le rire exterminateur met en cause l’ordre et les critères eux-mêmes."
+      "III3_operation": "distinction de portée : Nietzsche détruit l'esprit de pesanteur ; Baudelaire dévoile la supériorité imaginaire du rieur ; Rosset révèle le hasard sous l'apparence de l'ordre. Distinguer destruction d'une personne, critique d'une posture et dissolution d'un principe d'ordre."
     },
     "candidats_III": [
       {
@@ -88,7 +88,8 @@
       "II": "Le rire vit d’un sérieux : on s’arrête où quelque chose compte.",
       "III": "Le rire défait la prétention, non la valeur ni la personne ; il blesse quand il fait de la personne entière une prétention ; reste un rire sans colère qui tue pourtant.",
       "statut": "Test V1.1 : possibilité construite, justification et reste explicités."
-    }
+    },
+    "III3": "Distinguer les objets de la destruction : chez Nietzsche, le rire abat l’esprit de pesanteur ; chez Baudelaire, il révèle l’orgueil du rieur qui s’imagine supérieur à celui qui tombe ; chez Rosset, il dissout l’apparence d’un ordre finalisé en révélant le hasard. Aucun de ces gestes ne signifie littéralement tuer une personne. Le plaisir du rire ne prouve pas à lui seul l’approbation tragique."
   },
   "citations": [
     {
@@ -180,6 +181,13 @@
       "verification": "Contrôle direct dans le PDF de la bibliothèque : au chap. I, § 8, Deleuze définit le tragique comme joie du multiple et affirmation jusque dans la plus âpre souffrance ; au chap. IV, § 13, il distingue les deux fonctions du rire : avec Zarathoustra, puissance de transmutation qui transmue la souffrance en joie ; avec Dionysos, éclats de rire qui affirment le multiple et l’un du multiple (p. 184). La copie paraphrase la première formule et cite littéralement la seconde.",
       "regime": "paraphrase conceptuelle et citation littérale brève, contrôlées dans l’exemplaire de la bibliothèque",
       "fonction": "III.1 : articuler le rire au tragique sans confondre affirmation et consolation. Freud montre comment le sujet desserre l'emprise de son malheur ; Roustang déplace la cible vers la prétention du thérapeute ; Nietzsche-Deleuze expliquent pourquoi le rire peut être tragique : il affirme la pluralité de la vie jusque dans la souffrance, au lieu de prendre les victimes pour cible."
+    },
+    {
+      "auteur": "Charles Baudelaire",
+      "oeuvre": "De l’essence du rire",
+      "lieu": "Section II ; « Curiosités esthétiques », 1868, p. 373-374 selon l’édition numérisée Wikisource",
+      "texte": "moi, je ne tombe pas, moi, je marche droit",
+      "verification": "Passage vérifié dans le texte intégral de « De l’essence du rire » : Baudelaire reconstruit le monologue implicite du spectateur qui rit d’un homme tombé. Le rieur se compare à celui qui chute et s’imagine à l’abri du même accident. La citation est courte et le contexte est explicité dans la copie. Référence d’édition papier à harmoniser avant pagination définitive."
     }
   ],
   "copy": [
@@ -258,7 +266,7 @@
           "III.2 — Extinction : le portrait à charge des sœurs et l’échec répété du tricot"
         ],
         [
-          "Reste un rire qui ne vise ni une personne ni une prétention déterminée. Dans « De la lecture et de l’écriture » (Ainsi parlait Zarathoustra, I), Nietzsche écrit : « Ce n’est pas par la colère, mais par le rire que l’on tue », avant de nommer ce qu’il faut tuer : « l’esprit de pesanteur ». Le rire ne supprime donc pas une personne ; il défait le sérieux qui se présente comme une nécessité. Mais Rosset radicalise la question dans « Pratique du pire » (Logique du pire, p. 473-475 et 479-480) : le rire exterminateur ne corrige pas une illusion au nom d’une vérité plus solide ; il fait apparaître le hasard sous l’ordre que nous avions cru reconnaître. Le plaisir du rire en est l’indice, non encore l’approbation tragique elle-même. Ce rire ne se contente donc pas de démasquer une prétention : il met en cause le cadre même qui permettait de décider ce qui méritait d’être épargné.",
+          "Reste à distinguer ce que le rire détruit. Chez Nietzsche, « tuer » ne signifie pas supprimer une personne : le complément est explicite, c’est « l’esprit de pesanteur », le sérieux qui présente ses valeurs comme des nécessités intouchables (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Le rire libère en faisant danser ce qui se croyait définitif. Baudelaire décrit un tout autre danger : le rieur se croit supérieur à celui qui tombe ; il pense, sans se le dire, « moi, je ne tombe pas, moi, je marche droit ». Le rire devient alors satanique parce qu’il transforme la faiblesse d’autrui en preuve imaginaire de sa propre invulnérabilité (De l’essence du rire, section II). Nietzsche vise une pesanteur qui écrase la vie ; Baudelaire dévoile l’orgueil du rieur qui s’excepte de la condition commune. Rosset radicalise encore autrement la question : dans « Pratique du pire », le rire ne corrige plus une prétention au nom d’un principe plus solide ; il révèle le hasard sous l’ordre que nous avions projeté sur le réel. Son exemple de l’orateur qui éternue au moment le plus pathétique de son discours est décisif : ce qui fait rire, ce n’est pas l’humiliation d’un homme, mais l’effondrement soudain du sérieux que le discours voulait imposer (Logique du pire, p. 179). Ce rire ne tue donc ni une personne ni une valeur déterminée : il dissout l’apparence d’un ordre nécessaire. Et Rosset prend soin de distinguer le plaisir de rire de l’approbation tragique elle-même : le premier n’est que l’indice possible de la seconde (p. 480).",
           "III.3 — Le reste : distinguer la critique d’une prétention de la destruction de tout critère"
         ]
       ]
