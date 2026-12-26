@@ -51,7 +51,7 @@
       "III1": "Le dehors est dans celui qui rit : le moi se regarde depuis le surmoi et relativise sa propre importance (Freud, L’Humour).",
       "III2": "Se compter dans l’ensemble : Socrate approuve la servante, Pascal fait de la moquerie envers la philosophie une manière de philosopher.",
       "tests": "Cas de Thalès ; cas du tiers chez Freud ; cas limite de Nietzsche : tuer l’esprit de pesanteur et la prétention à l’unicité divine ; distinction de Rosset entre rire qui détruit au nom d’un principe et rire exterminateur sans justification ; suppression de III.1 (le critère de III.2 perd son dehors) ; suppression de III.2 (III.3 perd son critère).",
-      "III3": "Reste : l’autodérision ne suffit pas ; il faut juger ce que le rire détruit et au nom de quoi. La distinction de Rosset permet de séparer la critique d’une prétention de l’anéantissement sans critère."
+      "III3": "Deleuze explicite le lien entre rire et tragique chez Nietzsche : joie affirmative du multiple, transmutation de la souffrance en joie sans négation de celle-ci. Rosset distingue l'ironie justifiée du rire exterminateur sans critère ; ne pas confondre leurs usages du mot « tragique »."
     },
     "candidats_III": [
       {
@@ -181,6 +181,16 @@
       "verification": "Texte espagnol vérifié dans la deuxième partie, chapitre XLIX : « las burlas se vuelven en veras y los burladores se hallan burlados ». Traduction française personnelle, plus proche du jeu de mots espagnol : les plaisanteries deviennent sérieuses et les moqueurs se trouvent eux-mêmes moqués. L’anthologie de John Gross donne une traduction anglaise développant le même retournement.",
       "regime": "traduction personnelle d’un aphorisme reproduit dans l’anthologie",
       "fonction": "II.3 : montrer que le rire dirigé contre autrui peut finir par se retourner contre le rieur."
+    },
+    {
+      "texte": "la joie du multiple",
+      "auteur": "Gilles Deleuze",
+      "oeuvre": "Nietzsche et la philosophie",
+      "lieu": "Chapitre I, § 8, « L’essence du tragique » ; chap. IV, § 13, « Dionysos et Zarathoustra »",
+      "edition": "Gilles Deleuze, Nietzsche et la philosophie, PUF, 1962.",
+      "verification": "Le chapitre I, § 8 définit le tragique nietzschéen par la joie du multiple et l'affirmation, non par la douleur ou sa compensation. Le chapitre IV, § 13 associe explicitement le rire à la transmutation de la souffrance en joie.",
+      "regime": "citation littérale brève et paraphrase conceptuelle",
+      "fonction": "III.3 : expliquer pourquoi le rire nietzschéen peut être tragique sans nier la souffrance, et distinguer cette affirmation de la destruction sans critère chez Rosset."
     }
   ],
   "copy": [
@@ -259,7 +269,7 @@
           "III.2 — Retourner le jugement sur celui qui juge"
         ],
         [
-          "Se compter parmi les êtres risibles ne suffit pourtant pas à rendre le rire juste. Dans « De la lecture et de l’écriture » (Ainsi parlait Zarathoustra, I), Nietzsche écrit : « Ce n’est pas par la colère, mais par le rire que l’on tue » : il s’agit de défaire « l’esprit de pesanteur », non une personne. Dans « Le Réveil » (IV), les anciens dieux rient lorsqu’un dieu jaloux prétend être le seul : la cible est l’exclusivité. Rosset distingue cette ironie du rire exterminateur, qui détruit sans justification ni critère (Logique du pire, « Pratique du pire », pp. 474-475, 478-480). Le premier démasque une prétention ; le second risque d’emporter jusqu’au principe du jugement.",
+          "Se compter parmi les êtres risibles ne suffit pourtant pas à rendre le rire juste. Dans « De la lecture et de l’écriture » (Ainsi parlait Zarathoustra, I), Nietzsche écrit : « Ce n’est pas par la colère, mais par le rire que l’on tue » : il s’agit de défaire « l’esprit de pesanteur », non une personne. Deleuze précise le sens de ce rire : le tragique nietzschéen n’est pas la douleur, mais « la joie du multiple » ; le rire est une puissance affirmative qui peut transmuer la souffrance en joie (Nietzsche et la philosophie, chap. I, § 8 et chap. IV, § 13). Cela ne signifie ni nier la souffrance ni rire de ceux qui la subissent : il s’agit de ne pas laisser la souffrance devenir une accusation contre la vie. Dans « Le Réveil » (IV), les anciens dieux rient lorsqu’un dieu jaloux prétend être le seul : la cible est l’exclusivité. Rosset distingue cette ironie du rire exterminateur, qui détruit sans justification ni critère (Logique du pire, « Pratique du pire », pp. 474-475, 478-480). Le premier démasque une prétention ; le second risque d’emporter jusqu’au principe du jugement.",
           "III.3 — Le reste : distinguer la critique qui garde un principe de la destruction sans critère"
         ]
       ]
