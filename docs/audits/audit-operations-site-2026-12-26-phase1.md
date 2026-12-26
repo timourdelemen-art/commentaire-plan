@@ -192,3 +192,8 @@ Les trois versions sont incluses dans le périmètre et doivent être lues ensem
 - 3 révisions ciblées supplémentaires engagées dans les PR #412, #413 et #414.
 - 6 autres copies ont été jugées suffisamment cohérentes à cette première lecture pour ne pas recevoir une modification automatique ; cela ne vaut pas certification de toutes leurs sources.
 - Restent à faire : comparaison complète des trois versions du rire ; vérification des sources primaires, traductions et faits historiques ; lecture des diffs et rendus des neuf PR de modification ; résolution de tout échec CI ; puis relecture finale des copies après intégration.
+
+
+### Révision complémentaire du cas de l'Hudson — PR #415
+
+La relecture des faits a montré que la copie sur le jugement moral présentait trop largement les simulations : elle laissait entendre que les pilotes de simulateur réussissaient tous avec une connaissance préalable de la perte des moteurs, puis échouaient après un délai réel de 35 secondes. Le rapport du NTSB établit plus précisément que 8 essais sur 15 avec virage immédiat réussissent ; un seul essai introduit un délai de 35 secondes et échoue. La note du rapport précise que ce délai représente le temps nécessaire pour reconnaître l'étendue de la perte de poussée et choisir une conduite ; il ne mesure pas exactement le temps de réaction du pilote réel. Le rapport indique séparément que l'équipage réel a consacré environ 30 à 40 secondes aux tentatives de redémarrage. La copie a été corrigée en conséquence et la notice NTSB ajoutée.
