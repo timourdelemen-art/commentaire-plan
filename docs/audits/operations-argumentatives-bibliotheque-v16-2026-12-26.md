@@ -186,3 +186,24 @@ Le « tragique » deleuzien et l'approbation tragique chez Rosset ne sont pas sy
 - **« Universalité du rire »** : III.2 borne l'application de *Différence et répétition* à Bernhard ; III.3 distingue explicitement le tragique deleuzien de l'approbation tragique rossetienne.
 
 La révision porte donc sur la fonction argumentative des références, et non sur la seule présence du nom de Deleuze. Les citations et repères ont été confrontés aux exemplaires de la bibliothèque ; les pages indiquées renvoient à l'édition PDF consultée.
+
+
+## Reprise ciblée — Deleuze et le lien entre rire et tragique (26 décembre, seconde passe)
+
+La première intégration nommait correctement la joie du multiple, mais la copie pouvait encore donner l'impression de juxtaposer « rire » et « tragique ». Les paragraphes actifs ont été repris pour faire apparaître l'inférence qui les relie.
+
+- **« Peut-on rire de tout ? », III.1** : la formule de Nietzsche sur le rire qui tue l'esprit de pesanteur est d'abord exposée comme un risque de contresens (prendre la souffrance de haut). *Nietzsche et la philosophie* permet de lever ce contresens : le tragique n'est pas la douleur isolée ni sa compensation, mais l'affirmation du multiple jusque dans la souffrance. Deleuze relie expressément cette affirmation au rire, dans les lignées de Zarathoustra et de Dionysos. La scène du « Réveil », où les anciens dieux rient de la prétention d'un dieu à être seul, donne une forme concrète à ce lien : le rire fait éclater la pluralité depuis l'intérieur du monde, sans se placer au-dessus de ceux qui souffrent.
+- **« D'où rit-on ? », III.3** : le même lien est rendu démonstratif. Le rire est tragique non parce qu'il se réjouit de la douleur, mais parce qu'il refuse qu'une souffrance particulière devienne une condamnation de la vie entière. La scène des dieux n'est plus une simple illustration : elle montre comment le rire collectif dément la prétention à l'unicité par l'affirmation du multiple. La différence avec Rosset est maintenue : Deleuze analyse une puissance affirmative du rire ; Rosset interroge l'approbation du réel jusque dans le hasard.
+- **« Universalité du rire », III.2** : correction d'une confusion plus grave. La copie ne déduit plus un « tragique » deleuzien de la seule maladie et de la mort de Paul. Dans *Différence et répétition*, le tragique et le comique de répétition se distinguent par la nature du savoir non reconnu qui agit dans le personnage : savoir immédiat du sens commun ou savoir terrible et énigmatique. L'application à Bernhard est explicitement analogique : le voisin répète son geste, le narrateur répète ses remontrances, et le comique naît du redoublement qui retourne le jugement contre le narrateur. La maladie et la mort constituent le contexte douloureux, pas la preuve d'une répétition tragique au sens technique.
+
+### Vérification textuelle
+
+Les passages ont été confrontés aux PDF de la bibliothèque : Gilles Deleuze, *Nietzsche et la philosophie*, chap. I, § 8 et chap. IV, § 13 (p. 184 de l'édition consultée) ; *Différence et répétition*, chap. II, pp. 29-30. La citation « Il y a un tragique et un comique de répétition » est bien littérale. Les formulations françaises des citations allemandes de Bernhard restent signalées comme traductions personnelles ; aucune pagination française n'est inventée.
+
+### Fichiers révisés
+
+- `scripts/dissertations-v16/rire-de-tout.json`
+- `scripts/dissertations-v16/rire-de-tout-point-de-vue.json`
+- `scripts/dissertations-v16/rire-de-tout-universalite.json`
+
+Cette révision améliore le raisonnement des trois copies concernées ; elle ne vaut pas encore validation du build, des contrôles navigateur ou de la publication en production.
