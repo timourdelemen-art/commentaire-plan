@@ -46,7 +46,7 @@ const server = http.createServer((req,res) => {
       assert.equal(await plain.locator('p').count(),13,'treize paragraphes dans la copie entière');
       assert.equal(await plain.locator('h3.cm-part-title').count(),3,'les trois titres de partie sont conservés dans la copie entière');
       assert.equal(await plain.locator('p.cm-subpart').count(),9,'les neuf sous-parties sont visiblement matérialisées dans la copie entière');
-      assert.match(await plain.locator('h3.cm-part-title').nth(2).innerText(),/^III\\./,'le titre de la troisième partie est affiché');
+      assert.match(await plain.locator('h3.cm-part-title').nth(2).innerText(),/^III\./,'le titre de la troisième partie est affiché');
       assert.doesNotMatch(await plain.innerText(),/Poser la scène|Faire voir la première exigence|Isoler le reste/,'aucune annotation dans la copie entière');
       await detail.click();
       assert.equal(await detail.getAttribute('aria-pressed'),'true','mode fonctions activé');
