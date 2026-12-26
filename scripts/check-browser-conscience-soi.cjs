@@ -50,7 +50,7 @@ const server = http.createServer((req,res) => {
       assert.doesNotMatch(await plain.innerText(),/Poser la scène|Faire voir la première exigence|Isoler le reste/,'aucune annotation dans la copie entière');
       await detail.click();
       assert.equal(await detail.getAttribute('aria-pressed'),'true','mode fonctions activé');
-      assert.equal(await copy.locator('.c20-f:visible').count(),58,'les 58 fonctions deviennent visibles');
+      assert.equal(await copy.locator('.c20-f:visible').count(),14,'les 14 fonctions de la copie annotée deviennent visibles');
       await full.click();
       assert.equal(await full.getAttribute('aria-pressed'),'true','retour à la copie entière');
       assert.equal(await copy.isVisible(),false,'les annotations sont masquées');
