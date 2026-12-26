@@ -218,3 +218,20 @@ Le contrôle d'Edit Kovács permet de préciser que la répétition du tricot n'
 
 **Références de contrôle :** Olivia Vrabl, thèse citée ci-dessus ; édition critique en ligne de *Wittgensteins Neffe* (Österreichische Akademie der Wissenschaften, texte de référence fondé sur l'édition autorisée de 1983) ; Logbuch Suhrkamp, dossier sur la traduction de Bernhard ; Edit Kovács, « Das Kalk-Werk und die Studie. Zu Thomas Bernhards Roman », pp. 105-108.
 
+
+
+## Addendum — *Extinction* : le tricot des sœurs (26 décembre 2026)
+
+La référence au tricot dans *Extinction* a été retrouvée et distinguée de la scène des moufles de *La Plâtrière*. Dans le portrait de Caecilia et Amalia, Murau affirme que les deux sœurs ne peuvent pas être seules, même aux toilettes, puis décrit leur activité hivernale : elles passent la majeure partie de leur temps à tricoter des gilets pour leurs frères, « die keinem passen und immer mißlungen sind ».
+
+Deux fragments allemands sont maintenant intégrés dans la copie « Peut-on rire de tout ? », avec traductions personnelles :
+- « Die Weiber können nicht allein sein, selbst auf dem Abort nicht » : « Les bonnes femmes ne peuvent pas être seules, même pas aux toilettes » ;
+- « im Winter sitzen sie die meiste Zeit auf dem Sofa in ihrem Zimmer und stricken an jenen Westen für uns, die keinem passen und immer mißlungen sind » : « En hiver, elles passent la majeure partie de leur temps assises sur le canapé de leur chambre à tricoter ces gilets pour nous, qui ne vont à personne et sont toujours ratés ».
+
+**Source et limite de vérification.** Les fragments sont reproduits par Ersel Kayaoglu, *Die Frauenfiguren in Thomas Bernhards Werk. Die Verdrängung der Frau*, mémoire de master, Université d'Istanbul, 1995, p. 87, note 201, qui les rapporte à *Auslöschung*, p. 100. La copie signale expressément que l'édition primaire n'a pas été directement consultée dans cette vérification ; les traductions sont personnelles. La transcription OCR de la thèse est imparfaite et la graphie *Westen* est normalisée. Il n'est pas établi que la scène se déroule à Noël : le texte dit « im Winter » (en hiver). Toute mention d'un cadeau sous le sapin ou d'un essayage collectif à Noël a donc été supprimée.
+
+**Opération littéraire.** Le premier fragment pousse la proximité des sœurs jusqu'à la chute triviale des toilettes ; le second oppose la durée de l'activité à son résultat constamment raté. Mais il faut préserver le statut du discours : ce portrait est filtré par l'hostilité de Murau. L'analyse ne prend pas ses jugements sur ses sœurs pour une description objective et ne transforme pas le passage en caricature simplement misogyniste. Le comique tient aussi à l'acharnement verbal du narrateur, qui convertit chaque détail en preuve à charge.
+
+Cette scène est distincte de *La Plâtrière* (*Das Kalkwerk*) : dans ce roman, le tricot des moufles et l'étude inachevée de Konrad se répondent comme deux activités recommencées ; dans *Extinction*, le passage des sœurs relève du portrait satirique, de la disproportion et du filtre subjectif de Murau.
+
+**Référence de contrôle en ligne :** Ersel Kayaoglu, thèse de master, dépôt de l'Université d'Istanbul, p. 87, note 201, reproduisant les fragments et renvoyant à *Auslöschung*, p. 100.
