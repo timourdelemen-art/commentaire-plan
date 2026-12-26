@@ -1,0 +1,90 @@
+# Audit éditorial des opérations philosophiques — commentaire-plan.com
+
+Date : 26 décembre 2026
+Branche : `chatgpt/audit-operations-site-20261226`
+État : audit en cours ; première passe qualitative sur cinq dossiers V16 et reprise du problème du rire.
+
+## Principe éditorial
+
+L'unité de contrôle n'est pas le nom d'auteur ni le nombre de citations : c'est l'opération philosophique effectivement accomplie dans chaque sous-partie. Pour chaque référence, il faut établir :
+1. le passage ou la scène exacte ;
+2. les indices textuels qui autorisent l'analyse ;
+3. l'opération (distinction, déplacement, renversement, limitation, mise à l'épreuve, changement d'échelle, etc.) ;
+4. l'inférence que le passage permet réellement ;
+5. la limite de cette inférence ;
+6. ce que la seconde référence apporte de différent : prolongement, déplacement, objection ou contradiction productive.
+
+Un auteur ne doit pas être ajouté pour remplir une case. Une sous-partie peut avoir une seule référence si le rapprochement affaiblit la pensée. Une paraphrase doit être distinguée d'une citation littérale ; une traduction de travail ne doit jamais être présentée comme une traduction publiée.
+
+## Reprise immédiate : « Peut-on rire de tout ? »
+
+### Sous-partie I.3 — proposition de remplacement
+
+La paire Beaumarchais / Hobbes n'est pas la meilleure. Elle fait apparaître une tension intéressante entre « l'habitude du malheur » de Figaro et l'habitude qui, chez Hobbes, émousse le rire, mais elle oblige à passer par une distinction assez technique entre disposition acquise et accoutumance à un stimulus.
+
+Une articulation plus féconde se trouve dans l'anthologie de John Gross, *The Oxford Book of Aphorisms*, p. 279, avec Mark Twain, « Everything human is pathetic. The secret source of Humour itself is not joy but sorrow. There is no humour in heaven. » (référence donnée à *Following the Equator*, 1897 ; la formule apparaît dans « Pudd'nhead Wilson's New Calendar »).
+
+- **Beaumarchais, *Le Barbier de Séville*, I, 2** : Figaro ne soutient pas que ses malheurs sont risibles. Il se hâte de rire « de tout » pour ne pas être réduit aux pleurs. Opération : déplacer la question de l'objet du rire vers la position du sujet ; rire malgré ce qui arrive, et non nécessairement rire de la souffrance elle-même.
+- **Mark Twain, *Following the Equator*, « Pudd'nhead Wilson's New Calendar »** : le chagrin n'est pas seulement ce contre quoi l'humour protège ; il en est, selon Twain, la source secrète. Opération : renverser le rapport entre rire et peine. Ce que Figaro présente comme une défense contre le chagrin, Twain le présente comme pouvant naître du chagrin lui-même.
+- **Gain du rapprochement** : le rire n'est ni une simple négation de la souffrance ni une gaieté qui l'ignore. Il peut transformer une expérience douloureuse en matière d'humour, sans abolir ce qui la rend douloureuse.
+- **Limite à conserver** : Twain formule une thèse forte, pas une loi universelle. Il ne faut pas conclure que tout humour vient nécessairement de la souffrance. Le rapprochement doit garder sa valeur d'épreuve, pas devenir une définition exhaustive.
+
+### Proposition de rédaction
+
+« Le rire peut répondre à ce qui fait souffrir. Lorsque le Comte lui demande d'où lui vient sa philosophie si gaie, Figaro répond : “L'habitude du malheur. Je me presse de rire de tout, de peur d'être obligé d'en pleurer” (Beaumarchais, *Le Barbier de Séville*, I, 2). Il ne prétend pas que ses revers sont plaisants : il refuse que le malheur ait le dernier mot sur lui. Le rire déplace ainsi la question : il ne s'agit plus seulement de savoir de quoi l'on peut rire, mais de savoir comment on peut encore rire lorsque la vie donne des raisons de pleurer. Mark Twain radicalise ce déplacement : “The secret source of Humour itself is not joy but sorrow” (*Following the Equator*, “Pudd'nhead Wilson's New Calendar”, 1897 ; *The Oxford Book of Aphorisms*, p. 279). La peine n'est plus seulement l'obstacle auquel le rire résiste ; elle peut devenir ce qui nourrit l'humour. Figaro montre que le rire permet de ne pas subir le malheur tout entier ; Twain suggère que cette liberté peut naître de l'expérience même du malheur. Rire de tout ne signifie donc pas que tout serait réjouissant, mais que même ce qui fait souffrir peut être transformé en matière de rire — sans que sa souffrance soit pour autant niée. »
+
+Cette version est plus forte que Beaumarchais / Hobbes parce que le second auteur transforme la première analyse au lieu de simplement lui fixer une limite temporelle. Elle doit toutefois être vérifiée contre la place exacte de cette sous-partie dans la progression de la copie avant intégration.
+
+## Première passe qualitative — cinq dossiers V16
+
+Cette passe est un diagnostic initial sur les textes structurés et les notices de références. Elle ne constitue pas encore la validation complète des neuf sous-parties ni la vérification exhaustive des éditions.
+
+### 1. « Sommes-nous prisonniers du langage ? » — `2026-asie-langage.json`
+
+- **Force** : l'ouverture sur le novlangue d'Orwell est une vraie scène argumentative : le pouvoir veut supprimer les mots pour rendre certaines pensées impossibles, mais il doit déjà penser son projet dans la langue qu'il veut abolir.
+- **Opération centrale** : distinguer condition et prison. Dépendre d'une langue pour fixer et communiquer une pensée n'implique pas être enfermé par elle.
+- **Point de vigilance** : la colombe de Kant (*Critique de la raison pure*, A 5 / B 9) porte sur l'illusion d'une raison qui voudrait penser sans la résistance de l'expérience. La transposition au langage est féconde, mais elle doit être démontrée comme analogie ; Kant ne parle pas ici de langue. La copie doit expliciter ce qui est commun aux deux cas, sans attribuer à Kant une thèse sur le langage.
+- **À faire** : rechercher un second appui textuel pour les sous-parties qui reposent actuellement sur l'analyse conceptuelle et la scène d'Orwell ; ne pas ajouter un auteur si la démonstration suffit.
+
+### 2. « Avons-nous la maîtrise de nos paroles ? » — `2026-me-paroles.json`
+
+- **Force** : la scène de Phèdre (« C'est toi qui l'as nommé ! ») distingue le mot retenu de ce qui a pourtant été compris. Elle ne sert pas seulement d'illustration : elle fait voir qu'une parole peut signifier au-delà de ce que le locuteur prononce.
+- **Opération centrale** : distinguer le contrôle de l'émission et la responsabilité de l'acte et de ses effets.
+- **Référence à exploiter** : Austin est bien choisi pour distinguer acte locutoire, force illocutoire et effets perlocutoires. La copie doit cependant nommer exactement les distinctions et donner un passage vérifiable des conférences VIII-IX, plutôt que s'en tenir à une paraphrase générale.
+- **Point de vigilance** : la responsabilité n'est pas la maîtrise. La copie le comprend, mais doit éviter de faire de « répondre de » une maîtrise de substitution. Elle doit préciser les conditions et les limites de la rectification.
+
+### 3. « Notre avenir dépend-il de la technique ? » — `2025-me-avenir-technique.json`
+
+- **Force** : le contraste entre le protocole de Montréal et l'échec de décisions équivalentes face au carbone donne une scène d'ouverture qui distingue capacité de décision et dépendance aux infrastructures.
+- **Opération centrale** : distinguer la dépendance matérielle aux techniques de la détermination complète de l'avenir par elles ; puis distinguer décision politique et habileté technique.
+- **Référence à exploiter** : le *Protagoras* de Platon (321c-d et 322b) peut faire plus que décorer l'argument : le mythe sépare le savoir-faire technique, distribué de manière inégale, et les ressources politiques nécessaires à la vie commune.
+- **Point de vigilance** : ne pas faire dire au mythe que « l'homme n'existe que par la technique » sans analyser le don du feu et des arts, puis l'insuffisance de ces arts sans justice et pudeur. L'opération de Platon est précisément une distinction entre technicité et capacité politique.
+
+### 4. « L'artiste sait-il ce qu'il fait ? » — `2026-an-artiste-sait.json`
+
+- **Force** : l'improvisation de Keith Jarrett à Cologne permet de distinguer le savoir du métier et la découverte de l'œuvre en train de se faire.
+- **Opération centrale** : renverser l'ordre supposé entre savoir et faire : l'artiste ne possède pas d'avance la règle de l'œuvre ; il juge ce qui convient à mesure que ses essais ouvrent des possibilités.
+- **Articulation Platon / Kant** : elle peut être réellement productive si Platon expose l'explication par l'inspiration (l'artiste ne sait pas) et Kant en limite la portée : l'absence de règle déterminée n'abolit ni le talent ni le jugement. Il faut montrer cette différence au lieu de les juxtaposer comme deux autorités.
+- **Point de vigilance** : la copie a besoin d'un passage précis sur le jugement en acte, ou d'une analyse plus poussée de la scène de Jarrett, pour éviter que la troisième partie ne repose seulement sur une affirmation générale.
+
+### 5. « Vouloir la paix, est-ce vouloir la justice ? » — `2023-me-paix-justice.json`
+
+- **Force** : la commission sud-africaine de vérité et réconciliation donne un conflit réel entre poursuite pénale, reconnaissance des crimes et fin de la violence.
+- **Opération centrale** : distinguer punition, reconnaissance, réparation et pardon. La formule de Derrida « l'amnistie n'est pas le pardon » peut empêcher de confondre compromis politique et réconciliation morale.
+- **Point de vigilance** : Aristote, *Politique*, VII, 14 (« la guerre doit être choisie en vue de la paix ») établit que la paix est la fin de la guerre ; cela ne suffit pas à démontrer que paix et justice sont deux fins distinctes. La copie doit soit analyser cette portée limitée, soit trouver un passage qui établisse vraiment la distinction recherchée.
+- **À faire** : vérifier les faits précis sur la Commission vérité et réconciliation et les conditions juridiques de l'amnistie ; ne pas laisser l'exemple historique faire preuve à la place du raisonnement.
+
+## Périmètre restant
+
+L'audit complet doit couvrir :
+- les 22 dissertations V16 et leurs 198 sous-parties ;
+- les trois dissertations sur le rire, avec leurs versions réellement publiées et leurs notices de citations ;
+- les copies de dissertation littéraire publiées, en retrouvant d'abord leur source de génération et en évitant les doubles comptes ;
+- les notices de références, les traductions, les citations littérales et les paraphrases ;
+- les transitions et la progression d'ensemble, pour repérer les opérations répétées ou les sous-parties qui n'apportent aucun gain.
+
+Les fichiers couverts par des PR ouvertes restent réservés. Aucun changement de copie publiée n'est effectué dans cette première passe. Les réécritures seront séparées de l'audit et soumises à des tests de structure et de rendu avant publication.
+
+## Statut
+
+Première passe de cinq dossiers rédigée. Audit non terminé. Aucune copie source modifiée et aucune publication déclenchée.
