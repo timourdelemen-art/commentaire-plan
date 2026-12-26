@@ -49,7 +49,7 @@
     "III": {
       "operation": "Distinguer ce que le rire défait (attente, prétention, illusion) de ce qu’il ne doit pas réduire (personne, valeur), puis reconnaître le cas-limite d’un rire qui détruit sans donner les raisons de sa destruction ; le plaisir qu’il procure n’est que l’indice d’une approbation, non l’approbation tragique elle-même.",
       "III1": "Freud montre que l’humour peut déplacer le rapport à la mort sans la nier ; Shaw rappelle que le comique ne supprime pas le sérieux.",
-      "III2": "Deleuze distingue le comique et le tragique de répétition par la nature du savoir dont le héros est séparé : donnée du sens commun ou savoir terrible et énigmatique. Bernhard fait entendre la répétition matérielle et grotesque qui traverse une scène d’hôpital sans effacer la maladie.",
+      "III2": "Deleuze distingue la répétition comique, qui tourne à l’habitude mécanique, de la répétition tragique, où un savoir terrible agit sans être reconnu. Bernhard fait entendre la première dans le bruit répété de la bouteille urinaire et dans les consignes sans effet du narrateur.",
       "III3": "Baudelaire dévoile la supériorité imaginaire du rieur ; Rosset fait tomber la prétention du discours à se tenir hors du corps et de l’accident. Distinguer destruction d’une personne, critique d’une posture et dévoilement de la contingence.",
       "tests": "Cas de Thalès ; cas de Cioran ; cas de Konrad et des moufles ; cas limite : Cioran face à Zarathoustra.",
       "III3_operation": "Baudelaire dévoile la supériorité imaginaire du rieur ; Rosset fait tomber la prétention du discours à se tenir hors du corps et de l’accident. Le rire ne détruit pas nécessairement une personne : il peut viser une posture ou déjouer la prétention à l’immunité."
@@ -177,9 +177,9 @@
       "lieu": "Scène du voisin de lit et de la bouteille urinaire, p. 23 de l’édition Suhrkamp citée par Olivia Vrabl ; analyse et citation allemande contrôlées dans sa thèse, chapitre 5.2.5, pp. 111-112.",
       "edition": "Thomas Bernhard, Wittgensteins Neffe. Eine Freundschaft, Suhrkamp, 1982 ; étude de contrôle : Olivia Vrabl, Klangliche Konstituierung des Räumlichen, thèse, Université de Vienne, 2013.",
       "regime": "fragment allemand bref et traduction française personnelle ; récit en paraphrase",
-      "verification": "Fragment « stieß er meistens mit der Urinflasche an mein Eisennachtkästchen » relevé dans l'étude d'Olivia Vrabl, qui renvoie explicitement à Wittgensteins Neffe, p. 23. Traduction personnelle : « il heurtait le plus souvent ma petite table de nuit en fer avec la bouteille urinaire ». La page de la traduction française n'est pas affirmée.",
-      "fonction": "III.2 : faire entendre le bruit matériel et la reprise du sermon ; l'irritation se transforme en ressort comique par disproportion et auto-entretien, mais demeure dans un récit sur l'amitié, la maladie et la mort.",
-      "texte": "stieß er meistens mit der Urinflasche an mein Eisennachtkästchen"
+      "verification": "Fragment de 18 mots relevé dans l'étude d'Olivia Vrabl, chapitre 5.2.5, pp. 111-112, qui renvoie explicitement à Wittgensteins Neffe, p. 23. La transcription allemande est donc contrôlée par une source secondaire ; l'exemplaire primaire Suhrkamp 1982 n'a pas été collationné directement. Traduction personnelle : « au contraire, il heurtait le plus souvent la table de nuit en fer avec la bouteille urinaire, non pas une seule fois, mais plusieurs fois ».",
+      "fonction": "III.2 : faire entendre le bruit répétitif ; la répétition de l'usage de la bouteille et de la remontrance du narrateur forme une boucle comique, sans que la maladie soit effacée.",
+      "texte": "im Gegenteil, stieß er meistens mit der Urinflasche an mein Eisennachtkästchen und nicht nur einmal, sondern mehrere Male"
     },
     {
       "texte": "Le rire vient de l’idée de sa propre supériorité",
@@ -314,7 +314,7 @@
           "III.1 — Déplacer le rapport au malheur sans s’excepter de la condition humaine"
         ],
         [
-          "Deleuze formule le point de départ : « Il y a un tragique et un comique de répétition » ; au théâtre, le héros répète parce qu’un savoir agit en lui sans être reconnu : « il ne sait pas qu’il sait » (Différence et répétition, chap. II). Le comique se produit lorsque ce savoir caché relève du sens commun ; le tragique, lorsqu’il est terrible et énigmatique. Bernhard donne à cette répétition une matérialité grotesque : le narrateur se souvient que Gambetti « stieß er meistens mit der Urinflasche an mein Eisennachtkästchen » — il heurtait le plus souvent sa table de nuit en fer avec la bouteille urinaire (Wittgensteins Neffe, p. 23 ; fragment allemand relevé par Olivia Vrabl, thèse, 2013). Le bruit trivial déplace la scène de l’hôpital sans annuler la maladie : le rire ne supprime pas le tragique, il en fait entendre la répétition et la disproportion.",
+          "Deleuze formule le point de départ : « Il y a un tragique et un comique de répétition » ; le héros tragique répète parce qu’un savoir agit en lui sans être reconnu : « il ne sait pas qu’il sait » (Différence et répétition, chap. II). Le comique, à l’inverse, se forme lorsque la répétition tourne à l’habitude mécanique. Bernhard donne à cette mécanique un bruit précis : le voisin de lit « im Gegenteil, stieß er meistens mit der Urinflasche an mein Eisennachtkästchen und nicht nur einmal, sondern mehrere Male » — heurtait le plus souvent la table de nuit en fer avec la bouteille urinaire, non pas une seule fois, mais plusieurs fois (Wittgensteins Neffe, p. 23 ; fragment cité par Olivia Vrabl, thèse, 2013). Le narrateur répète ses consignes, le voisin répète le bruit : la boucle fait rire par sa disproportion, sans annuler la maladie ni la mort qui l’entourent.",
           "III.2 — Faire de la répétition un ressort qui retourne le ridicule contre le narrateur"
         ],
         [
