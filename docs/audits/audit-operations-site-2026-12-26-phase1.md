@@ -146,3 +146,12 @@ Les cinq diagnostics initiaux ont maintenant donné lieu à des modifications de
 ## Travail restant
 
 Cette vague ne clôt pas l'audit du site. Les cinq dossiers V16 ci-dessus ont reçu une révision ciblée, mais les autres dossiers V16 et les autres copies autonomes doivent encore faire l'objet d'une lecture complète, sous-partie par sous-partie, avec vérification des sources et de la progression. Les trois copies sur le rire doivent également être revues comme un ensemble pour éviter les répétitions d'auteurs et d'opérations entre versions. Les modifications ne seront fusionnées qu'après validation des textes, des notices, du build et du rendu.
+
+
+### Rectification du contrôle de la PR #405
+
+Le premier contrôle de publication de la copie sur le rire a révélé deux problèmes de notice, et pas seulement un :
+- le champ `texte` de la notice Berenson était absent, puis a été ajouté et aligné sur la paraphrase présente dans I.3 ;
+- le mot « retrouvée » figurait dans le champ bibliographique `edition`, où le contrôle le prenait pour une métadonnée de vérification visible ; cette information a été déplacée dans `verification`, qui n'est pas le champ d'édition affiché.
+
+Sur le dernier fichier de la branche, le contrôle manuel reproduisant les règles du vérificateur confirme : toutes les citations ont un champ `texte` présent dans la copie ; aucune fuite de métadonnée n'est détectée ; le texte de la copie compte 1 325 mots. Le Deploy Preview est encore en cours de traitement au moment de la mise à jour. Ce contrôle local des règles ne remplace pas le résultat CI final.
