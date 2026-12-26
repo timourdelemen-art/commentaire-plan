@@ -220,3 +220,16 @@ Le point commun est le refus de faire de la souffrance une accusation contre l'e
 - Les citations courtes sont séparées des paraphrases ; aucune pagination non vérifiée n'a été ajoutée.
 - Les applications à Bernhard sont explicitement qualifiées d'analogiques et leur limite est exposée.
 - La syntaxe JSON et les contrôles V16, génération, HTML et navigateur doivent être relancés sur le nouveau head avant toute fusion.
+
+
+## Addendum — distinguer ce que le rire détruit (26 décembre 2026)
+
+Une nouvelle reprise a été effectuée à partir de l'objection selon laquelle les mots « tuer », « exterminateur » ou « tragique » ne doivent pas tenir lieu d'analyse.
+
+- **Nietzsche** : dans *Ainsi parlait Zarathoustra*, I, « De la lecture et de l'écriture », le complément de « tuer » est l'« esprit de pesanteur ». Le rire défait une gravité qui présente ses valeurs comme intouchables ; il ne signifie pas la suppression d'une personne.
+- **Baudelaire** : dans *De l'essence du rire*, section II, le rieur qui voit tomber autrui se dit implicitement : « moi, je ne tombe pas, moi, je marche droit ». Le rire révèle ici l'orgueil d'une supériorité imaginaire et l'illusion d'être soustrait à la condition commune. Ce mécanisme est distinct de la libération nietzschéenne.
+- **Rosset** : dans *Logique du pire*, p. 179, l'exemple de l'orateur qui éternue au moment pathétique rend concret le renversement du finalisme : l'accident fait tomber la solennité et révèle le hasard sous l'ordre projeté. Le terme technique « rire exterminateur » ne désigne pas le meurtre d'une personne. P. 480, Rosset distingue le plaisir du rire de l'approbation tragique elle-même, dont il n'est que l'indice possible.
+- **Bernhard** : dans *Extinction*, le portrait des sœurs est explicitement attribué à Thomas Bernhard et reste présenté comme une paraphrase. Le jugement absolu de Murau transforme chaque détail en preuve à charge ; son acharnement verbal devient à son tour risible. Dans *D'où rit-on ?*, la scène de l'exagération nomme également Bernhard et montre le retour de la formule sur Murau lui-même.
+- **Deleuze** : dans *Universalité du rire*, le lien entre le comique et le tragique de répétition est rendu concret par la bouteille urinaire : le voisin répète son geste, le narrateur répète ses remontrances et reproduit ainsi l'obstination qu'il condamne. L'application de *Différence et répétition* à Bernhard demeure explicitement analogique. Le paragraphe final distingue en outre cette analyse du comique de répétition de la joie affirmative du multiple dans *Nietzsche et la philosophie*.
+
+Le syntagme « sourire exterminateur » n'apparaît dans aucune des trois copies. Les termes techniques de Rosset ne sont conservés que là où leur sens est expliqué et leur portée limitée. Les modifications sont sur la branche de la PR #395 ; elles ne sont ni fusionnées ni publiées. Aucun nouveau contrôle CI n'est encore attaché au dernier head et la PR est signalée comme non fusionnable : il faut d'abord examiner le conflit avec la branche de base, puis relancer les contrôles complets.
