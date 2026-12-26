@@ -180,3 +180,43 @@ Les trois JSON concernés ont été modifiés dans la branche de la PR #395. Ces
 La lecture directe de *Logique du pire*, p. 480, impose une précision supplémentaire. Rosset écrit que l'approbation tragique n'est pas « rire de la mort », mais « fête devant la mort ». Il rapporte cette approbation aux Grandes Dionysies, où se rejoignent le culte des morts et celui de Dionysos, dieu du vin et de l'ivresse : les jeux de la vie, de la mort et du hasard y sont célébrés ensemble. Il faut donc distinguer trois niveaux : le rire exterminateur, dont le plaisir est seulement l'indice d'une approbation possible ; l'approbation tragique elle-même, qui est une fête devant la mort ; et, chez Deleuze lisant Nietzsche, le tragique comme joie affirmative du multiple, dont le rire est une puissance de transmutation. Le rapprochement est philosophiquement fécond, mais les trois niveaux ne sont pas synonymes.
 
 La copie *Universalité du rire*, III.3, a été resserrée autour de cette articulation. La formule de Rosset « fête devant la mort » est ajoutée comme citation brève et référencée à la page 480. Le lien avec les Grandes Dionysies est désormais explicité ; il ne s'agit pas de rire des morts ni de réduire le tragique à une tonalité joyeuse.
+
+
+## Addendum — reprise de fond : Deleuze, tragique et comique de répétition (26 décembre 2026)
+
+La première intégration de Deleuze nommait correctement la « joie du multiple », mais n'en tirait pas assez les conséquences pour l'analyse du rire. Elle risquait de faire du mot « tragique » une tonalité noble accolée à la souffrance. Les trois copies ont été reprises.
+
+### 1. *Peut-on rire de tout ?* — ne pas confondre rire de la souffrance et rire qui affirme
+
+Dans *Nietzsche et la philosophie*, chap. I, § 8, Deleuze précise que le tragique n'est ni l'angoisse, ni la nostalgie d'une unité perdue, ni la sublimation ou la compensation de la douleur : il est « la joie du multiple », la joie plurielle de l'affirmation. Au chap. IV, § 13, le rire est rapporté à cette puissance affirmative. La copie distingue donc désormais :
+- Freud : le mot d'esprit du condamné ne nie pas la mort ; il modifie son rapport à la situation.
+- Roustang : le rire de soi réduit la prétention du sujet qui se croyait maître.
+- Nietzsche lu par Deleuze : l'affirmation ne se place pas au-dessus de la souffrance pour la juger ; elle empêche que celle-ci devienne une condamnation de l'existence.
+
+Conséquence logique : cela ne justifie pas toute plaisanterie et surtout pas le rire aux dépens des personnes qui souffrent. La distinction entre rire « de » quelqu'un et rire comme puissance affirmative est désormais explicitée.
+
+### 2. *D'où rit-on ?* — le rire comme défaite du point de vue unique
+
+La copie précise le complément du verbe « tuer » chez Nietzsche : « l'esprit de pesanteur », non une personne. La « joie du multiple » chez Deleuze n'est pas une gaieté décorative : elle signifie que l'affirmation ne dépend pas d'un point de vue unique qui prétendrait juger et ordonner le tout. La scène du « Réveil » dans *Zarathoustra*, où les anciens dieux rient de celui qui prétend être le seul, donne une forme narrative à l'effondrement de cette prétention. Le rire ne vient pas d'un tribunal extérieur ; il surgit de la pluralité même qu'une autorité voudrait abolir. Rosset reste distinct : sa différence entre ironie et rire exterminateur concerne la présence ou l'absence de principes qui justifient la destruction.
+
+### 3. *Universalité du rire* — ne pas confondre comique de répétition et tragique de répétition
+
+La vérification directe de *Différence et répétition*, chap. II, impose une correction plus importante que la simple mention d'une analogie. Deleuze explique que le héros répète parce qu'il est séparé d'un savoir qui agit en lui sans être reconnu. Le comique et le tragique ne se distinguent pas parce que l'un serait léger et l'autre douloureux, mais par la nature du savoir non reconnu : savoir naturel, immédiat et ordinaire dans le comique ; savoir terrible et énigmatique dans le tragique.
+
+La scène de la bouteille urinaire dans *Le Neveu de Wittgenstein* relève, par analogie, du comique de répétition : le savoir en jeu est banal (comment éviter le bruit), et le narrateur répète ses remontrances sans reconnaître qu'il reproduit l'obstination qu'il reproche à son voisin. La maladie et la mort prochaine de Paul constituent l'horizon douloureux du récit ; elles ne suffisent pas à faire de cette scène un exemple de répétition tragique au sens technique de Deleuze. Cette limite est désormais écrite dans le paragraphe lui-même. L'application demeure analogique : Deleuze analyse la répétition théâtrale.
+
+### 4. *Universalité du rire* — distinguer Deleuze et Rosset sans les juxtaposer
+
+La conclusion distingue désormais :
+- Rosset : l'approbation tragique comme « fête devant la mort », non comme rire de la mort ; le rire exterminateur n'en est que l'indice possible, non la preuve.
+- Deleuze lisant Nietzsche : le tragique comme joie plurielle de l'affirmation ; le rire participe à cette puissance sans être une simple consolation de la souffrance.
+
+Le point commun est le refus de faire de la souffrance une accusation contre l'existence. La différence doit rester visible : Rosset pense l'approbation du réel jusque dans son hasard ; Deleuze pense l'affirmation nietzschéenne du multiple. Deleuze n'est donc plus présenté comme celui qui « explique » la fête rossetienne.
+
+### Contrôle effectué
+
+- Les trois paragraphes de copie concernés ont été réécrits dans les trois JSON actifs.
+- Les distinctions conceptuelles ont été contrôlées dans les exemplaires numériques de *Différence et répétition*, chap. II, et *Nietzsche et la philosophie*, chap. I, § 8 et chap. IV, § 13.
+- Les citations courtes sont séparées des paraphrases ; aucune pagination non vérifiée n'a été ajoutée.
+- Les applications à Bernhard sont explicitement qualifiées d'analogiques et leur limite est exposée.
+- La syntaxe JSON et les contrôles V16, génération, HTML et navigateur doivent être relancés sur le nouveau head avant toute fusion.
