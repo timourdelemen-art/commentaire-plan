@@ -76,12 +76,14 @@ Cette passe est un diagnostic initial sur les textes structurés et les notices 
 
 ## Périmètre restant
 
-L'audit complet doit couvrir :
+Le périmètre demandé est exclusivement celui des **copies de philosophie** publiées sur le site :
 - les 22 dissertations V16 et leurs 198 sous-parties ;
 - les trois dissertations sur le rire, avec leurs versions réellement publiées et leurs notices de citations ;
-- les copies de dissertation littéraire publiées, en retrouvant d'abord leur source de génération et en évitant les doubles comptes ;
+- les autres copies de philosophie publiées qui ne seraient pas déjà comptées dans les 22 dossiers V16, après inventaire des pages et de leurs sources de génération ;
 - les notices de références, les traductions, les citations littérales et les paraphrases ;
 - les transitions et la progression d'ensemble, pour repérer les opérations répétées ou les sous-parties qui n'apportent aucun gain.
+
+Les copies de littérature (commentaires et dissertations littéraires) sont **hors périmètre** : elles ne seront pas auditées dans ce chantier.
 
 Les fichiers couverts par des PR ouvertes restent réservés. Aucun changement de copie publiée n'est effectué dans cette première passe. Les réécritures seront séparées de l'audit et soumises à des tests de structure et de rendu avant publication.
 
