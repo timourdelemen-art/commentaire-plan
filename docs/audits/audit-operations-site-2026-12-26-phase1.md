@@ -197,3 +197,9 @@ Les trois versions sont incluses dans le périmètre et doivent être lues ensem
 ### Révision complémentaire du cas de l'Hudson — PR #415
 
 La relecture des faits a montré que la copie sur le jugement moral présentait trop largement les simulations : elle laissait entendre que les pilotes de simulateur réussissaient tous avec une connaissance préalable de la perte des moteurs, puis échouaient après un délai réel de 35 secondes. Le rapport du NTSB établit plus précisément que 8 essais sur 15 avec virage immédiat réussissent ; un seul essai introduit un délai de 35 secondes et échoue. La note du rapport précise que ce délai représente le temps nécessaire pour reconnaître l'étendue de la perte de poussée et choisir une conduite ; il ne mesure pas exactement le temps de réaction du pilote réel. Le rapport indique séparément que l'équipage réel a consacré environ 30 à 40 secondes aux tentatives de redémarrage. La copie a été corrigée en conséquence et la notice NTSB ajoutée.
+
+
+### Rectifications bibliographiques et structurelles des PR #414 et #415
+
+- **PR #414 — Spinoza** : la première proposition de citation utilisait une formulation d'une autre traduction. Elle a été remplacée après vérification de l'édition Flammarion 2021 présente dans la bibliothèque : *Éthique*, I, Appendice, § 7, p. 174, traduction Patrick Dupouey et Éric Pierrot. La copie cite désormais le fragment exact « considèrent toutes les choses naturelles comme des moyens en vue de leur utilité ».
+- **PR #415 — Hudson** : le premier contrôle a repéré deux problèmes de structure après le resserrement du texte : les paragraphes de fin I.3 et II.3 n'étaient plus identiques aux énoncés scellés `fiche.LA` et `fiche.LB`. Les champs ont été réalignés sur les paragraphes publiés. Le texte compte maintenant 1 365 mots ; les notices de citation correspondent aux chaînes de la copie. Le dernier contrôle CI doit encore être relancé sur ce nouveau commit.
