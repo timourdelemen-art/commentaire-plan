@@ -213,3 +213,14 @@ La relecture des trois copies montre qu'il faut répartir les fonctions au lieu 
 - **Version « universalité », PR #417** : Shakespeare est retiré de I.3, car la remarque sur les jours de fête ne portait pas directement sur le rire ; Gorgias et Cioran articulent le contraste entre rire et sérieux, puis l'extinction de l'effet par la répétition. Hazlitt est retiré de II.1, conformément à la décision de ne pas réutiliser cette formule redondante. Nietzsche est retiré de III.1 ; Freud et Shaw distinguent désormais déplacement humoristique face au malheur et coexistence du comique et du sérieux.
 
 La répartition est désormais plus nette : rapport au malheur (Freud / Twain), point de vue du rieur et critique de la posture (Nietzsche / Baudelaire / Orwell), portée sociale et coexistence du rire et du sérieux (Bergson / Bakhtine / Freud / Shaw). Les trois PR restent en brouillon et doivent encore passer les contrôles V16 et navigateur.
+
+
+### État CI actualisé — 26 décembre, 20 h
+
+- PR #407 à #413 : build complet, audit HTML, audit pédagogique, conservation des copies, audit SEO et contrôle navigateur réussis sur les derniers heads.
+- PR #414 et #415 : build, audit HTML, audit pédagogique, conservation des copies et audit SEO réussis ; le contrôle navigateur est encore en cours.
+- PR #416 et #417 : build, audit HTML, audit pédagogique, conservation des copies et audit SEO réussis ; le contrôle navigateur est encore en cours.
+- PR #405 : audit HTML et conservation des copies réussis ; build complet, audit SEO et audit pédagogique encore en cours sur le dernier head.
+- PR #402 : rapport d'audit mis à jour ; PR maintenue en brouillon.
+
+Aucun échec restant n'est actuellement signalé sur les contrôles terminés. Les contrôles encore en cours ne doivent pas être présentés comme réussis.
