@@ -49,7 +49,7 @@
     "III": {
       "operation": "Distinguer ce que le rire défait (attente, prétention, illusion) de ce qu’il ne doit pas réduire (personne, valeur), puis reconnaître le cas-limite d’un rire qui détruit sans donner les raisons de sa destruction ; le plaisir qu’il procure n’est que l’indice d’une approbation, non l’approbation tragique elle-même.",
       "III1": "Freud montre que l’humour peut déplacer le rapport à la mort sans la nier ; Shaw rappelle que le comique ne supprime pas le sérieux.",
-      "III2": "Deleuze distingue la répétition comique, qui tourne à l’habitude mécanique, de la répétition tragique, où un savoir terrible agit sans être reconnu. Bernhard fait entendre la première dans le bruit répété de la bouteille urinaire et dans les consignes sans effet du narrateur.",
+      "III2": "Deleuze distingue le comique et le tragique de répétition par la nature du savoir caché : donnée immédiate du sens commun dans le premier cas, savoir terrible et énigmatique dans le second. Bernhard donne une scène sonore où le voisin répète le geste et le narrateur les consignes.",
       "III3": "Baudelaire dévoile la supériorité imaginaire du rieur ; Rosset fait tomber la prétention du discours à se tenir hors du corps et de l’accident. Distinguer destruction d’une personne, critique d’une posture et dévoilement de la contingence.",
       "tests": "Cas de Thalès ; cas de Cioran ; cas de Konrad et des moufles ; cas limite : Cioran face à Zarathoustra.",
       "III3_operation": "Baudelaire dévoile la supériorité imaginaire du rieur ; Rosset fait tomber la prétention du discours à se tenir hors du corps et de l’accident. Le rire ne détruit pas nécessairement une personne : il peut viser une posture ou déjouer la prétention à l’immunité."
@@ -239,7 +239,7 @@
       "edition": "Gilles Deleuze, Différence et répétition, Presses Universitaires de France, coll. « Épiméthée », 2015.",
       "verification": "Passage contrôlé dans l’édition PDF fournie, chapitre II. Deleuze distingue la répétition comique, où le savoir caché relève du sens commun, et la répétition tragique, où il s’agit d’un savoir terrible et énigmatique.",
       "regime": "citation littérale brève",
-      "fonction": "III.2 : distinguer la répétition comique de la répétition tragique selon la nature du savoir dont le héros est séparé ; la répétition ne se réduit pas à une mécanique identique."
+      "fonction": "III.2 : distinguer la répétition comique, liée à un savoir immédiat du sens commun dont le personnage est exclu, de la répétition tragique, liée à un savoir terrible et énigmatique."
     }
   ],
   "copy": [
@@ -314,7 +314,7 @@
           "III.1 — Déplacer le rapport au malheur sans s’excepter de la condition humaine"
         ],
         [
-          "Deleuze formule le point de départ : « Il y a un tragique et un comique de répétition » ; le héros tragique répète parce qu’un savoir agit en lui sans être reconnu : « il ne sait pas qu’il sait » (Différence et répétition, chap. II). Le comique, à l’inverse, se forme lorsque la répétition tourne à l’habitude mécanique. Bernhard donne à cette mécanique un bruit précis : le voisin de lit « im Gegenteil, stieß er meistens mit der Urinflasche an mein Eisennachtkästchen und nicht nur einmal, sondern mehrere Male » — heurtait le plus souvent la table de nuit en fer avec la bouteille urinaire, non pas une seule fois, mais plusieurs fois (Wittgensteins Neffe, p. 23 ; fragment cité par Olivia Vrabl, thèse, 2013). Le narrateur répète ses consignes, le voisin répète le bruit : la boucle fait rire par sa disproportion, sans annuler la maladie ni la mort qui l’entourent.",
+          "Deleuze formule le point de départ : « Il y a un tragique et un comique de répétition ». Au théâtre, le héros répète parce qu’un savoir essentiel agit en lui sans être reconnu : « il ne sait pas qu’il sait ». Le comique et le tragique se distinguent par la nature du savoir caché : donnée immédiate du sens commun dans le premier cas, savoir terrible et énigmatique dans le second (Différence et répétition, chap. II). Bernhard donne à cette différence une scène sonore : le voisin de lit « im Gegenteil, stieß er meistens mit der Urinflasche an mein Eisennachtkästchen und nicht nur einmal, sondern mehrere Male » — heurtait le plus souvent la table de nuit en fer avec la bouteille urinaire, non pas une seule fois, mais plusieurs fois (Wittgensteins Neffe, p. 23 ; fragment cité par Olivia Vrabl, thèse, 2013). Le narrateur répète ses consignes ; le voisin, le bruit. Le rire naît de l’échec obstiné d’un geste banal, non de l’effacement de la maladie qui entoure la scène.",
           "III.2 — Faire de la répétition un ressort qui retourne le ridicule contre le narrateur"
         ],
         [
