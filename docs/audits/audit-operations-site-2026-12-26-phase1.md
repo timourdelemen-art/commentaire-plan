@@ -224,3 +224,10 @@ La répartition est désormais plus nette : rapport au malheur (Freud / Twain), 
 - PR #402 : rapport d'audit mis à jour ; PR maintenue en brouillon.
 
 Aucun échec restant n'est actuellement signalé sur les contrôles terminés. Les contrôles encore en cours ne doivent pas être présentés comme réussis.
+
+
+### Contrôle structurel final des douze modifications
+
+Le contrôle manuel reproduisant les règles du vérificateur V16 a maintenant été exécuté sur les dix fichiers V16 modifiés : les dix passent, sans défaut de champs, de progression, de transitions, de longueur, de notices, de correspondance des citations, d'énoncés scellés ou de fuite de métadonnées. Les trois copies du rire passent également le contrôle de longueur, de présence de toutes les citations et de synchronisation des énoncés scellés : 1 265, 1 410 et 1 239 mots.
+
+Il reste donc des contrôles de rendu automatisés et des vérifications documentaires ciblées, non un défaut structurel connu dans les douze propositions actuelles.
