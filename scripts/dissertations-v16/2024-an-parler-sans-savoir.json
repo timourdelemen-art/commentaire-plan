@@ -125,6 +125,16 @@
       "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
       "regime": "citation exacte",
       "fonction": "I.2 : l’aveu d’ignorance donne l’envie de chercher."
+    },
+    {
+      "texte": "les interlocuteurs peuvent parler la même langue sans partager les règles de ce qui leur paraît rationnel ou démontrable",
+      "auteur": "Marc Angenot",
+      "oeuvre": "Dialogues de sourds. Traité de rhétorique antilogique",
+      "lieu": "Introduction, pp. 15-17",
+      "edition": "Mille et une nuits, 2008",
+      "verification": "Paraphrase contrôlée à partir de l'introduction, pp. 15-17 de l'exemplaire PDF fourni ; ne pas présenter cette formulation comme une citation d'Angenot.",
+      "regime": "paraphrase fidèle, non citation littérale",
+      "fonction": "III.3 : limiter l'idée qu'une parole honnête suffit à garantir l'intercompréhension ; distinguer la réserve énoncée du sens effectivement reçu. La difficulté ne vient pas toujours d'un défaut d'attention, mais parfois de prémisses argumentatives non partagées."
     }
   ],
   "copy": [
@@ -132,15 +142,15 @@
       "INTRODUCTION",
       [
         [
-          "En mars 2009, la ville italienne de L’Aquila tremble depuis des semaines ; la commission des grands risques se réunit, et l’un de ses responsables déclare aux habitants que la situation est favorable.",
+          "Le 31 mars 2009, après plusieurs semaines de secousses, la Commission nationale italienne des grands risques se réunit à L’Aquila.",
           "Introduction · la scène"
         ],
         [
-          "Six jours plus tard, un séisme tue trois cent neuf personnes ; les experts sont condamnés, puis acquittés en appel, sauf celui qui avait rassuré la ville.",
+          "Le 6 avril, un séisme majeur frappe la ville et fait 309 morts. En première instance, les sept personnes mises en cause sont condamnées ; en appel, les six scientifiques sont acquittés, tandis que Bernardo De Bernardinis, responsable de la communication à la Protection civile, voit sa condamnation réduite à deux ans, confirmée en cassation en 2015.",
           "Introduction · la scène : la catastrophe et le jugement"
         ],
         [
-          "Personne ne pouvait savoir si la terre allait trembler ; ce n’est pas d’avoir ignoré qu’on a fini par le blâmer, mais d’avoir parlé comme s’il savait.",
+          "Le procès ne portait pas sur l’impossibilité de prédire exactement un séisme, mais sur l’évaluation du risque et la manière de le communiquer. Ce n’est pas d’avoir ignoré la date d’une catastrophe qu’on a reproché à De Bernardinis, mais d’avoir rassuré comme si le risque d’un nouveau séisme était écarté.",
           "Introduction · ce que la scène fait voir : la force de la première réponse et ce qui lui résiste"
         ],
         [
@@ -148,7 +158,7 @@
           "Introduction · les mots du sujet : fait et droit"
         ],
         [
-          "On peut prononcer une phrase sensée sans savoir si elle est vraie ; cela n’autorise pourtant pas à l’affirmer comme certaine. Le silence lui-même peut cependant devenir dangereux.",
+          "On peut formuler une hypothèse sans savoir si elle est vraie ; cela n’autorise pourtant pas à la présenter comme certaine. Le silence lui-même peut cependant devenir dangereux.",
           "Introduction · les deux réponses, leur raison, ce qu’elles ne permettent pas encore"
         ],
         [
@@ -173,7 +183,7 @@
           "I.1 Ce qu’elle sauve"
         ],
         [
-          "Comprendre une phrase, c’est savoir ce qui la rendrait vraie, non savoir si elle l’est : « il a plu sur Mars il y a un milliard d’années » se comprend sans que personne le sache.",
+          "Comprendre une phrase, c’est savoir dans quelles conditions elle serait vraie, non savoir si elle l’est : « il a plu sur Mars il y a un milliard d’années » se comprend sans que personne sache si elle est vraie.",
           "I.2 La fonder par une définition du sens"
         ],
         [
@@ -247,7 +257,7 @@
         ],
         [
           "Socrate a passé sa vie à parler, en disant de l’homme qui se croyait savant : « tandis que, lui, il s’imagine qu’il sait quelque chose alors qu’il ne sait rien, moi qui effectivement ne sais rien, je ne vais pas m’imaginer que je sais quelque chose » (Apologie de Socrate, 21d).",
-          "II.3 Le cas qui l’éprouve : un autre moyen qu’en I.3"
+          "II.3 Socrate : déclarer son ignorance sans se taire"
         ],
         [
           "Une parole qui déclare son ignorance ne prétend pas savoir, et pourtant elle parle.",
@@ -291,11 +301,11 @@
           "III.3 La réponse au sujet, avec son opérateur"
         ],
         [
-          "À L’Aquila, les experts ne pouvaient pas savoir si un grand séisme viendrait ; ils pouvaient le dire, et dire aussi que les secousses n’excluaient rien : la faute fut de rassurer comme si l’on savait qu’il ne viendrait pas.",
+          "À L’Aquila, les experts ne pouvaient pas prévoir exactement un grand séisme ; ils pouvaient dire que les secousses n’écartaient pas ce risque. La faute fut de rassurer comme si l’on savait qu’il ne surviendrait pas.",
           "III.3 La réponse vérifiée sur le cas"
         ],
         [
-          "Reste que celui qui écoute n’entend pas toujours la réserve, et retient la certitude qu’il espérait.",
+          "Reste que celui qui écoute n’entend pas toujours la réserve, et retient la certitude qu’il espérait. Marc Angenot montre que certains désaccords ne viennent pas d’un simple malentendu : les interlocuteurs peuvent parler la même langue sans partager les règles de ce qui leur paraît rationnel ou démontrable (Dialogues de sourds, 2008, p. 15-17). Dire clairement « je ne sais pas » ne suffit donc pas toujours : il faut encore vérifier ce que l’autre croit entendre et sur quelles prémisses il s’appuie.",
           "III.3 Le reste : ce qui demande encore à être pensé"
         ]
       ]
@@ -317,5 +327,12 @@
         ]
       ]
     ]
+  ],
+  "source_checks": [
+    {
+      "claim": "The L’Aquila proceedings concerned risk assessment and public communication, not a duty to predict the exact earthquake; six scientists were ultimately acquitted, while De Bernardinis’s two-year sentence was upheld.",
+      "source": "OECD, Scientific Advice for Policy Making (2015), Box 1, pp. 27-28; Nature Geoscience editorial, “Communication at risk” (31 Jan 2013); Alexander, “Reflections on the L’Aquila trial and the social dimensions of disaster risk”, Disaster Prevention and Management 28(4) (2019).",
+      "verification": "The OECD summary gives the 31 March meeting, the 6 April earthquake and 309 deaths, and the appeal result; Nature explicitly distinguishes failure to predict from inadequate risk communication; the 2019 retrospective records the final Court of Cassation decision of 20 November 2015."
+    }
   ]
 }

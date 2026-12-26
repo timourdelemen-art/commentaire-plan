@@ -32,7 +32,7 @@
     "YB": "Que l’exécution d’une règle ne suffit pas à penser.",
     "ZB": "FB ne voit pas qu’on peut concevoir une conscience simulée.",
     "type_LB": "difficulté de compatibilité (avec la performance de I)",
-    "LB": "La différence entre exécuter des règles et comprendre n'établit pas qu'aucune machine ne pourrait comprendre : elle indique ce que les seules performances ne prouvent pas.",
+    "LB": "Yuk Hui formule une autre limite : la chambre chinoise prend encore pour modèle une machine linéaire, réduite à l'application mécanique de règles (Kant Machine, 2026, pp. 40-41). Son objection ne réfute pas l'argument de Searle sur la syntaxe et la compréhension ; elle demande si ce modèle épuise les formes possibles d'organisation artificielle. Elle empêche donc de transformer une expérience de pensée en verdict définitif sur toute machine possible.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 2 (représentation dite sienne). Meilleur cas : une conscience simulée qui ne se distingue en rien d’un calcul.",
     "T2": "La réussite n'est pas la compréhension ; le calcul formel ne suffit peut-être pas à l'expliquer. Comment déterminer ce qu'il faudrait à une machine pour penser réellement ?",
     "epreuves": "1. Contre-exemple : un calcul qui se croirait pensant sans rien représenter ; il confirme XB. 2. Meilleur cas : la distinction tient sur ce cas. 3. Cumul : un calcul pensant et conscient est une contradiction écrite. 4. Antériorité : la distinction du calcul et de la pensée est présente chez Kant, § 16.",
@@ -104,7 +104,7 @@
       "edition": "Mind, vol. 59, no 236, octobre 1950, p. 433-460, DOI : 10.1093/mind/LIX.236.433",
       "verification": "article original identifié dans Mind ; le § 1 propose de substituer à la question initiale le jeu de l’imitation ; il ne prétend pas démontrer une conscience intérieure",
       "regime": "paraphrase fidèle, non citation littérale",
-      "fonction": "I.2 : déplacer la question vers une épreuve publique et contrôlable, sans confondre réussite du test et preuve de conscience."
+      "fonction": "I.2 : déplacer la question vers une épreuve publique et contrôlable ; II.3 : rappeler la difficulté d'accéder à la pensée d'autrui et obliger à justifier le critère appliqué aux machines."
     },
     {
       "texte": "la chambre chinoise",
@@ -135,6 +135,16 @@
       "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
       "regime": "citation exacte",
       "fonction": "II.2 : penser, c’est se parler à soi-même."
+    },
+    {
+      "texte": "une machine linéaire, réduite à l'application mécanique de règles",
+      "auteur": "Yuk Hui",
+      "oeuvre": "Kant Machine: Critical Philosophy after AI",
+      "lieu": "chapitre 1, pp. 40-41",
+      "edition": "Bloomsbury Academic, 2026",
+      "verification": "Paraphrase contrôlée à partir du chapitre 1, pp. 40-41 de l'exemplaire PDF fourni ; ne pas présenter cette formulation comme une citation littérale de Yuk Hui.",
+      "regime": "paraphrase fidèle, non citation littérale",
+      "fonction": "II.3 : éprouver la portée de l'argument de la chambre chinoise en demandant si son modèle de machine est suffisamment général. Cette objection ne prouve pas qu'une machine comprenne ; elle empêche seulement de tenir l'expérience de pensée pour une réfutation définitive de toute pensée artificielle."
     }
   ],
   "copy": [
@@ -209,14 +219,14 @@
       ]
     ],
     [
-      "II. PENSER, C’EST SE REPRÉSENTER CE QU’ON FAIT",
+      "II. COMPRENDRE, CE N’EST PAS SEULEMENT MANIPULER DES SIGNES",
       [
         [
           "Une réponse réussie ne prouve pas nécessairement la compréhension : exécuter une règle et saisir ce qu'elle signifie ne sont pas une même chose.",
           "II.1 Ouvrir une autre manière de penser"
         ],
         [
-          "Cette objection ne nie pas les performances ; elle interroge ce qu'elles autorisent à conclure.",
+          "Cette objection ne nie pas les performances ; elle interroge le passage trop rapide de la réussite observable à la compréhension.",
           "II.1 Ce qu'elle conserve"
         ],
         [
@@ -224,31 +234,31 @@
           "II.2 Fonder : la différence entre syntaxe et compréhension"
         ],
         [
-          "Suivre des règles de traitement des symboles ne suffit donc pas, selon Searle, à produire leur signification pour celui qui les suit.",
+          "L'homme suit les règles avec succès, mais, selon Searle, il ne comprend pas pour autant les signes qu'il manipule. La correction de la réponse ne suffit donc pas à établir que celui qui la produit saisit son sens.",
           "II.2 L'inférence décisive"
         ],
         [
-          "Une réponse correcte peut être produite par des règles qui ne donnent aucun sens aux signes pour celui qui les applique. L'exemple de la chambre chinoise oblige donc à ne pas confondre réussite et compréhension ; il ne suffit pourtant pas à exclure toute autre manière artificielle de comprendre.",
+          "L'expérience de pensée met ainsi à l'épreuve une inférence précise : passer d'une manipulation correcte de symboles à leur compréhension. Elle ne démontre pas qu'aucune machine ne pourrait comprendre ; elle montre que la seule conformité à un programme ne le prouve pas.",
           "II.2 Distinguer manipulation des signes et compréhension"
         ],
         [
-          "Platon définit la pensée par un dialogue : « la pensée est le dialogue de l’âme avec elle-même » (Sophiste, 263e-264a).",
+          "Platon propose un autre critère : « la pensée est le dialogue de l’âme avec elle-même » (Sophiste, 263e-264a).",
           "II.2 Un passage : penser, c’est se parler à soi-même"
         ],
         [
-          "Penser ne serait donc pas seulement produire des réponses, mais se tenir un discours dont on est à la fois l’auteur et l’auditeur : ce que la machine imite, sans que l’on sache qui l’écoute.",
+          "Cette définition attire l'attention sur une activité réflexive : penser, ce n'est pas seulement produire une réponse, c'est pouvoir reprendre, examiner et mettre en question ce que l'on avance. Mais elle ne permet pas de décider à elle seule qu'une machine en serait incapable : il faudrait établir qu'aucun système artificiel ne peut effectuer une telle reprise.",
           "II.2 Analyse : penser suppose un discours que l’on se tient"
         ],
         [
-          "L'objection éclaire la limite du succès de Deep Blue : le calcul de coups ne démontre aucune compréhension vécue de la partie.",
+          "Turing oppose justement à l'exigence d'une preuve intérieure une difficulté : nous ne pouvons pas davantage accéder directement à la pensée d'autrui. Si nous refusons à la machine toute pensée faute d'observer son expérience, il faut expliquer pourquoi ce critère ne conduirait pas à douter aussi de celle des autres humains. Cette objection ne prouve pas que la machine pense ; elle oblige à justifier le critère choisi.",
           "II.3 Éprouver sur le même cas"
         ],
         [
-          "La différence entre exécuter des règles et comprendre n'établit pas qu'aucune machine ne pourrait comprendre : elle indique ce que les seules performances ne prouvent pas.",
+          "Yuk Hui formule une autre limite : la chambre chinoise prend encore pour modèle une machine linéaire, réduite à l'application mécanique de règles (Kant Machine, 2026, pp. 40-41). Son objection ne réfute pas l'argument de Searle sur la syntaxe et la compréhension ; elle demande si ce modèle épuise les formes possibles d'organisation artificielle. Elle empêche donc de transformer une expérience de pensée en verdict définitif sur toute machine possible.",
           "II.3 La portée et le manque du second fondement"
         ],
         [
-          "La réussite n'est pas la compréhension ; le calcul formel ne suffit peut-être pas à l'expliquer. Comment déterminer ce qu'il faudrait à une machine pour penser réellement ?",
+          "La réussite n'est pas la compréhension ; mais montrer que le calcul formel ne suffit pas ne prouve pas que toute machine soit incapable de comprendre. Quels indices permettraient alors de lui attribuer une pensée ?",
           "Transition · Le nouveau travail que la difficulté rend nécessaire"
         ]
       ]
