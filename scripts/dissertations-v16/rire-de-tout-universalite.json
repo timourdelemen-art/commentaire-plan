@@ -24,7 +24,7 @@
     "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
     "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
     "type_LA": "portée insuffisante",
-    "LA": "Que toute chose puisse devenir risible ne signifie pas que tout doive être constamment tourné en dérision. Le prince Hal remarque que si toute l’année était fête, s’amuser deviendrait aussi fastidieux que travailler (Shakespeare, Henri IV, I, 2 ; traduction personnelle). Cioran décrit l’« enfoncement dans une répétition sans issue » : lorsque rien n’interrompt le retour du même, l’attente s’éteint. La dérision permanente détruit ainsi le contraste dont elle tire son effet : rire de tout menace d’abord le rire lui-même.",
+    "LA": "Que toute chose puisse devenir risible ne signifie pas que tout doive être constamment tourné en dérision : Gorgias voulait « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (cité par Aristote, Rhétorique, III, 18). Le rire est une arme qu’on pointe vers une cible ; croire qu’il atteint tout est une vue de l’esprit. Le prince Hal remarque que si toute l’année était fête, s’amuser deviendrait aussi fastidieux que travailler (Shakespeare, Henri IV, I, 2 ; traduction personnelle). Cioran décrit l’« enfoncement dans une répétition sans issue » : lorsque rien n’interrompt le retour du même, l’attente s’éteint. La dérision permanente détruit ainsi le contraste dont elle tire son effet : rire de tout menace d’abord le rire lui-même.",
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
     "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
@@ -240,6 +240,16 @@
       "verification": "Exemple de l’orateur qui éternue, consulté dans l’exemplaire numérique ; la copie le paraphrase.",
       "regime": "paraphrase conceptuelle, sans citation littérale",
       "fonction": "III.3 : cas limite d’un rire qui ne vise personne mais fait tomber la solennité."
+    },
+    {
+      "texte": "détruire le sérieux des adversaires par le rire et leur rire par le sérieux",
+      "auteur": "Gorgias (cité par Aristote)",
+      "oeuvre": "Rhétorique",
+      "lieu": "III, 18 (1419b)",
+      "edition": "Aristote, Rhétorique, exemplaire numérique de la bibliothèque (traducteur et pagination à préciser).",
+      "verification": "Phrase relevée dans l’exemplaire de la bibliothèque : « comme le disait Gorgias à juste titre, “détruire le sérieux des adversaires par le rire et leur rire par le sérieux” ». Aristote la rapporte à propos des plaisanteries dans les procès ; la formule est de Gorgias, citée par Aristote.",
+      "regime": "citation directe brève",
+      "fonction": "I.3 : le rire est une arme pointée vers une cible ; « tout atteindre » est une vue de l’esprit."
     }
   ],
   "copy": [
@@ -276,7 +286,7 @@
           "I.2 — Éprouver la prétention de maîtrise par le détail incongru"
         ],
         [
-          "Que toute chose puisse devenir risible ne signifie pas que tout doive être constamment tourné en dérision. Le prince Hal remarque que si toute l’année était fête, s’amuser deviendrait aussi fastidieux que travailler (Shakespeare, Henri IV, I, 2 ; traduction personnelle). Cioran décrit l’« enfoncement dans une répétition sans issue » : lorsque rien n’interrompt le retour du même, l’attente s’éteint. La dérision permanente détruit ainsi le contraste dont elle tire son effet : rire de tout menace d’abord le rire lui-même.",
+          "Que toute chose puisse devenir risible ne signifie pas que tout doive être constamment tourné en dérision : Gorgias voulait « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (cité par Aristote, Rhétorique, III, 18). Le rire est une arme qu’on pointe vers une cible ; croire qu’il atteint tout est une vue de l’esprit. Le prince Hal remarque que si toute l’année était fête, s’amuser deviendrait aussi fastidieux que travailler (Shakespeare, Henri IV, I, 2 ; traduction personnelle). Cioran décrit l’« enfoncement dans une répétition sans issue » : lorsque rien n’interrompt le retour du même, l’attente s’éteint. La dérision permanente détruit ainsi le contraste dont elle tire son effet : rire de tout menace d’abord le rire lui-même.",
           "I.3 — Généraliser la dérision pour montrer qu’elle détruit son contraste"
         ],
         [
