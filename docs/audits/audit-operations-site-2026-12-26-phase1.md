@@ -220,7 +220,7 @@ La répartition est désormais plus nette : rapport au malheur (Freud / Twain), 
 - PR #407 à #413 : build complet, audit HTML, audit pédagogique, conservation des copies, audit SEO et contrôle navigateur réussis sur les derniers heads.
 - PR #414 et #415 : build, audit HTML, audit pédagogique, conservation des copies et audit SEO réussis ; le contrôle navigateur est encore en cours.
 - PR #416 et #417 : build, audit HTML, audit pédagogique, conservation des copies et audit SEO réussis ; le contrôle navigateur est encore en cours.
-- PR #405 : audit HTML et conservation des copies réussis ; build complet, audit SEO et audit pédagogique encore en cours sur le dernier head.
+- PR #405 : build complet, audits HTML, SEO et pédagogique, conservation des copies réussis ; contrôle navigateur encore en cours sur le dernier head.
 - PR #402 : rapport d'audit mis à jour ; PR maintenue en brouillon.
 
 Aucun échec restant n'est actuellement signalé sur les contrôles terminés. Les contrôles encore en cours ne doivent pas être présentés comme réussis.
@@ -236,3 +236,8 @@ Il reste donc des contrôles de rendu automatisés et des vérifications documen
 ### Source Bernhard — précision de pagination
 
 La référence de la bouteille urinaire dans *Wittgensteins Neffe* est bien p. 23 : la thèse d’Olivia Vrabl renvoie explicitement à cette page en note 254. Les pages 63 citées ailleurs dans la même thèse concernent d'autres passages sur le bruit des automobiles ; elles ne doivent pas être confondues avec la scène de la bouteille. L'ÖAW confirme l'existence d'une édition numérique historico-critique de *Wittgensteins Neffe*, fondée sur la version autorisée par Bernhard.
+
+
+### État CI — dernière actualisation
+
+Sur les derniers heads, tous les contrôles autres que navigateur sont désormais réussis pour les douze PR de modification. Le contrôle navigateur est terminé avec succès pour #407 à #413 ; il est encore en cours pour #405, #414, #415, #416 et #417. Aucun échec automatisé n'est signalé.
