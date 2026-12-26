@@ -2,7 +2,7 @@
 
 Date : 26 décembre 2026
 Branche : `chatgpt/audit-operations-site-20261226`
-État : audit en cours ; première passe qualitative sur cinq dossiers V16 et reprise du problème du rire.
+État : audit en cours ; première passe qualitative sur cinq dossiers V16, puis cinq révisions ciblées engagées dans des PR séparées.
 
 ## Principe éditorial
 
@@ -90,3 +90,59 @@ Les fichiers couverts par des PR ouvertes restent réservés. Aucun changement d
 ## Statut
 
 Première passe de cinq dossiers rédigée. Audit non terminé. Aucune copie source modifiée et aucune publication déclenchée.
+
+
+## Addendum — première vague de révisions ciblées (26 décembre 2026)
+
+Les cinq diagnostics initiaux ont maintenant donné lieu à des modifications de sources, chacune isolée dans sa PR afin de faciliter la relecture et d'éviter les conflits de fichiers.
+
+### 1. « Peut-on rire de tout ? » — PR #405
+
+- I.3 ne juxtapose plus Figaro, Gorgias et Gracián.
+- Beaumarchais déplace la question de l'objet risible vers la manière dont le sujet répond au malheur.
+- Bernard Berenson, transmis par *The Oxford Book of Aphorisms* de John Gross, limite l'inférence : pouvoir parodier presque toute chose ne transforme pas le réel entier en caricature.
+- Twain demeure en III.1, où il soutient une thèse distincte sur le chagrin comme source de l'humour.
+- La notice Berenson précise que la copie paraphrase l'aphorisme, que la provenance primaire du carnet n'a pas été retrouvée et que l'attribution est celle de Gross.
+
+### 2. « Notre avenir dépend-il de la technique ? » — PR #407
+
+- I.2 exploite le dénuement humain chez Platon (*Protagoras*, 321c-d) : le feu et les arts compensent une vulnérabilité vitale.
+- II.2 exploite le défaut d'art politique (322a-b) : la possession des techniques ne suffit pas à régler leur usage en commun.
+- Les notices de citation ont été alignées sur les passages effectivement mobilisés.
+
+### 3. « L'artiste sait-il ce qu'il fait ? » — PR #408
+
+- II.2 met en relation Platon (*Ion*, 533e) et Kant (*Critique de la faculté de juger*, § 46).
+- Platon donne la version radicale de l'inspiration sans art ; Kant limite cette thèse : le génie ne suit pas une règle déterminée d'avance, mais il n'est pas pour autant une possession divine.
+- Cette différence prépare le problème du jugement qui choisit pendant la production.
+
+### 4. « Sommes-nous prisonniers du langage ? » — PR #409
+
+- III.2 reconstruit l'analogie de la colombe chez Kant : la résistance de l'air rend le vol possible.
+- Le texte précise que Kant ne parle pas du langage et limite l'analogie : elle n'établit pas que toute pensée se réduise aux mots.
+- La notice conserve un fragment cité bref et exact (« dans l'espace vide d'air »).
+
+### 5. « Avons-nous la maîtrise de nos paroles ? » — PR #410
+
+- III.1 distingue le contrôle de l'énoncé et l'imputabilité de l'acte, sans appeler les deux « maîtrises ».
+- III.2 nomme et distingue les actes locutoire, illocutoire et perlocutoire chez Austin ; deux cas rendent visible la différence entre acte accompli et effet produit.
+- La responsabilité n'est plus présentée comme une maîtrise de substitution.
+
+### 6. « Vouloir la paix, est-ce vouloir la justice ? » — PR #411
+
+- III.2 met en relation Augustin (*La Cité de Dieu*, IV, 4) et Derrida.
+- Augustin sert à éprouver la légitimité d'un ordre politique qui se maintient sans justice ; sa formule ne prouve pas qu'une paix injuste soit impossible, mais empêche de confondre stabilité et justice.
+- Derrida distingue l'amnistie politique du pardon et de la réconciliation.
+- La notice Aristote sur la guerre comme moyen de la paix a été retirée, car elle ne démontrait pas la distinction recherchée.
+
+## Contrôles techniques — état provisoire
+
+- PR #408 : le Deploy Preview Netlify est prêt ; les contrôles build complet et audit HTML ont réussi lors du premier passage. Le contrôle navigateur et l'audit SEO doivent être confirmés sur le head final.
+- PR #407 et PR #409 : les premiers échecs provenaient de notices de citations dont le texte ne correspondait plus exactement aux chaînes de la copie. Les notices ont été corrigées ; les Deploy Previews sont ensuite signalés prêts. Les contrôles automatisés complets doivent encore être confirmés sur les derniers commits.
+- PR #405 : le premier contrôle a échoué sur une notice Berenson incomplète ; le champ de texte a été ajouté. Le nouveau head doit encore recevoir un contrôle complet.
+- PR #410 et PR #411 : contrôles en attente.
+- Aucune de ces PR n'est fusionnée ; aucune publication en production n'est déclarée.
+
+## Travail restant
+
+Cette vague ne clôt pas l'audit du site. Les cinq dossiers V16 ci-dessus ont reçu une révision ciblée, mais les autres dossiers V16 et les autres copies autonomes doivent encore faire l'objet d'une lecture complète, sous-partie par sous-partie, avec vérification des sources et de la progression. Les trois copies sur le rire doivent également être revues comme un ensemble pour éviter les répétitions d'auteurs et d'opérations entre versions. Les modifications ne seront fusionnées qu'après validation des textes, des notices, du build et du rendu.
