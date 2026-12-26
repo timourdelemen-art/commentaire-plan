@@ -155,3 +155,34 @@ Cette vérification ajoute une intégration effective d'Angenot à la copie sur 
 ## Contrôle automatisé des notices de citation sur les neuf copies autonomes
 
 Après les intégrations d'Angenot et de Yuk Hui, une vérification complémentaire a été effectuée sur les neuf JSON autonomes publiés par le générateur : chaque entrée de `citations[].texte` est retrouvée dans le texte de la copie correspondante. Aucun champ de citation manquant n'a été détecté dans ce contrôle. Les deux nouvelles notices sont qualifiées explicitement de **paraphrases**, et non de citations littérales ; leur formulation correspond désormais au passage effectivement présent dans le paragraphe. Ce contrôle vérifie la cohérence mécanique entre notice et copie, pas à lui seul l'exactitude historique ou philologique de chaque référence.
+
+
+## Addendum — Gilles Deleuze : distinguer les sens du tragique et leur rapport au rire (26 décembre 2026)
+
+La relecture des trois copies a fait apparaître un défaut réel : le mot « tragique » était parfois posé comme une étiquette, sans que le texte explique l'opération du rire ni distingue les concepts mobilisés. Deux ouvrages de Deleuze ont été contrôlés directement dans les PDF de la bibliothèque.
+
+### *Nietzsche et la philosophie* : le rire comme puissance affirmative
+
+- **Chapitre I, § 8, « L'essence du tragique » :** Deleuze ne définit pas le tragique par la douleur, la peur, la pitié ou la réconciliation qui viendrait les compenser. Il le définit par la joie du multiple et par l'affirmation jusque dans « la plus âpre souffrance ».
+- **Chapitre IV, § 13, « Dionysos et Zarathoustra », p. 184 de l'édition consultée :** Deleuze explicite le lien avec le rire. Dans la lignée de Zarathoustra, le rire transmue la souffrance en joie ; dans la lignée de Dionysos, les éclats de rire affirment « le multiple et l'un du multiple ».
+- **Conséquence interprétative :** il ne s'agit ni de trouver la souffrance agréable, ni de rire des victimes, ni de transformer le rire en consolation. Le rire empêche que la souffrance devienne à elle seule une condamnation de l'existence. Il s'attaque à l'esprit de pesanteur, non à ceux qui souffrent.
+- **Référence contrôlée :** Gilles Deleuze, *Nietzsche et la philosophie*, PUF, édition consultée dans la bibliothèque (réimpression 2015), chap. I, § 8 et chap. IV, § 13, p. 184.
+
+### *Différence et répétition* : le comique et le tragique de répétition
+
+- **Chapitre II, pp. 29-30 de l'édition consultée :** la répétition théâtrale s'explique par un savoir qui agit dans le personnage sans être reconnu. Le comique et le tragique se distinguent selon la nature de ce savoir : savoir naturel immédiat, simple donnée du sens commun, ou terrible savoir ésotérique ; ils se distinguent aussi par la manière dont le personnage en est exclu.
+- **Application à Bernhard :** dans *Le Neveu de Wittgenstein*, le voisin répète le geste de la bouteille urinaire ; le narrateur répète ses remontrances. Le comique naît du redoublement et du retournement : celui qui prétend interrompre la répétition la reproduit dans son propre discours.
+- **Limite méthodologique :** Deleuze analyse ici le héros de théâtre et un savoir non reconnu ; le roman de Bernhard n'est pas une pièce de théâtre et ne démontre pas l'existence d'un savoir ésotérique. L'application est donc analogique, non une identification. La maladie et la mort de Paul constituent l'arrière-plan douloureux de la scène, mais ne suffisent pas à faire de cette répétition une répétition tragique au sens technique de Deleuze.
+- **Référence contrôlée :** Gilles Deleuze, *Différence et répétition*, PUF, coll. Épiméthée, édition consultée dans la bibliothèque (2015), chap. II, pp. 29-30.
+
+### Distinction avec Clément Rosset
+
+Le « tragique » deleuzien et l'approbation tragique chez Rosset ne sont pas synonymes. Deleuze lit chez Nietzsche une puissance affirmative du rire et la joie du multiple ; Rosset interroge l'assentiment au réel jusque dans le hasard, la mort et ce qui ne peut être justifié. Le rire exterminateur chez Rosset ne doit donc pas être présenté comme un simple autre nom du rire dionysiaque. Le plaisir du rire ne prouve pas, à lui seul, une approbation tragique.
+
+### Modifications effectuées dans les copies
+
+- **« Peut-on rire de tout ? »** : III.1 distingue désormais le geste de Freud (ne pas être écrasé par son propre malheur) de l'affirmation nietzschéenne ; Deleuze explicite la fonction du rire dans les deux lignées, Zarathoustra et Dionysos.
+- **« D'où rit-on ? »** : III.3 relie la formule de Nietzsche sur le meurtre de l'esprit de pesanteur à l'affirmation du multiple ; la scène des dieux qui rient d'un dieu prétendant être seul devient une démonstration du rire depuis l'intérieur de la pluralité, et non depuis un surplomb extérieur.
+- **« Universalité du rire »** : III.2 borne l'application de *Différence et répétition* à Bernhard ; III.3 distingue explicitement le tragique deleuzien de l'approbation tragique rossetienne.
+
+La révision porte donc sur la fonction argumentative des références, et non sur la seule présence du nom de Deleuze. Les citations et repères ont été confrontés aux exemplaires de la bibliothèque ; les pages indiquées renvoient à l'édition PDF consultée.
