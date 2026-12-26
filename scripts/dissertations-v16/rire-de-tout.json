@@ -174,12 +174,22 @@
     {
       "auteur": "Thomas Bernhard",
       "oeuvre": "La Plâtrière (Das Kalkwerk)",
-      "lieu": "Scène des moufles, édition allemande Suhrkamp 1970, pp. 140-141 ; citations allemandes également reproduites et référencées dans Edit Kovács, « Das Kalk-Werk und die Studie », pp. 105-106.",
+      "lieu": "Scène des moufles, édition allemande Suhrkamp 1970, pp. 140-141 ; fragment également reproduit et référencé dans Edit Kovács, « Das Kalk-Werk und die Studie », pp. 105-106.",
       "edition": "Thomas Bernhard, Das Kalkwerk, Suhrkamp, 1970, pp. 140-141 ; trad. Louise Servicen, La Plâtrière, Gallimard, 1974.",
-      "regime": "deux fragments allemands brefs et traduction française personnelle ; récit du roman en paraphrase",
-      "verification": "Les deux fragments allemands sont contrôlés dans l'article d'Edit Kovács qui les cite du roman et renvoie à Das Kalkwerk, pp. 140-141 : « sie strickt und strickt und trennt auf und strickt wieder und trennt wieder auf » et « obwohl ich die Fäustlinge hasse ». Traductions françaises personnelles : « elle tricote, tricote encore, défait, retricote, puis défait de nouveau » ; « alors que je déteste les moufles ». Le récit du roman est une paraphrase, non une traduction continue. La pagination de la traduction française de Louise Servicen n'est pas vérifiée.",
-      "fonction": "III.2 : raconter le cadre entier du roman et faire entendre dans l'allemand le ressassement matériel du tricot ; rapprocher ce recommencement de l'étude de Konrad sans réduire la scène à un diagnostic psychologique. Le retournement comique porte sur l'obstination du narrateur et son aveuglement à sa propre ressemblance avec sa femme.",
-      "texte": "sie strickt und strickt und trennt auf und strickt wieder und trennt wieder auf ; obwohl ich die Fäustlinge hasse"
+      "regime": "fragment allemand bref et traduction française personnelle",
+      "verification": "Fragment allemand contrôlé dans l'article d'Edit Kovács, qui le cite du roman et renvoie à Das Kalkwerk, pp. 140-141. Traduction française personnelle : « elle tricote, tricote encore, défait, retricote, puis défait de nouveau ». La pagination de la traduction de Louise Servicen n'est pas vérifiée.",
+      "fonction": "III.2 : faire entendre dans l'allemand le ressassement matériel du tricot et le rapprocher du recommencement de l'étude de Konrad, sans réduire la scène à un diagnostic psychologique.",
+      "texte": "sie strickt und strickt und trennt auf und strickt wieder und trennt wieder auf"
+    },
+    {
+      "auteur": "Thomas Bernhard",
+      "oeuvre": "La Plâtrière (Das Kalkwerk)",
+      "lieu": "Scène des moufles, édition allemande Suhrkamp 1970, pp. 140-141 ; fragment également reproduit dans Edit Kovács, « Das Kalk-Werk und die Studie », pp. 105-106.",
+      "edition": "Thomas Bernhard, Das Kalkwerk, Suhrkamp, 1970, pp. 140-141 ; trad. Louise Servicen, La Plâtrière, Gallimard, 1974.",
+      "regime": "fragment allemand bref et traduction française personnelle",
+      "verification": "Fragment allemand contrôlé dans l'article d'Edit Kovács, qui le cite du roman et renvoie à Das Kalkwerk, pp. 140-141. Traduction française personnelle : « alors que je déteste les moufles ». La pagination de la traduction de Louise Servicen n'est pas vérifiée.",
+      "fonction": "III.2 : montrer que Konrad se plaint des moufles tout en dissimulant son aversion, ce qui retourne le ridicule contre lui.",
+      "texte": "obwohl ich die Fäustlinge hasse"
     }
   ],
   "copy": [
