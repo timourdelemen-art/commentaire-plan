@@ -36,7 +36,7 @@
     "LB": "Mais le rieur est à son tour atteint. Chesterton : « Il n’y a pas de sages en petit nombre. Toute aristocratie qui ait jamais existé s’est conduite, en tous points essentiels, exactement comme une petite foule. » (Heretics, 1905 ; traduction personnelle). Ceux qui rient d’en haut jouent donc, eux aussi, un rôle, celui du sage, devant une petite foule : la hauteur est un côté parmi d’autres. Plus on monte, moins le point de vue tient, et le rieur ne peut s’excepter de ce qu’il dénonce.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : les dieux de Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T2": "Si le rire du dessus supprime le comique et celui du groupe s’excepte du tout où il se trouve, de quelle place reste-t-il à rire ?",
-    "epreuves": "1. Contre-exemple : le monde comme comédie, vu par qui n’y jouerait pas de rôle, place que personne n’occupe. 2. Meilleur cas : les dieux de Zarathoustra qui rient de la prétention d’un dieu à être seul. 3. Cas limite : l’aristocratie des sages qui se conduit comme une petite foule (Chesterton). 4. Retour : la servante rit de Thalès et Socrate approuve ; Pascal fait de cette épreuve une règle de la philosophie. 5. Distinction finale : Rosset oppose la destruction ciblée, justifiée par un principe, au rire qui dissout tout ordre qui ne préserve aucun critère.",
+    "epreuves": "1. Contre-exemple : le monde comme comédie, vu par qui n’y jouerait pas de rôle, place que personne n’occupe. 2. Meilleur cas : les dieux de Zarathoustra qui rient de la prétention d’un dieu à être seul. 3. Cas limite : l’aristocratie des sages qui se conduit comme une petite foule (Chesterton). 4. Retour : la servante rit de Thalès et Socrate approuve ; Lichtenberg la fait dévorer par elle-même. 5. Distinction finale : Rosset oppose la destruction ciblée, justifiée par un principe, au rire qui dissout tout ordre qui ne préserve aucun critère.",
     "soupcon_aporie": "indice examiné : le rire a besoin d’un dehors, et l’ensemble n’en a pas ; maintenu ; la partie III déplace le présupposé : le dehors est dans celui qui rit (Freud, surmoi et moi).",
     "chemins_echoues": "Seconde copie publiée (force du rire, prétention contre valeur) : conservée à part ; première version de cette copie (point de vue partiel) : le mot « dehors » est plus précis que « point de vue qui ne voit pas tout », qui mêlait partialité et extériorité.",
     "dictionnaire": "non consulté.",
@@ -49,7 +49,7 @@
     "III": {
       "operation": "Déplacement du présupposé (le dehors du rire peut être dans celui qui rit) ; duplication (moi et surmoi) ; retournement du jugement (accepter d’être ri) ; critère de portée (distinguer la destruction d’une cible au nom d’un principe de l’anéantissement sans critère).",
       "III1": "Le dehors est dans celui qui rit : le moi se regarde depuis le surmoi et relativise sa propre importance (Freud, L’Humour).",
-      "III2": "Se compter dans l’ensemble : Socrate approuve la servante, Pascal fait de la moquerie envers la philosophie une manière de philosopher.",
+      "III2": "Se compter dans l’ensemble : Socrate approuve la servante, Lichtenberg voit la philosophie se dévorer elle-même.",
       "tests": "Cas de Thalès ; cas de Wilde : celui qui prétend se connaître est un superficiel ; cas de Lichtenberg : la philosophie qui se dévore elle-même ; cas limite de Nietzsche : tuer l’esprit de pesanteur et la prétention à l’unicité divine ; distinction de Rosset entre rire qui détruit au nom d’un principe et rire qui dissout tout ordre sans justification ; suppression de III.1 (le critère de III.2 perd son dehors) ; suppression de III.2 (III.3 perd son critère).",
       "III3": "Deleuze explicite le lien entre rire et tragique chez Nietzsche : joie affirmative du multiple, transmutation de la souffrance en joie sans négation de celle-ci. Rosset distingue l'ironie justifiée du rire qui dissout tout ordre sans critère ; ne pas confondre leurs usages du mot « tragique »."
     },
@@ -121,16 +121,6 @@
       "verification": "expression relevée en ligne ; à confirmer sur l’exemplaire papier",
       "regime": "citation littérale",
       "fonction": "II.1 : le rire est un geste social."
-    },
-    {
-      "texte": "Se moquer de la philosophie, c’est vraiment philosopher",
-      "auteur": "Blaise Pascal",
-      "oeuvre": "Pensées",
-      "lieu": "Fragment « Géométrie-Finesse », Lafuma 513 (également Brunschvicg 4 ; Sellier 671)",
-      "edition": "Blaise Pascal, Pensées, fragment « Géométrie-Finesse » ; texte autographe reproduit et établi dans la transcription de référence du site penseesdepascal.fr. La formulation est également reproduite dans l’édition Brunschvicg, fragment 4.",
-      "verification": "Le fragment complet a été vérifié : la formule suit les remarques sur la vraie éloquence, la vraie morale, la morale du jugement et la distinction entre finesse et géométrie. Le contexte interdit de réduire la phrase à un simple éloge de la dérision ou à un rejet sommaire de la philosophie.",
-      "regime": "citation littérale",
-      "fonction": "III.2 : montrer que la philosophie se corrige elle-même lorsque le jugement vivant déjoue les règles et le prestige du savoir abstrait."
     },
     {
       "texte": "« gloire soudaine »",
@@ -277,7 +267,7 @@
           "I.1 — Attaquer par la hauteur : d’en haut tout est risible, et le rieur s’en applaudit"
         ],
         [
-          "Cette force ne suffit pas à expliquer pourquoi des situations différentes font rire. Kant situe le comique dans l’effondrement soudain d’une attente (Critique de la faculté de juger, § 54). Ce que le rire défait n’est donc pas la chose, mais l’interprétation que nous en avions : il naît d’un écart, non d’un étage.",
+          "Cette force n’explique pas tout. Kant situe le comique dans l’effondrement soudain d’une attente (Critique de la faculté de juger, § 54). Appliquée aux plèthres, la définition renverse la lecture de Hobbes : le propriétaire attendait que ses terres comptent, et le changement d’échelle défait cette attente. Le rire naît d’un écart, non d’un étage, et l’étage expose : de plus haut, la chute est plus grande.",
           "I.2 — Distinguer la dérision hostile et déplacer le comique vers notre concept"
         ],
         [
@@ -319,11 +309,11 @@
           "III.1 — Produire un dehors intérieur par le dédoublement du moi"
         ],
         [
-          "Cette distance doit se retourner contre celui qui juge. Revenons à Thalès : Socrate trouve la plaisanterie de la servante « parfaitement dans la note et bien tournée » (Platon, Théétète, 174a). Le philosophe devient la cible d’un regard juste sur sa distraction. Pascal formule ce retournement : « Se moquer de la philosophie, c’est vraiment philosopher » (Pensées, Lafuma 513). Lichtenberg en donne le tour le plus gourmand : « Depuis longtemps je pense que la philosophie finira par se dévorer elle-même. La métaphysique l’a déjà en partie fait. » (Aphorisms, 1764-1799 ; traduction personnelle d’après l’anglais). La philosophie n’a pas à craindre ce repas : ce qu’elle dévore, c’est sa prétention. Se compter dans ce dont on rit ne détruit pas la pensée ; cela l’empêche de se prendre pour un savoir sans reste.",
+          "Cette distance doit se retourner contre celui qui juge. Revenons à Thalès : Socrate trouve la plaisanterie de la servante « parfaitement dans la note et bien tournée » (Platon, Théétète, 174a). Le philosophe devient la cible d’un regard juste sur sa distraction. Ce retournement prend chez Lichtenberg son tour le plus gourmand : « Depuis longtemps je pense que la philosophie finira par se dévorer elle-même. La métaphysique l’a déjà en partie fait. » (Aphorisms, 1764-1799 ; traduction personnelle d’après l’anglais). La philosophie n’a pas à craindre ce repas : ce qu’elle dévore, c’est sa prétention. Se compter dans ce dont on rit ne détruit pas la pensée ; cela l’empêche de se prendre pour un savoir sans reste.",
           "III.2 — Retourner le jugement sur celui qui juge"
         ],
         [
-          "Se compter dans ce dont on rit ne suffit pourtant pas à rendre le rire juste : encore faut-il savoir ce qu’il détruit. Zarathoustra reconnaît son ennemi : « grave, méticuleux, profond, solennel », l’esprit de Pesanteur, « lui qui fait tomber toutes choses ». Il ajoute : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Cette gravité-là est le poids qu’on se donne, non celui de la chose : le rire le renverse, et le profond paraît lourd. Ce qui meurt est une posture, non un homme ni l’enjeu. La scène du « Réveil » (IV) en donne une forme comique : les anciens dieux rient lorsqu’un dieu jaloux prétend être le seul, et leur rire fait entendre la pluralité que sa prétention voulait abolir. Mais Twain décrit le danger inverse : « La bonne éducation consiste à cacher combien nous pensons à nous-mêmes et combien peu nous pensons aux autres. » (Notebooks, fin du XIXe siècle ; traduction personnelle). Le rieur d’en haut cesse de le cacher : il s’excepte de la chute qu’il raille, et l’autre devient une marche pour s’élever. Le critère est donc celui de Thalès : celui dont on rit peut-il rire avec nous ? Rire de tout n’est juste que si le rieur se compte parmi les acteurs dont on rit.",
+          "Se compter dans ce dont on rit ne suffit pourtant pas à rendre le rire juste : encore faut-il savoir ce qu’il détruit. Zarathoustra reconnaît son ennemi : « grave, méticuleux, profond, solennel », l’esprit de Pesanteur, « lui qui fait tomber toutes choses ». Il ajoute : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Cette gravité-là est le poids qu’on se donne, non celui de la chose : le rire le renverse, et le profond paraît lourd. Ce qui meurt est ce qui ne tenait que par l’attente, une posture, non un homme ni l’enjeu. La scène du « Réveil » (IV) en donne une forme comique : les anciens dieux rient lorsqu’un dieu jaloux prétend être le seul, et leur rire fait entendre la pluralité que sa prétention voulait abolir. Mais Twain décrit le danger inverse : « La bonne éducation consiste à cacher combien nous pensons à nous-mêmes et combien peu nous pensons aux autres. » (Notebooks, fin du XIXe siècle ; traduction personnelle). Le rieur d’en haut cesse de le cacher : il s’excepte de la chute qu’il raille, et l’autre devient une marche pour s’élever. Le critère est donc celui de Thalès : celui dont on rit peut-il rire avec nous ? Rire de tout n’est juste que si le rieur se compte parmi les acteurs dont on rit.",
           "III.3 — Le reste : distinguer la critique qui garde un principe de la destruction sans critère"
         ]
       ]
