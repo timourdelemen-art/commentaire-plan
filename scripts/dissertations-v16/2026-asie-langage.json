@@ -96,14 +96,14 @@
   },
   "citations": [
     {
-      "texte": "La colombe légère, quand, dans son libre vol, elle fend l’air dont elle sent la résistance, pourrait se représenter qu’elle réussirait encore bien mieux dans l’espace vide d’air.",
+      "texte": "dans l’espace vide d’air",
       "auteur": "Kant",
       "oeuvre": "Critique de la raison pure",
       "lieu": "Introduction, A 5 / B 9",
       "edition": "trad. Alain Renaut, GF-Flammarion",
       "verification": "Citation retrouvée mot pour mot dans la traduction GF-Flammarion ; repère canonique confirmé : A 5 / B 9.",
       "regime": "citation exacte, transfert justifié : Kant parle de la raison et de l’expérience ; l’opération (l’obstacle comme condition) est transposée au langage",
-      "fonction": "III.2 : faire voir l’illusion qui fait prendre la condition pour une prison ; la prémisse (une pensée sans signes ne se fixe pas) est établie sans elle."
+      "fonction": "III.2 : analogie explicitement limitée ; la résistance de l’air rend le vol possible, comme les signes partagés rendent possible une pensée conceptuelle précise. Kant ne parle pas du langage et ne prouve pas que toute pensée se réduise aux mots."
     }
   ],
   "copy": [
@@ -238,7 +238,7 @@
           "III.1 La prémisse qui le ruine, établie en I.2"
         ],
         [
-          "Kant fait voir cette illusion sur un autre objet : « La colombe légère, quand, dans son libre vol, elle fend l’air dont elle sent la résistance, pourrait se représenter qu’elle réussirait encore bien mieux dans l’espace vide d’air. »",
+          "Kant ne parle pas du langage, mais son image éclaire une erreur analogue. La colombe s’imagine voler mieux « dans l’espace vide d’air » parce qu’elle prend la résistance de l’air pour un obstacle ; elle oublie que l’air rend le vol possible (Critique de la raison pure, Introduction, A 5 / B 9). De même, on peut prendre la résistance des mots reçus pour une prison et imaginer qu’une pensée sans signes serait plus libre ; mais sans signes partageables, elle perd aussi le moyen de fixer ses distinctions, de les comparer et de se corriger. L’analogie ne prouve pas que toute pensée se réduise aux mots : elle montre seulement qu’une condition qui limite peut aussi rendre possible. Le langage n’est pas un dehors à fuir, mais un milieu que nous pouvons travailler.",
           "III.2 Citation transposée : elle fait voir l’illusion"
         ],
         [

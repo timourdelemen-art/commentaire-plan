@@ -106,14 +106,14 @@
       "fonction": "I.2 : donner la distinction exacte qui fonde la première réponse ; l’inférence est écrite ensuite sans l’autorité de l’auteur."
     },
     {
-      "texte": "la nature ne fait rien en vain",
-      "auteur": "Aristote",
-      "oeuvre": "Politique",
-      "lieu": "I, 2, 1253a",
-      "edition": "Aristote, Œuvres complètes, Flammarion (édition numérique de la bibliothèque, 2014) ; pagination papier à confirmer",
-      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
-      "regime": "citation exacte",
-      "fonction": "I.2 : une nature sans rien de vain, mais non faite pour nous."
+      "auteur": "Baruch Spinoza",
+      "oeuvre": "Éthique",
+      "lieu": "Première partie, Appendice, § 7, p. 174",
+      "texte": "considèrent toutes les choses naturelles comme des moyens en vue de leur utilité",
+      "edition": "Spinoza, Éthique, traduction Patrick Dupouey et Éric Pierrot, Flammarion, 2021, p. 174.",
+      "verification": "Passage contrôlé dans l’édition Flammarion 2021 fournie, Appendice de la première partie, § 7, p. 174. La formulation citée est celle de cette traduction.",
+      "regime": "citation littérale brève",
+      "fonction": "I.2 : critiquer l’anthropocentrisme finaliste ; compléter la distinction aristotélicienne entre génération naturelle et fabrication par l’idée que la nature n’est pas un ensemble de moyens ordonnés à nos fins."
     }
   ],
   "copy": [
@@ -170,11 +170,11 @@
           "I.2 Distinguer nature et fabrication humaine"
         ],
         [
-          "Aristote écrit que « la nature ne fait rien en vain » (Politique, I, 2) : elle a donné à l’homme le langage pour la cité, non pour qu’elle ait besoin de lui.",
-          "I.2 Un passage : une nature sans rien de vain, mais non pour nous"
+          "Spinoza décrit précisément ce préjugé finaliste : les hommes « considèrent toutes les choses naturelles comme des moyens en vue de leur utilité » (Éthique, I, Appendice, § 7, trad. P. Dupouey et É. Pierrot). La nature n’est donc pas un ensemble de ressources ordonnées à nos fins. Cette critique ne nie pas que nous dépendions de certains milieux ; elle interdit seulement de prendre notre utilité pour la fin de la nature.",
+          "I.2 Un passage : la nature n’est pas faite pour notre usage"
         ],
         [
-          "Une nature qui ne fait rien en vain n’en fait pas pour autant à notre mesure : elle a produit des animaux, des saisons et des marées sans jamais nous demander notre avis.",
+          "Aristote distingue la génération naturelle, dont le principe est dans l’être qui croît, de la fabrication, dont le principe vient d’un artisan. Spinoza ajoute que nous projetons nos propres fins sur les choses et les traitons comme des moyens. La nature produit donc sans attendre notre intervention ; cela n’empêche pas que nous puissions ensuite modifier les conditions de vie de certains êtres.",
           "I.2 Analyse : la nature n’a pas besoin de nous pour produire"
         ],
         [
