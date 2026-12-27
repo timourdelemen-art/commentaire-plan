@@ -28,15 +28,15 @@
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Baudelaire, Freud. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Le rire doit-il alors venir d’une place qui ne soit pas celle du tout, pour garder du comique à voir ?",
     "B": "Le groupe peut faire du rire une correction des conduites (Bergson), mais aussi retourner le rire contre l’ordre établi et contre ceux qui rient (Bakhtine) : le collectif ne produit donc pas un seul type de distance.",
-    "FB": "Analyse du collectif, distinction des rôles et retournement (III.3). II.1 compare deux fonctions sociales du rire : chez Bergson, corriger les raideurs qui gênent la vie commune ; chez Bakhtine, rendre risibles les hiérarchies et ceux qui les occupent. II.2 montre que le rire est la prérogative d’un cercle (Mencken) : celui qui rit de lui-même le premier la lui retire, et le cercle se ferme sur celui qui n’en est pas. II.3 éprouve la hauteur par sa réversibilité : le sage rit du sot et le sot du sage (anonyme), et l’air sage n’est qu’un air (Lamb), ce qui retourne le jugement contre le rieur. Le groupe et le tiers ne constituent donc jamais un dehors neutre.",
+    "FB": "Analyse du collectif, distinction des rôles et retournement (III.3). II.1 compare deux fonctions sociales du rire : chez Bergson, corriger les raideurs qui gênent la vie commune ; chez Bakhtine, rendre risibles les hiérarchies et ceux qui les occupent. II.2 montre que le cercle assigne un rôle à celui qui entre (Bibesco) : le rire sait seulement qui en est, et le tiers paie. II.3 éprouve la hauteur : le spectateur finit par jouer son rôle (Swift), et l’air sage n’est qu’un air (Lamb), ce qui retourne le jugement contre le rieur. Le groupe et le tiers ne constituent donc jamais un dehors neutre.",
     "XB": "Un rire qui vient d’un point de vue parmi d’autres atteint ce qui prétend être le tout.",
     "YB": "Que ce rire atteigne aussi l’ensemble où celui qui rit se trouve.",
     "ZB": "FB applique le point de vue partiel jusqu’au bout : celui qui rit s’excepte de ce qu’il atteint et ignore d’où il rit.",
     "type_LB": "portée insuffisante",
-    "LB": "Mais le rieur est à son tour atteint. « Le sage rit du sot ; le sot en fait autant du sage ; tous deux sont également divertis. » (anonyme, Characters and Observations, début du XVIIIe siècle ; traduction personnelle) : la hauteur est réversible, et chacun se croit dessus. Lamb en tire la leçon : « Vous avez l’air sage. Corrigez, je vous prie, cette erreur. » (Essays of Elia, 1820-1823 ; traduction personnelle). L’air sage est la posture de celui qui rit d’en haut : ce n’est qu’un air, et l’autre l’a vu. Plus on monte, moins le point de vue tient, et le rieur ne peut s’excepter de ce qu’il dénonce.",
+    "LB": "Mais le rieur est à son tour atteint. Swift : « La vie est une tragédie où nous siégeons un temps comme spectateurs, avant d’y jouer notre rôle. » (Thoughts on Various Subjects, 1711 ; traduction personnelle). La hauteur n’est qu’un siège provisoire. Lamb en tire la leçon : « Vous avez l’air sage. Corrigez, je vous prie, cette erreur. » (Essays of Elia, 1820-1823 ; traduction personnelle). L’air sage est la posture de celui qui rit d’en haut : ce n’est qu’un air, et l’autre l’a vu. Plus on monte, moins le point de vue tient, et le rieur ne peut s’excepter de ce qu’il dénonce.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : les dieux de Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T2": "Si le rire du dessus supprime le comique et celui du groupe s’excepte du tout où il se trouve, de quelle place reste-t-il à rire ?",
-    "epreuves": "1. Contre-exemple : la tombe, d’où tout paraît peu sérieux, mais où celui qui regarde est attendu. 2. Meilleur cas : les dieux de Zarathoustra qui rient de la prétention d’un dieu à être seul. 3. Cas limite : la hauteur réversible du sage et du sot (anonyme, Lamb). 4. Retour : la servante rit de Thalès et Socrate approuve ; Pascal fait de cette épreuve une règle de la philosophie. 5. Distinction finale : Rosset oppose la destruction ciblée, justifiée par un principe, au rire qui dissout tout ordre qui ne préserve aucun critère.",
+    "epreuves": "1. Contre-exemple : la tombe, d’où tout paraît peu sérieux, mais où celui qui regarde est attendu. 2. Meilleur cas : les dieux de Zarathoustra qui rient de la prétention d’un dieu à être seul. 3. Cas limite : le spectateur qui devient acteur (Swift, Lamb). 4. Retour : la servante rit de Thalès et Socrate approuve ; Pascal fait de cette épreuve une règle de la philosophie. 5. Distinction finale : Rosset oppose la destruction ciblée, justifiée par un principe, au rire qui dissout tout ordre qui ne préserve aucun critère.",
     "soupcon_aporie": "indice examiné : le rire a besoin d’un dehors, et l’ensemble n’en a pas ; maintenu ; la partie III déplace le présupposé : le dehors est dans celui qui rit (Freud, surmoi et moi).",
     "chemins_echoues": "Seconde copie publiée (force du rire, prétention contre valeur) : conservée à part ; première version de cette copie (point de vue partiel) : le mot « dehors » est plus précis que « point de vue qui ne voit pas tout », qui mêlait partialité et extériorité.",
     "dictionnaire": "non consulté.",
@@ -50,7 +50,7 @@
       "operation": "Déplacement du présupposé (le dehors du rire peut être dans celui qui rit) ; duplication (moi et surmoi) ; retournement du jugement (accepter d’être ri) ; critère de portée (distinguer la destruction d’une cible au nom d’un principe de l’anéantissement sans critère).",
       "III1": "Le dehors est dans celui qui rit : le moi se regarde depuis le surmoi et relativise sa propre importance (Freud, L’Humour).",
       "III2": "Se compter dans l’ensemble : Socrate approuve la servante, Pascal fait de la moquerie envers la philosophie une manière de philosopher.",
-      "tests": "Cas de Thalès ; cas de Mencken : rire de ses propres malheurs retire au cercle sa prérogative ; cas limite de Nietzsche : tuer l’esprit de pesanteur et la prétention à l’unicité divine ; distinction de Rosset entre rire qui détruit au nom d’un principe et rire qui dissout tout ordre sans justification ; suppression de III.1 (le critère de III.2 perd son dehors) ; suppression de III.2 (III.3 perd son critère).",
+      "tests": "Cas de Thalès ; cas du valet de Hegel et de la servante de Thalès : qui rit de près voit la chute ; cas limite de Nietzsche : tuer l’esprit de pesanteur et la prétention à l’unicité divine ; distinction de Rosset entre rire qui détruit au nom d’un principe et rire qui dissout tout ordre sans justification ; suppression de III.1 (le critère de III.2 perd son dehors) ; suppression de III.2 (III.3 perd son critère).",
       "III3": "Deleuze explicite le lien entre rire et tragique chez Nietzsche : joie affirmative du multiple, transmutation de la souffrance en joie sans négation de celle-ci. Rosset distingue l'ironie justifiée du rire qui dissout tout ordre sans critère ; ne pas confondre leurs usages du mot « tragique »."
     },
     "candidats_III": [
@@ -80,7 +80,7 @@
     "scene": "Cioran, Cahiers : « Devant une tombe, fût-ce celle d’un ami, il est absolument impossible de penser qu’exister soit un phénomène sérieux. » La copie s’ouvre sur la phrase, en analyse trois groupes de mots et en tire la difficulté du lieu d’où l’on rit.",
     "statut": {
       "problematique": "seconde copie publiée le 23 décembre 2026 à la demande du propriétaire",
-      "copie": "publiée ; à confirmer sur édition papier : Freud (traduction personnelle d’après l’anglais), Hobbes, Cioran (Cahiers, exemplaire fourni) ; aphorismes de Mencken, anonyme, Lamb, Browne et Butler : traduction personnelle d’après The Oxford Book of Aphorisms (John Gross), anthologie à recouper avec les œuvres ; gag de Keaton cité de mémoire"
+      "copie": "publiée ; à confirmer sur édition papier : Freud (traduction personnelle d’après l’anglais), Hobbes, Cioran (Cahiers, exemplaire fourni) ; aphorismes de Bibesco, Swift, Lamb, Emerson et Hegel : traduction personnelle d’après The Oxford Book of Aphorisms (John Gross), anthologie à recouper avec les œuvres (attribution à Hegel à vérifier) ; gag de Keaton cité de mémoire"
     },
     "ouvertures_de_pensee": {
       "I": "Vu du dehors, tout ce qui promet offre un écart ; sans dehors, plus rien ne fait rire.",
@@ -193,26 +193,6 @@
       "fonction": "Introduction : la tombe offre un dehors d’où tout paraît peu sérieux, mais celui qui s’y tient y est attendu."
     },
     {
-      "texte": "Quand un homme rit de ses malheurs, il perd bien des amis : ils ne lui pardonnent pas la perte de leur prérogative.",
-      "auteur": "H. L. Mencken",
-      "oeuvre": "A Book of Burlesques, 1928",
-      "lieu": "Aphorisme cité dans The Oxford Book of Aphorisms",
-      "edition": "John Gross (éd.), The Oxford Book of Aphorisms, Oxford University Press ; exemplaire numérique fourni par l’utilisateur.",
-      "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « When a man laughs at his troubles he loses a good many friends. They never forgive the loss of their prerogative. ». Traduction personnelle. Source secondaire (anthologie) : à recouper avec l’œuvre.",
-      "regime": "aphorisme complet, traduction personnelle d’après l’anglais",
-      "fonction": "II.2 : le rire est une prérogative du cercle."
-    },
-    {
-      "texte": "Le sage rit du sot ; le sot en fait autant du sage ; tous deux sont également divertis.",
-      "auteur": "Anonyme",
-      "oeuvre": "Characters and Observations, début du XVIIIe siècle",
-      "lieu": "Aphorisme cité dans The Oxford Book of Aphorisms",
-      "edition": "John Gross (éd.), The Oxford Book of Aphorisms, Oxford University Press ; exemplaire numérique fourni par l’utilisateur.",
-      "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « A wise man laughs at a fool; a fool does the same by a wise man; both are equally diverted. ». Traduction personnelle. Source secondaire (anthologie) : à recouper avec l’œuvre.",
-      "regime": "aphorisme complet, traduction personnelle d’après l’anglais",
-      "fonction": "II.3 : la hauteur est réversible."
-    },
-    {
       "texte": "Vous avez l’air sage. Corrigez, je vous prie, cette erreur.",
       "auteur": "Charles Lamb",
       "oeuvre": "« All Fools’ Day », Essays of Elia, 1820-1823",
@@ -223,24 +203,44 @@
       "fonction": "II.3 : l’air sage n’est qu’une posture."
     },
     {
-      "texte": "Les vices dont nous nous moquons chez autrui se moquent de nous au-dedans de nous.",
-      "auteur": "Sir Thomas Browne",
-      "oeuvre": "Christian Morals, milieu du XVIIe siècle",
+      "texte": "Pour les autres, nous ne sommes pas nous-mêmes mais un acteur dans leurs vies, distribué dans un rôle que nous ne savons même pas que nous jouons.",
+      "auteur": "Elizabeth Bibesco",
+      "oeuvre": "Haven, 1951",
       "lieu": "Aphorisme cité dans The Oxford Book of Aphorisms",
       "edition": "John Gross (éd.), The Oxford Book of Aphorisms, Oxford University Press ; exemplaire numérique fourni par l’utilisateur.",
-      "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « The vices we scoff at in others laugh at us within ourselves. ». Traduction personnelle. Source secondaire (anthologie) : à recouper avec l’œuvre.",
+      "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « To others we are not ourselves but a performer in their lives cast for a part we do not even know that we are playing. ». Traduction personnelle. Source secondaire (anthologie) : à recouper avec l’œuvre.",
       "regime": "aphorisme complet, traduction personnelle d’après l’anglais",
-      "fonction": "III.1 : le moi qui se regarde se dédouble."
+      "fonction": "II.2 : le cercle assigne au tiers un rôle qu’il ne choisit pas."
     },
     {
-      "texte": "Il est sot, celui qui n’a rien de philosophe en lui ; mais pas autant que celui qui n’a rien d’autre que de la philosophie en lui.",
-      "auteur": "Samuel Butler (1612-1680)",
-      "oeuvre": "Prose Observations, 1660-1680",
+      "texte": "La vie est une tragédie où nous siégeons un temps comme spectateurs, avant d’y jouer notre rôle.",
+      "auteur": "Jonathan Swift",
+      "oeuvre": "Thoughts on Various Subjects, 1711",
       "lieu": "Aphorisme cité dans The Oxford Book of Aphorisms",
       "edition": "John Gross (éd.), The Oxford Book of Aphorisms, Oxford University Press ; exemplaire numérique fourni par l’utilisateur.",
-      "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « He is a fool that has nothing of philosophy in him, but not so much as he that has nothing else but philosophy in him. ». Traduction personnelle. Source secondaire (anthologie) : à recouper avec l’œuvre.",
+      "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « Life is a tragedy wherein we sit as spectators for a while and then act out our part in it. ». Traduction personnelle. Source secondaire (anthologie) : à recouper avec l’œuvre.",
       "regime": "aphorisme complet, traduction personnelle d’après l’anglais",
-      "fonction": "III.2 : le philosophe qui n’est que philosophe est le plus sot."
+      "fonction": "II.3 : la hauteur du spectateur est provisoire."
+    },
+    {
+      "texte": "Comme nous haïssons cet Ego solennel qui accompagne le savant, tel un double, partout où il va !",
+      "auteur": "Ralph Waldo Emerson",
+      "oeuvre": "Journals, 1839",
+      "lieu": "Aphorisme cité dans The Oxford Book of Aphorisms",
+      "edition": "John Gross (éd.), The Oxford Book of Aphorisms, Oxford University Press ; exemplaire numérique fourni par l’utilisateur.",
+      "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « How we hate this solemn Ego that accompanies the learned, like a double, wherever he goes. ». Traduction personnelle. Source secondaire (anthologie) : à recouper avec l’œuvre.",
+      "regime": "aphorisme complet, traduction personnelle d’après l’anglais",
+      "fonction": "III.1 : le moi qui se regarde se dédouble en un Ego solennel."
+    },
+    {
+      "texte": "Nul homme n’est un héros pour son valet. Mais ce n’est pas que le héros ne soit pas héros : c’est que le valet est valet.",
+      "auteur": "Hegel (attribution de l’anthologie)",
+      "oeuvre": "cité dans The Oxford Book of Aphorisms",
+      "lieu": "Aphorisme cité dans The Oxford Book of Aphorisms",
+      "edition": "John Gross (éd.), The Oxford Book of Aphorisms, Oxford University Press ; exemplaire numérique fourni par l’utilisateur.",
+      "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « No man is a hero to his valet. But that is not because the hero is no hero, but because the valet is a valet. ». Traduction personnelle. Source secondaire (anthologie) : à recouper avec l’œuvre.",
+      "regime": "aphorisme complet, traduction personnelle d’après l’anglais",
+      "fonction": "III.2 : le valet voit de près ce que la hauteur ne voit pas."
     }
   ],
   "copy": [
@@ -298,12 +298,12 @@
           "II.1 — Comparer la correction sociale et le renversement carnavalesque"
         ],
         [
-          "Dans un cercle, rire de quelqu’un est une prérogative. Mencken : « Quand un homme rit de ses malheurs, il perd bien des amis : ils ne lui pardonnent pas la perte de leur prérogative. » (A Book of Burlesques, 1928 ; traduction personnelle). Le rieur qui se devance sort du cercle : c’est le cercle fermé de Bergson, où le rire sait seulement qui en est. Un groupe peut rire ensemble et en faire porter le coût à qui n’en est pas, ou à qui lui retire son privilège.",
-          "II.2 — Isoler le tiers : le rire est la prérogative du cercle"
+          "Dans un cercle, chacun est joué par les autres. Bibesco : « Pour les autres, nous ne sommes pas nous-mêmes mais un acteur dans leurs vies, distribué dans un rôle que nous ne savons même pas que nous jouons. » (Haven, 1951 ; traduction personnelle). Celui qui entre chez les rieurs y reçoit donc un rôle sans le savoir : c’est le cercle fermé de Bergson, où le rire sait seulement qui en est. Un groupe peut rire ensemble et en faire porter le coût à qui n’en est pas.",
+          "II.2 — Isoler le tiers : le cercle lui donne un rôle qu’il ne choisit pas"
         ],
         [
-          "Mais le rieur est à son tour atteint. « Le sage rit du sot ; le sot en fait autant du sage ; tous deux sont également divertis. » (anonyme, Characters and Observations, début du XVIIIe siècle ; traduction personnelle) : la hauteur est réversible, et chacun se croit dessus. Lamb en tire la leçon : « Vous avez l’air sage. Corrigez, je vous prie, cette erreur. » (Essays of Elia, 1820-1823 ; traduction personnelle). L’air sage est la posture de celui qui rit d’en haut : ce n’est qu’un air, et l’autre l’a vu. Plus on monte, moins le point de vue tient, et le rieur ne peut s’excepter de ce qu’il dénonce.",
-          "II.3 — Éprouver la hauteur par sa réversibilité"
+          "Mais le rieur est à son tour atteint. Swift : « La vie est une tragédie où nous siégeons un temps comme spectateurs, avant d’y jouer notre rôle. » (Thoughts on Various Subjects, 1711 ; traduction personnelle). La hauteur n’est qu’un siège provisoire. Lamb en tire la leçon : « Vous avez l’air sage. Corrigez, je vous prie, cette erreur. » (Essays of Elia, 1820-1823 ; traduction personnelle). L’air sage est la posture de celui qui rit d’en haut : ce n’est qu’un air, et l’autre l’a vu. Plus on monte, moins le point de vue tient, et le rieur ne peut s’excepter de ce qu’il dénonce.",
+          "II.3 — Éprouver la hauteur par son caractère provisoire"
         ],
         [
           "Le groupe décentre le rieur sans lui offrir de dehors absolu ; peut-il alors trouver cette distance en lui-même ?",
@@ -315,11 +315,11 @@
       "III. LE RIRE ATTEINT LE TOUT DEPUIS LE DEDANS, QUAND CELUI QUI RIT S’Y COMPTE",
       [
         [
-          "Le dehors peut se former dans le sujet lorsque le moi cesse de se confondre avec son image. Dans L’Humour (1927), Freud décrit le déplacement de l’accent psychique du moi vers le surmoi : le moi se découvre minuscule (traduction personnelle). Browne le dit en une ligne : « Les vices dont nous nous moquons chez autrui se moquent de nous au-dedans de nous. » (Christian Morals, milieu du XVIIe siècle ; traduction personnelle). Le moi qui se regarde se dédouble : celui qui raille a déjà quelqu’un en lui qui rit de lui. Le rire de soi dévoile un rôle, non un moi pur caché dessous.",
+          "Le dehors peut se former dans le sujet lorsque le moi cesse de se confondre avec son image. Dans L’Humour (1927), Freud décrit le déplacement de l’accent psychique du moi vers le surmoi : le moi se découvre minuscule (traduction personnelle). Emerson : « Comme nous haïssons cet Ego solennel qui accompagne le savant, tel un double, partout où il va ! » (Journals, 1839 ; traduction personnelle). Le moi qui se regarde se dédouble, et le double est grave : c’est à lui que le rire s’en prend. Le rire de soi dévoile un rôle, non un moi pur caché dessous.",
           "III.1 — Produire un dehors intérieur par le dédoublement du moi"
         ],
         [
-          "Cette distance doit se retourner contre celui qui juge. Revenons à Thalès : Socrate trouve la plaisanterie de la servante « parfaitement dans la note et bien tournée » (Platon, Théétète, 174a). Le philosophe devient la cible d’un regard juste sur sa distraction. Pascal formule ce retournement : « Se moquer de la philosophie, c’est vraiment philosopher » (Pensées, Lafuma 513). Butler en donne la mesure : « Il est sot, celui qui n’a rien de philosophe en lui ; mais pas autant que celui qui n’a rien d’autre que de la philosophie en lui. » (Prose Observations ; traduction personnelle). Le philosophe qui n’est que philosophe, et juge d’en haut sans se compter, est le plus sot des deux. Se compter dans ce dont on rit ne détruit pas la pensée ; cela l’empêche de se prendre pour un savoir sans reste.",
+          "Cette distance doit se retourner contre celui qui juge. Revenons à Thalès : Socrate trouve la plaisanterie de la servante « parfaitement dans la note et bien tournée » (Platon, Théétète, 174a). Le philosophe devient la cible d’un regard juste sur sa distraction. Pascal formule ce retournement : « Se moquer de la philosophie, c’est vraiment philosopher » (Pensées, Lafuma 513). Hegel, selon l’anthologie : « Nul homme n’est un héros pour son valet. Mais ce n’est pas que le héros ne soit pas héros : c’est que le valet est valet. » (traduction personnelle). La servante de Thalès voit de près la chute que la hauteur ne voyait pas ; elle ne voit que cela, et c’est assez pour corriger le sage. Se compter dans ce dont on rit ne détruit pas la pensée ; cela l’empêche de se prendre pour un savoir sans reste.",
           "III.2 — Retourner le jugement sur celui qui juge"
         ],
         [
