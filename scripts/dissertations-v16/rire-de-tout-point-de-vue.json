@@ -28,7 +28,7 @@
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Baudelaire, Freud. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Le rire doit-il alors venir d’une place qui ne soit pas celle du tout, pour garder du comique à voir ?",
     "B": "Le groupe peut faire du rire une correction des conduites (Bergson), mais aussi retourner le rire contre l’ordre établi et contre ceux qui rient (Bakhtine) : le collectif ne produit donc pas un seul type de distance.",
-    "FB": "Analyse du collectif, distinction des rôles et retournement (III.3). II.1 compare deux fonctions sociales du rire : chez Bergson, corriger les raideurs qui gênent la vie commune ; chez Bakhtine, rendre risibles les hiérarchies et ceux qui les occupent. II.2 isole le tiers chez Freud : son rire accomplit le mot d’esprit, mais son accord ne garantit pas la justice du jugement. II.3 met cette prétention à l’épreuve dans Extinction : l’exagération rend un trait visible puis le déforme ; Murau devient lui-même risible, ce qui retourne le jugement contre le rieur. Le groupe et le tiers ne constituent donc jamais un dehors neutre.",
+    "FB": "Analyse du collectif, distinction des rôles et retournement (III.3). II.1 compare deux fonctions sociales du rire : chez Bergson, corriger les raideurs qui gênent la vie commune ; chez Bakhtine, rendre risibles les hiérarchies et ceux qui les occupent. II.2 isole le rire du groupe devant celui qui entre (Murau, Maria et Eisenberg) : le cercle se ferme, et l’accord de ceux qui rient ne garantit pas la justice du jugement. II.3 met cette prétention à l’épreuve dans Extinction : l’exagération rend un trait visible puis le déforme ; Murau devient lui-même risible, ce qui retourne le jugement contre le rieur. Le groupe et le tiers ne constituent donc jamais un dehors neutre.",
     "XB": "Un rire qui vient d’un point de vue parmi d’autres atteint ce qui prétend être le tout.",
     "YB": "Que ce rire atteigne aussi l’ensemble où celui qui rit se trouve.",
     "ZB": "FB applique le point de vue partiel jusqu’au bout : celui qui rit s’excepte de ce qu’il atteint et ignore d’où il rit.",
@@ -50,7 +50,7 @@
       "operation": "Déplacement du présupposé (le dehors du rire peut être dans celui qui rit) ; duplication (moi et surmoi) ; retournement du jugement (accepter d’être ri) ; critère de portée (distinguer la destruction d’une cible au nom d’un principe de l’anéantissement sans critère).",
       "III1": "Le dehors est dans celui qui rit : le moi se regarde depuis le surmoi et relativise sa propre importance (Freud, L’Humour).",
       "III2": "Se compter dans l’ensemble : Socrate approuve la servante, Pascal fait de la moquerie envers la philosophie une manière de philosopher.",
-      "tests": "Cas de Thalès ; cas du tiers chez Freud ; cas limite de Nietzsche : tuer l’esprit de pesanteur et la prétention à l’unicité divine ; distinction de Rosset entre rire qui détruit au nom d’un principe et rire qui dissout tout ordre sans justification ; suppression de III.1 (le critère de III.2 perd son dehors) ; suppression de III.2 (III.3 perd son critère).",
+      "tests": "Cas de Thalès ; cas de Maria, d’Eisenberg et de Murau qui entre (Extinction) ; cas limite de Nietzsche : tuer l’esprit de pesanteur et la prétention à l’unicité divine ; distinction de Rosset entre rire qui détruit au nom d’un principe et rire qui dissout tout ordre sans justification ; suppression de III.1 (le critère de III.2 perd son dehors) ; suppression de III.2 (III.3 perd son critère).",
       "III3": "Deleuze explicite le lien entre rire et tragique chez Nietzsche : joie affirmative du multiple, transmutation de la souffrance en joie sans négation de celle-ci. Rosset distingue l'ironie justifiée du rire qui dissout tout ordre sans critère ; ne pas confondre leurs usages du mot « tragique »."
     },
     "candidats_III": [
@@ -201,6 +201,26 @@
       "verification": "Anglais relevé : « The aim of a joke is not to degrade the human being but to remind him that he is already degraded. ». Attribution et date telles que données par Gross ; texte original non consulté.",
       "regime": "traduction personnelle d’une citation de seconde main",
       "fonction": "III.3 : critère du rire juste : rappeler à chacun une condition commune, rieur compris."
+    },
+    {
+      "texte": "ils rient à gorge déployée, mais s’arrêtent dès que j’entre dans le hall",
+      "auteur": "Thomas Bernhard",
+      "oeuvre": "Extinction (Auslöschung)",
+      "lieu": "Souvenir de Murau racontant à Gambetti Maria et Eisenberg à L’Ermitage ; sans pagination (édition numérique)",
+      "edition": "Thomas Bernhard, Extinction, trad. anglaise (Knopf), exemplaire numérique fourni par l’utilisateur.",
+      "verification": "Passage retrouvé dans l’exemplaire anglais fourni (Knopf) : « All the time they laugh uproariously, but they stop as soon as I enter the lobby. Then, after a short pause, they burst out laughing again ». Traduction française personnelle d’après l’anglais ; à remplacer par la traduction française publiée quand l’exemplaire sera fourni.",
+      "regime": "traduction personnelle d’après l’édition anglaise",
+      "fonction": "II.2 : le rire du groupe s’interrompt devant celui qui n’en est pas."
+    },
+    {
+      "texte": "après une courte pause, ils éclatent de rire de nouveau",
+      "auteur": "Thomas Bernhard",
+      "oeuvre": "Extinction (Auslöschung)",
+      "lieu": "Souvenir de Murau racontant à Gambetti Maria et Eisenberg à L’Ermitage ; sans pagination (édition numérique)",
+      "edition": "Thomas Bernhard, Extinction, trad. anglaise (Knopf), exemplaire numérique fourni par l’utilisateur.",
+      "verification": "Passage retrouvé dans l’exemplaire anglais fourni (Knopf) : « All the time they laugh uproariously, but they stop as soon as I enter the lobby. Then, after a short pause, they burst out laughing again ». Traduction française personnelle d’après l’anglais ; à remplacer par la traduction française publiée quand l’exemplaire sera fourni.",
+      "regime": "traduction personnelle d’après l’édition anglaise",
+      "fonction": "II.2 : le rire reprend dès que le tiers n’est plus dans le cercle."
     }
   ],
   "copy": [
@@ -254,8 +274,8 @@
           "II.1 — Comparer la correction sociale et le renversement carnavalesque"
         ],
         [
-          "Freud distingue l’auteur du mot d’esprit, sa cible et le tiers qui l’écoute. Ce troisième personnage n’est pas un simple témoin : son rire donne à la plaisanterie son accomplissement et peut libérer un plaisir ou une hostilité que le locuteur n’exprimerait pas seul (Le Mot d’esprit, 1905). Mais l’accord du public ne prouve pas que la plaisanterie soit juste : un groupe peut rire ensemble et faire porter à un seul le coût de ce rire.",
-          "II.2 — Isoler le tiers du mot d’esprit sans lui déléguer le jugement"
+          "À l’auberge, Murau voit Maria et Eisenberg rire après avoir échangé leurs chaussures : « ils rient à gorge déployée, mais s’arrêtent dès que j’entre dans le hall » ; puis, « après une courte pause, ils éclatent de rire de nouveau » (Extinction ; ma traduction d’après l’édition anglaise). Le rire se tait devant celui qui n’en est pas et reprend sans lui : c’est le cercle fermé de Bergson, et celui qui entre devient le dehors. Un groupe peut rire ensemble et en faire porter le coût à un seul.",
+          "II.2 — Isoler le tiers qui rit sans lui : le cercle se ferme sur celui qui entre"
         ],
         [
           "Dans Extinction, Murau défend auprès de Gambetti un « art de l’exagération » : grossir un trait peut le rendre visible, mais l’exagération risque aussi de se substituer au fait réel (p. 385-386, trad. Gilberte Lambrichs). Son propre éloge devient alors matière à rire : Gambetti éclate, Murau se laisse gagner, puis reconnaît que sa phrase était encore une exagération. Il ajoute que le plus grand bonheur qu’il connaisse est celui du vieux fou libre de s’adonner à sa folie : passer pour un fou ne l’inquiète plus. Cervantes formule ce retournement : « les plaisanteries deviennent sérieuses, et les moqueurs se trouvent eux-mêmes moqués » (Don Quichotte, II, 49 ; traduction personnelle). Le récit met ainsi sa théorie à l’épreuve : le rieur ne peut s’excepter de ce qu’il dénonce.",
