@@ -2729,92 +2729,112 @@
             {
               "sentences": [
                 {
-                  "text": "Dans le texte de Diderot, le « grand homme » qui domine sa sensibilité sera aussi « grand comédien » et « grand poète » : l’art semble demander qu’on la maîtrise plutôt qu’on s’y abandonne.",
-                  "function": "Partir du texte : il fait naître la question."
+                  "text": "Dans le texte, Bordeu présente le « grand homme » qui domine sa sensibilité comme un « grand comédien » et un « grand poète » : l’art semble donc demander une maîtrise de l’émotion.",
+                  "function": "Partir de la thèse de Bordeu qui ouvre la question de l’art."
                 },
                 {
-                  "text": "La sensibilité est à la fois la faculté de sentir, par les sens, et celle d’être ému ; s’en passer, ce serait créer et recevoir les œuvres sans elle.",
-                  "function": "Définir le mot du sujet dans ses deux sens."
+                  "text": "La sensibilité désigne à la fois la faculté d’être affecté et celle de percevoir ; s’en passer pourrait signifier renoncer à l’expérience qui nourrit l’œuvre comme à ce qu’elle fait éprouver.",
+                  "function": "Préciser les deux sens de la sensibilité en jeu."
                 },
                 {
-                  "text": "Une œuvre peut-elle naître d’un artiste qui domine son émotion, et toucher pourtant ?",
-                  "function": "Poser la question qui garde la tension."
-                },
-                {
-                  "text": "L’œuvre peut donc retenir l’émotion sans l’abolir : elle la travaille et lui donne une forme partageable.",
-                  "function": "Préciser la thèse : l’œuvre transforme l’émotion au lieu de l’abolir."
+                  "text": "Je distinguerai donc l’émotion de l’artiste, le travail de la forme et la sensibilité du public.",
+                  "function": "Annoncer les distinctions qui permettent de répondre sans confondre création et réception."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "L’art peut d’abord se passer de l’effusion de l’artiste au moment où il fait.",
-                  "function": "Montrer comment le travail de l’artiste transforme l’émotion."
+                  "text": "L’art peut d’abord se passer de l’abandon immédiat de l’artiste à son émotion.",
+                  "function": "Établir la première distinction : maîtrise de l’artiste et sensibilité."
                 },
                 {
-                  "text": "Diderot le soutient lui-même dans le Paradoxe sur le comédien : l’acteur qui s’abandonne à sa passion est inégal d’un soir à l’autre, alors que le grand acteur reproduit par l’étude les signes de la passion.",
-                  "function": "Preuve : une thèse de l’auteur, qui prolonge le texte."
+                  "text": "Dans Le Paradoxe sur le comédien, le Premier Interlocuteur soutient que le comédien réfléchi construit son jeu par l’étude de la nature humaine, l’imitation d’un modèle idéal et la mémoire, tandis que l’acteur qui joue « d’âme » dépend davantage de ses variations affectives.",
+                  "function": "Attribuer exactement la thèse au Premier Interlocuteur du dialogue."
                 },
                 {
-                  "text": "Flaubert, dans la scène des comices de Madame Bovary, alterne la déclaration de Rodolphe et les discours officiels sans jamais dire ce qu’il en pense.",
-                  "function": "Preuve : situer une scène et décrire son procédé, le montage."
+                  "text": "Le comédien n’a pas besoin de revivre à chaque représentation la passion qu’il exprime : il en compose les signes avec précision.",
+                  "function": "Expliquer ce que la maîtrise apporte à la représentation."
                 },
                 {
-                  "text": "Ce montage ne prouve pas que Flaubert ne sent rien ; il prouve que l’œuvre peut produire l’ironie et le malaise sans les exprimer.",
-                  "function": "Analyser l’effet, et dire exactement ce que l’exemple prouve."
+                  "text": "Cette théorie ne supprime pas la sensibilité comme matériau : elle distingue l’expérience qui nourrit l’art et la maîtrise qui permet de la représenter.",
+                  "function": "Préciser la portée de l’exemple sans confondre maîtrise et absence de toute sensibilité."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "Mais un art peut-il vouloir priver le public lui-même de son émotion ?",
-                  "function": "Transition : l’objection la plus forte."
+                  "text": "Flaubert, dans la scène des comices de Madame Bovary (II, 8), fait alterner la déclaration de Rodolphe et les discours officiels.",
+                  "function": "Situer l’exemple et nommer son dispositif."
                 },
                 {
-                  "text": "C’est le projet de Brecht, dans Mère Courage et ses enfants par exemple, dont la distanciation refuse que le spectateur s’identifie aux personnages : elle veut en faire un juge, au « parterre » comme le sage de Bordeu.",
-                  "function": "Distinguer la maîtrise de l’artiste de la sensibilité du public."
+                  "text": "Cette « symphonie » de paroles sentimentales et politiques met en concurrence deux discours saturés de lieux communs.",
+                  "function": "Expliquer le contraste entre les deux séries de paroles."
                 },
                 {
-                  "text": "Ce théâtre ne se passe pourtant pas de la sensibilité : il s’adresse aux sens par les chansons et les écriteaux, et cherche l’indignation qui fait juger.",
-                  "function": "Répondre à l’objection : la sensibilité est dominée, non abolie."
+                  "text": "Le narrateur ne formule pas directement son jugement : l’effacement apparent de sa voix laisse naître l’ironie du montage.",
+                  "function": "Analyser comment l’ironie se construit sans commentaire explicite."
                 },
                 {
-                  "text": "Je retiens donc qu’un art peut tenir l’émotion à distance, mais qu’il ne se passe pas de la sensibilité : il la déplace de l’identification vers le jugement.",
-                  "function": "Prendre position sur la place de l’émotion dans la réception."
+                  "text": "L’œuvre produit ainsi une lecture critique sans se confondre avec l’effusion de l’auteur.",
+                  "function": "Relier la construction formelle à la question de la sensibilité de l’artiste."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "Reste alors à comprendre ce que l’art fait de l’émotion qu’il ne supprime pas.",
-                  "function": "Ouvrir le mouvement qui reconfigure l’émotion."
+                  "text": "Cette maîtrise de la forme ne signifie pas que l’œuvre doive supprimer l’émotion du spectateur.",
+                  "function": "Introduire la distinction entre maîtrise artistique et réception sensible."
                 },
                 {
-                  "text": "Dans « Demain, dès l’aube », Hugo écrit après la mort de sa fille, mais il ne le crie pas : la marche n’atteint la tombe qu’à la dernière strophe.",
-                  "function": "Montrer comment la forme du poème fait éprouver une émotion."
+                  "text": "Brecht oppose le spectateur du théâtre dramatique, qui « pleure avec celui qui pleure », à celui du théâtre épique, bouleversé par la douleur parce qu’il entrevoit une issue possible pour le personnage.",
+                  "function": "S’appuyer sur la distinction formulée par Brecht et sur la place qu’il conserve à l’émotion."
                 },
                 {
-                  "text": "Le vers « Je ne puis demeurer loin de toi plus longtemps » donne à la marche l’allure d’un rendez-vous, et la révélation finale retourne cette tendresse en deuil.",
-                  "function": "Preuve : un vers cité et son effet."
+                  "text": "Le spectateur épique examine donc les conditions de la situation et la possibilité de la transformer ; son émotion se lie à un jugement.",
+                  "function": "Expliquer comment l’émotion est réorientée vers l’examen critique."
                 },
                 {
-                  "text": "L’art ne choisit donc pas entre l’abandon et la froideur que le texte oppose : il donne à une émotion vécue une forme qui la rend partageable.",
-                  "function": "Dépasser l’opposition du texte."
+                  "text": "Le théâtre ne se passe pas de sensibilité : il en modifie l’orientation, de l’identification immédiate vers l’examen critique.",
+                  "function": "Formuler la conséquence pour la question posée."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "La littérature et les arts ne peuvent donc pas se passer de la sensibilité : ils peuvent se passer de l’abandon de l’artiste, non de ce qu’ils font sentir et mettent en forme.",
-                  "function": "Répondre avec les mots du sujet."
+                  "text": "Dans « Demain, dès l’aube », Hugo écrit après la mort de sa fille, mais ne révèle la destination funéraire du voyage qu’à la dernière strophe.",
+                  "function": "Introduire un exemple où l’émotion vécue est travaillée par une forme."
                 },
                 {
-                  "text": "Le sage de Bordeu regarde les autres sentir ; l’artiste, qui domine son émotion, en fait une forme pour les autres.",
-                  "function": "Dire ce que le raisonnement a fait comprendre de l’art."
+                  "text": "Le vers « Je ne puis demeurer loin de toi plus longtemps » fait d’abord entendre un rendez-vous attendu ; la tombe et le bouquet final reconfigurent rétrospectivement la marche en pèlerinage de deuil.",
+                  "function": "Analyser la révélation différée qui transforme le sens du trajet."
+                },
+                {
+                  "text": "Le poème ne supprime pas l’émotion : il la retient dans un rythme, des images et une révélation différée qui la rendent partageable.",
+                  "function": "Expliquer comment la forme construit l’émotion."
+                },
+                {
+                  "text": "Il montre ainsi qu’une forme construite peut faire sentir davantage qu’une expression immédiate de la douleur.",
+                  "function": "Dégager la portée de l’exemple pour la sensibilité du lecteur."
+                }
+              ]
+            },
+            {
+              "sentences": [
+                {
+                  "text": "La littérature et les arts ne peuvent se passer de la sensibilité, ni dans les expériences qu’ils transforment, ni dans l’attention qu’ils sollicitent.",
+                  "function": "Répondre nettement à la question."
+                },
+                {
+                  "text": "Ils peuvent en revanche se passer de l’abandon immédiat de l’artiste et de l’émotion imposée au public.",
+                  "function": "Distinguer la sensibilité de l’abandon affectif."
+                },
+                {
+                  "text": "Leur puissance tient à cette transformation : la sensibilité devient matière, forme et faculté de réception.",
+                  "function": "Conclure sur l’articulation entre création et réception."
                 }
               ]
             }
@@ -2823,9 +2843,24 @@
       ],
       "source_checks": [
         {
-          "claim": "La citation « Je ne puis demeurer loin de toi plus longtemps » est le douzième et dernier vers de « Demain, dès l’aube… ».",
-          "source": "Victor Hugo, Les Contemplations, livre IV, Pauca meae, XIV, v. 12 ; transcription de l’édition Nelson (1911) sur Wikisource ; René Bourgeois, « Les Contemplations, IV, 14 », Recherches & Travaux, 17 (1978), Persée ; Representative French Poetry, University of Toronto Press, 1965.",
-          "verification": "Le vers est reproduit mot pour mot et le poème est localisé dans le livre IV, XIV ; il s’agit du dernier vers du poème, non du quatrième vers de l’ensemble."
+          "claim": "Dans Le Paradoxe sur le comédien, la thèse de la maîtrise de l’acteur est portée par le Premier Interlocuteur, qui oppose le jeu « d’âme » au jeu de réflexion, d’étude et de mémoire.",
+          "source": "Diderot, Le Paradoxe sur le comédien, éd. Cambridge University Press, extrait, pp. 5–6, lignes 109–128.",
+          "verification": "Le Premier Interlocuteur expose la thèse et le Second réagit ; le modèle évite donc d’attribuer sans médiation une formule du personnage à Diderot lui-même."
+        },
+        {
+          "claim": "Dans la scène des comices de Madame Bovary, Flaubert alterne déclaration amoureuse et discours officiels ; l’ironie naît du montage plutôt que d’un jugement directement formulé par le narrateur.",
+          "source": "Gustave Flaubert, Madame Bovary, II, 8 ; extrait reproduit dans Littérature, tome 2, XIXe et XXe siècles, p. 197.",
+          "verification": "La page de l’anthologie propose explicitement de commenter l’alternance entre déclaration amoureuse et discours de remise des prix, ainsi que le point de vue narratif."
+        },
+        {
+          "claim": "Brecht n’exclut pas l’émotion du spectateur épique ; il en modifie l’orientation en liant le bouleversement à la possibilité d’une issue.",
+          "source": "Bertolt Brecht, « Sur une dramaturgie non aristotélicienne », extrait reproduit dans Littérature, tome 2, XIXe et XXe siècles, p. 406.",
+          "verification": "Le spectateur dramatique « pleure avec celui qui pleure » ; le spectateur épique peut être bouleversé par la douleur parce qu’il entrevoit une issue possible."
+        },
+        {
+          "claim": "Dans « Demain, dès l’aube », la révélation de la tombe à la dernière strophe reconfigure rétrospectivement le trajet.",
+          "source": "Victor Hugo, Les Contemplations, IV, 14, poème reproduit dans Littérature, tome 2, XIXe et XXe siècles.",
+          "verification": "L’extrait fait lire le poème complet et sa dernière strophe, où le bouquet est déposé sur la tombe."
         }
       ]
     },
