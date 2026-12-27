@@ -19,7 +19,7 @@
       "e": "Reste le rire sans colère qui ne vise aucune personne et qui tue pourtant ; le critère ne le départage pas."
     },
     "A": "On peut rire de tout : tout se fait attendre, et plus l’attente est grave, plus elle tombe de haut.",
-    "FA": "Analyse du mécanisme, contre-épreuve par le détail et test de généralisation (III.3). I.1 attaque par l’universalité de l’attente : Kant lie le rire à l’attente réduite à néant, or tout se fait attendre ; le mot de Heine rapporté par Freud montre qu’un mot suffit à la chute. I.2 éprouve la théorie sur le détail de la perruque : l’incongruité rend visible l’échec du récit de maîtrise ; Cioran retourne ensuite la prétention humaine à réussir en « virtuosité du fiasco ». I.3 étend la dérision à toute l’année pour tester son ressort : chez Shakespeare, la fête permanente devient aussi fastidieuse que le travail ; chez Cioran, la répétition sans issue éteint l’attente. La thèse se limite elle-même : l’universalité de l’objet ne justifie pas la permanence de la pratique.",
+    "FA": "Analyse du mécanisme, contre-épreuve par le détail et test de généralisation (III.3). I.1 attaque par l’universalité de l’attente : Kant lie le rire à l’attente réduite à néant, or tout se fait attendre ; l’aphorisme de Bierce montre qu’un échange de mots suffit à la chute. I.2 éprouve la théorie sur le détail de la perruque : l’incongruité rend visible l’échec du récit de maîtrise ; Cioran retourne ensuite la prétention humaine à réussir en « virtuosité du fiasco ». I.3 étend la dérision à toute l’année pour tester son ressort : chez Shakespeare, la fête permanente devient aussi fastidieuse que le travail ; chez Cioran, la répétition sans issue éteint l’attente. La thèse se limite elle-même : l’universalité de l’objet ne justifie pas la permanence de la pratique.",
     "XA": "Aucun objet n’échappe par lui-même au rire.",
     "YA": "Qu’à tout atteindre, le rire garde la gravité dont il vit.",
     "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
@@ -110,16 +110,6 @@
       "verification": "Texte relevé dans l’exemplaire de la bibliothèque (trad. Henri Albert), Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture » : « Ce n’est pas la colère, c’est le rire qui tue. Allons, sus à l’esprit de Pesanteur ! ». Le complément est dans le passage : l’esprit de Pesanteur, « grave, méticuleux, profond, solennel ». La copie explicite que « tuer » vise une posture, non une personne.",
       "regime": "citation directe brève (trad. Henri Albert)",
       "fonction": "III.1 : montrer que le rire peut abattre l’esprit de pesanteur sans passer par la colère."
-    },
-    {
-      "texte": "famillionnaire",
-      "auteur": "Heinrich Heine",
-      "oeuvre": "Die Bäder von Lucca (Les Bains de Lucques)",
-      "lieu": "Reisebilder, chap. 8, p. 29 ; exemple repris par Freud dans Le Mot d’esprit et sa relation à l’inconscient (1905).",
-      "edition": "Heine, Reisebilder, « Die Bäder von Lucca » ; texte cité et analysé par Freud, Der Witz und seine Beziehung zum Unbewußten (1905).",
-      "verification": "Le mot figure dans le passage de Heine et dans l’analyse de Freud ; référence recoupée par une bibliographie de Freud, pagination à confirmer dans l’édition retenue.",
-      "regime": "mot cité",
-      "fonction": "Faire entendre en un seul mot la familiarité affichée et l’inégalité sociale qui la contredit."
     },
     {
       "texte": "virtuose du fiasco",
@@ -280,6 +270,16 @@
       "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « Official dignity tends to increase in inverse ratio to the importance of the country in which the office is held. ». Traduction personnelle. Source secondaire (anthologie) : à recouper avec l’œuvre.",
       "regime": "aphorisme complet, traduction personnelle d’après l’anglais",
       "fonction": "III.3 : la solennité croît à mesure que la chose pèse moins."
+    },
+    {
+      "texte": "Le jeu qu’on appelle les affaires regarde avec une austère défaveur les affaires qu’on appelle le jeu.",
+      "auteur": "Ambrose Bierce",
+      "oeuvre": "The Devil’s Dictionary, 1906",
+      "lieu": "Aphorisme cité dans The Oxford Book of Aphorisms",
+      "edition": "John Gross (éd.), The Oxford Book of Aphorisms, Oxford University Press ; exemplaire numérique fourni par l’utilisateur.",
+      "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « The gambling known as business looks with austere disfavour upon the business known as gambling. ». Traduction personnelle. Source secondaire (anthologie) : à recouper avec l’œuvre.",
+      "regime": "aphorisme complet, traduction personnelle d’après l’anglais",
+      "fonction": "I.1 : un échange de mots suffit à réduire une attente solennelle à néant."
     }
   ],
   "copy": [
@@ -316,7 +316,7 @@
       "I. TOUT SEMBLE POUVOIR DEVENIR RISIBLE",
       [
         [
-          "Rien n’est à l’abri du rire, car il suffit d’attendre quelque chose pour risquer d’en rire. Kant le décrit comme un affect produit lorsque « la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54) : or tout se fait attendre, le discours, le mariage, la mort, et plus l’attente est grave, plus elle tombe de haut. Un mot suffit à la chute : chez Heine, un pauvre homme se vante d’avoir été traité par un Rothschild de façon « famillionnaire » (Freud, Le Mot d’esprit, 1905), et le million entre dans la familiarité avant la fin du mot. Tant que l’on attendra quelque chose du monde, on pourra en rire.",
+          "Rien n’est à l’abri du rire, car il suffit d’attendre quelque chose pour risquer d’en rire. Kant le décrit comme un affect produit lorsque « la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54) : or tout se fait attendre, le discours, le mariage, la mort, et plus l’attente est grave, plus elle tombe de haut. Un mot suffit à la chute. Bierce : « Le jeu qu’on appelle les affaires regarde avec une austère défaveur les affaires qu’on appelle le jeu. » (The Devil’s Dictionary, 1906 ; traduction personnelle). On attend un blâme solennel, et la symétrie des mots le réduit à néant : la morale des affaires n’est plus qu’un échange de noms. Tant que l’on attendra quelque chose du monde, on pourra en rire.",
           "I.1 — Attaquer par l’universalité de l’attente : tout ce qui se fait attendre peut faire rire"
         ],
         [
