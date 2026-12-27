@@ -718,30 +718,30 @@
               "L’ordre doit montrer comment la confidence devient une réflexion sur l’instabilité du moi, plutôt qu’un catalogue d’images."
             ],
             [
-              "Rédigez un paragraphe de six à dix phrases sur une forme du déchirement.",
-              "Reliez l’image, le mouvement de la lettre et la question posée. Le nombre de phrases est un repère pour cet entraînement, pas une règle de l’épreuve.",
-              "La réponse interprète la manière d’exposer une division ; elle ne pose pas un diagnostic médical."
+              "Rédigez un paragraphe de six à dix phrases sur la progression finale de la lettre.",
+              "Le texte s’achève sur une question. Ne lui donnez pas une réponse que Rivière ne formule pas.",
+              "La fin élargit le cas à toute une catégorie d’hommes, puis laisse ouverte l’origine et le retour de l’être."
             ]
           ],
           "criteria": [
             "Je précise les deux aspects du moi qui se déchirent.",
-            "J’analyse les images, l’adresse et le mouvement de la lettre.",
+            "J’analyse les images, l’adresse, l’élargissement de la réflexion et la question finale.",
             "Je distingue une expérience personnelle et son élargissement réfléchi."
           ],
           "model": [
             {
               "sentences": [
                 {
-                  "text": "Rivière expose un moi qui existe sans parvenir à se posséder continûment.",
-                  "function": "Répondre par une première division : exister sans se posséder continûment."
+                  "text": "Rivière décrit un être dont l’existence ne fait pas doute, mais dont le degré de réalité vécue varie.",
+                  "function": "Répondre par la distinction entre existence certaine et degrés de réalité vécue."
                 },
                 {
-                  "text": "Le déchirement n’oppose donc pas l’être au néant, mais la certitude d’une existence à une présence à soi toujours insuffisante.",
-                  "function": "Préciser les termes du déchirement pour écarter une opposition au néant."
+                  "text": "Le déchirement n’oppose donc pas l’être au néant : il sépare la certitude d’exister de la possibilité de se sentir pleinement soi.",
+                  "function": "Préciser le déchirement sans le confondre avec une négation de l’existence."
                 },
                 {
-                  "text": "La lettre à Artaud rend cette division sensible par le dialogue, les images et une réflexion qui dépasse progressivement la confidence.",
-                  "function": "Annoncer les moyens d’écriture qui rendent cette division perceptible."
+                  "text": "Sa lettre à Artaud rend cette variation sensible par l’adresse, les images et l’élargissement progressif de la réflexion.",
+                  "function": "Annoncer les moyens d’écriture qui rendent cette variation perceptible."
                 }
               ]
             },
@@ -752,20 +752,20 @@
                   "function": "Relier l’adresse épistolaire au partage de l’expérience."
                 },
                 {
-                  "text": "Rivière reconnaît chez son correspondant un rapport intermittent à soi, tout en maintenant que leurs souffrances diffèrent.",
-                  "function": "Reconnaître le point commun sans confondre les souffrances des correspondants."
+                  "text": "Rivière reprend à son correspondant l’idée qu’un homme ne se possède que par éclaircies, puis reconnaît en lui-même une expérience moins douloureuse.",
+                  "function": "Distinguer la formule reprise à Artaud et l’expérience propre de Rivière."
                 },
                 {
-                  "text": "Il écarte l’explication commode par l’inspiration : l’enjeu est plus profond, puisqu’il s’agit de degrés dans sa propre réalité.",
+                  "text": "Il précise qu’il ne connaît ni les « tornades » ni la « volonté méchante » décrites par Artaud : la ressemblance n’efface pas la différence des souffrances.",
+                  "function": "Appuyer sur les distinctions explicites de Rivière pour éviter de confondre les deux expériences."
+                },
+                {
+                  "text": "Il écarte l’explication commode par l’inspiration : il s’agit, pour lui, de degrés accidentels dans sa propre réalité.",
                   "function": "Expliquer pourquoi Rivière écarte la seule question de l’inspiration."
                 },
                 {
-                  "text": "La lettre ne réduit donc pas Artaud à un cas général ; elle fait naître une pensée de la rencontre entre deux expériences.",
+                  "text": "La comparaison lui permet ainsi de passer d’une expérience singulière à une réflexion sur les variations du moi, sans confondre les deux correspondants.",
                   "function": "Dégager le rôle du dialogue dans la naissance de la réflexion."
-                },
-                {
-                  "text": "La comparaison permet de nommer ce qui serait difficile à saisir seul : le sentiment de n’être que partiellement celui que l’on pourrait être.",
-                  "function": "Préciser ce que la comparaison permet de nommer."
                 }
               ]
             },
@@ -820,36 +820,44 @@
             {
               "sentences": [
                 {
-                  "text": "Enfin, le rôle tenu devant les autres peut continuer lorsque les ressources intérieures font défaut.",
-                  "function": "Introduire l’écart entre rôle habituel et ressources intérieures."
+                  "text": "Enfin, l’attitude psychologique familière peut soudain dépasser celui qui l’adopte.",
+                  "function": "Introduire l’écart entre une attitude familière et les ressources intérieures."
                 },
                 {
-                  "text": "La continuité sociale masque alors une discontinuité vécue.",
-                  "function": "Expliquer comment la continuité visible peut masquer la discontinuité vécue."
+                  "text": "Le « personnage » habituel paraît alors factice, voire fictif, faute des ressources spirituelles ou « essentielles » qui devaient l’alimenter.",
+                  "function": "Analyser la comparaison du personnage habituel avec une figure factice."
                 },
                 {
-                  "text": "En rapprochant cette expérience des intermittences du cœur puis en l’élargissant à l’être, Rivière passe d’un état singulier à une interrogation sur le fonctionnement du moi.",
-                  "function": "Suivre l’élargissement de la confidence aux intermittences de l’être."
-                },
-                {
-                  "text": "La réflexion ne reconstruit pas une unité certaine : elle oblige à entendre ensemble les moments où l’on se sent soi et ceux où cette évidence se retire.",
-                  "function": "Préciser ce que cette réflexion laisse ouvert sur l’unité du moi."
+                  "text": "Cette image prolonge le déchirement : la personne ne se reconnaît plus dans la figure qu’elle tenait pour la plus habituelle.",
+                  "function": "Expliquer comment le personnage familier devient étranger à celui qui l’éprouve."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "La lettre expose donc ces déchirements sans en abolir les causes : entre existence et plénitude, pensées reconnues et pensées réellement habitées, rôle habituel et présence intérieure.",
-                  "function": "Rassembler les divisions analysées sans prétendre les résoudre."
+                  "text": "En élargissant le cas singulier à toute une catégorie d’hommes, Rivière fait des intermittences du moi un problème général.",
+                  "function": "Montrer le passage de l’expérience personnelle à une interrogation plus générale."
                 },
                 {
-                  "text": "Elle leur donne une forme communicable.",
-                  "function": "Répondre au verbe « exposer » par la possibilité de communiquer la division."
+                  "text": "La question finale — « Où passe, et d’où revient notre être ? » — interroge l’origine et le retour de ces variations.",
+                  "function": "Analyser la portée de la question finale."
                 },
                 {
-                  "text": "Elle manifeste ainsi une unité minimale — pouvoir reconnaître et dire sa division — sans prétendre retrouver un moi parfaitement continu.",
-                  "function": "Dégager la portée de l’écriture sans lui attribuer une unité parfaite retrouvée."
+                  "text": "Il ne lui apporte pas de réponse : il souligne au contraire que la psychologie a feint de traiter l’être comme une constante.",
+                  "function": "Préciser que le texte ouvre un problème au lieu de le résoudre."
+                },
+                {
+                  "text": "La lettre expose ainsi plusieurs déchirements : existence certaine et réalité vécue inégale, pensées présentes mais devenues étrangères, personnage habituel devenu factice.",
+                  "function": "Rassembler les divisions analysées dans le texte."
+                },
+                {
+                  "text": "L’adresse à Artaud permet de reconnaître une expérience commune sans confondre les souffrances des deux correspondants.",
+                  "function": "Rappeler la portée du dialogue et la différence entre les deux expériences."
+                },
+                {
+                  "text": "Le texte transforme donc une expérience singulière en problème général, mais laisse ouverte l’énigme du moi.",
+                  "function": "Conclure sur la portée et la limite de la réflexion."
                 }
               ]
             }
@@ -1039,6 +1047,18 @@
             }
           ]
         }
+      ],
+      "source_checks": [
+        {
+          "claim": "L'extrait proposé dans le sujet officiel commence par la reprise d'une formule d'Artaud et s'achève sur la question « Où passe, et d'où revient notre être ? ».",
+          "source": "Éduscol, HLP Terminale, sujet zéro n° 2 commenté, août 2020, PDF officiel, pp. 2–3.",
+          "verification": "Le PDF reproduit le passage de la lettre jusqu'à la question finale ; il ne comprend pas la suite de la lettre intégrale."
+        },
+        {
+          "claim": "La fin de la lettre intégrale développe ensuite la clairvoyance, la distance envers le jugement d'autrui et le « degré supérieur d'identité à nous-mêmes ».",
+          "source": "Jacques Rivière, lettre à Antonin Artaud, 8 juin 1924, dans Antonin Artaud, L’Ombilic des limbes [et autres textes], Gallimard, 1968 ; transcription intégrale sur Wikisource.",
+          "verification": "Ces développements se trouvent après la question finale reproduite dans le sujet officiel ; ils ne doivent pas être importés dans l'interprétation de l'extrait."
+        }
       ]
     },
     {
@@ -1080,157 +1100,133 @@
               "Il faut reconstruire les observations et les comparaisons par lesquelles Alain soutient la persistance d’une singularité."
             ],
             [
-              "Relevez deux signes corporels. Expliquez leur valeur en trois phrases.",
-              "Comparez les marques acquises et les traits qui restent reconnaissables.",
-              "Alain admet les traces de l’âge ou du métier ; elles ne font pas disparaître ce qui permet de reconnaître le même individu."
+              "Relevez les signes corporels et les gestes. Expliquez leur constance en trois phrases.",
+              "Comparez les marques acquises et les traits que l’auteur dit reconnaissables.",
+              "Alain admet les traces de l’âge et du métier ; il soutient que la forme et les gestes singuliers demeurent reconnaissables."
             ],
             [
-              "Expliquez en trois phrases le rôle des exemples de pouvoir et de costume.",
-              "Pourquoi choisir des personnes capables de commander ?",
-              "Le contraste renforce la thèse : le pouvoir exercé sur autrui ne suffit pas à refaire sa constitution ; les signes communs du costume n’effacent pas non plus ses signes singuliers."
+              "Expliquez en trois phrases comment le texte éprouve cette constance.",
+              "Comparez le pouvoir de persuader et le « rideau » des signes communs.",
+              "La puissance ne modifie pas les signes corporels, et les costumes, politesses et phrases ne brouillent pas la forme singulière."
             ],
             [
               "Rangez vos raisons en deux ou trois étapes. Justifiez leur lien en une phrase.",
-              "Passez du constat à l’épreuve des transformations possibles.",
-              "La persistance observée devient plus forte lorsque même les moyens sociaux de transformation paraissent incapables de l’abolir."
+              "Passez du constat matériel à la portée signifiante des gestes, puis à l’épreuve des signes communs.",
+              "La progression montre que la forme durable n’est pas seulement un aspect visible : elle se manifeste dans des gestes reconnus, que les signes sociaux n’effacent pas."
             ],
             [
-              "Rédigez un paragraphe de six à dix phrases qui explique une justification.",
-              "Distinguez preuve proposée par Alain et conclusion plus forte que le texte. Le nombre de phrases est un repère pour cet entraînement, pas une règle de l’épreuve.",
-              "Un paragraphe juste explique les raisons de l’auteur sans lui attribuer l’idée que toute vie intérieure est figée."
+              "Rédigez un paragraphe de six à dix phrases sur le rapport entre les signes et la constitution.",
+              "Prenez en compte la dernière question « Mais quoi ? » ; ne définissez pas comme une essence ce que l’auteur laisse ouvert.",
+              "La réponse distingue la permanence affirmée par Alain et l’indétermination de sa nature."
             ]
           ],
           "criteria": [
             "J’explique les justifications et leur articulation.",
-            "Je tiens compte des changements que le texte admet.",
-            "Je ne confonds pas constitution persistante et immobilité de toute la personne."
+            "J’analyse le passage des signes corporels aux signes gestuels et sociaux.",
+            "Je prends au sérieux l’indétermination de la question finale."
           ],
           "model": [
             {
               "sentences": [
                 {
-                  "text": "Alain justifie la persistance de la personnalité par des signes qui rendent une personne reconnaissable malgré les transformations de sa vie.",
-                  "function": "Répondre sur le principe de justification : la persistance de signes reconnaissables."
+                  "text": "Alain justifie l’idée d’une constitution inébranlable en partant de signes corporels et gestuels qui rendent une personne reconnaissable à travers les changements de sa vie.",
+                  "function": "Répondre en présentant les signes corporels et gestuels comme les appuis de la justification."
                 },
                 {
-                  "text": "Il admet les marques de l’âge, du métier ou du rôle social, mais distingue ces modifications d’une constitution singulière qu’elles ne parviennent pas à refaire.",
-                  "function": "Distinguer les marques acquises et la constitution singulière qu’Alain maintient."
+                  "text": "Il présente d’abord ces signes comme une forme singulière et constante, puis éprouve leur résistance au pouvoir et aux signes sociaux communs.",
+                  "function": "Annoncer les deux épreuves auxquelles Alain soumet cette permanence."
                 },
                 {
-                  "text": "Son raisonnement passe du constat de cette persistance à l’épreuve des moyens qui pourraient sembler la démentir.",
-                  "function": "Annoncer le passage du constat aux épreuves de transformation."
+                  "text": "Mais la question « Mais quoi ? » laisse ouverte la nature exacte de cette permanence.",
+                  "function": "Signaler d’emblée la limite interrogative de la thèse."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "Le premier appui est la continuité perceptible du corps.",
-                  "function": "Identifier le premier appui dans la continuité du corps."
+                  "text": "Le texte commence par ce qui s’impose au regard : la « forme », la « couleur » et le « jeu des mouvements » propres à chacun.",
+                  "function": "Relever les premiers éléments par lesquels la singularité se manifeste."
                 },
                 {
-                  "text": "La forme, la couleur, les gestes permettent de reconnaître quelqu’un à travers les années.",
-                  "function": "Préciser les signes corporels sur lesquels porte l’observation."
+                  "text": "Alain admet que l’âge et le métier laissent des marques, mais affirme qu’ils ne changent pas cette « écorce ».",
+                  "function": "Montrer que l’auteur reconnaît des transformations sans renoncer à sa thèse."
                 },
                 {
-                  "text": "L’âge et la profession peuvent laisser des traces : cette concession interdit de lire le texte comme un refus de tout changement.",
-                  "function": "Reconstruire la concession du texte aux traces de l’âge et du métier."
+                  "text": "Les gestes — s’asseoir, prendre, tourner la tête, s’incliner, se redresser — deviennent des « signes constants » que l’individu ne cesse de lancer et que les autres reconnaissent.",
+                  "function": "Analyser le passage des mouvements corporels aux signes adressés et reconnus."
                 },
                 {
-                  "text": "Ce qu’Alain soutient est plus précis : les modifications se déposent sur une singularité qui reste repérable.",
-                  "function": "Formuler la thèse exacte : les traces n’abolissent pas la singularité."
-                },
-                {
-                  "text": "Reconnaître n’est donc pas constater une reproduction parfaite ; c’est discerner le même être à travers les différences.",
-                  "function": "Distinguer reconnaissance du même et reproduction sans aucune différence."
+                  "text": "La personnalité ne se réduit donc pas à une forme matérielle : elle se manifeste aussi dans une manière de se mouvoir et de s’adresser à autrui.",
+                  "function": "Dégager la portée expressive des gestes, au-delà de la seule apparence."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "Le regard d’autrui donne à cette continuité une valeur de confirmation.",
-                  "function": "Expliquer la valeur de confirmation apportée par autrui."
+                  "text": "Alain éprouve ensuite cette permanence à l’épreuve de la puissance.",
+                  "function": "Introduire la première épreuve de la permanence."
                 },
                 {
-                  "text": "Celui qui reconnaît une personne ne suit pas seulement le récit qu’elle fait d’elle-même ; il retrouve des signes qui l’identifient.",
-                  "function": "Distinguer les signes observés et le seul récit que l’on fait de soi."
+                  "text": "Même la persuasion, la richesse, la flatterie ou les promesses ne changent ni le front, ni la mâchoire, ni les mains, ni le dos, ni la couleur des yeux.",
+                  "function": "Reprendre les moyens de transformation que le texte déclare impuissants."
                 },
                 {
-                  "text": "Alain ne fonde donc pas sa justification sur la seule conviction intérieure d’être identique.",
-                  "function": "Écarter une justification fondée uniquement sur la conviction intérieure."
+                  "text": "Alexandre, César, Louis XIV et Napoléon montrent que le pouvoir le plus étendu ne suffit pas à modifier ces différences.",
+                  "function": "Expliquer la fonction des figures historiques choisies."
                 },
                 {
-                  "text": "Il s’appuie sur une manifestation extérieure persistante, qui résiste à la volonté de se présenter autrement.",
-                  "function": "Préciser la résistance des signes à la volonté de se présenter autrement."
-                },
-                {
-                  "text": "La personnalité paraît inscrite dans une manière d’être avant de l’être dans un titre ou une fonction.",
-                  "function": "Relier ces signes à une manière d’être plutôt qu’à un statut."
+                  "text": "La force de l’argument tient à ce contraste : la puissance ne peut refaire les signes singuliers par lesquels un individu se manifeste.",
+                  "function": "Formuler la conclusion précise que l’auteur tire de cette épreuve."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "Les figures de pouvoir renforcent ensuite ce contraste.",
-                  "function": "Introduire l’épreuve de la puissance exercée sur autrui."
+                  "text": "Alain oppose à ces signes singuliers un « autre rideau de signes », communs à tous : costumes, politesses, phrases.",
+                  "function": "Introduire la seconde épreuve, celle des signes sociaux communs."
                 },
                 {
-                  "text": "Une personne riche ou persuasive peut agir sur autrui, mais ce pouvoir ne lui permet pas de refaire le front, les mains ou les mouvements singuliers de celui qu’elle rencontre.",
-                  "function": "Distinguer pouvoir social et transformation de la constitution corporelle."
+                  "text": "Ce rideau ne brouille même pas un instant le contour, la couleur et l’« indicible mouvement » qui constituent le fond et le roc d’une nature.",
+                  "function": "Analyser l’image du rideau et la résistance du mouvement singulier."
                 },
                 {
-                  "text": "Alexandre, César, Louis XIV et Napoléon donnent à ce constat l’épreuve des puissances les plus étendues : leur domination n’abolit pas ces différences.",
-                  "function": "Expliquer le choix de souverains qui poussent cette épreuve à son maximum."
-                },
-                {
-                  "text": "Si même un tel pouvoir rencontre une résistance, celle-ci ne tient pas simplement à un manque de moyens.",
-                  "function": "Reconstruire l’inférence : la résistance ne vient pas d’un simple manque de moyens."
-                },
-                {
-                  "text": "La constitution personnelle apparaît comme une limite à l’action exercée sur l’autre.",
-                  "function": "Tirer la conséquence sur la limite rencontrée par le pouvoir."
+                  "text": "Le vêtement et les conventions modifient la présentation, mais n’effacent pas la singularité que les gestes donnent à reconnaître.",
+                  "function": "Distinguer les signes communs de la forme expressive propre à chacun."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "Les costumes et les usages de politesse offrent une dernière épreuve.",
-                  "function": "Introduire l’épreuve des costumes et de la politesse."
+                  "text": "Le mouvement ne conduit pourtant pas à une définition complètement assurée.",
+                  "function": "Introduire la limite que le texte apporte à sa propre affirmation."
                 },
                 {
-                  "text": "Ils modifient la présentation publique, mais ne font pas disparaître la singularité reconnaissable.",
-                  "function": "Distinguer modification de la présentation et disparition de la singularité."
+                  "text": "Alain affirme qu’il existe « quelque chose qui ne peut changer et qui ne peut tromper », mais termine par la question « Mais quoi ? ».",
+                  "function": "Mettre en rapport l’affirmation et la question qui la suit."
                 },
                 {
-                  "text": "Alain oppose les signes communs du rôle aux signes propres à chacun.",
-                  "function": "Reconstituer l’opposition entre signes communs et signes propres."
-                },
-                {
-                  "text": "Ceux-ci ne sont donc pas seulement une apparence : leur accord manifeste une manière singulière d’être.",
-                  "function": "Expliquer pourquoi l’accord des signes suggère une manière singulière d’être."
-                },
-                {
-                  "text": "Toutefois, ils ne démontrent pas que les convictions ou les décisions resteraient toutes identiques.",
-                  "function": "Délimiter ce que ces signes ne prouvent pas sur les convictions."
-                },
-                {
-                  "text": "La question finale maintient une difficulté : ce qui résiste est perçu avec assurance, mais il reste à déterminer précisément ce qu’il signifie.",
-                  "function": "Interpréter la question finale comme une difficulté maintenue sur leur sens."
+                  "text": "Cette question empêche de confondre les signes décrits avec une essence déjà définie : ce qui demeure est perceptible, mais sa nature exacte reste à déterminer.",
+                  "function": "Expliquer l’indétermination laissée par la fin du texte."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "La justification réunit donc une continuité observée, sa reconnaissance par autrui et sa résistance au pouvoir de se transformer socialement.",
-                  "function": "Rassembler les justifications observées et leur articulation."
+                  "text": "Le raisonnement passe ainsi de la forme corporelle à une forme expressive : les gestes sont des signes lancés à autrui et reconnus par lui.",
+                  "function": "Rassembler le déplacement du corps vers la dimension signifiante."
                 },
                 {
-                  "text": "L’idée d’une constitution inébranlable est soutenue par cette limite du changement ; elle ne doit pas être confondue avec la négation de toute évolution personnelle.",
-                  "function": "Répondre en distinguant constitution persistante et immobilité de toute la personne."
+                  "text": "Il soutient la persistance de cette forme en la confrontant aux marques de l’âge, au pouvoir et aux signes sociaux communs.",
+                  "function": "Résumer les différentes épreuves de la constitution."
+                },
+                {
+                  "text": "Mais l’« indicible mouvement » et la question finale maintiennent une indétermination : Alain affirme la permanence sans définir entièrement ce qui, dans la personnalité, ne peut changer.",
+                  "function": "Conclure en tenant ensemble la force de la thèse et l’ouverture de son objet."
                 }
               ]
             }
@@ -1420,6 +1416,18 @@
             }
           ]
         }
+      ],
+      "source_checks": [
+        {
+          "claim": "Le texte passe de la forme corporelle aux gestes comme signes adressés et reconnus, dont la permanence est présentée comme quasi identique à travers les situations.",
+          "source": "Éduscol, HLP Terminale, sujet zéro n° 1 commenté, août 2020, pp. 2–3, éléments d’évaluation de l’interprétation philosophique.",
+          "verification": "Le commentaire officiel distingue la structure matérielle et la dimension signifiante des gestes, qui ne sont pas séparables de ceux auxquels ils s'adressent ni de ce que les autres en attendent et comprennent."
+        },
+        {
+          "claim": "La question « Mais quoi ? » laisse ouverte la nature de ce qui ne peut changer et ne peut tromper.",
+          "source": "Alain, Les Idées et les âges (1927), extrait reproduit dans Éduscol, HLP Terminale, sujet zéro n° 1 commenté, août 2020, p. 2 ; éléments d’évaluation, pp. 3–4.",
+          "verification": "Le commentaire officiel invite à interroger la « forme », l’« indicible mouvement », le « fond » et le « roc », et relève l'indétermination de la question ultime."
+        }
       ]
     },
     {
@@ -1461,145 +1469,145 @@
               "La pitié est naturelle, mais l’inattention ou l’habitude de la cruauté peut empêcher son développement."
             ],
             [
-              "Analysez en trois phrases le rapport entre exercice, attention et souffrance d’autrui.",
-              "L’exercice ne se réduit pas à apprendre une définition.",
-              "Éduquer rend la souffrance perceptible et entretient la possibilité d’y répondre ; la disposition doit devenir une attention réelle."
+              "Expliquez en trois phrases le rapport entre la pitié naturelle et l’apprentissage.",
+              "Le texte distingue l’apparition d’une disposition et la capacité à la reconnaître.",
+              "Condorcet affirme que la pitié apparaît avec la représentation d’un individu ; l’éducation apprend à l’apercevoir, à la reconnaître et à la distinguer."
             ],
             [
-              "Expliquez en trois phrases le passage de la morale à la politique.",
-              "Repérez les conséquences de la férocité pour la liberté.",
-              "L’insensibilité peut rendre acceptables l’oppression et des lois inégales ; former la pitié soutient donc les conditions d’une vie commune juste."
+              "Expliquez en trois phrases le rôle de l’exemple des animaux.",
+              "Suivez le lien entre le principe commun de la pitié et l’habitude de voir souffrir.",
+              "Condorcet soutient que l’indifférence habituelle envers la souffrance animale affaiblit aussi la sensibilité envers les hommes."
             ],
             [
               "Ordonnez les raisons en deux ou trois étapes. Justifiez leur lien en une phrase.",
-              "Distinguez la fragilité de la disposition, son effet moral et son enjeu collectif.",
-              "La nécessité de l’exercice se comprend par le risque de perte et par ce que cette perte rend possible."
+              "Distinguez le fondement sensible, la conséquence morale et l’enjeu politique.",
+              "La nécessité de l’exercice se comprend par la fragilité de la pitié, puis par les effets de sa perte sur la moralité et la liberté."
             ],
             [
-              "Rédigez un paragraphe de six à dix phrases qui explique une raison de l’exercice.",
-              "Ne confondez pas émotion, règle morale et soumission. Le nombre de phrases est un repère pour cet entraînement, pas une règle de l’épreuve.",
-              "Le paragraphe doit expliquer ce que la pitié apporte à la conduite et pourquoi son développement demande une formation."
+              "Rédigez un paragraphe de six à dix phrases qui explique le passage de la sensibilité à la moralité.",
+              "Ne présentez pas le mécanisme psychologique comme une expérience démontrée ; expliquez pourquoi Condorcet en tire une exigence éducative.",
+              "Le paragraphe relie la pitié comme disposition fragile à la moralité comme conduite qui ne se réduit pas au calcul d’intérêt."
             ]
           ],
           "criteria": [
-            "Je réponds à « pourquoi faut-il » avec les raisons du texte.",
-            "Je distingue disposition naturelle et développement assuré.",
-            "Je relie formation sensible, jugement moral et liberté politique."
+            "Je reconstruis le lien entre pitié, moralité et liberté politique.",
+            "J’explique le rôle de l’habitude et l’exemple de la souffrance animale.",
+            "Je distingue la thèse psychologique avancée par Condorcet et la conclusion normative qu’il en tire."
           ],
           "model": [
             {
               "sentences": [
                 {
-                  "text": "Il faut exercer les enfants à la pitié parce qu’une disposition naturelle à partager la souffrance d’autrui peut s’affaiblir si elle n’est pas entretenue.",
-                  "function": "Répondre par la fragilité d’une disposition naturelle qui doit être entretenue."
+                  "text": "Il faut exercer les enfants à la pitié parce que Condorcet la tient pour une disposition naturelle, mais fragile, dont dépendent la moralité et la liberté commune.",
+                  "function": "Répondre en réunissant le caractère naturel de la pitié, sa fragilité et ses enjeux."
                 },
                 {
-                  "text": "Pour Condorcet, cette fragilité engage davantage qu’une qualité affective : la perte de la pitié menace la conduite morale et rend plus acceptable l’oppression.",
-                  "function": "Élargir la raison de l’exercice à ses conséquences morales et politiques."
+                  "text": "L’éducation ne crée donc pas ce sentiment à partir de rien : elle doit l’entretenir et empêcher les habitudes de l’étouffer.",
+                  "function": "Préciser le sens de l’exercice demandé."
                 },
                 {
-                  "text": "L’exercice protège ainsi une ressource de la justice.",
-                  "function": "Dégager la fin commune de ces raisons : soutenir la justice."
+                  "text": "Le raisonnement va de la formation d’une sensibilité à ses conséquences morales, puis politiques.",
+                  "function": "Annoncer la progression de l’argument."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "Le texte présente la pitié comme une capacité sensible : la souffrance d’un autre peut nous affecter.",
-                  "function": "Expliquer la pitié comme capacité d’être affecté par la souffrance d’autrui."
+                  "text": "Condorcet présente d’abord la pitié pour les hommes et les animaux parmi les premiers sentiments à exercer.",
+                  "function": "Situer la pitié dans la formation affective des enfants."
                 },
                 {
-                  "text": "Mais cette possibilité ne produit pas mécaniquement une attention effective.",
-                  "function": "Distinguer cette capacité et son exercice effectif."
+                  "text": "Ces sentiments sont, selon lui, de tous les âges et reposent sur des motifs simples, proches des sensations de plaisir et de peine.",
+                  "function": "Expliquer pourquoi Condorcet les présente comme naturels."
                 },
                 {
-                  "text": "Il faut apprendre à reconnaître les signes de la peine et ne pas détourner systématiquement le regard.",
-                  "function": "Préciser le rôle de l’apprentissage dans l’attention à la peine."
+                  "text": "Il ajoute qu’ils apparaissent dès que l’enfant peut se représenter distinctement un individu ; il suffit alors de l’avertir pour qu’il apprenne à les apercevoir, à les reconnaître et à les distinguer.",
+                  "function": "Analyser le rôle de l’attention et de l’apprentissage."
                 },
                 {
-                  "text": "L’image d’une disposition fragile fait comprendre pourquoi l’éducation ne crée pas toute sensibilité à partir de rien : elle aide ce qui existe à se développer et empêche ce qui pourrait le détruire.",
-                  "function": "Expliquer pourquoi former consiste à développer et protéger une disposition existante."
+                  "text": "L’éducation développe ainsi une disposition déjà présente en la rendant perceptible et reconnaissable.",
+                  "function": "Dégager ce que signifie ici « exercer » la sensibilité."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "La cruauté envers les animaux fournit un cas décisif.",
-                  "function": "Introduire l’exemple décisif de la cruauté envers les animaux."
+                  "text": "La pitié pour les animaux permet ensuite à Condorcet d’établir un lien avec la pitié envers les hommes.",
+                  "function": "Introduire l’exemple décisif des animaux."
                 },
                 {
-                  "text": "Une pratique répétée peut rendre indifférent à une souffrance qui devrait être perçue.",
-                  "function": "Expliquer l’effet de la répétition sur l’indifférence à la souffrance."
+                  "text": "Il leur attribue un même principe : une « douleur irréfléchie et presque organique » que provoque la vue ou le souvenir de la souffrance d’un autre être sensible.",
+                  "function": "Expliquer le fondement commun des deux formes de pitié."
                 },
                 {
-                  "text": "L’enjeu dépasse donc le plaisir ou le déplaisir éprouvé sur le moment : une habitude transforme durablement la manière de répondre à un être vulnérable.",
-                  "function": "Distinguer une sensation passagère et une transformation durable de la conduite."
+                  "text": "Or habituer un enfant à regarder souffrir les animaux avec indifférence ou plaisir affaiblit, selon lui, le germe de la sensibilité naturelle, y compris envers les hommes.",
+                  "function": "Reconstituer la conséquence que Condorcet tire de l’habitude de la cruauté."
                 },
                 {
-                  "text": "Exercer la pitié consiste notamment à ne pas laisser cette insensibilité devenir normale.",
-                  "function": "Déduire ce que l’exercice doit empêcher de s’installer."
+                  "text": "La métaphore de la plante faible, qu’un instant peut flétrir, souligne la vulnérabilité de cette disposition.",
+                  "function": "Analyser la métaphore qui justifie la vigilance éducative."
                 },
                 {
-                  "text": "Le sentiment naturel n’est pas un bien que l’on posséderait sans pouvoir le perdre.",
-                  "function": "Revenir à la fragilité du naturel pour justifier l’éducation."
+                  "text": "Condorcet affirme ainsi un mécanisme psychologique général ; l’extrait l’énonce, mais ne le démontre pas par une enquête expérimentale.",
+                  "function": "Distinguer la thèse avancée par l’auteur d’une preuve expérimentale absente du passage."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "Condorcet précise aussi ce qui manquerait à une morale privée de pitié.",
-                  "function": "Introduire la raison morale de préserver la pitié."
+                  "text": "La pitié est aussi présentée comme une condition de la moralité.",
+                  "function": "Passer de la formation sensible à la portée morale."
                 },
                 {
-                  "text": "Le calcul de l’intérêt peut recommander certains comportements, mais il ne donne pas nécessairement une attention à celui qui souffre lorsque cette attention ne rapporte rien.",
-                  "function": "Expliquer la limite du calcul d’intérêt face à une souffrance sans bénéfice pour soi."
+                  "text": "Sans cette sensibilité naturelle, la vertu ne serait plus qu’un « calcul d’intérêt » ou une « froide combinaison de la raison ».",
+                  "function": "Analyser l’opposition entre sensibilité et calcul."
                 },
                 {
-                  "text": "La pitié fait entrer la souffrance d’autrui parmi les raisons d’agir.",
-                  "function": "Préciser ce que la pitié ajoute aux raisons d’agir."
+                  "text": "Condorcet ne condamne pas la raison : il soutient qu’un calcul ne suffit pas à faire de la souffrance d’autrui une raison d’agir.",
+                  "function": "Préciser la portée de l’opposition sans faire de Condorcet un adversaire de la raison."
                 },
                 {
-                  "text": "Cela n’abolit pas la réflexion : cela lui évite de ne compter que les avantages du sujet qui calcule.",
-                  "function": "Distinguer cet apport et une suppression de la réflexion rationnelle."
-                },
-                {
-                  "text": "La formation sensible prépare ainsi une conduite qui ne ramène pas tout à soi.",
-                  "function": "Dégager la possibilité d’une conduite qui ne rapporte pas tout à son intérêt."
+                  "text": "La pitié donne ainsi à la conduite morale un ressort qui ne se réduit pas à l’avantage de celui qui agit.",
+                  "function": "Formuler la fonction morale de la sensibilité."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "Enfin, le texte donne à cet exercice une portée politique.",
-                  "function": "Introduire la portée politique de la formation sensible."
+                  "text": "Enfin, Condorcet élargit son argument à la vie politique.",
+                  "function": "Introduire le dernier mouvement du texte."
                 },
                 {
-                  "text": "L’habitude de la dureté développe une férocité que les tyrans peuvent invoquer pour excuser leur domination et des lois inégales.",
-                  "function": "Expliquer comment la férocité fournit un prétexte à la tyrannie."
+                  "text": "Les travaux grossiers peuvent émousser la sensibilité et ramener l’individu à ses sentiments personnels ; l’habitude de la dureté produit alors une disposition à la férocité.",
+                  "function": "Expliquer le passage de l’endurcissement individuel à la férocité."
                 },
                 {
-                  "text": "Former la pitié aide donc à préserver les dispositions sans lesquelles la liberté du peuple devient plus vulnérable.",
-                  "function": "Relier la formation sensible aux conditions de la liberté collective."
+                  "text": "Cette férocité devient le plus grand ennemi des vertus et de la liberté du peuple, ainsi qu’une « excuse » des tyrans et un prétexte aux lois inégales.",
+                  "function": "Analyser la portée politique des derniers termes."
                 },
                 {
-                  "text": "L’éducation à la pitié n’est pas une préparation à l’obéissance : elle combat ce qui peut servir à justifier l’oppression.",
-                  "function": "Distinguer le soutien de la liberté et l’apprentissage de la soumission."
+                  "text": "Former la pitié revient donc à préserver une disposition dont dépend aussi la résistance à l’oppression.",
+                  "function": "Relier l’éducation sensible à la liberté politique."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "L’exercice est nécessaire parce que la pitié est à la fois naturelle, vulnérable et décisive pour la vie commune.",
-                  "function": "Rassembler les raisons qui rendent l’exercice nécessaire."
+                  "text": "L’exercice est nécessaire parce que la pitié est naturelle sans être assurée : l’habitude peut l’entretenir ou la détruire.",
+                  "function": "Répondre directement à la question en reprenant la distinction centrale."
                 },
                 {
-                  "text": "Former l’âme des enfants revient à faire durer une attention à autrui, dont la disparition priverait la morale d’un ressort et la liberté d’un soutien.",
-                  "function": "Conclure sur les deux enjeux de l’attention à autrui : moralité et liberté."
+                  "text": "Sa formation soutient la moralité en empêchant que l’action se réduise au calcul d’intérêt, et la liberté en combattant l’endurcissement qui favorise la férocité.",
+                  "function": "Réunir les deux conséquences établies dans le texte."
+                },
+                {
+                  "text": "Le devoir d’éduquer à la pitié repose ainsi sur l’idéal moral et politique de Condorcet : conserver une sensibilité sans laquelle la vertu et la liberté deviennent plus vulnérables.",
+                  "function": "Conclure en rendant explicite le présupposé normatif du raisonnement."
                 }
               ]
             }
@@ -1788,6 +1796,18 @@
               ]
             }
           ]
+        }
+      ],
+      "source_checks": [
+        {
+          "claim": "Condorcet présente la pitié envers les humains et les animaux comme une disposition naturelle fondée sur la souffrance d’un autre être sensible.",
+          "source": "Condorcet, Cinq mémoires sur l’instruction publique (1791), extrait reproduit dans le sujet officiel HLP, session 2025, métropole, jour 1, pp. 1–2 du sujet.",
+          "verification": "Le texte dit que les deux formes de pitié ont le même principe et naissent d’une douleur irréfléchie et presque organique, provoquée par la vue ou le souvenir de la souffrance d’un autre être sensible."
+        },
+        {
+          "claim": "Le raisonnement relie l’habitude de la cruauté envers les animaux à l’affaiblissement de la sensibilité humaine, puis à la moralité et à la liberté politique.",
+          "source": "Condorcet, Cinq mémoires sur l’instruction publique (1791), extrait reproduit dans le sujet officiel HLP, session 2025, métropole, jour 1, pp. 1–2 ; registre de vérification HLP, entrée HLP-05.",
+          "verification": "Le registre de travail rappelle que le mécanisme psychologique est affirmé, non démontré expérimentalement dans l’extrait, et que le passage du fait à l’obligation éducative suppose un idéal moral."
         }
       ]
     },
@@ -2480,12 +2500,12 @@
                   "function": "Établir le critère et le montrer par un exemple."
                 },
                 {
-                  "text": "On objectera que Sophronie, si bien éduquée, choisit le mariage de raison que sa société approuve : son choix ne serait qu’une norme si bien apprise qu’elle paraît libre.",
-                  "function": "Mettre la position à l’épreuve : l’objection la plus forte."
+                  "text": "On objectera que l’émancipation de Sophronie reste limitée : elle choisit librement entre deux hommes, mais le mariage demeure son horizon, et l’éducation qu’elle décrit est pensée pour une fille « née pour vivre dans la société ».",
+                  "function": "Formuler une objection qui respecte les limites historiques du personnage."
                 },
                 {
-                  "text": "Je réponds qu’un jugement libre n’a pas à être original : il l’est s’il peut donner ses raisons et reste ouvert à les réviser, ce qu’une norme subie ne permet pas ; Sophronie a d’ailleurs « étudié » avant de décider.",
-                  "function": "Répondre à l’objection par une distinction."
+                  "text": "Cette limite situe historiquement son autonomie sans l’annuler : elle refuse l’époux socialement convenable que représente Éraste et fonde son choix d’Ariste sur l’étude du caractère, l’estime et l’espoir d’aimer.",
+                  "function": "Répondre à l’objection en revenant aux raisons précises du choix de Sophronie."
                 }
               ]
             },
@@ -2502,6 +2522,18 @@
               ]
             }
           ]
+        }
+      ],
+      "source_checks": [
+        {
+          "claim": "Éraste est présenté dans la note du sujet comme un époux idéal aux yeux de la société, tandis que Sophronie choisit Ariste, qu’elle estime et espère aimer.",
+          "source": "Voltaire, L’Éducation des filles (1761), extrait reproduit dans le sujet officiel HLP, centres étrangers, groupe 1, jour 1, session 2024, pp. 1–2.",
+          "verification": "Le texte distingue le jugement social sur Éraste et le choix raisonné de Sophronie ; la note (1) explicite la valeur socialement convenable du parti."
+        },
+        {
+          "claim": "L’autonomie de Sophronie reste située dans un horizon social et matrimonial, même si elle exerce son jugement et refuse un mariage qui la menacerait.",
+          "source": "Voltaire, L’Éducation des filles (1761), extrait reproduit dans le sujet officiel HLP, centres étrangers, groupe 1, jour 1, session 2024, p. 2.",
+          "verification": "Sophronie se décrit comme « née pour vivre dans la société » et évoque le choix personnel d’un époux ; elle ne remet pas en cause l’institution du mariage dans cet extrait."
         }
       ]
     },
@@ -2753,15 +2785,15 @@
                   "function": "Montrer comment le travail de l’artiste transforme l’émotion."
                 },
                 {
-                  "text": "Diderot le soutient lui-même dans le Paradoxe sur le comédien : l’acteur qui s’abandonne à sa passion est inégal d’un soir à l’autre, alors que le grand acteur reproduit par l’étude les signes de la passion.",
-                  "function": "Preuve : une thèse de l’auteur, qui prolonge le texte."
+                  "text": "Dans le Paradoxe sur le comédien, le Premier interlocuteur soutient que l’acteur sensible joue de façon inégale, tandis que le jeu du comédien réfléchi se construit par l’étude, la mémoire et l’imitation des signes du sentiment.",
+                  "function": "Appuyer la distinction sur l’argument du Premier interlocuteur."
                 },
                 {
-                  "text": "Flaubert, dans la scène des comices de Madame Bovary, alterne la déclaration de Rodolphe et les discours officiels sans jamais dire ce qu’il en pense.",
+                  "text": "Dans la scène des comices (Madame Bovary, II, 8), Flaubert fait alterner la déclaration de Rodolphe et les discours officiels : cette « symphonie » de paroles sentimentales et politiques met en concurrence deux discours saturés de lieux communs.",
                   "function": "Preuve : situer une scène et décrire son procédé, le montage."
                 },
                 {
-                  "text": "Ce montage ne prouve pas que Flaubert ne sent rien ; il prouve que l’œuvre peut produire l’ironie et le malaise sans les exprimer.",
+                  "text": "Le narrateur ne formule pas directement son jugement : l’effacement apparent de sa voix laisse naître l’ironie du montage. L’œuvre construit ainsi une critique sans se confondre avec l’effusion de l’auteur.",
                   "function": "Analyser l’effet, et dire exactement ce que l’exemple prouve."
                 }
               ]
@@ -2773,11 +2805,11 @@
                   "function": "Transition : l’objection la plus forte."
                 },
                 {
-                  "text": "C’est le projet de Brecht, dans Mère Courage et ses enfants par exemple, dont la distanciation refuse que le spectateur s’identifie aux personnages : elle veut en faire un juge, au « parterre » comme le sage de Bordeu.",
+                  "text": "Brecht oppose le spectateur du théâtre dramatique, qui « pleure avec celui qui pleure », à celui du théâtre épique, qui ne se confond plus avec le personnage et examine ce qui lui arrive.",
                   "function": "Distinguer la maîtrise de l’artiste de la sensibilité du public."
                 },
                 {
-                  "text": "Ce théâtre ne se passe pourtant pas de la sensibilité : il s’adresse aux sens par les chansons et les écriteaux, et cherche l’indignation qui fait juger.",
+                  "text": "L’émotion n’est pourtant pas supprimée : le spectateur épique peut être bouleversé par la douleur d’un personnage parce qu’il entrevoit une issue possible. Elle devient ainsi inséparable d’un jugement sur une situation que l’on pourrait transformer.",
                   "function": "Répondre à l’objection : la sensibilité est dominée, non abolie."
                 },
                 {
@@ -3077,7 +3109,7 @@
                   "function": "Fonder la thèse par une raison."
                 },
                 {
-                  "text": "C’est ce que soutient Bergson dans le chapitre III du Rire : notre perception, réglée sur les besoins de l’action, ne retient des choses que leur utilité, et l’artiste est celui chez qui ce lien se relâche.",
+                  "text": "Bergson soutient, dans la dernière section du chapitre III du Rire, que nous ne retenons ordinairement des choses que les impressions utiles à l’action ; chez l’artiste, le voile se soulève dans une direction particulière, ce qui rend perceptible ce que l’usage laisse dans l’ombre.",
                   "function": "Appuyer la raison sur un auteur, ouvrage nommé."
                 },
                 {
@@ -3390,12 +3422,12 @@
                   "function": "Montrer ce que le témoignage peut rendre visible."
                 },
                 {
-                  "text": "Dans Si c’est un homme, Primo Levi, chimiste de formation, décrit Auschwitz comme on consigne une expérience : les règles absurdes, la faim, les sélections, dans des phrases sobres.",
-                  "function": "Preuve : une œuvre précise et son trait d’écriture."
+                  "text": "Dans la préface de Si c’est un homme, Primo Levi dit vouloir fournir des documents pour une « étude dépassionnée de certains aspects de l’âme humaine ». Il remonte de l’idée que « l’étranger, c’est l’ennemi » jusqu’au système concentrationnaire, produit d’un préjugé poussé à ses conséquences extrêmes.",
+                  "function": "Appuyer le témoignage sur la préface de Levi et son analyse de la logique qui conduit au Lager."
                 },
                 {
-                  "text": "Cette sobriété donne aux faits une force accusatrice : elle aide à comprendre la violence sans l’atténuer, et peut émouvoir par sa retenue même.",
-                  "function": "Analyser l’effet de cette sobriété."
+                  "text": "Cette analyse ne diminue pas l’accusation : elle en fait comprendre le mécanisme, depuis une conviction latente jusqu’à sa transformation en système meurtrier.",
+                  "function": "Montrer comment le témoignage articule compréhension du mécanisme et accusation."
                 },
                 {
                   "text": "Dire, ici, c’est empêcher l’oubli et la négation.",
@@ -3438,8 +3470,8 @@
                   "function": "Montrer comment la mémoire des œuvres préserve une pensée sans glorifier la violence."
                 },
                 {
-                  "text": "Le récit le montre cherchant ses vers, en oubliant certains, s’acharnant à les retrouver : ce vers, qui dit que les hommes ne sont pas faits pour vivre comme des bêtes, contredit le camp au moment même où le camp veut les y réduire.",
-                  "function": "Analyser ce que le vers fait voir, ici."
+                  "text": "Levi retrouve les vers avec peine, puis rappelle le naufrage qui clôt l’épisode d’Ulysse ; son chapitre se ferme lui aussi sur la mer qui se referme. La parole de Dante lui rend un instant la conscience de l’humanité, mais ne promet aucune délivrance.",
+                  "function": "Analyser la portée ambivalente du vers et de sa reprise par Levi."
                 },
                 {
                   "text": "La littérature n’ouvre pas une issue réelle, mais elle rend, l’espace d’un instant, la pensée que la violence avait détruite.",
@@ -3727,7 +3759,7 @@
                 },
                 {
                   "text": "L’objectivité n’est donc pas donnée : elle se construit, et reste révisable.",
-                  "function": "Préciser la portée de cette critique de l’action utilitaire."
+                  "function": "Rappeler que l’objectivité se construit et reste révisable."
                 }
               ]
             },
@@ -3746,12 +3778,12 @@
                   "function": "Montrer, par un épisode précis, la partialité du témoin."
                 },
                 {
-                  "text": "On objectera que toute description de la guerre est donc subjective, et que le roman même de Barbusse a été contesté : en 1929, dans Témoins, Jean Norton Cru, ancien combattant, en a sévèrement jugé la fiabilité.",
+                  "text": "On objectera que tout récit de guerre est donc subjectif. Le cas de Barbusse est instructif : dans Témoins (1929), Jean Norton Cru conteste la valeur documentaire du Feu en confrontant ce roman aux témoignages de combattants qu’il juge plus fiables.",
                   "function": "Formuler l’objection la plus forte, avec un cas réel."
                 },
                 {
-                  "text": "Je réponds que cette critique prouve l’inverse de ce qu’elle semble prouver : sa méthode consistait justement à confronter les témoignages, et c’est ainsi qu’on corrige un récit, donc qu’on approche l’objectivité.",
-                  "function": "Répondre à l’objection."
+                  "text": "Cette critique ne prouve ni que tout récit est subjectif ni que Cru détient à lui seul la vérité : elle montre qu’un témoignage doit être confronté à d’autres récits, aux circonstances de sa production et aux faits vérifiables. La confrontation est une méthode de contrôle, non une garantie automatique d’objectivité.",
+                  "function": "Distinguer le contrôle critique d’un témoignage d’une garantie absolue de vérité."
                 }
               ]
             },
@@ -3840,9 +3872,9 @@
               "Il dépend de la volonté plus que du savoir : il faut détourner les yeux de ce qui nous distrait."
             ],
             [
-              "Relevez en une phrase ce qui limite ce retour à soi.",
-              "Relisez ce que fait l’insecte quand on déchire sa toile, et le verbe « commençons ».",
-              "L’homme vain refait sa toile « à l’instant », et « commençons » dit un début : il faut persévérer à fixer le regard sur soi."
+              "Distinguez en deux phrases le retour à soi et la connaissance du « moi humain ».",
+              "Le texte passe du « nous » qui doit se rassembler à celui qui sait en quoi consiste le moi humain.",
+              "Le retour commence par une expérience de rassemblement intérieur, mais vise une connaissance plus générale de ce qui constitue l’être humain."
             ],
             [
               "Écrivez en deux phrases la réponse à « dans quelle mesure ».",
@@ -3852,23 +3884,23 @@
           ],
           "criteria": [
             "Je réponds par un degré et une condition, comme le demande « dans quelle mesure ».",
-            "J’explique « redevenir » : une perte, puis un retour dans les bornes de la nature.",
+            "Je relie le retour à soi à la connaissance du « moi humain » et aux limites naturelles de notre être.",
             "Je reconstruis l’argument et ses images, sans ajouter d’autre auteur."
           ],
           "model": [
             {
               "sentences": [
                 {
-                  "text": "Dans la sixième des Lettres morales (1758), Rousseau explique à une amie comment se connaître soi-même.",
-                  "function": "Situer : l’œuvre et le thème."
+                  "text": "Dans la sixième des Lettres morales (1758), Rousseau adresse à Sophie une réflexion sur le retour à soi.",
+                  "function": "Situer le texte sans réduire la lettre morale à une simple confidence privée."
                 },
                 {
                   "text": "Le verbe « redevenir » suppose que nous avons été nous-mêmes et que nous avons cessé de l’être ; « Dans quelle mesure » demande à quelle condition, et jusqu’où, ce retour est possible.",
                   "function": "Préciser les mots décisifs de la question."
                 },
                 {
-                  "text": "Pour Rousseau, nous le pouvons, et plus aisément qu’on ne croit, parce que ce retour dépend de la volonté plus que du savoir ; mais il n’est qu’un commencement.",
-                  "function": "Énoncer la thèse du texte rapportée à la question."
+                  "text": "Pour Rousseau, ce retour dépend de la volonté plus que du savoir ; il commence par un effort de rassemblement et ouvre vers la connaissance du « moi humain ».",
+                  "function": "Présenter à la fois la condition du retour et sa portée de connaissance."
                 },
                 {
                   "text": "Le texte montre d’abord ce qui nous a fait nous perdre, puis comment nous rassembler, enfin où se trouve la vraie difficulté.",
@@ -3907,16 +3939,16 @@
                   "function": "Deuxième moment : citer la réponse et sa construction."
                 },
                 {
-                  "text": "Redevenir soi, c’est rentrer dans ses limites naturelles, comme le dessin qui naît des « lignes qui le terminent » : le moi se connaît en se séparant « de tout ce qui n’est pas lui ».",
+                  "text": "Redevenir soi, c’est rentrer dans les limites naturelles de notre être, comme le dessin qui naît des « lignes qui le terminent » : le moi se connaît en se séparant « de tout ce qui n’est pas lui ».",
                   "function": "Expliquer l’analogie du dessin et l’opération de séparation."
                 },
                 {
-                  "text": "Celui qui sait le mieux « en quoi consiste le moi humain » « est le plus près de la sagesse » : la connaissance de soi est un degré vers elle, non une somme de savoirs.",
-                  "function": "Expliquer le rapport entre moi et sagesse, et le degré qu’il indique."
+                  "text": "Le passage du « nous » au « moi humain » élargit cet effort singulier : se rassembler en soi doit permettre de saisir ce qui constitue l’être humain.",
+                  "function": "Expliquer le lien entre l’expérience subjective de soi et la connaissance générale du moi humain."
                 },
                 {
-                  "text": "D’où le conseil : « Recueillez-vous, cherchez la solitude », car « par celui-là seul on découvre bientôt les vôtres », c’est-à-dire ses propres secrets.",
-                  "function": "Préciser le moyen et l’optimisme du texte."
+                  "text": "Celui qui sait le mieux « en quoi consiste le moi humain » « est le plus près de la sagesse » : la connaissance de soi en est un chemin, non un simple savoir accumulé.",
+                  "function": "Dégager la portée de cette connaissance pour la sagesse."
                 }
               ]
             },
@@ -4113,14 +4145,19 @@
       ],
       "source_checks": [
         {
-          "claim": "La formule « le propre lecteur de soi-même » est tirée du Temps retrouvé.",
-          "source": "Marcel Proust, Le Temps retrouvé, passage final sur la lecture ; texte de l’édition originale de 1927 reproduit par la Société des Amis de Marcel Proust et sur Wikisource ; repère Pléiade IV, p. 489–490.",
-          "verification": "Le texte de Proust donne exactement « chaque lecteur est, quand il lit, le propre lecteur de soi-même »."
+          "claim": "Les Lettres morales, adressées à Sophie, sont un projet littéraire et philosophique élaboré en 1757–1758 ; l'édition critique précise qu'elles semblent n'avoir jamais été remises à leur destinataire.",
+          "source": "Jean-Jacques Rousseau, Lettres morales [ou Lettres à Sophie], Œuvres complètes, Édition thématique du tricentenaire, vol. XVII, éd. Frédéric S. Eigeldinger et al., Slatkine / Champion, 2012, pp. 328–329.",
+          "verification": "L'introduction critique décrit le contexte de rédaction, la destinataire et le statut littéraire des lettres."
         },
         {
-          "claim": "La formule « qui lui avaient paru si beaux dans les livres » appartient à Madame Bovary.",
-          "source": "Gustave Flaubert, Madame Bovary, première partie, chapitre V ; fac-similé de l’édition Conard (1910) sur Wikisource, page 72.",
-          "verification": "La phrase apparaît exactement dans le passage où Emma cherche le sens de « félicité », « passion » et « ivresse »."
+          "claim": "La sixième lettre lie le retour en soi, la volonté, l'image du miroir et le commencement de la philosophie.",
+          "source": "Jean-Jacques Rousseau, Lettres morales [ou Lettres à Sophie], éd. critique citée, pp. 366–367 ; extrait repris dans le sujet officiel HLP, métropole, jour 2, session 2022.",
+          "verification": "Le passage va de « Commençons par redevenir nous » à « il faut commencer par rentrer en soi pour apprendre à philosopher » ; le sujet officiel s'arrête à cette dernière phrase."
+        },
+        {
+          "claim": "Le raisonnement articule une expérience subjective du retour à soi et une connaissance du « moi humain ».",
+          "source": "Éléments d'évaluation officiels, HLP 2022, métropole, jour 2, interprétation philosophique, pp. 1–2 du corrigé.",
+          "verification": "Le corrigé officiel valorise explicitement l'articulation entre l'approche subjective de soi-même et un savoir du « moi humain », ainsi que les rapports entre « soi » et « nous »."
         }
       ]
     }
