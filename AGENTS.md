@@ -79,7 +79,8 @@ Plusieurs pages sont **générées** au déploiement (commande de `netlify.toml`
    - **les aides** : chaque aide fait-elle avancer sans donner la réponse ? Les justifications des propositions expliquent-elles pourquoi, en une phrase ?
    - **l’autonomie** : l’élève peut-il recommencer, passer au niveau suivant, et refaire le geste seul sur un autre sujet ? Le chemin vers l’étape suivante est-il visible ?
 5. **Audit d’excellence** (`AUDIT-EXCELLENCE.md`) : `python3 scripts/audit-excellence.py <copie du build>` doit sortir sans ERREUR ; chaque point À REVOIR est corrigé ou accepté avec sa raison dans le rapport daté.
-6. Après fusion : vérifiez que le déploiement Netlify est « ready » sur le bon commit, et, si le worker a changé, que l’action « Test du retour déployé » est verte.
+6. **Coût Netlify : regrouper les fusions.** Chaque fusion dans `main` peut déclencher une mise en ligne payante en crédits (15 crédits environ). Ne pas fusionner phrase par phrase : réunir les corrections d’un lot dans une seule PR, et viser au plus une ou deux mises en ligne par jour, sauf correction urgente. Les PR en brouillon et les prévisualisations ne coûtent pas ce prix : on y teste d’abord.
+7. Après fusion : vérifiez que le déploiement Netlify est « ready » sur le bon commit, et, si le worker a changé, que l’action « Test du retour déployé » est verte.
 
 ### Contenu obligatoire de chaque PR
 
@@ -150,6 +151,7 @@ Format : date · ce qui s’est passé · la règle qui en découle. Proposez un
 - 2026-12-27 · Dans l'audit des 29 dossiers, trois citations n'étaient suivies d'aucune analyse. · Après chaque citation, une phrase dit ce qu'elle fait dans le raisonnement ; l'amusement vient d'abord de la scène la plus drôle du livre, puis on en tire le concept.
 - 2026-12-27 · Une copie s’ouvrait sur le récit de ce que fait Cioran, et la citation avait disparu : il n’y avait plus de mots à analyser. · Quand la scène d’ouverture vient d’un texte, commencer par la citation elle-même, analyser ses mots, et faire naître de ces mots les deux difficultés du sujet, dans la situation citée, avant de généraliser.
 - 2026-12-27 · La première sous-partie d’une copie était une thèse molle (« le rire ne commence pas toujours par un jugement »). · L’attaque (I.1) donne toute sa puissance à ce qui vient d’abord à l’esprit : une première phrase qui tranche, une scène, des citations analysées ; les nuances viennent ensuite.
+- 2026-12-27 · Une quarantaine de fusions dans la journée ont probablement contribué à épuiser les crédits Netlify (le site s’est arrêté ; cause non vérifiée sur le compte). · Regrouper les corrections en lots et limiter les mises en ligne (règle 5.6).
 
 ## 7. Décisions du propriétaire
 
