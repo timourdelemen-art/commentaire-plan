@@ -77,7 +77,7 @@
       }
     ],
     "generateur": "figure : le critère ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B1 ; annonce N1.",
-    "scene": "Baudelaire, De l’essence du rire, II : « Aux yeux de Celui qui sait tout et qui peut tout, le comique n’est pas ». La copie s’ouvre sur la formule et en analyse les mots.",
+    "scene": "Platon, Théétète, 174a : Thalès, « regardant en l’air, était tombé dans un puits » ; la servante thrace rit. La copie s’ouvre sur le texte, en analyse les mots et en tire deux difficultés.",
     "statut": {
       "problematique": "seconde copie publiée le 23 décembre 2026 à la demande du propriétaire",
       "copie": "publiée ; à confirmer sur édition papier : Freud (traduction personnelle d’après l’anglais), Hobbes, Bernhard (traduction personnelle d’après l’anglais) ; gag de Keaton cité de mémoire"
@@ -101,16 +101,6 @@
       "verification": "Texte relevé dans l’exemplaire de la bibliothèque (trad. Henri Albert), Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture » : « Ce n’est pas la colère, c’est le rire qui tue. Allons, sus à l’esprit de Pesanteur ! ». Le complément est dans le passage : l’esprit de Pesanteur, « grave, méticuleux, profond, solennel ». La copie explicite que « tuer » vise une posture, non une personne.",
       "regime": "citation directe brève (trad. Henri Albert)",
       "fonction": "III.3 : analyser le complément du verbe « tuer » : le rire vise l’esprit de pesanteur, puis la prétention à l’exclusivité divine ; il défait une autorité qui se croit absolue, sans légitimer pour autant toute destruction."
-    },
-    {
-      "texte": "Aux yeux de Celui qui sait tout et qui peut tout, le comique n’est pas",
-      "auteur": "Charles Baudelaire",
-      "oeuvre": "De l’essence du rire",
-      "lieu": "section II",
-      "edition": "Baudelaire, Curiosités esthétiques (De l’essence du rire, 1855) ; texte relevé sur Wikisource, à confirmer sur l’édition papier",
-      "verification": "phrase lue en ligne (Wikisource) ; à confirmer sur l’exemplaire papier",
-      "regime": "citation littérale",
-      "fonction": "I.3 : depuis le tout, il n’y a plus d’écart ni de rire."
     },
     {
       "texte": "notre rire est toujours le rire d’un groupe",
@@ -241,6 +231,26 @@
       "verification": "Texte relevé mot à mot dans l’exemplaire de la bibliothèque (trad. Henri Albert) : « Et quand j’ai rencontré mon Diable, je l’ai trouvé grave, méticuleux, profond, solennel ; c’était l’esprit de Pesanteur. C’est lui qui fait tomber toutes choses. » Le mot « Diable » est volontairement laissé hors de la copie.",
       "regime": "citation directe brève (trad. Henri Albert)",
       "fonction": "III.3 : la pesanteur fait chuter ce qui est vivant ; le rire la renverse."
+    },
+    {
+      "texte": "regardant en l’air, était tombé dans un puits",
+      "auteur": "Platon",
+      "oeuvre": "Théétète",
+      "lieu": "174a",
+      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque) ; pagination papier à confirmer",
+      "verification": "Texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque (Théétète, 174a, anecdote de Thalès et de la servante thrace).",
+      "regime": "citation littérale",
+      "fonction": "Introduction : le sage qui voit tout d’en haut tombe sous le regard d’une servante."
+    },
+    {
+      "texte": "il ignorait ce qu’il y avait devant lui, même à ses pieds",
+      "auteur": "Platon",
+      "oeuvre": "Théétète",
+      "lieu": "174a",
+      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque) ; pagination papier à confirmer",
+      "verification": "Texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque (Théétète, 174a, anecdote de Thalès et de la servante thrace).",
+      "regime": "citation littérale",
+      "fonction": "Introduction : ce que le regard d’en haut ne voit pas, c’est la place même de celui qui regarde."
     }
   ],
   "copy": [
@@ -248,16 +258,16 @@
       "INTRODUCTION",
       [
         [
-          "« Aux yeux de Celui qui sait tout et qui peut tout, le comique n’est pas » (Baudelaire, De l’essence du rire, II).",
-          "Introduction · citer la formule"
+          "Une servante thrace rit de Thalès qui, « regardant en l’air, était tombé dans un puits » : dans son ardeur à savoir ce qu’il y a dans le ciel, « il ignorait ce qu’il y avait devant lui, même à ses pieds » (Platon, Théétète, 174a).",
+          "Introduction · citer le texte"
         ],
         [
-          "« Aux yeux de » : le comique n’est pas dans les choses, il tient à un regard. « Qui sait tout » : rien ne le surprend. « Qui peut tout » : rien ne lui échappe, pas même un chapeau par grand vent. Il voit donc toute chose, et ne rit d’aucune.",
-          "Introduction · analyser les mots : d’en haut, plus rien n’est drôle"
+          "« En l’air » : le sage regarde tout d’en haut. « Dans un puits » : la chute le met sous le regard de celle qu’il ne voyait pas. « À ses pieds » : ce qu’il ignorait n’était pas lointain, c’était sa place.",
+          "Introduction · analyser les mots : en l’air, au puits, à ses pieds"
         ],
         [
-          "Pour rire, il faut ignorer et trébucher un peu ; mais qui trébuche est dans le tableau. S’il rit de tout, il rit aussi de lui ; s’il s’en excepte, il joue à Celui qui sait tout, et perd de quoi rire.",
-          "Introduction · faire naître la difficulté de la place du rieur"
+          "Si la servante a raison de rire, nul n’est à l’abri, pas même celui qui voit tout d’en haut : on peut rire de tout. Mais elle ne voit que ses pieds, et son rire l’excepte du ciel qu’elle ignore : le rieur se tient toujours quelque part, et ne rit pas de cet endroit.",
+          "Introduction · faire naître les deux difficultés"
         ],
         [
           "Peut-on rire de tout sans s’excepter soi-même du ridicule ?",
@@ -319,7 +329,7 @@
           "III.1 — Produire un dehors intérieur par le dédoublement du moi"
         ],
         [
-          "Cette distance doit se retourner contre celui qui juge. La servante thrace rit de Thalès tombé dans un puits ; Socrate trouve sa plaisanterie « parfaitement dans la note et bien tournée » (Platon, Théétète, 174a). Le philosophe devient à son tour la cible d’un regard juste sur sa distraction. Pascal formule ce retournement : « Se moquer de la philosophie, c’est vraiment philosopher » (Pensées, Lafuma 513). Il ne demande pas de renoncer à penser ; il invite la philosophie à éprouver sa propre prétention. L’autodérision ne détruit pas la pensée ; elle l’empêche de se prendre pour un savoir sans reste.",
+          "Cette distance doit se retourner contre celui qui juge. Revenons à Thalès : Socrate trouve la plaisanterie de la servante « parfaitement dans la note et bien tournée » (Platon, Théétète, 174a). Le philosophe devient la cible d’un regard juste sur sa distraction. Pascal formule ce retournement : « Se moquer de la philosophie, c’est vraiment philosopher » (Pensées, Lafuma 513). Il ne demande pas de renoncer à penser ; il invite la philosophie à éprouver sa propre prétention. L’autodérision ne détruit pas la pensée ; elle l’empêche de se prendre pour un savoir sans reste.",
           "III.2 — Retourner le jugement sur celui qui juge"
         ],
         [
