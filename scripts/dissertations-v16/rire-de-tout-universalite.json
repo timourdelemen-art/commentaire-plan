@@ -19,12 +19,12 @@
       "e": "Reste le rire sans colère qui ne vise aucune personne et qui tue pourtant ; le critère ne le départage pas."
     },
     "A": "On peut rire de tout : rien n’arrête le rire, qui naît d’un écart sans objet nommé, et même les gardiens ne l’arrêtent pas.",
-    "FA": "Analyse du mécanisme, contre-épreuve par le détail et test de généralisation (III.3). I.1 distingue deux opérations : Kant décrit la décharge produite par l’effondrement d’une attente ; Freud montre la condensation de deux significations dans un mot. I.2 éprouve la théorie sur le détail de la perruque : l’incongruité rend visible l’échec du récit de maîtrise ; Cioran retourne ensuite la prétention humaine à réussir en « virtuosité du fiasco ». I.3 étend la dérision à toute l’année pour tester son ressort : chez Shakespeare, la fête permanente devient aussi fastidieuse que le travail ; chez Cioran, la répétition sans issue éteint l’attente. La thèse se limite elle-même : l’universalité de l’objet ne justifie pas la permanence de la pratique.",
+    "FA": "Analyse du mécanisme, contre-épreuve par le détail et test de généralisation (III.3). I.1 attaque par l’universalité de l’attente : Kant lie le rire à l’attente réduite à néant, or tout se fait attendre ; le mot de Heine rapporté par Freud montre qu’un mot suffit à la chute. I.2 éprouve la théorie sur le détail de la perruque : l’incongruité rend visible l’échec du récit de maîtrise ; Cioran retourne ensuite la prétention humaine à réussir en « virtuosité du fiasco ». I.3 étend la dérision à toute l’année pour tester son ressort : chez Shakespeare, la fête permanente devient aussi fastidieuse que le travail ; chez Cioran, la répétition sans issue éteint l’attente. La thèse se limite elle-même : l’universalité de l’objet ne justifie pas la permanence de la pratique.",
     "XA": "Aucun objet n’échappe par lui-même au rire.",
     "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
     "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
     "type_LA": "portée insuffisante",
-    "LA": "Que toute chose puisse devenir risible ne signifie pas que tout doive être constamment tourné en dérision : Gorgias voulait « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (cité par Aristote, Rhétorique, III, 18). Le rire est une arme qu’on pointe vers une cible ; croire qu’il atteint tout est une vue de l’esprit. Le prince Hal remarque que si toute l’année était fête, s’amuser deviendrait aussi fastidieux que travailler (Shakespeare, Henri IV, I, 2 ; traduction personnelle). Cioran décrit l’« enfoncement dans une répétition sans issue » : lorsque rien n’interrompt le retour du même, l’attente s’éteint. La dérision permanente détruit ainsi le contraste dont elle tire son effet : rire de tout menace d’abord le rire lui-même.",
+    "LA": "Que toute chose puisse devenir risible ne signifie pas que tout doive être constamment tourné en dérision : Gorgias voulait « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (cité par Aristote, Rhétorique, III, 18). Le rire est une arme, et une arme veut un adversaire debout. Le prince Hal remarque que si toute l’année était fête, s’amuser deviendrait aussi fastidieux que travailler (Shakespeare, Henri IV, I, 2 ; traduction personnelle). Cioran décrit l’« enfoncement dans une répétition sans issue » : l’attente s’éteint. La dérision permanente détruit ainsi le contraste dont elle vit.",
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
     "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
@@ -45,7 +45,7 @@
     "problematique": "Si tout devient risible, qu’est-ce qui nous fera encore rire ?",
     "forme_problematique": "Question brève, concrète et directement issue de « Peut-on rire de tout ? » : elle transforme l’universalité de la cible en épreuve de la persistance du rire.",
     "critere": "Distinguer la possibilité de rire de tout objet de l’obligation de tout tourner en dérision ; discerner si le rire révèle une prétention, rabaisse une personne ou détruit sans donner les raisons de sa destruction. Ne pas confondre le plaisir du rire avec l’approbation tragique elle-même.",
-    "contrainte_scene": "montrer un rire qui tire la conséquence d’un récit sacré, que rien n’a arrêté, tout en se rangeant parmi les fautifs.",
+    "contrainte_scene": "partir des mots de la citation et y faire apparaître la double difficulté : s’arrêter à Dieu épargne le reste sans raison ; tout affoler ôte la majesté dont le rire vivait.",
     "III": {
       "operation": "Distinguer ce que le rire défait (attente, prétention, illusion) de ce qu’il ne doit pas réduire (personne, valeur), puis reconnaître le cas-limite d’un rire qui détruit sans donner les raisons de sa destruction ; le plaisir qu’il procure n’est que l’indice d’une approbation, non l’approbation tragique elle-même.",
       "III1": "Freud et Nietzsche montrent que le rire peut modifier le rapport du sujet au malheur et à l’esprit de pesanteur, sans placer le rieur hors de la condition humaine.",
@@ -78,7 +78,7 @@
       }
     ],
     "generateur": "figure : le critère ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B1 ; annonce N1.",
-    "scene": "Cioran, La Chute dans le temps (1964), « L’Arbre de vie » : Dieu s’affole ; le comique naît de la conséquence tirée du récit sacré.",
+    "scene": "Cioran, La Chute dans le temps (1964), « L’Arbre de vie » : « Dès qu’Adam goûta au fruit incriminé, Dieu, comprenant enfin à qui il avait affaire, s’affola ». La copie s’ouvre sur la citation, en analyse les mots, puis la prolonge (anges, serpent, fruit) jusqu’à l’épuisement du rire.",
     "statut": {
       "problematique": "troisième copie retravaillée le 24 décembre 2026",
       "copie": "copie complète intégrée au générateur V16 ; publication à confirmer par le déploiement Netlify"
@@ -91,6 +91,16 @@
     }
   },
   "citations": [
+    {
+      "texte": "Dès qu’Adam goûta au fruit incriminé, Dieu, comprenant enfin à qui il avait affaire, s’affola",
+      "auteur": "Emil Cioran",
+      "oeuvre": "La Chute dans le temps",
+      "lieu": "« L’Arbre de vie »",
+      "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
+      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque (relevé du 22 décembre 2026)",
+      "regime": "citation littérale",
+      "fonction": "Introduction : porter dans ses mots les deux difficultés (rien n’est à l’abri ; tout atteindre épuise le rire)."
+    },
     {
       "texte": "la raillerie en effet constitue une sorte d’insulte",
       "auteur": "Aristote",
@@ -287,12 +297,16 @@
       "INTRODUCTION",
       [
         [
-          "Dans La Chute dans le temps, Cioran imagine Dieu découvrant les conséquences de sa création : « Dès qu’Adam goûta au fruit incriminé, Dieu, comprenant enfin à qui il avait affaire, s’affola. » La plaisanterie prend le récit au pied de la lettre : celui qui interdit la connaissance semble avoir rendu la faute possible. Le Créateur devient la victime de la contradiction que sa décision fait apparaître.",
-          "Introduction · construire et analyser la scène"
+          "« Dès qu’Adam goûta au fruit incriminé, Dieu, comprenant enfin à qui il avait affaire, s’affola » (Cioran, La Chute dans le temps, « L’Arbre de vie »).",
+          "Introduction · citer la scène"
         ],
         [
-          "Cette scène semble autoriser un rire sans limite. Pourtant, le rire naît d’un écart : une chose paraît sérieuse, puis un détail la déplace. Si la dérision devient permanente et que plus rien ne compte, cet écart risque de disparaître.",
-          "Introduction · distinguer possibilité et pratique"
+          "« Dieu » promet la majesté, « s’affola » la retire en trois syllabes, et « enfin » achève le désastre : l’omniscience arrive en retard. Si le plus haut n’est pas à l’abri, rien ne l’est ; s’arrêter à lui serait épargner le reste sans raison.",
+          "Introduction · analyser les mots : rien n’est à l’abri"
+        ],
+        [
+          "Continuons donc : les anges s’affolent, le serpent s’affole, le fruit s’affole. Au troisième, personne ne rit plus : la panique est devenue l’usage de la maison, et il ne reste aucune majesté à surprendre. Rien n’interdit de rire de tout ; mais à mesure qu’on y parvient, on perd de quoi rire.",
+          "Introduction · pousser la scène jusqu’à sa difficulté"
         ],
         [
           "Si tout devient risible, qu’est-ce qui nous fera encore rire ?",
@@ -308,15 +322,15 @@
       "I. TOUT SEMBLE POUVOIR DEVENIR RISIBLE",
       [
         [
-          "Le rire naît souvent d’une attente défaite. Kant le décrit comme un affect produit lorsque « la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54). Freud montre qu’un mot comme « famillionnaire » fait entendre ensemble familiarité et inégalité sociale (Le Mot d’esprit, 1905). Le rire surgit lorsque l’interprétation que nous avions engagée se retourne contre elle-même.",
-          "I.1 — Distinguer l’effondrement d’attente et la condensation du mot d’esprit"
+          "Rien n’est à l’abri du rire, car il suffit d’attendre quelque chose pour risquer d’en rire. Kant le décrit comme un affect produit lorsque « la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54) : or tout se fait attendre, le discours, le mariage, la mort. Un mot suffit à la chute : chez Heine, un pauvre homme se vante d’avoir été traité par un Rothschild de façon « famillionnaire » (Freud, Le Mot d’esprit, 1905), et le million entre dans la familiarité avant la fin du mot. Tant que l’on attendra quelque chose du monde, on pourra en rire.",
+          "I.1 — Attaquer par l’universalité de l’attente : tout ce qui se fait attendre peut faire rire"
         ],
         [
           "Kant imagine un marchand si accablé par la perte de sa cargaison que « sa perruque en devint grise durant la même nuit ». L’absurdité du détail défait le récit : une perruque ne blanchit pas comme des cheveux. Cioran décrit l’homme comme « l’œuvre d’un virtuose du fiasco » : l’échec devient une réussite magistrale dans l’art de manquer son but (La Chute dans le temps, « L’Arbre de vie »). Le rire atteint ainsi la prétention humaine à maîtriser son existence.",
           "I.2 — Éprouver la prétention de maîtrise par le détail incongru"
         ],
         [
-          "Que toute chose puisse devenir risible ne signifie pas que tout doive être constamment tourné en dérision : Gorgias voulait « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (cité par Aristote, Rhétorique, III, 18). Le rire est une arme qu’on pointe vers une cible ; croire qu’il atteint tout est une vue de l’esprit. Le prince Hal remarque que si toute l’année était fête, s’amuser deviendrait aussi fastidieux que travailler (Shakespeare, Henri IV, I, 2 ; traduction personnelle). Cioran décrit l’« enfoncement dans une répétition sans issue » : lorsque rien n’interrompt le retour du même, l’attente s’éteint. La dérision permanente détruit ainsi le contraste dont elle tire son effet : rire de tout menace d’abord le rire lui-même.",
+          "Que toute chose puisse devenir risible ne signifie pas que tout doive être constamment tourné en dérision : Gorgias voulait « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (cité par Aristote, Rhétorique, III, 18). Le rire est une arme, et une arme veut un adversaire debout. Le prince Hal remarque que si toute l’année était fête, s’amuser deviendrait aussi fastidieux que travailler (Shakespeare, Henri IV, I, 2 ; traduction personnelle). Cioran décrit l’« enfoncement dans une répétition sans issue » : l’attente s’éteint. La dérision permanente détruit ainsi le contraste dont elle vit.",
           "I.3 — Généraliser la dérision pour montrer qu’elle détruit son contraste"
         ],
         [

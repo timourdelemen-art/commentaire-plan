@@ -19,7 +19,7 @@
       "e": "Reste le rire sans colère qui ne vise aucune personne et qui tue pourtant ; le critère ne le départage pas."
     },
     "A": "On peut rire de tout : rien n’arrête le rire, qui naît d’un écart sans objet nommé, et même les gardiens ne l’arrêtent pas.",
-    "FA": "Effet et mécanisme (III.3). I.1 attaque par ce qui vient d’abord à l’esprit, pris dans toute sa force : le rire éclate sans permission (Homère), Platon le censure parce qu’il le craint, et il se communique avant d’avoir un objet (Spinoza) ; ce qui ignore son objet n’en respecte aucun d’avance. I.2 change de question : Kant décrit la chute soudaine d’une attente ; Freud analyse la condensation de deux significations dans le mot d’esprit. Ces deux analyses expliquent des mécanismes distincts, non une même formule vague de « décalage ». I.3 éprouve l’extension de la thèse : Figaro montre que le rire peut répondre à la peine ; Shakespeare teste la dérision permanente par la répétition de la fête. L’argument établit que l’objet n’interdit pas en lui-même le rire, mais que son usage uniforme détruit le contraste qui le rend possible.",
+    "FA": "Effet et mécanisme (III.3). I.1 attaque par ce qui vient d’abord à l’esprit, pris dans toute sa force : le rire éclate sans permission (Homère), Platon le censure parce qu’il le craint, et il circule comme un vertige, parent de la folie (Baudelaire) ; ce qui possède le rieur ne lui laisse pas choisir son objet. I.2 change de question : Kant décrit la chute soudaine d’une attente ; Freud analyse la condensation de deux significations dans le mot d’esprit. Ces deux analyses expliquent des mécanismes distincts, non une même formule vague de « décalage ». I.3 éprouve l’extension de la thèse : Figaro montre que le rire peut répondre à la peine ; Shakespeare teste la dérision permanente par la répétition de la fête. L’argument établit que l’objet n’interdit pas en lui-même le rire, mais que son usage uniforme détruit le contraste qui le rend possible.",
     "XA": "Aucun objet n’échappe par lui-même au rire.",
     "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
     "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
@@ -93,16 +93,6 @@
   },
   "citations": [
     {
-      "texte": "nous affecte par là même d’un affect semblable",
-      "auteur": "Baruch Spinoza",
-      "oeuvre": "Éthique",
-      "lieu": "III, proposition 27",
-      "edition": "Spinoza, Éthique, trad. Maxime Rovere, Flammarion, 2021",
-      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque (relevé du 23 décembre 2026)",
-      "fonction": "I.1 : le rire se communique avant que l’objet soit connu.",
-      "regime": "citation littérale"
-    },
-    {
       "texte": "si l’on se livre à un rire violent, il entraîne généralement un changement violent dans l’âme",
       "auteur": "Platon",
       "oeuvre": "République",
@@ -131,6 +121,36 @@
       "verification": "texte lu en ligne sur Wikisource le 27 décembre 2026 ; à confirmer sur l’exemplaire papier",
       "fonction": "I.1 : le rire comme incendie que les dieux mêmes n’éteignent pas.",
       "regime": "citation littérale"
+    },
+    {
+      "texte": "une des expressions les plus fréquentes et les plus nombreuses de la folie",
+      "auteur": "Charles Baudelaire",
+      "oeuvre": "De l’essence du rire",
+      "lieu": "section III",
+      "edition": "Baudelaire, Curiosités esthétiques (De l’essence du rire), texte en ligne sur Wikisource ; à confirmer sur l’édition papier",
+      "verification": "texte relu en ligne sur Wikisource le 27 décembre 2026",
+      "regime": "citation littérale",
+      "fonction": "I.1 : le rire et la folie."
+    },
+    {
+      "texte": "s’est emparé de chaque être",
+      "auteur": "Charles Baudelaire",
+      "oeuvre": "De l’essence du rire",
+      "lieu": "section VI",
+      "edition": "Baudelaire, Curiosités esthétiques (De l’essence du rire), texte en ligne sur Wikisource ; à confirmer sur l’édition papier",
+      "verification": "texte relu en ligne sur Wikisource le 27 décembre 2026",
+      "regime": "citation littérale",
+      "fonction": "I.1 : le rire possède ceux qu’il atteint."
+    },
+    {
+      "texte": "le vertige circule dans l’air",
+      "auteur": "Charles Baudelaire",
+      "oeuvre": "De l’essence du rire",
+      "lieu": "section VI",
+      "edition": "Baudelaire, Curiosités esthétiques (De l’essence du rire), texte en ligne sur Wikisource ; à confirmer sur l’édition papier",
+      "verification": "texte relu en ligne sur Wikisource le 27 décembre 2026",
+      "regime": "citation littérale",
+      "fonction": "I.1 : la contagion du rire."
     },
     {
       "texte": "parfaitement dans la note et bien tournée",
@@ -311,8 +331,8 @@
       "I. LE RIRE PEUT TOUT ATTEINDRE",
       [
         [
-          "Rire de tout, on le peut, puisqu’on ne peut pas s’en empêcher : le rire éclate sans demander la permission. Chez Homère, « un rire inextinguible éclata parmi les dieux bienheureux » quand ils virent Héphaistos « s’empresser à travers la salle » : un boiteux sert à boire, et l’Olympe perd sa majesté. « Inextinguible » est le mot des incendies : ce rire ne se décide pas, il prend, et même des dieux ne l’éteignent pas. Platon le sait si bien qu’il veut rayer le vers : « si l’on se livre à un rire violent, il entraîne généralement un changement violent dans l’âme » (République, III, 388e-389a, trad. Chambry). On ne défend pas à des guerriers ce qui serait sans force. Et le feu passe de l’un à l’autre, car imaginer l’émotion d’un semblable « nous affecte par là même d’un affect semblable » (Spinoza, Éthique, III, 27) : on rit de voir rire, avant de savoir de quoi. Ce qui se propage sans attendre de connaître son objet n’en respecte aucun d’avance : rien n’est à l’abri.",
-          "I.1 — Attaquer par la force du rire : il éclate sans permission et se communique avant d’avoir un objet"
+          "Rire de tout, on le peut, puisqu’on ne peut pas s’en empêcher : le rire éclate sans demander la permission. Chez Homère, « un rire inextinguible éclata parmi les dieux bienheureux » quand ils virent Héphaistos « s’empresser à travers la salle » : un boiteux sert à boire, et l’Olympe perd sa majesté. « Inextinguible » est le mot des incendies : ce rire ne se décide pas, il prend, et même des dieux ne l’éteignent pas. Platon le sait si bien qu’il veut rayer le vers : « si l’on se livre à un rire violent, il entraîne généralement un changement violent dans l’âme » (République, III, 388e-389a, trad. Chambry). On ne défend pas à des guerriers ce qui serait sans force. Et le feu passe de l’un à l’autre : dans la pantomime anglaise, note Baudelaire, « le vertige circule dans l’air », et le comique « s’est emparé de chaque être » (De l’essence du rire, VI). On ne possède pas ce rire, on en est possédé : il est « une des expressions les plus fréquentes et les plus nombreuses de la folie » (III). Or un fou ne choisit pas de quoi il rit : rien n’est à l’abri.",
+          "I.1 — Attaquer par la force du rire : il éclate sans permission, se communique et possède"
         ],
         [
           "Cette force ne suffit pas à expliquer pourquoi des situations si différentes font rire. Kant situe le comique dans l’effondrement soudain d’une attente (Critique de la faculté de juger, § 54). Freud montre qu’un mot comme « famillionnaire » condense deux significations qui se contredisent : la familiarité affichée et l’inégalité qui la dément (Le Mot d’esprit, 1905). Dans les deux cas, le rire naît d’un écart qui défait l’interprétation en cours.",
@@ -336,7 +356,7 @@
           "II.1 — Déterminer comment le ridicule fixe une personne dans son défaut"
         ],
         [
-          "Mais cette règle confondrait rire et moquerie si elle les déclarait identiques. Spinoza distingue la dérision, liée à la haine, du rire et du badinage, qui sont une joie lorsqu’ils ne sont pas excessifs (Éthique, IV, 45, scolie du corollaire 2). Rabelais célèbre cette joie contre le sérieux qui enferme : « Mieulx est de ris que de larmes escrire » (Gargantua, « Aux lecteurs »). Le plaisir de rire n’est donc pas en lui-même une hostilité ; il ne garantit pas non plus que ses effets soient innocents.",
+          "Mais cette règle confondrait rire et moquerie si elle les déclarait identiques. Spinoza distingue la dérision, liée à la haine, du rire et du badinage, qui sont une joie lorsqu’ils ne sont pas excessifs (Éthique, IV, 45, scolie du corollaire 2). Rabelais célèbre cette joie contre le sérieux qui enferme : « Mieulx est de ris que de larmes escrire » (Gargantua, « Aux lecteurs »). Le plaisir de rire n’est donc pas une hostilité ; il ne rend pas pour autant ses effets innocents.",
           "II.2 — Séparer la joie du rire de l’hostilité de la dérision"
         ],
         [
@@ -361,7 +381,7 @@
           "III.2 — La Plâtrière : l’obstination de Konrad et le retour du ridicule"
         ],
         [
-          "Reste un rire qui n’abat que pour s’élever : « Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais ! » (Baudelaire, De l’essence du rire, III). Le rieur pense, sans se le dire, « moi, je ne tombe pas ; moi, je marche droit » : l’autre lui sert de marche. Rosset décrit un autre cas limite : le rire qui révèle le hasard sous l’ordre que nous avions projeté sur le réel (Logique du pire, p. 179). Il ne vise plus personne, mais il laisse sans appui ce qui tenait au sérieux. Le critère reste donc simple : rit-on d’une prétention que chacun peut reconnaître, rieur compris, ou de quelqu’un qui ne peut plus répondre ?",
+          "Reste un rire qui n’abat que pour s’élever : « Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais ! » (Baudelaire, De l’essence du rire, III). Le rieur pense : « moi, je ne tombe pas ; moi, je marche droit » : l’autre lui sert de marche. Rosset décrit un autre cas limite : le rire qui révèle le hasard sous l’ordre que nous avions projeté sur le réel (Logique du pire, p. 179). Le critère reste donc simple : rit-on d’une prétention que chacun peut reconnaître, rieur compris, ou de quelqu’un qui ne peut plus répondre ?",
           "III.3 — Le reste : distinguer la critique d’une prétention de la destruction de tout critère"
         ]
       ]
