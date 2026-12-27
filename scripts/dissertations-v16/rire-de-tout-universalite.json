@@ -24,7 +24,7 @@
     "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
     "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
     "type_LA": "portée insuffisante",
-    "LA": "Que toute chose puisse devenir risible ne signifie pas que tout doive être constamment tourné en dérision : Gorgias voulait « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (cité par Aristote, Rhétorique, III, 18). Le rire est une arme qu’on pointe vers une cible ; croire qu’il atteint tout est une vue de l’esprit. Le prince Hal remarque que si toute l’année était fête, s’amuser deviendrait aussi fastidieux que travailler (Shakespeare, Henri IV, I, 2 ; traduction personnelle). Cioran décrit l’« enfoncement dans une répétition sans issue » : lorsque rien n’interrompt le retour du même, l’attente s’éteint. La dérision permanente détruit ainsi le contraste dont elle tire son effet : rire de tout menace d’abord le rire lui-même.",
+    "LA": "Que toute chose puisse devenir risible ne signifie pas que tout doive être constamment tourné en dérision. Gorgias fait du rire et du sérieux deux armes réciproques : « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (cité par Aristote, Rhétorique, III, 18). Le rire n’a donc de force qu’en rencontrant ce qu’il contredit. Cioran décrit l’« enfoncement dans une répétition sans issue » : lorsque tout devient dérisoire et que rien ne fait plus contraste, l’attente s’éteint. La dérision permanente détruit ainsi le contraste dont elle tire son effet : rire de tout menace d’abord le rire lui-même.",
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
     "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
@@ -48,11 +48,11 @@
     "contrainte_scene": "montrer un rire qui tire la conséquence d’un récit sacré, que rien n’a arrêté, tout en se rangeant parmi les fautifs.",
     "III": {
       "operation": "Distinguer ce que le rire défait (attente, prétention, illusion) de ce qu’il ne doit pas réduire (personne, valeur), puis reconnaître le cas-limite d’un rire qui détruit sans donner les raisons de sa destruction ; le plaisir qu’il procure n’est que l’indice d’une approbation, non l’approbation tragique elle-même.",
-      "III1": "Freud et Nietzsche montrent que le rire peut modifier le rapport du sujet au malheur et à l’esprit de pesanteur, sans placer le rieur hors de la condition humaine.",
-      "III2": "Deleuze ne dit pas que toute répétition douloureuse est tragique : au théâtre, le personnage répète parce qu'un savoir agit en lui sans être reconnu ; comique et tragique se distinguent selon que ce savoir relève du sens commun ou d'un savoir terrible et énigmatique. Dans Le Neveu de Wittgenstein, l'application est analogique : le voisin répète son geste, le narrateur répète ses remontrances. Le comique vient du redoublement et du retournement contre celui qui prétend interrompre la répétition. La maladie et la mort de Paul sont le contexte douloureux, non une preuve de répétition tragique au sens technique de Deleuze.",
-      "III3": "Distinguer le tragique deleuzien — joie affirmative du multiple, rire qui transmue la souffrance sans la nier — de l’approbation tragique chez Rosset — assentiment au réel jusque dans son hasard. Les deux notions ne sont pas synonymes : chez Deleuze, le rire est une puissance affirmative ; chez Rosset, l’approbation porte sur le réel et ne se prouve pas par le seul plaisir du rire.",
+      "III1": "Freud montre que l’humour peut déplacer le rapport à la mort sans la nier ; Shaw rappelle que le comique ne supprime pas le sérieux.",
+      "III2": "Deleuze distingue le comique et le tragique de répétition par deux éléments : la nature du savoir caché (sens commun ou savoir terrible et énigmatique) et la manière dont le personnage en est exclu. Bernhard donne une scène sonore où le voisin répète le geste et le narrateur les consignes.",
+      "III3": "Baudelaire dévoile la supériorité imaginaire du rieur ; Rosset fait tomber la prétention du discours à se tenir hors du corps et de l’accident. Distinguer destruction d’une personne, critique d’une posture et dévoilement de la contingence.",
       "tests": "Cas de Thalès ; cas de Cioran ; cas de Konrad et des moufles ; cas limite : Cioran face à Zarathoustra.",
-      "III3_operation": "distinction conceptuelle : Deleuze analyse le rire comme puissance affirmative du multiple et transmutation de la souffrance ; Rosset interroge l’approbation du réel jusque dans son hasard. Ne pas déduire l’approbation du seul plaisir de rire."
+      "III3_operation": "Baudelaire dévoile la supériorité imaginaire du rieur ; Rosset fait tomber la prétention du discours à se tenir hors du corps et de l’accident. Le rire ne détruit pas nécessairement une personne : il peut viser une posture ou déjouer la prétention à l’immunité."
     },
     "candidats_III": [
       {
@@ -100,16 +100,6 @@
       "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque",
       "regime": "citation littérale",
       "fonction": "II.1 : la règle qui épargne ce qui blesse."
-    },
-    {
-      "texte": "Ce n’est pas la colère, c’est le rire qui tue",
-      "auteur": "Friedrich Nietzsche",
-      "oeuvre": "Ainsi parlait Zarathoustra",
-      "lieu": "Partie I, « De la lecture et de l’écriture » (formule rappelée dans la partie IV, « La fête de l’âne »)",
-      "edition": "Nietzsche, Ainsi parlait Zarathoustra, trad. Henri Albert, édition numérique Bibebook.",
-      "verification": "Texte relevé dans l’exemplaire de la bibliothèque (trad. Henri Albert), Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture » : « Ce n’est pas la colère, c’est le rire qui tue. Allons, sus à l’esprit de Pesanteur ! ». Le complément est dans le passage : l’esprit de Pesanteur, « grave, méticuleux, profond, solennel ». La copie explicite que « tuer » vise une posture, non une personne.",
-      "regime": "citation directe brève (trad. Henri Albert)",
-      "fonction": "III.1 : montrer que le rire peut abattre l’esprit de pesanteur sans passer par la colère."
     },
     {
       "texte": "famillionnaire",
@@ -182,37 +172,17 @@
       "fonction": "II.1 : montrer que le rire aux dépens d’autrui peut procurer au rieur un sentiment de supériorité."
     },
     {
-      "texte": "Quelqu’un est presque toujours la victime d’une plaisanterie",
-      "auteur": "William Hazlitt",
-      "oeuvre": "Lectures on the English Comic Writers",
-      "lieu": "Lecture I, « Introductory—On Wit and Humour » (1819)",
-      "edition": "William Hazlitt, Lectures on the English Comic Writers, lecture I ; formulation reproduite dans The Oxford Book of Aphorisms, choisi par John Gross, Oxford University Press, 2003, p. 278. Texte intégral vérifié dans The Collected Works of William Hazlitt, vol. VIII, Project Gutenberg.",
-      "verification": "Formulation exacte reproduite dans l’anthologie de John Gross, p. 278, et retrouvée dans le texte intégral de la conférence I. La phrase suivante dans l’original est « What is sport to one, is death to another » ; cette seconde phrase n’est pas celle retenue par l’anthologie.",
-      "regime": "traduction personnelle de l’aphorisme retenu par John Gross",
-      "fonction": "II.1 : montrer que la plaisanterie distribue inégalement le plaisir et la souffrance."
-    },
-    {
-      "texte": "si toute l’année était fête, s’amuser deviendrait aussi fastidieux que travailler",
-      "auteur": "William Shakespeare",
-      "oeuvre": "Henry IV, Part I",
-      "lieu": "Acte I, scène 2",
-      "edition": "Traduction personnelle du passage anglais « If all the year were playing holidays, to sport would be as tedious as to work ».",
-      "verification": "Passage anglais repéré dans l’édition de la pièce ; traduction personnelle.",
-      "regime": "traduction personnelle",
-      "fonction": "I.3 : établir que la dérision permanente abolirait le contraste qui rend le rire possible."
-    },
-    {
       "auteur": "Thomas Bernhard",
       "oeuvre": "Le Neveu de Wittgenstein",
       "lieu": "Scène du voisin de lit et de la bouteille urinaire, p. 23 de l’édition Suhrkamp citée par Olivia Vrabl ; analyse et citation allemande contrôlées dans sa thèse, chapitre 5.2.5, pp. 111-112.",
       "edition": "Thomas Bernhard, Wittgensteins Neffe. Eine Freundschaft, Suhrkamp, 1982 ; étude de contrôle : Olivia Vrabl, Klangliche Konstituierung des Räumlichen, thèse, Université de Vienne, 2013.",
       "regime": "fragment allemand bref et traduction française personnelle ; récit en paraphrase",
-      "verification": "Fragment « stieß er meistens mit der Urinflasche an mein Eisennachtkästchen » relevé dans l'étude d'Olivia Vrabl, qui renvoie explicitement à Wittgensteins Neffe, p. 23. Traduction personnelle : « il heurtait le plus souvent ma petite table de nuit en fer avec la bouteille urinaire ». La page de la traduction française n'est pas affirmée.",
-      "fonction": "III.2 : faire entendre le bruit matériel et la reprise du sermon ; l'irritation se transforme en ressort comique par disproportion et auto-entretien, mais demeure dans un récit sur l'amitié, la maladie et la mort.",
-      "texte": "stieß er meistens mit der Urinflasche an mein Eisennachtkästchen"
+      "verification": "Fragment de 18 mots relevé dans l'étude d'Olivia Vrabl, chapitre 5.2.5, pp. 111-112, qui renvoie explicitement à Wittgensteins Neffe, p. 23. La transcription allemande est donc contrôlée par une source secondaire ; l'exemplaire primaire Suhrkamp 1982 n'a pas été collationné directement. Traduction personnelle : « au contraire, il heurtait le plus souvent la table de nuit en fer avec la bouteille urinaire, non pas une seule fois, mais plusieurs fois ».",
+      "fonction": "III.2 : faire entendre le bruit répétitif ; la répétition de l'usage de la bouteille et de la remontrance du narrateur forme une boucle comique, sans que la maladie soit effacée.",
+      "texte": "im Gegenteil, stieß er meistens mit der Urinflasche an mein Eisennachtkästchen und nicht nur einmal, sondern mehrere Male"
     },
     {
-      "texte": "Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais !",
+      "texte": "Le rire vient de l’idée de sa propre supériorité",
       "auteur": "Charles Baudelaire",
       "oeuvre": "De l’essence du rire",
       "lieu": "Section III",
@@ -260,6 +230,16 @@
       "verification": "Anglais relevé : « Life does not cease to be funny when people die any more than it ceases to be serious when people laugh. ». Attribution et date telles que données par Gross ; texte original non consulté.",
       "regime": "traduction personnelle d’une citation de seconde main",
       "fonction": "III.1 : le rire ne supprime pas la gravité ; il coexiste avec elle."
+    },
+    {
+      "auteur": "Gilles Deleuze",
+      "oeuvre": "Différence et répétition",
+      "lieu": "Chapitre II, « La répétition pour elle-même », passage sur le tragique et le comique de répétition",
+      "texte": "Il y a un tragique et un comique de répétition",
+      "edition": "Gilles Deleuze, Différence et répétition, Presses Universitaires de France, coll. « Épiméthée », 2015.",
+      "verification": "Passage contrôlé dans l’édition PDF fournie, chapitre II. Deleuze distingue la répétition comique, où le savoir caché relève du sens commun, et la répétition tragique, où il s’agit d’un savoir terrible et énigmatique.",
+      "regime": "citation littérale brève",
+      "fonction": "III.2 : distinguer la répétition comique et tragique par deux éléments : la nature du savoir caché (sens commun ou savoir terrible et énigmatique) et la manière dont le personnage en est exclu."
     }
   ],
   "copy": [
@@ -296,7 +276,7 @@
           "I.2 — Éprouver la prétention de maîtrise par le détail incongru"
         ],
         [
-          "Que toute chose puisse devenir risible ne signifie pas que tout doive être constamment tourné en dérision : Gorgias voulait « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (cité par Aristote, Rhétorique, III, 18). Le rire est une arme qu’on pointe vers une cible ; croire qu’il atteint tout est une vue de l’esprit. Le prince Hal remarque que si toute l’année était fête, s’amuser deviendrait aussi fastidieux que travailler (Shakespeare, Henri IV, I, 2 ; traduction personnelle). Cioran décrit l’« enfoncement dans une répétition sans issue » : lorsque rien n’interrompt le retour du même, l’attente s’éteint. La dérision permanente détruit ainsi le contraste dont elle tire son effet : rire de tout menace d’abord le rire lui-même.",
+          "Que toute chose puisse devenir risible ne signifie pas que tout doive être constamment tourné en dérision. Gorgias fait du rire et du sérieux deux armes réciproques : « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (cité par Aristote, Rhétorique, III, 18). Le rire n’a donc de force qu’en rencontrant ce qu’il contredit. Cioran décrit l’« enfoncement dans une répétition sans issue » : lorsque tout devient dérisoire et que rien ne fait plus contraste, l’attente s’éteint. La dérision permanente détruit ainsi le contraste dont elle tire son effet : rire de tout menace d’abord le rire lui-même.",
           "I.3 — Généraliser la dérision pour montrer qu’elle détruit son contraste"
         ],
         [
@@ -309,7 +289,7 @@
       "II. TOUT TOURNER EN DÉRISION RISQUE DE DÉTRUIRE CE QUI FAIT RIRE",
       [
         [
-          "Le rire n’est pas toujours sans victime. Hobbes explique qu’on rit volontiers d’un défaut chez autrui parce que la comparaison procure une soudaine satisfaction de soi (Léviathan, I, VI). Hazlitt résume cette dissymétrie : « Quelqu’un est presque toujours la victime d’une plaisanterie » (Lectures on the English Comic Writers, I, « On Wit and Humour », 1819 ; traduction personnelle). Le rire peut ainsi grandir le spectateur aux dépens de celui qui subit la plaisanterie.",
+          "Le rire n’est pas toujours sans victime. Hobbes explique qu’on rit volontiers d’un défaut chez autrui parce que la comparaison procure une soudaine satisfaction de soi (Léviathan, I, VI). Le plaisir du rieur est alors asymétrique : l’un se grandit parce que l’autre est rabaissé. Le rire peut ainsi faire de celui qui subit la plaisanterie le prix du sentiment de supériorité.",
           "II.1 — Identifier l’asymétrie du rire de supériorité et sa victime"
         ],
         [
@@ -330,15 +310,15 @@
       "III. RIRE DE TOUT SANS TOUT ABOLIR",
       [
         [
-          "Le rieur ne se tient pas hors de la condition qu’il juge : Freud rapporte le mot d’un condamné conduit au gibet un lundi, « La semaine commence bien ! » (L’Humour, 1927 ; traduction personnelle). L’homme ne nie pas sa mort ; il déplace son rapport à elle, et l’humour desserre ainsi l’emprise du malheur. Shaw refuse d’y voir une perte de gravité : « La vie ne cesse pas d’être drôle quand on meurt, pas plus qu’elle ne cesse d’être sérieuse quand on rit » (The Doctor’s Dilemma, 1911 ; traduction personnelle). Le rire coexiste avec le sérieux au lieu de l’abolir. Nietzsche dit ce que le rire abat : « Ce n’est pas la colère, c’est le rire qui tue » ; ce qui meurt est « l’esprit de Pesanteur », la manière grave, méticuleuse et solennelle de tenir les choses, non une personne (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Le rire fait tomber une posture ; il n’a pas à écraser quelqu’un.",
+          "Le rieur ne se tient pas hors de la condition qu’il juge : Freud rapporte le mot d’un condamné conduit au gibet un lundi, « La semaine commence bien ! » (L’Humour, 1927 ; traduction personnelle). L’homme ne nie pas sa mort ; il déplace son rapport à elle, et l’humour desserre ainsi l’emprise du malheur. Shaw refuse d’y voir une perte de gravité : « La vie ne cesse pas d’être drôle quand on meurt, pas plus qu’elle ne cesse d’être sérieuse quand on rit » (The Doctor’s Dilemma, 1911 ; traduction personnelle). Le rire coexiste avec le sérieux au lieu de l’abolir. Le sujet peut ainsi rire au bord de la mort sans faire de la mort un objet léger ni se croire à l’abri.",
           "III.1 — Déplacer le rapport au malheur sans s’excepter de la condition humaine"
         ],
         [
-          "Dans Le Neveu de Wittgenstein (1982), le narrateur est hospitalisé ; son ami Paul se trouve dans l’établissement psychiatrique voisin. Une nuit, son voisin de lit heurte sa table avec la bouteille urinaire. Bernhard écrit : « stieß er meistens mit der Urinflasche an mein Eisennachtkästchen » (« il heurtait le plus souvent ma table de nuit en fer avec la bouteille urinaire », ma traduction, p. 23 de l’édition allemande citée par Olivia Vrabl). Le narrateur lui explique comment éviter le bruit ; le voisin recommence, et le narrateur recommence ses remontrances. Son sermon se répète exactement comme le geste qu’il condamne : le juge devient prisonnier de la répétition qu’il reproche. La maladie de Paul rend la scène douloureuse ; elle n’en retire pas le comique, et le ridicule revient vers celui qui juge.",
+          "Deleuze formule le point de départ : « Il y a un tragique et un comique de répétition ». Au théâtre, le héros répète parce qu’un savoir essentiel agit en lui sans être reconnu : « il ne sait pas qu’il sait ». Le comique et le tragique se distinguent par deux éléments : la nature du savoir caché — donnée immédiate du sens commun dans le premier cas, savoir terrible et énigmatique dans le second — et la manière dont le personnage en est exclu (Différence et répétition, chap. II). Bernhard donne à cette différence une scène sonore : le voisin de lit « im Gegenteil, stieß er meistens mit der Urinflasche an mein Eisennachtkästchen und nicht nur einmal, sondern mehrere Male » — heurtait le plus souvent la table de nuit en fer avec la bouteille urinaire, non pas une seule fois, mais plusieurs fois (Wittgensteins Neffe, p. 23 ; fragment cité par Olivia Vrabl, thèse, 2013). Le narrateur répète ses consignes ; le voisin, le bruit. Le rire naît de l’échec obstiné d’un geste banal, non de l’effacement de la maladie qui entoure la scène.",
           "III.2 — Faire de la répétition un ressort qui retourne le ridicule contre le narrateur"
         ],
         [
-          "Reste à distinguer ce que le rire détruit. Chez Nietzsche, une posture, non une personne. Baudelaire décrit le danger inverse : « Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais ! » (De l’essence du rire, III). L’autre devient une marche pour s’élever, et le rire cesse de partager une expérience pour désigner quelqu’un. Rosset décrit un cas limite : on rit de l’orateur qui éternue au moment le plus pathétique de son discours, parce que l’éternuement fait tomber d’un coup la solennité qui prétendait l’immuniser contre le corps et l’accident (Logique du pire, p. 179). Ce rire ne vise personne, mais il ne laisse rien debout. Le critère reste donc simple : rit-on d’une prétention que chacun peut reconnaître, rieur compris, ou de quelqu’un qui ne peut plus répondre ?",
+          "Reste à distinguer ce que le rire détruit. Baudelaire formule le danger d’un rire de supériorité : « Le rire vient de l’idée de sa propre supériorité » (De l’essence du rire, III). Le rieur se croit au-dessus de celui qui chute et transforme l’autre en marche. Rosset décrit un autre cas limite : l’éternuement d’un orateur fait tomber la solennité qui prétendait l’immuniser contre le corps et l’accident (Logique du pire, p. 179). Il ne vise plus personne, mais déjoue la prétention du discours à se tenir hors de la contingence. Le critère reste donc simple : rit-on d’une prétention que chacun peut reconnaître, rieur compris, ou de quelqu’un qui ne peut plus répondre ?",
           "III.3 — Le reste : distinguer la destruction justifiée de la destruction sans raison"
         ]
       ]
