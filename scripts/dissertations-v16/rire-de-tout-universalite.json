@@ -44,13 +44,13 @@
     "probleme_directeur": "Le rire suppose la gravité même qu’il défait. À n’en rien épargner, il l’abolit et s’éteint ; à en respecter une part, il perd son objet.",
     "problematique": "Le rire peut-il s’en prendre à tout, au risque d’abolir la gravité dont il vit, ou doit-il en respecter une part, au risque de n’être plus un rire ?",
     "forme_problematique": "Une seule question à deux branches, chacune avec son impasse (loi du chiasme) : d1 = ne rien respecter, soutient le oui et détruit d2 ; d2 = supposer une gravité, soutient le non et détruit d1.",
-    "critere": "La gravité n’a pas besoin de s’exhiber : le rire juste ôte la solennité qui s’étale sans ôter la gravité, et le rieur ne se la réserve pas.",
+    "critere": "Le rire n’abat que ce qui ne tenait que par l’attente (la solennité affichée) ; ce qui tient sans qu’on l’attende reste debout, comme la mort chez Brenan ; et le rieur ne se réserve pas la gravité.",
     "contrainte_scene": "faire sortir les deux impasses des mots de la phrase : si l’on rit de tout, il n’y a plus de longs visages à défaire et l’hilarité n’est plus qu’un bruit ; si l’on garde partout les longs visages, plus rien n’éclate.",
     "III": {
       "operation": "Défaire le présupposé commun aux deux impasses (rire d’une chose = cesser de la tenir pour grave) en distinguant la gravité, qui demeure, et la solennité, que le rire abat.",
       "III1": "Freud, Shaw, Nietzsche : le rire et la gravité portent sur la même chose au même instant ; seule meurt la solennité.",
       "III2": "Paul rit de sa place d’interné sans que l’internement cesse d’être grave ; ce qui tombe, ce sont les places assignées, la sienne comprise.",
-      "III3": "Critère : la solennité croît quand la chose pèse moins (Huxley) ; le rire n’ôte que ce qui s’étale. Reste : le rire décrit par Rosset, derrière lequel rien de grave ne demeure.",
+      "III3": "Critère : les longs visages tombent, la mort reste (Brenan) ; le rire n’abat que ce qui ne tenait que par l’attente. Reste : le rire décrit par Rosset, derrière lequel rien de grave ne demeure.",
       "tests": "Condamné de Freud ; Paul au Wilhelminenberg ; cas limite : l’orateur qui éternue.",
       "III3_operation": "Critère, puis cas limite qui lui échappe."
     },
@@ -252,16 +252,6 @@
       "fonction": "II.3 : la foi, ce qui est grave, se dit prête à passer pour sotte."
     },
     {
-      "texte": "La dignité officielle tend à croître en raison inverse de l’importance du pays où la charge est exercée.",
-      "auteur": "Aldous Huxley",
-      "oeuvre": "Beyond the Mexique Bay, 1934",
-      "lieu": "Aphorisme cité dans The Oxford Book of Aphorisms",
-      "edition": "John Gross (éd.), The Oxford Book of Aphorisms, Oxford University Press ; exemplaire numérique fourni par l’utilisateur.",
-      "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « Official dignity tends to increase in inverse ratio to the importance of the country in which the office is held. ». Traduction personnelle. Source secondaire (anthologie) : à recouper avec l’œuvre.",
-      "regime": "aphorisme complet, traduction personnelle d’après l’anglais",
-      "fonction": "III.3 : la solennité croît à mesure que la chose pèse moins."
-    },
-    {
       "texte": "Le jeu qu’on appelle les affaires regarde avec une austère défaveur les affaires qu’on appelle le jeu.",
       "auteur": "Ambrose Bierce",
       "oeuvre": "The Devil’s Dictionary, 1906",
@@ -356,7 +346,7 @@
           "III.2 — Rire de sa propre place : le fou rire de Paul"
         ],
         [
-          "Il arrive que la solennité n’ait pour poids que son étalage. Huxley : « La dignité officielle tend à croître en raison inverse de l’importance du pays où la charge est exercée. » (Beyond the Mexique Bay, 1934 ; traduction personnelle). D’où un critère : la gravité n’a pas besoin de s’exhiber, et le rire juste n’ôte que ce qui s’étale. Mais Rosset retourne un exemple de Bergson, l’orateur qui éternue au moment le plus pathétique de son discours : le « mécanique » est du côté du sermon, le « vivant » du côté de l’éternuement, qui fait tomber d’un coup la solennité qui prétendait l’immuniser contre le corps et l’accident (Logique du pire, p. 179). Ce rire ne vise personne, et derrière la solennité tombée il ne montre rien de grave : le critère n’en dit rien.",
+          "Chez Brenan, les longs visages tombent, la mort reste, et c’est elle qui fait rire. D’où un critère : le rire n’abat que ce qui ne tenait que par l’attente ; ce qui tient sans qu’on l’attende reste debout. Mais Rosset retourne un exemple de Bergson, l’orateur qui éternue au moment le plus pathétique de son discours : le « mécanique » est du côté du sermon, le « vivant » du côté de l’éternuement, qui fait tomber d’un coup la solennité qui prétendait l’immuniser contre le corps et l’accident (Logique du pire, p. 179). Ce rire ne vise personne, et derrière la solennité tombée il ne montre rien de grave : le critère n’en dit rien.",
           "III.3 — Dégager le critère, puis le reste : un rire derrière lequel rien de grave ne demeure"
         ]
       ]
