@@ -28,15 +28,15 @@
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Si le rire vit de la gravité qu’il défait, ne doit-il pas en respecter une part ?",
     "B": "Le rire doit respecter une part de ce qui est grave : il prend à sa victime sa gravité.",
-    "FB": "II.1 fonde l’exception (Hobbes, Hazlitt : le rieur prend à sa victime sa gravité). II.2 l’érige en règle (Aristote et les législateurs, Spinoza et le rire sans haine). II.3 l’éprouve sur Thalès : ce qu’elle protège est ce dont on rit ; la règle supprime le rire au lieu de le régler.",
+    "FB": "II.1 fonde l’exception (Hobbes : le rieur prend à sa victime sa gravité). II.2 l’érige en règle (Aristote et les législateurs, Spinoza et le rire sans haine). II.3 l’éprouve sur la foi (Chesterton) : ce qu’elle protège est ce dont on rit ; la règle supprime le rire au lieu de le régler.",
     "XB": "Respecter ce qui est grave, c’est le soustraire au rire.",
     "YB": "Que le rire conserve alors un objet.",
-    "ZB": "La règle protège précisément ce dont on rit : la sagesse de Thalès.",
+    "ZB": "La règle protège précisément ce dont on rit : la foi, qui se dit prête à passer pour sotte.",
     "type_LB": "portée insuffisante",
-    "LB": "Appliquons cette règle à Thalès, tombé dans un puits en regardant les astres (Platon, Théétète, 174a-b). Tout commandait de l’épargner : un sage, un accident, le désir de connaître. La servante rit pourtant, et c’est de sa sagesse qu’elle rit : un passant qui tombe n’aurait fait que tomber. Aristote peut opposer l’enjoué, qui plaisante sans faire de peine, au bouffon qui traque le ridicule « de toutes les manières » (Éthique à Nicomaque, IV, 8) : le plus délicat des deux doit encore toucher à quelque chose qui compte. À mettre à l’abri tout ce qui est grave, on ne règle pas le rire, on le supprime.",
-    "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
+    "LB": "Appliquons cette règle à la foi, ce qu’il y a de plus grave pour qui croit. Chesterton : « Un homme qui a la foi doit être prêt non seulement à être martyr, mais à être sot. » (Heretics, 1905 ; traduction personnelle). La règle voudrait épargner la foi ; mais la foi range elle-même le sot parmi ses épreuves : ce qu’elle protège est ce dont elle accepte d’être raillée. Aristote peut opposer l’enjoué, qui plaisante sans faire de peine, au bouffon qui traque le ridicule « de toutes les manières » (Éthique à Nicomaque, IV, 8) : le plus délicat des deux doit encore toucher à quelque chose qui compte. À mettre à l’abri tout ce qui est grave, on ne règle pas le rire, on le supprime.",
+    "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : la foi et le martyr sot (Chesterton). Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T2": "Si le rire s’éteint à tout abolir comme à tout respecter, rire d’une chose, est-ce vraiment cesser de la tenir pour grave ?",
-    "epreuves": "1. Contre-exemple : le bouffon qui rit de tout et finit par ne plus surprendre. 2. Meilleur cas : Thalès et la servante. 3. Cas d’autodérision : Paul, les deux fracs blancs et le fou rire (Le Neveu de Wittgenstein). 4. Cas limite : le rire qui dissout tout ordre chez Rosset, qui détruit sans justification ni perspective compensatrice.",
+    "epreuves": "1. Contre-exemple : le bouffon qui rit de tout et finit par ne plus surprendre. 2. Meilleur cas : la foi qui doit accepter d’être sotte (Chesterton). 3. Cas d’autodérision : Paul, les deux fracs blancs et le fou rire (Le Neveu de Wittgenstein). 4. Cas limite : le rire qui dissout tout ordre chez Rosset, qui détruit sans justification ni perspective compensatrice.",
     "soupcon_aporie": "Deux impasses issues d’une seule contradiction : la gravité est ce que le rire suppose et ce qu’il défait. Présupposé commun : rire d’une chose, c’est cesser de la tenir pour grave. La III le défait (même chose, même temps, sous deux rapports : gravité, solennité).",
     "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
     "dictionnaire": "non consulté.",
@@ -44,13 +44,13 @@
     "probleme_directeur": "Le rire suppose la gravité même qu’il défait. À n’en rien épargner, il l’abolit et s’éteint ; à en respecter une part, il perd son objet.",
     "problematique": "Le rire peut-il s’en prendre à tout, au risque d’abolir la gravité dont il vit, ou doit-il en respecter une part, au risque de n’être plus un rire ?",
     "forme_problematique": "Une seule question à deux branches, chacune avec son impasse (loi du chiasme) : d1 = ne rien respecter, soutient le oui et détruit d2 ; d2 = supposer une gravité, soutient le non et détruit d1.",
-    "critere": "Celui dont on rit peut-il rire avec nous ? Le rire juste ôte la solennité sans ôter la gravité, et le rieur ne se la réserve pas.",
-    "contrainte_scene": "faire sortir les deux impasses des mots « enfin » et « s’affola » : prise pour vraie, la phrase ne fait plus rire ; privée d’« enfin », elle n’a plus d’objet.",
+    "critere": "La gravité n’a pas besoin de s’exhiber : le rire juste ôte la solennité qui s’étale sans ôter la gravité, et le rieur ne se la réserve pas.",
+    "contrainte_scene": "faire sortir les deux impasses des mots de la phrase : si l’on rit de tout, il n’y a plus de longs visages à défaire et l’hilarité n’est plus qu’un bruit ; si l’on garde partout les longs visages, plus rien n’éclate.",
     "III": {
       "operation": "Défaire le présupposé commun aux deux impasses (rire d’une chose = cesser de la tenir pour grave) en distinguant la gravité, qui demeure, et la solennité, que le rire abat.",
       "III1": "Freud, Shaw, Nietzsche : le rire et la gravité portent sur la même chose au même instant ; seule meurt la solennité.",
       "III2": "Paul rit de sa place d’interné sans que l’internement cesse d’être grave ; ce qui tombe, ce sont les places assignées, la sienne comprise.",
-      "III3": "Critère : celui dont on rit peut-il rire avec nous (Baudelaire) ? Reste : le rire décrit par Rosset, derrière lequel rien de grave ne demeure.",
+      "III3": "Critère : la solennité croît quand la chose pèse moins (Huxley) ; le rire n’ôte que ce qui s’étale. Reste : le rire décrit par Rosset, derrière lequel rien de grave ne demeure.",
       "tests": "Condamné de Freud ; Paul au Wilhelminenberg ; cas limite : l’orateur qui éternue.",
       "III3_operation": "Critère, puis cas limite qui lui échappe."
     },
@@ -78,7 +78,7 @@
       }
     ],
     "generateur": "figure : le critère ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B1 ; annonce N1.",
-    "scene": "Cioran, La Chute dans le temps (1964), « L’Arbre de vie » : « Dès qu’Adam goûta au fruit incriminé, Dieu, comprenant enfin à qui il avait affaire, s’affola ». Mots analysés : enfin, s’affola.",
+    "scene": "Brenan, Thoughts in a Dry Season (1978) : « Aux enterrements de nos proches, nous faisons de notre mieux pour avoir de longs visages, mais au déjeuner qui suit, notre hilarité éclate. Car c’est lui qui est mort, et non nous. » (traduction personnelle d’après l’anglais). Mots analysés : de notre mieux, au déjeuner qui suit, éclate, lui qui est mort et non nous.",
     "statut": {
       "problematique": "troisième copie retravaillée le 24 décembre 2026",
       "copie": "copie complète intégrée au générateur V16 ; publication à confirmer par le déploiement Netlify"
@@ -91,16 +91,6 @@
     }
   },
   "citations": [
-    {
-      "texte": "Dès qu’Adam goûta au fruit incriminé, Dieu, comprenant enfin à qui il avait affaire, s’affola",
-      "auteur": "Emil Cioran",
-      "oeuvre": "La Chute dans le temps",
-      "lieu": "« L’Arbre de vie »",
-      "edition": "Cioran, La Chute dans le temps, Gallimard, 1964 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
-      "verification": "texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque (relevé du 22 décembre 2026)",
-      "regime": "citation littérale",
-      "fonction": "Introduction : porter dans ses mots les deux difficultés (rien n’est à l’abri ; tout atteindre épuise le rire)."
-    },
     {
       "texte": "la raillerie en effet constitue une sorte d’insulte",
       "auteur": "Aristote",
@@ -192,16 +182,6 @@
       "fonction": "II.1 : montrer que le rire aux dépens d’autrui peut procurer au rieur un sentiment de supériorité."
     },
     {
-      "texte": "Quelqu’un est généralement sûr d’être la victime d’une plaisanterie",
-      "auteur": "William Hazlitt",
-      "oeuvre": "Lectures on the English Comic Writers",
-      "lieu": "Lecture I, « Introductory—On Wit and Humour » (1819)",
-      "edition": "William Hazlitt, Lectures on the English Comic Writers, lecture I ; formulation reproduite dans The Oxford Book of Aphorisms, choisi par John Gross, Oxford University Press, 2003, p. 278. Texte intégral vérifié dans The Collected Works of William Hazlitt, vol. VIII, Project Gutenberg.",
-      "verification": "Formulation exacte reproduite dans l’anthologie de John Gross, p. 278, et retrouvée dans le texte intégral de la conférence I. La phrase suivante dans l’original est « What is sport to one, is death to another » ; cette seconde phrase n’est pas celle retenue par l’anthologie.",
-      "regime": "traduction personnelle de l’aphorisme retenu par John Gross",
-      "fonction": "II.1 : montrer que la plaisanterie distribue inégalement le plaisir et la souffrance."
-    },
-    {
       "texte": "si toute l’année était fête, s’amuser deviendrait aussi fastidieux que travailler",
       "auteur": "William Shakespeare",
       "oeuvre": "Henry IV, Part I",
@@ -210,16 +190,6 @@
       "verification": "Passage anglais repéré dans l’édition de la pièce ; traduction personnelle.",
       "regime": "traduction personnelle",
       "fonction": "I.3 : établir que la dérision permanente abolirait le contraste qui rend le rire possible."
-    },
-    {
-      "texte": "Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais !",
-      "auteur": "Charles Baudelaire",
-      "oeuvre": "De l’essence du rire",
-      "lieu": "Section III",
-      "edition": "Baudelaire, Curiosités esthétiques, texte relevé sur Wikisource ; à confirmer sur l’édition papier.",
-      "verification": "Passage relevé dans le texte intégral numérisé (Wikisource) ; référence papier à harmoniser.",
-      "regime": "citation directe brève",
-      "fonction": "III.3 : le rire peut venir d’un désir de supériorité ; l’autre devient une marche."
     },
     {
       "texte": "de toutes les manières",
@@ -278,18 +248,38 @@
       "edition": "Thomas Bernhard, Le Neveu de Wittgenstein, Gallimard, édition numérique de 2015 (traduction publiée).",
       "regime": "citation littérale française brève",
       "verification": "Passage retrouvé mot pour mot dans l’exemplaire numérique fourni par l’utilisateur (Gallimard, 2015, texte français) ; l’édition numérique ne donne pas de pagination.",
-      "fonction": "III.2 : Paul juge la folie de sa commande sans s’y reconnaître.",
-      "texte": "Je ne suis quand même pas fou au point de me faire faire deux fracs blancs"
-    },
-    {
-      "auteur": "Thomas Bernhard",
-      "oeuvre": "Le Neveu de Wittgenstein",
-      "lieu": "Anecdote de Knize et retrouvailles au Wilhelminenberg ; sans pagination (édition numérique)",
-      "edition": "Thomas Bernhard, Le Neveu de Wittgenstein, Gallimard, édition numérique de 2015 (traduction publiée).",
-      "regime": "citation littérale française brève",
-      "verification": "Passage retrouvé mot pour mot dans l’exemplaire numérique fourni par l’utilisateur (Gallimard, 2015, texte français) ; l’édition numérique ne donne pas de pagination.",
       "fonction": "III.2 : Paul rit de sa propre place, sans nier la maladie.",
       "texte": "il a été pris d’un fou rire, parce que, tout à coup, il lui semblait trop drôle d’être en même temps que moi au Wilhelminenberg, toi, là où est ta place, a-t-il dit, et moi, où est la mienne"
+    },
+    {
+      "texte": "Aux enterrements de nos proches, nous faisons de notre mieux pour avoir de longs visages, mais au déjeuner qui suit, notre hilarité éclate. Car c’est lui qui est mort, et non nous.",
+      "auteur": "Gerald Brenan",
+      "oeuvre": "Thoughts in a Dry Season, 1978",
+      "lieu": "Aphorisme cité dans The Oxford Book of Aphorisms",
+      "edition": "John Gross (éd.), The Oxford Book of Aphorisms, Oxford University Press ; exemplaire numérique fourni par l’utilisateur.",
+      "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « At the funerals of our relations we do our best to put on long faces, but at the luncheon afterwards our hilarity breaks out. For it is he who has died and not ourselves. ». Traduction personnelle. Source secondaire (anthologie) : à recouper avec l’œuvre.",
+      "regime": "aphorisme complet, traduction personnelle d’après l’anglais",
+      "fonction": "Introduction : le rire éclate au déjeuner qui suit l’enterrement ; il vit des longs visages qu’il défait."
+    },
+    {
+      "texte": "Un homme qui a la foi doit être prêt non seulement à être martyr, mais à être sot.",
+      "auteur": "G. K. Chesterton",
+      "oeuvre": "Heretics, 1905",
+      "lieu": "Aphorisme cité dans The Oxford Book of Aphorisms",
+      "edition": "John Gross (éd.), The Oxford Book of Aphorisms, Oxford University Press ; exemplaire numérique fourni par l’utilisateur.",
+      "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « A man who has faith must be prepared not only to be a martyr, but to be a fool. ». Traduction personnelle. Source secondaire (anthologie) : à recouper avec l’œuvre.",
+      "regime": "aphorisme complet, traduction personnelle d’après l’anglais",
+      "fonction": "II.3 : la foi, ce qui est grave, se dit prête à passer pour sotte."
+    },
+    {
+      "texte": "La dignité officielle tend à croître en raison inverse de l’importance du pays où la charge est exercée.",
+      "auteur": "Aldous Huxley",
+      "oeuvre": "Beyond the Mexique Bay, 1934",
+      "lieu": "Aphorisme cité dans The Oxford Book of Aphorisms",
+      "edition": "John Gross (éd.), The Oxford Book of Aphorisms, Oxford University Press ; exemplaire numérique fourni par l’utilisateur.",
+      "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « Official dignity tends to increase in inverse ratio to the importance of the country in which the office is held. ». Traduction personnelle. Source secondaire (anthologie) : à recouper avec l’œuvre.",
+      "regime": "aphorisme complet, traduction personnelle d’après l’anglais",
+      "fonction": "III.3 : la solennité croît à mesure que la chose pèse moins."
     }
   ],
   "copy": [
@@ -297,19 +287,19 @@
       "INTRODUCTION",
       [
         [
-          "« Dès qu’Adam goûta au fruit incriminé, Dieu, comprenant enfin à qui il avait affaire, s’affola » (Cioran, La Chute dans le temps, « L’Arbre de vie »).",
+          "« Aux enterrements de nos proches, nous faisons de notre mieux pour avoir de longs visages, mais au déjeuner qui suit, notre hilarité éclate. Car c’est lui qui est mort, et non nous. » (Brenan, Thoughts in a Dry Season, 1978 ; traduction personnelle).",
           "Introduction · citer la scène"
         ],
         [
-          "Un Dieu qui comprend « enfin » n’a pas tout su ; un Dieu qui « s’affole » n’a pas tout pu. La phrase garde son nom et lui retire ses attributs : de là vient le rire.",
+          "« De notre mieux » : la gravité est un effort, non un état. « Au déjeuner qui suit » : le rire attendait la fin de la cérémonie, non celle de la mort. « Éclate » : il vient sans permission. « Lui qui est mort, et non nous » : la cause du rire est le soulagement devant le pire.",
           "Introduction · analyser les mots de la citation"
         ],
         [
-          "Ce rire n’épargne rien, puisqu’il va droit à l’être que sa perfection mettait hors d’atteinte ; si l’absolu n’est pas excepté, rien ne peut l’être. Mais prenons la phrase pour vraie : un Dieu faillible n’a aucune raison de ne pas s’affoler, sa panique n’est plus qu’un fait, et l’on ne rit plus. À ne rien épargner, le rire abolit la gravité qui le faisait naître.",
+          "Ce rire n’épargne rien, puisqu’il va droit à la mort d’un proche ; s’il peut atteindre cela, rien ne peut lui être soustrait. Mais si l’on rit de tout, il n’y a plus de longs visages à défaire, et l’hilarité n’est plus qu’un bruit. À ne rien épargner, le rire abolit la gravité dont il vit.",
           "Introduction · première réponse et son impasse"
         ],
         [
-          "Il faudrait donc en préserver une : tenir Dieu pour omniscient, afin que cet « enfin » surprenne. Mais que l’on mette cette omniscience à l’abri, et « enfin » disparaît, avec tout ce dont on riait. À respecter ce qu’il y a de plus grave, le rire perd son objet.",
+          "Il faudrait donc en préserver une part : rire au déjeuner, non à l’enterrement. Mais que l’on garde partout les longs visages, et plus rien n’éclate : l’hilarité est ce que la gravité retient. À respecter ce qu’il y a de plus grave, le rire perd son objet.",
           "Introduction · seconde réponse et son impasse"
         ],
         [
@@ -347,7 +337,7 @@
       "II. LE RIRE DOIT RESPECTER UNE PART DE CE QUI EST GRAVE",
       [
         [
-          "Il faudrait alors soustraire au rire ce qui compte, et d’abord les personnes. Celui qui rit d’un défaut chez autrui en tire, par comparaison, une soudaine satisfaction de soi (Hobbes, Léviathan, I, VI). Hazlitt en montre l’envers : « Quelqu’un est généralement sûr d’être la victime d’une plaisanterie » (Lectures on the English Comic Writers, I, 1819 ; traduction personnelle). Le rieur se grandit de ce qu’il rabaisse : respecter autrui, c’est lui garder la gravité que ce rire lui prend.",
+          "Il faudrait alors soustraire au rire ce qui compte, et d’abord les personnes. Celui qui rit d’un défaut chez autrui en tire, par comparaison, une soudaine satisfaction de soi (Hobbes, Léviathan, I, VI). Le rieur se grandit de ce qu’il rabaisse : respecter autrui, c’est lui garder la gravité que ce rire lui prend.",
           "II.1 — Fonder l’exception : le rire de supériorité ôte à sa victime sa gravité"
         ],
         [
@@ -355,8 +345,8 @@
           "II.2 — Ériger l’exception en règle : un rire permis, un rire défendu"
         ],
         [
-          "Appliquons cette règle à Thalès, tombé dans un puits en regardant les astres (Platon, Théétète, 174a-b). Tout commandait de l’épargner : un sage, un accident, le désir de connaître. La servante rit pourtant, et c’est de sa sagesse qu’elle rit : un passant qui tombe n’aurait fait que tomber. Aristote peut opposer l’enjoué, qui plaisante sans faire de peine, au bouffon qui traque le ridicule « de toutes les manières » (Éthique à Nicomaque, IV, 8) : le plus délicat des deux doit encore toucher à quelque chose qui compte. À mettre à l’abri tout ce qui est grave, on ne règle pas le rire, on le supprime.",
-          "II.3 — Éprouver la règle sur Thalès : ce qu’elle protège est ce dont on rit"
+          "Appliquons cette règle à la foi, ce qu’il y a de plus grave pour qui croit. Chesterton : « Un homme qui a la foi doit être prêt non seulement à être martyr, mais à être sot. » (Heretics, 1905 ; traduction personnelle). La règle voudrait épargner la foi ; mais la foi range elle-même le sot parmi ses épreuves : ce qu’elle protège est ce dont elle accepte d’être raillée. Aristote peut opposer l’enjoué, qui plaisante sans faire de peine, au bouffon qui traque le ridicule « de toutes les manières » (Éthique à Nicomaque, IV, 8) : le plus délicat des deux doit encore toucher à quelque chose qui compte. À mettre à l’abri tout ce qui est grave, on ne règle pas le rire, on le supprime.",
+          "II.3 — Éprouver la règle sur la foi : ce qu’elle protège est ce dont on rit"
         ],
         [
           "Si le rire s’éteint à tout abolir comme à tout respecter, rire d’une chose, est-ce vraiment cesser de la tenir pour grave ?",
@@ -372,11 +362,11 @@
           "III.1 — Défaire le présupposé : le rire abat la solennité, non la gravité"
         ],
         [
-          "Le Neveu de Wittgenstein en donne la scène la plus folle. Paul Wittgenstein, souvent interné, commande deux fracs blancs chez le tailleur Knize, puis lui reproche d’avoir livré ce que l’on n’aurait pas dû faire : « il était absurde de lui livrer deux fracs blancs, alors qu’il ne s’en était même pas fait faire un seul noir ». Quand les fracs sont finis, il nie les avoir commandés : « Je ne suis quand même pas fou au point de me faire faire deux fracs blancs ». Il juge la folie de la commande en témoin raisonnable. Mais ce même Paul sait rire de sa place. Quand il retrouve le narrateur à l’hôpital, « il a été pris d’un fou rire, parce que, tout à coup, il lui semblait trop drôle d’être en même temps que moi au Wilhelminenberg, toi, là où est ta place, a-t-il dit, et moi, où est la mienne ». Ce rire n’ôte rien à la gravité de l’internement ; il ôte leur solennité aux places que d’autres ont assignées, celle du rieur comprise.",
+          "Le Neveu de Wittgenstein en donne la scène la plus folle. Paul Wittgenstein, souvent interné, commande deux fracs blancs chez le tailleur Knize, puis lui reproche d’avoir livré ce que l’on n’aurait pas dû faire : « il était absurde de lui livrer deux fracs blancs, alors qu’il ne s’en était même pas fait faire un seul noir ». Il juge la folie de la commande en témoin raisonnable. Mais ce même Paul sait rire de sa place. Quand il retrouve le narrateur à l’hôpital, « il a été pris d’un fou rire, parce que, tout à coup, il lui semblait trop drôle d’être en même temps que moi au Wilhelminenberg, toi, là où est ta place, a-t-il dit, et moi, où est la mienne ». Ce rire n’ôte rien à la gravité de l’internement ; il ôte leur solennité aux places que d’autres ont assignées, celle du rieur comprise.",
           "III.2 — Rire de sa propre place : le fou rire de Paul"
         ],
         [
-          "Il arrive que le rieur garde toute la gravité pour lui : « Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais ! » (Baudelaire, De l’essence du rire, III). L’autre lui sert de marche. D’où un critère : celui dont on rit peut-il rire avec nous ? Mais Rosset retourne un exemple de Bergson, l’orateur qui éternue au moment le plus pathétique de son discours : le « mécanique » est du côté du sermon, le « vivant » du côté de l’éternuement, qui fait tomber d’un coup la solennité qui prétendait l’immuniser contre le corps et l’accident (Logique du pire, p. 179). Ce rire ne vise personne, et derrière la solennité tombée il ne montre rien de grave : le critère n’en dit rien.",
+          "Il arrive que la solennité n’ait pour poids que son étalage. Huxley : « La dignité officielle tend à croître en raison inverse de l’importance du pays où la charge est exercée. » (Beyond the Mexique Bay, 1934 ; traduction personnelle). D’où un critère : la gravité n’a pas besoin de s’exhiber, et le rire juste n’ôte que ce qui s’étale. Mais Rosset retourne un exemple de Bergson, l’orateur qui éternue au moment le plus pathétique de son discours : le « mécanique » est du côté du sermon, le « vivant » du côté de l’éternuement, qui fait tomber d’un coup la solennité qui prétendait l’immuniser contre le corps et l’accident (Logique du pire, p. 179). Ce rire ne vise personne, et derrière la solennité tombée il ne montre rien de grave : le critère n’en dit rien.",
           "III.3 — Dégager le critère, puis le reste : un rire derrière lequel rien de grave ne demeure"
         ]
       ]
@@ -389,7 +379,7 @@
           "Conclusion · répondre à la question"
         ],
         [
-          "Le Dieu de Cioran s’affole sans cesser d’être Dieu, et c’est pourquoi il fait rire ; Thalès sort du puits aussi sage ; Paul rit d’un internement qui reste un malheur. Seul se trompe le rieur qui se réserve la gravité qu’il ôte aux autres.",
+          "Le deuil de Brenan résiste à l’hilarité qui le traverse ; la foi de Chesterton accepte de passer pour sotte sans cesser d’être foi ; Paul rit d’un internement qui reste un malheur. Seul se trompe le rieur qui se réserve la gravité qu’il ôte aux autres.",
           "Conclusion · revenir à la scène et aux épreuves"
         ],
         [
