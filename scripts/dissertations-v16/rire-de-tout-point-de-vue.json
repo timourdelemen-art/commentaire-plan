@@ -77,7 +77,7 @@
       }
     ],
     "generateur": "figure : le critère ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B1 ; annonce N1.",
-    "scene": "Platon, Théétète, 174a : la plaisanterie de la servante thrace sur Thalès « continue d’être bonne, pour tous ceux qui passent leur vie dans la quête du savoir » ; Socrate s’y inclut et la juge pourtant de l’extérieur.",
+    "scene": "Cioran, Cahiers : « On ne peut s’adonner à la métaphysique et avoir très développé le sens du ridicule. » La copie s’ouvre sur la phrase, en analyse deux mots et en tire deux difficultés.",
     "statut": {
       "problematique": "seconde copie publiée le 23 décembre 2026 à la demande du propriétaire",
       "copie": "publiée ; à confirmer sur édition papier : Freud (traduction personnelle d’après l’anglais), Hobbes, Bernhard (traduction personnelle d’après l’anglais) ; gag de Keaton cité de mémoire"
@@ -233,24 +233,14 @@
       "fonction": "III.3 : la pesanteur fait chuter ce qui est vivant ; le rire la renverse."
     },
     {
-      "texte": "ignorait ce qu’il y avait devant lui, même à ses pieds",
-      "auteur": "Platon",
-      "oeuvre": "Théétète",
-      "lieu": "174a",
-      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque) ; pagination papier à confirmer",
-      "verification": "Texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque (Théétète, 174a, anecdote de Thalès et de la servante thrace).",
+      "texte": "On ne peut s’adonner à la métaphysique et avoir très développé le sens du ridicule",
+      "auteur": "Emil Cioran",
+      "oeuvre": "Cahiers",
+      "lieu": "aphorisme sur la métaphysique et le sens du ridicule",
+      "edition": "Cioran, Cahiers, Gallimard (2013), exemplaire numérique de la bibliothèque ; pagination papier à confirmer",
+      "verification": "Texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque : « On ne peut s’adonner à la métaphysique et avoir très développé le sens du ridicule. (Métaphysique et sens du ridicule sont incompatibles.) »",
       "regime": "citation littérale",
-      "fonction": "Introduction : ce que le regard d’en haut ne voit pas, c’est la place même de celui qui regarde."
-    },
-    {
-      "texte": "Et la même plaisanterie continue d’être bonne, pour tous ceux qui passent leur vie dans la quête du savoir",
-      "auteur": "Platon",
-      "oeuvre": "Théétète",
-      "lieu": "174a",
-      "edition": "Platon, Œuvres complètes, Flammarion (édition numérique de la bibliothèque) ; pagination papier à confirmer",
-      "verification": "Texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque (Théétète, 174a-b ; le repère [174b] du texte est omis).",
-      "regime": "citation littérale",
-      "fonction": "Introduction : Socrate fait de la plaisanterie contre Thalès une plaisanterie qui vaut pour lui aussi."
+      "fonction": "Introduction : le sens du ridicule et la métaphysique s’excluent, donc celui qui s’y adonne s’excepte du ridicule ou rit de tout et cesse de la pratiquer."
     }
   ],
   "copy": [
@@ -258,15 +248,15 @@
       "INTRODUCTION",
       [
         [
-          "« Et la même plaisanterie continue d’être bonne, pour tous ceux qui passent leur vie dans la quête du savoir » : Socrate approuve ainsi la servante thrace qui riait de Thalès tombé dans un puits, lui qui « ignorait ce qu’il y avait devant lui, même à ses pieds » (Platon, Théétète, 174a).",
+          "« On ne peut s’adonner à la métaphysique et avoir très développé le sens du ridicule » (Cioran, Cahiers).",
           "Introduction · citer le texte"
         ],
         [
-          "« La même » : la plaisanterie ne vise plus un homme, mais une manière de vivre, celle de Socrate aussi. « Bonne » : il la juge en connaisseur, de l’extérieur.",
-          "Introduction · analyser les mots : la même, bonne"
+          "« S’adonner » : la métaphysique est une dévotion, qui demande de tenir pour sérieux tout ce qu’on y dit. « Sens du ridicule » : il voit la posture de celui qui regarde, pas seulement celle des autres.",
+          "Introduction · analyser les mots : s’adonner, sens du ridicule"
         ],
         [
-          "Si elle vaut pour lui, on peut rire de tout, même de celui qui rit. Mais il la juge « bonne » depuis un endroit qu’elle n’atteint pas : on rit de soi sans cesser de se tenir hors du puits.",
+          "Ou bien l’on rit de tout, métaphysique comprise, et l’on ne peut plus s’y adonner ; ou bien l’on s’y adonne, et l’on s’excepte du ridicule.",
           "Introduction · faire naître les deux difficultés"
         ],
         [
