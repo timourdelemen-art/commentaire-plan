@@ -1080,157 +1080,133 @@
               "Il faut reconstruire les observations et les comparaisons par lesquelles Alain soutient la persistance d’une singularité."
             ],
             [
-              "Relevez deux signes corporels. Expliquez leur valeur en trois phrases.",
-              "Comparez les marques acquises et les traits qui restent reconnaissables.",
-              "Alain admet les traces de l’âge ou du métier ; elles ne font pas disparaître ce qui permet de reconnaître le même individu."
+              "Relevez les signes corporels et les gestes. Expliquez leur constance en trois phrases.",
+              "Comparez les marques acquises et les traits que l’auteur dit reconnaissables.",
+              "Alain admet les traces de l’âge et du métier ; il soutient que la forme et les gestes singuliers demeurent reconnaissables."
             ],
             [
-              "Expliquez en trois phrases le rôle des exemples de pouvoir et de costume.",
-              "Pourquoi choisir des personnes capables de commander ?",
-              "Le contraste renforce la thèse : le pouvoir exercé sur autrui ne suffit pas à refaire sa constitution ; les signes communs du costume n’effacent pas non plus ses signes singuliers."
+              "Expliquez en trois phrases comment le texte éprouve cette constance.",
+              "Comparez le pouvoir de persuader et le « rideau » des signes communs.",
+              "La puissance ne modifie pas les signes corporels, et les costumes, politesses et phrases ne brouillent pas la forme singulière."
             ],
             [
               "Rangez vos raisons en deux ou trois étapes. Justifiez leur lien en une phrase.",
-              "Passez du constat à l’épreuve des transformations possibles.",
-              "La persistance observée devient plus forte lorsque même les moyens sociaux de transformation paraissent incapables de l’abolir."
+              "Passez du constat matériel à la portée signifiante des gestes, puis à l’épreuve des signes communs.",
+              "La progression montre que la forme durable n’est pas seulement un aspect visible : elle se manifeste dans des gestes reconnus, que les signes sociaux n’effacent pas."
             ],
             [
-              "Rédigez un paragraphe de six à dix phrases qui explique une justification.",
-              "Distinguez preuve proposée par Alain et conclusion plus forte que le texte. Le nombre de phrases est un repère pour cet entraînement, pas une règle de l’épreuve.",
-              "Un paragraphe juste explique les raisons de l’auteur sans lui attribuer l’idée que toute vie intérieure est figée."
+              "Rédigez un paragraphe de six à dix phrases sur le rapport entre les signes et la constitution.",
+              "Prenez en compte la dernière question « Mais quoi ? » ; ne définissez pas comme une essence ce que l’auteur laisse ouvert.",
+              "La réponse distingue la permanence affirmée par Alain et l’indétermination de sa nature."
             ]
           ],
           "criteria": [
             "J’explique les justifications et leur articulation.",
-            "Je tiens compte des changements que le texte admet.",
-            "Je ne confonds pas constitution persistante et immobilité de toute la personne."
+            "J’analyse le passage des signes corporels aux signes gestuels et sociaux.",
+            "Je prends au sérieux l’indétermination de la question finale."
           ],
           "model": [
             {
               "sentences": [
                 {
-                  "text": "Alain justifie la persistance de la personnalité par des signes qui rendent une personne reconnaissable malgré les transformations de sa vie.",
-                  "function": "Répondre sur le principe de justification : la persistance de signes reconnaissables."
+                  "text": "Alain justifie l’idée d’une constitution inébranlable en partant de signes corporels et gestuels qui rendent une personne reconnaissable à travers les changements de sa vie.",
+                  "function": "Répondre en présentant les signes corporels et gestuels comme les appuis de la justification."
                 },
                 {
-                  "text": "Il admet les marques de l’âge, du métier ou du rôle social, mais distingue ces modifications d’une constitution singulière qu’elles ne parviennent pas à refaire.",
-                  "function": "Distinguer les marques acquises et la constitution singulière qu’Alain maintient."
+                  "text": "Il présente d’abord ces signes comme une forme singulière et constante, puis éprouve leur résistance au pouvoir et aux signes sociaux communs.",
+                  "function": "Annoncer les deux épreuves auxquelles Alain soumet cette permanence."
                 },
                 {
-                  "text": "Son raisonnement passe du constat de cette persistance à l’épreuve des moyens qui pourraient sembler la démentir.",
-                  "function": "Annoncer le passage du constat aux épreuves de transformation."
+                  "text": "Mais la question « Mais quoi ? » laisse ouverte la nature exacte de cette permanence.",
+                  "function": "Signaler d’emblée la limite interrogative de la thèse."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "Le premier appui est la continuité perceptible du corps.",
-                  "function": "Identifier le premier appui dans la continuité du corps."
+                  "text": "Le texte commence par ce qui s’impose au regard : la « forme », la « couleur » et le « jeu des mouvements » propres à chacun.",
+                  "function": "Relever les premiers éléments par lesquels la singularité se manifeste."
                 },
                 {
-                  "text": "La forme, la couleur, les gestes permettent de reconnaître quelqu’un à travers les années.",
-                  "function": "Préciser les signes corporels sur lesquels porte l’observation."
+                  "text": "Alain admet que l’âge et le métier laissent des marques, mais affirme qu’ils ne changent pas cette « écorce ».",
+                  "function": "Montrer que l’auteur reconnaît des transformations sans renoncer à sa thèse."
                 },
                 {
-                  "text": "L’âge et la profession peuvent laisser des traces : cette concession interdit de lire le texte comme un refus de tout changement.",
-                  "function": "Reconstruire la concession du texte aux traces de l’âge et du métier."
+                  "text": "Les gestes — s’asseoir, prendre, tourner la tête, s’incliner, se redresser — deviennent des « signes constants » que l’individu ne cesse de lancer et que les autres reconnaissent.",
+                  "function": "Analyser le passage des mouvements corporels aux signes adressés et reconnus."
                 },
                 {
-                  "text": "Ce qu’Alain soutient est plus précis : les modifications se déposent sur une singularité qui reste repérable.",
-                  "function": "Formuler la thèse exacte : les traces n’abolissent pas la singularité."
-                },
-                {
-                  "text": "Reconnaître n’est donc pas constater une reproduction parfaite ; c’est discerner le même être à travers les différences.",
-                  "function": "Distinguer reconnaissance du même et reproduction sans aucune différence."
+                  "text": "La personnalité ne se réduit donc pas à une forme matérielle : elle se manifeste aussi dans une manière de se mouvoir et de s’adresser à autrui.",
+                  "function": "Dégager la portée expressive des gestes, au-delà de la seule apparence."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "Le regard d’autrui donne à cette continuité une valeur de confirmation.",
-                  "function": "Expliquer la valeur de confirmation apportée par autrui."
+                  "text": "Alain éprouve ensuite cette permanence à l’épreuve de la puissance.",
+                  "function": "Introduire la première épreuve de la permanence."
                 },
                 {
-                  "text": "Celui qui reconnaît une personne ne suit pas seulement le récit qu’elle fait d’elle-même ; il retrouve des signes qui l’identifient.",
-                  "function": "Distinguer les signes observés et le seul récit que l’on fait de soi."
+                  "text": "Même la persuasion, la richesse, la flatterie ou les promesses ne changent ni le front, ni la mâchoire, ni les mains, ni le dos, ni la couleur des yeux.",
+                  "function": "Reprendre les moyens de transformation que le texte déclare impuissants."
                 },
                 {
-                  "text": "Alain ne fonde donc pas sa justification sur la seule conviction intérieure d’être identique.",
-                  "function": "Écarter une justification fondée uniquement sur la conviction intérieure."
+                  "text": "Alexandre, César, Louis XIV et Napoléon montrent que le pouvoir le plus étendu ne suffit pas à modifier ces différences.",
+                  "function": "Expliquer la fonction des figures historiques choisies."
                 },
                 {
-                  "text": "Il s’appuie sur une manifestation extérieure persistante, qui résiste à la volonté de se présenter autrement.",
-                  "function": "Préciser la résistance des signes à la volonté de se présenter autrement."
-                },
-                {
-                  "text": "La personnalité paraît inscrite dans une manière d’être avant de l’être dans un titre ou une fonction.",
-                  "function": "Relier ces signes à une manière d’être plutôt qu’à un statut."
+                  "text": "La force de l’argument tient à ce contraste : la puissance ne peut refaire les signes singuliers par lesquels un individu se manifeste.",
+                  "function": "Formuler la conclusion précise que l’auteur tire de cette épreuve."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "Les figures de pouvoir renforcent ensuite ce contraste.",
-                  "function": "Introduire l’épreuve de la puissance exercée sur autrui."
+                  "text": "Alain oppose à ces signes singuliers un « autre rideau de signes », communs à tous : costumes, politesses, phrases.",
+                  "function": "Introduire la seconde épreuve, celle des signes sociaux communs."
                 },
                 {
-                  "text": "Une personne riche ou persuasive peut agir sur autrui, mais ce pouvoir ne lui permet pas de refaire le front, les mains ou les mouvements singuliers de celui qu’elle rencontre.",
-                  "function": "Distinguer pouvoir social et transformation de la constitution corporelle."
+                  "text": "Ce rideau ne brouille même pas un instant le contour, la couleur et l’« indicible mouvement » qui constituent le fond et le roc d’une nature.",
+                  "function": "Analyser l’image du rideau et la résistance du mouvement singulier."
                 },
                 {
-                  "text": "Alexandre, César, Louis XIV et Napoléon donnent à ce constat l’épreuve des puissances les plus étendues : leur domination n’abolit pas ces différences.",
-                  "function": "Expliquer le choix de souverains qui poussent cette épreuve à son maximum."
-                },
-                {
-                  "text": "Si même un tel pouvoir rencontre une résistance, celle-ci ne tient pas simplement à un manque de moyens.",
-                  "function": "Reconstruire l’inférence : la résistance ne vient pas d’un simple manque de moyens."
-                },
-                {
-                  "text": "La constitution personnelle apparaît comme une limite à l’action exercée sur l’autre.",
-                  "function": "Tirer la conséquence sur la limite rencontrée par le pouvoir."
+                  "text": "Le vêtement et les conventions modifient la présentation, mais n’effacent pas la singularité que les gestes donnent à reconnaître.",
+                  "function": "Distinguer les signes communs de la forme expressive propre à chacun."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "Les costumes et les usages de politesse offrent une dernière épreuve.",
-                  "function": "Introduire l’épreuve des costumes et de la politesse."
+                  "text": "Le mouvement ne conduit pourtant pas à une définition complètement assurée.",
+                  "function": "Introduire la limite que le texte apporte à sa propre affirmation."
                 },
                 {
-                  "text": "Ils modifient la présentation publique, mais ne font pas disparaître la singularité reconnaissable.",
-                  "function": "Distinguer modification de la présentation et disparition de la singularité."
+                  "text": "Alain affirme qu’il existe « quelque chose qui ne peut changer et qui ne peut tromper », mais termine par la question « Mais quoi ? ».",
+                  "function": "Mettre en rapport l’affirmation et la question qui la suit."
                 },
                 {
-                  "text": "Alain oppose les signes communs du rôle aux signes propres à chacun.",
-                  "function": "Reconstituer l’opposition entre signes communs et signes propres."
-                },
-                {
-                  "text": "Ceux-ci ne sont donc pas seulement une apparence : leur accord manifeste une manière singulière d’être.",
-                  "function": "Expliquer pourquoi l’accord des signes suggère une manière singulière d’être."
-                },
-                {
-                  "text": "Toutefois, ils ne démontrent pas que les convictions ou les décisions resteraient toutes identiques.",
-                  "function": "Délimiter ce que ces signes ne prouvent pas sur les convictions."
-                },
-                {
-                  "text": "La question finale maintient une difficulté : ce qui résiste est perçu avec assurance, mais il reste à déterminer précisément ce qu’il signifie.",
-                  "function": "Interpréter la question finale comme une difficulté maintenue sur leur sens."
+                  "text": "Cette question empêche de confondre les signes décrits avec une essence déjà définie : ce qui demeure est perceptible, mais sa nature exacte reste à déterminer.",
+                  "function": "Expliquer l’indétermination laissée par la fin du texte."
                 }
               ]
             },
             {
               "sentences": [
                 {
-                  "text": "La justification réunit donc une continuité observée, sa reconnaissance par autrui et sa résistance au pouvoir de se transformer socialement.",
-                  "function": "Rassembler les justifications observées et leur articulation."
+                  "text": "Le raisonnement passe ainsi de la forme corporelle à une forme expressive : les gestes sont des signes lancés à autrui et reconnus par lui.",
+                  "function": "Rassembler le déplacement du corps vers la dimension signifiante."
                 },
                 {
-                  "text": "L’idée d’une constitution inébranlable est soutenue par cette limite du changement ; elle ne doit pas être confondue avec la négation de toute évolution personnelle.",
-                  "function": "Répondre en distinguant constitution persistante et immobilité de toute la personne."
+                  "text": "Il soutient la persistance de cette forme en la confrontant aux marques de l’âge, au pouvoir et aux signes sociaux communs.",
+                  "function": "Résumer les différentes épreuves de la constitution."
+                },
+                {
+                  "text": "Mais l’« indicible mouvement » et la question finale maintiennent une indétermination : Alain affirme la permanence sans définir entièrement ce qui, dans la personnalité, ne peut changer.",
+                  "function": "Conclure en tenant ensemble la force de la thèse et l’ouverture de son objet."
                 }
               ]
             }
@@ -1419,6 +1395,18 @@
               ]
             }
           ]
+        }
+      ],
+      "source_checks": [
+        {
+          "claim": "Le texte passe de la forme corporelle aux gestes comme signes adressés et reconnus, dont la permanence est présentée comme quasi identique à travers les situations.",
+          "source": "Éduscol, HLP Terminale, sujet zéro n° 1 commenté, août 2020, pp. 2–3, éléments d’évaluation de l’interprétation philosophique.",
+          "verification": "Le commentaire officiel distingue la structure matérielle et la dimension signifiante des gestes, qui ne sont pas séparables de ceux auxquels ils s'adressent ni de ce que les autres en attendent et comprennent."
+        },
+        {
+          "claim": "La question « Mais quoi ? » laisse ouverte la nature de ce qui ne peut changer et ne peut tromper.",
+          "source": "Alain, Les Idées et les âges (1927), extrait reproduit dans Éduscol, HLP Terminale, sujet zéro n° 1 commenté, août 2020, p. 2 ; éléments d’évaluation, pp. 3–4.",
+          "verification": "Le commentaire officiel invite à interroger la « forme », l’« indicible mouvement », le « fond » et le « roc », et relève l'indétermination de la question ultime."
         }
       ]
     },
