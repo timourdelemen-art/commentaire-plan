@@ -24,7 +24,7 @@
     "YA": "Que ce dehors existe aussi pour l’ensemble.",
     "ZA": "FA ne dit pas ce qu’il reste à voir depuis l’ensemble ; or pour Celui qui sait tout, le comique n’est pas (Baudelaire) et une tolérance totale supprime le rire (Cioran).",
     "type_LA": "portée insuffisante",
-    "LA": "Mais cette surprise suppose-t-elle que le rieur conserve une position de surplomb ? Aristote ne définit pas l’homme enjoué par sa supériorité : il le distingue du bouffon par son discernement dans l’usage de la plaisanterie. Le bouffon cherche le rire à tout prix, même lorsque le propos devient inconvenant ou blessant ; l’homme enjoué sait plaisanter sans perdre de vue ce qui convient à la situation (Éthique à Nicomaque, IV, 8). Aristote ne dit donc pas que le rire disparaît dès qu’on cherche partout à rire. Il distingue plutôt le rire automatique, indifférent à sa cible et à ses effets, du rire qui sait ce qu’il met à l’épreuve. La question n’est plus seulement d’où l’on rit, mais ce que notre rire permet de discerner.",
+    "LA": "Mais cette surprise suppose-t-elle que le rieur conserve une position de surplomb ? Aristote ne définit pas l’homme enjoué par sa supériorité : il le distingue du bouffon par son discernement dans l’usage de la plaisanterie. Le bouffon cherche le rire à tout prix, même lorsque le propos devient inconvenant ou blessant ; l’homme enjoué sait plaisanter sans perdre de vue ce qui convient à la situation (Éthique à Nicomaque, IV, 8). Il distingue ainsi le rire automatique, indifférent à sa cible et à ses effets, du rire qui sait ce qu’il met à l’épreuve. La question n’est plus seulement d’où l’on rit, mais ce que notre rire permet de discerner.",
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Baudelaire, Freud. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Le rire doit-il alors venir d’une place qui ne soit pas celle du tout, pour garder du comique à voir ?",
     "B": "Le groupe peut faire du rire une correction des conduites (Bergson), mais aussi retourner le rire contre l’ordre établi et contre ceux qui rient (Bakhtine) : le collectif ne produit donc pas un seul type de distance.",
@@ -45,7 +45,7 @@
     "problematique": "Peut-on rire de tout sans s’excepter soi-même du ridicule ?",
     "forme_problematique": "Double limite (A* : sans dehors, pas de comique ; B* : du côté des autres, le rire s’excepte) ; présupposé commun : le rire a besoin d’un dehors ; matrice : déplacement, avec duplication (moi et surmoi). Brouillon d’essai.",
     "critere": "Sur le cas de Thalès, celui du Dieu qui prétend être seul et la distinction de Rosset, une solution devra dire d’où l’on rit de l’ensemble, conserver que d’en haut le rire s’éteint et que du côté des autres il peut s’excepter, et distinguer le rire qui détruit une prétention au nom d’un principe du rire qui détruit sans critère.",
-    "contrainte_scene": "montrer un Dieu censé tout voir qui se conduit en créature, et un rieur pris dans le récit qu’il raille.",
+    "contrainte_scene": "partir des mots de la formule et y faire apparaître la double difficulté : d’en haut, on voit tout et l’on ne rit de rien ; d’en bas, on rit, mais on fait partie de ce dont on rit.",
     "III": {
       "operation": "Déplacement du présupposé (le dehors du rire peut être dans celui qui rit) ; duplication (moi et surmoi) ; retournement du jugement (accepter d’être ri) ; critère de portée (distinguer la destruction d’une cible au nom d’un principe de l’anéantissement sans critère).",
       "III1": "Le dehors est dans celui qui rit : le moi se regarde depuis le surmoi et relativise sa propre importance (Freud, L’Humour).",
@@ -77,7 +77,7 @@
       }
     ],
     "generateur": "figure : le critère ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B1 ; annonce N1.",
-    "scene": "Cioran, La Chute dans le temps (1964), « L’Arbre de vie » : Dieu s’affola ; le comique naît de la conséquence tirée du récit.",
+    "scene": "Baudelaire, De l’essence du rire, II : « Aux yeux de Celui qui sait tout et qui peut tout, le comique n’est pas ». La copie s’ouvre sur la formule et en analyse les mots.",
     "statut": {
       "problematique": "seconde copie publiée le 23 décembre 2026 à la demande du propriétaire",
       "copie": "publiée ; à confirmer sur édition papier : Freud (traduction personnelle d’après l’anglais), Hobbes, Bernhard (traduction personnelle d’après l’anglais) ; gag de Keaton cité de mémoire"
@@ -248,19 +248,23 @@
       "INTRODUCTION",
       [
         [
-          "Dans De l’essence du rire, Baudelaire reprend une formule à propos du Christ : « Aux yeux de Celui qui sait tout et qui peut tout, le comique n’est pas. » Il en dégage une conséquence : le rire humain implique « ignorance et faiblesse », puisque le comique disparaît au point de vue de la science et de la puissance absolues. Rire, ce serait donc éprouver les limites de sa propre position, non dominer le monde.",
-          "Introduction · analyser la scène"
+          "« Aux yeux de Celui qui sait tout et qui peut tout, le comique n’est pas » (Baudelaire, De l’essence du rire, II).",
+          "Introduction · citer la formule"
         ],
         [
-          "Rire de chaque chose paraît possible : un regard limité peut y saisir un écart. Mais prétendre rire de tout expose à une difficulté : le rieur appartient lui-même au monde qu’il juge. S’il se réserve le privilège de rire sans jamais devenir risible, il s’accorde une immunité qui fragilise son jugement.",
-          "Introduction · distinguer les deux sens de « tout »"
+          "« Aux yeux de » : le comique n’est pas dans les choses, il tient à un regard. « Qui sait tout » : rien ne le surprend. « Qui peut tout » : rien ne lui échappe, pas même un chapeau par grand vent. Il voit donc toute chose, et ne rit d’aucune.",
+          "Introduction · analyser les mots : d’en haut, plus rien n’est drôle"
+        ],
+        [
+          "Pour rire, il faut ignorer et trébucher un peu ; mais qui trébuche est dans le tableau. S’il rit de tout, il rit aussi de lui ; s’il s’en excepte, il joue à Celui qui sait tout, et perd de quoi rire.",
+          "Introduction · faire naître la difficulté de la place du rieur"
         ],
         [
           "Peut-on rire de tout sans s’excepter soi-même du ridicule ?",
           "Introduction · problématique"
         ],
         [
-          "Nous examinerons d’abord le surplomb individuel, puis le rôle ambivalent du groupe, qui peut corriger les conduites ou renverser les hiérarchies, avant de chercher comment le rieur peut accepter de devenir lui-même la cible du rire.",
+          "Nous examinerons le surplomb individuel, puis le groupe, qui corrige les conduites ou renverse les hiérarchies, avant de chercher comment le rieur peut devenir lui-même la cible du rire.",
           "Introduction · annoncer les opérations"
         ]
       ]
@@ -269,15 +273,15 @@
       "I. LE RIRE ATTEINT CHAQUE CHOSE DEPUIS LE DESSUS",
       [
         [
-          "Dans le Théétète, Platon décrit le philosophe qui rapporte à la terre entière les dix mille plèthres d’un propriétaire : ils lui paraissent minuscules (174e-175b). Le changement d’échelle rapetisse ce que les hommes croyaient immense. Hobbes nomme l’un des plaisirs que procure cette position une « gloire soudaine » : celui qui rit s’applaudit par comparaison avec ce qu’il juge difforme chez autrui (Léviathan, I, VI ; traduction personnelle).",
-          "I.1 — Changer d’échelle, puis rapporter le rire au gain de supériorité"
+          "Rire de tout, c’est d’abord prendre de la hauteur : de là, tout est petit. Un propriétaire se vante de ses dix mille plèthres ; le philosophe, habitué à regarder la terre entière, les trouve minuscules (Platon, Théétète, 174d-175b). Changez d’échelle, et rien ne résiste : ni les domaines, ni les généalogies, ni les rois. Cette altitude a son plaisir, que Hobbes nomme « gloire soudaine » : celui qui rit s’applaudit par comparaison avec ce qu’il juge difforme chez autrui (Léviathan, I, VI ; traduction personnelle).",
+          "I.1 — Attaquer par la hauteur : d’en haut tout est risible, et le rieur s’en applaudit"
         ],
         [
           "Cette force ne suffit pas à expliquer pourquoi des situations différentes font rire. Kant situe le comique dans l’effondrement soudain d’une attente (Critique de la faculté de juger, § 54). Freud montre qu’un mot comme « famillionnaire » condense deux significations contradictoires : la familiarité affichée et l’inégalité qui la dément (Le Mot d’esprit, 1905). Le rire naît d’un écart qui défait l’interprétation en cours.",
           "I.2 — Distinguer la dérision hostile et déplacer le comique vers notre concept"
         ],
         [
-          "Mais cette surprise suppose-t-elle que le rieur conserve une position de surplomb ? Aristote ne définit pas l’homme enjoué par sa supériorité : il le distingue du bouffon par son discernement dans l’usage de la plaisanterie. Le bouffon cherche le rire à tout prix, même lorsque le propos devient inconvenant ou blessant ; l’homme enjoué sait plaisanter sans perdre de vue ce qui convient à la situation (Éthique à Nicomaque, IV, 8). Aristote ne dit donc pas que le rire disparaît dès qu’on cherche partout à rire. Il distingue plutôt le rire automatique, indifférent à sa cible et à ses effets, du rire qui sait ce qu’il met à l’épreuve. La question n’est plus seulement d’où l’on rit, mais ce que notre rire permet de discerner.",
+          "Mais cette surprise suppose-t-elle que le rieur conserve une position de surplomb ? Aristote ne définit pas l’homme enjoué par sa supériorité : il le distingue du bouffon par son discernement dans l’usage de la plaisanterie. Le bouffon cherche le rire à tout prix, même lorsque le propos devient inconvenant ou blessant ; l’homme enjoué sait plaisanter sans perdre de vue ce qui convient à la situation (Éthique à Nicomaque, IV, 8). Il distingue ainsi le rire automatique, indifférent à sa cible et à ses effets, du rire qui sait ce qu’il met à l’épreuve. La question n’est plus seulement d’où l’on rit, mais ce que notre rire permet de discerner.",
           "I.3 — Opposer le rire automatique au discernement de la cible"
         ],
         [
@@ -319,7 +323,7 @@
           "III.2 — Retourner le jugement sur celui qui juge"
         ],
         [
-          "Se compter parmi les êtres risibles ne suffit pourtant pas à rendre le rire juste : encore faut-il savoir ce qu’il détruit. Zarathoustra reconnaît son ennemi : « grave, méticuleux, profond, solennel », l’esprit de Pesanteur, « lui qui fait tomber toutes choses ». Il ajoute : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Cette gravité-là est le poids qu’on se donne, non celui de la chose : le rire le renverse, et le profond paraît lourd. Ce qui meurt est une posture, non un homme ni l’enjeu. La scène du « Réveil » (IV) en donne une forme comique : les anciens dieux rient lorsqu’un dieu jaloux prétend être le seul, et leur rire fait entendre la pluralité que sa prétention voulait abolir. Mais Baudelaire décrit le danger inverse : « Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais ! » (De l’essence du rire, III). Le rieur s’excepte alors de la chute qu’il raille, et l’autre devient une marche pour s’élever. Orwell en donne la formule : « Le but d’une plaisanterie n’est pas de dégrader l’être humain, mais de lui rappeler qu’il est déjà dégradé » (« Funny, But Not Vulgar », 1945 ; traduction personnelle). Le critère est donc celui de Thalès : rit-on d’une prétention, rieur compris, ou de quelqu’un qui ne peut plus répondre ? Rire de tout n’est juste que si le rieur se compte parmi ceux dont on rit.",
+          "Se compter parmi les êtres risibles ne suffit pourtant pas à rendre le rire juste : encore faut-il savoir ce qu’il détruit. Zarathoustra reconnaît son ennemi : « grave, méticuleux, profond, solennel », l’esprit de Pesanteur, « lui qui fait tomber toutes choses ». Il ajoute : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Cette gravité-là est le poids qu’on se donne, non celui de la chose : le rire le renverse, et le profond paraît lourd. Ce qui meurt est une posture, non un homme ni l’enjeu. La scène du « Réveil » (IV) en donne une forme comique : les anciens dieux rient lorsqu’un dieu jaloux prétend être le seul, et leur rire fait entendre la pluralité que sa prétention voulait abolir. Mais Baudelaire décrit le danger inverse : « Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais ! » (De l’essence du rire, III). Le rieur s’excepte alors de la chute qu’il raille, et l’autre devient une marche pour s’élever. Orwell en donne la formule : « Le but d’une plaisanterie n’est pas de dégrader l’être humain, mais de lui rappeler qu’il est déjà dégradé » (« Funny, But Not Vulgar », 1945 ; traduction personnelle). Le critère est donc celui de Thalès : celui dont on rit peut-il rire avec nous ? Rire de tout n’est juste que si le rieur se compte parmi ceux dont on rit.",
           "III.3 — Le reste : distinguer la critique qui garde un principe de la destruction sans critère"
         ]
       ]
