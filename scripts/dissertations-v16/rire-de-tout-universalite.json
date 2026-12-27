@@ -36,7 +36,7 @@
     "LB": "La servante qui rit de Thalès tombé dans un puits révèle la disproportion entre son ambition céleste et son inattention au sol (Platon, Théétète, 174a-b). Aristote oppose l’enjoué, qui plaisante sans faire de peine, au bouffon qui traque le ridicule « de toutes les manières » (Éthique à Nicomaque, IV, 8). Le rire atteint ici un sage sans condamner le désir de connaître : il vise une prétention précise. Sa justesse dépend donc de ce qu’il donne à voir, non du seul plaisir du rieur.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : Thalès et la servante. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T2": "Mais si le rire ne s’arrête pas et ne doit pas ruiner ce qui compte, que peut-on encore lui demander ?",
-    "epreuves": "1. Contre-exemple : le bouffon qui rit de tout et finit par ne plus surprendre. 2. Meilleur cas : Thalès et la servante. 3. Cas de répétition : le voisin de lit et la bouteille urinaire (Le Neveu de Wittgenstein). 4. Cas limite : le rire qui dissout tout ordre chez Rosset, qui détruit sans justification ni perspective compensatrice.",
+    "epreuves": "1. Contre-exemple : le bouffon qui rit de tout et finit par ne plus surprendre. 2. Meilleur cas : Thalès et la servante. 3. Cas d’autodérision : Paul, les deux fracs blancs et le fou rire (Le Neveu de Wittgenstein). 4. Cas limite : le rire qui dissout tout ordre chez Rosset, qui détruit sans justification ni perspective compensatrice.",
     "soupcon_aporie": "Le rire a besoin d’un sérieux à faire tomber, mais il peut aussi détruire ce qui rendait le contraste possible. La distinction entre prétention, personne et valeur permet de juger certains rires ; Rosset montre qu’elle ne maîtrise pas toutes les formes de rire.",
     "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
     "dictionnaire": "non consulté.",
@@ -49,10 +49,10 @@
     "III": {
       "operation": "Distinguer ce que le rire défait (attente, prétention, illusion) de ce qu’il ne doit pas réduire (personne, valeur), puis reconnaître le cas-limite d’un rire qui détruit sans donner les raisons de sa destruction ; le plaisir qu’il procure n’est que l’indice d’une approbation, non l’approbation tragique elle-même.",
       "III1": "Freud et Nietzsche montrent que le rire peut modifier le rapport du sujet au malheur et à l’esprit de pesanteur, sans placer le rieur hors de la condition humaine.",
-      "III2": "Deleuze ne dit pas que toute répétition douloureuse est tragique : au théâtre, le personnage répète parce qu'un savoir agit en lui sans être reconnu ; comique et tragique se distinguent selon que ce savoir relève du sens commun ou d'un savoir terrible et énigmatique. Dans Le Neveu de Wittgenstein, l'application est analogique : le voisin répète son geste, le narrateur répète ses remontrances. Le comique vient du redoublement et du retournement contre celui qui prétend interrompre la répétition. La maladie et la mort de Paul sont le contexte douloureux, non une preuve de répétition tragique au sens technique de Deleuze.",
-      "III3": "Distinguer le tragique deleuzien — joie affirmative du multiple, rire qui transmue la souffrance sans la nier — de l’approbation tragique chez Rosset — assentiment au réel jusque dans son hasard. Les deux notions ne sont pas synonymes : chez Deleuze, le rire est une puissance affirmative ; chez Rosset, l’approbation porte sur le réel et ne se prouve pas par le seul plaisir du rire.",
-      "tests": "Cas de Thalès ; cas de Cioran ; cas du voisin de lit et de la bouteille urinaire ; cas limite : Cioran face à Zarathoustra.",
-      "III3_operation": "distinction conceptuelle : Deleuze analyse le rire comme puissance affirmative du multiple et transmutation de la souffrance ; Rosset interroge l’approbation du réel jusque dans son hasard. Ne pas déduire l’approbation du seul plaisir de rire."
+      "III2": "Le rire peut s’exercer sur soi sans nier le malheur : dans Le Neveu de Wittgenstein, Paul raisonne avec une logique impeccable contre sa propre commande (les deux fracs blancs), puis rit de sa place d’interné au côté du narrateur. Le comique tient à la distance prise sur soi ; la maladie et l’internement restent le contexte douloureux, non l’objet de la moquerie.",
+      "III3": "Distinguer l’approbation tragique chez Rosset — assentiment au réel jusque dans son hasard — du simple plaisir de rire : le plaisir est un indice, non une preuve que le réel est approuvé.",
+      "tests": "Cas de Thalès ; cas de Cioran ; cas de Paul, des deux fracs blancs et de son fou rire ; cas limite : Cioran face à Zarathoustra.",
+      "III3_operation": "distinction conceptuelle : l’approbation tragique chez Rosset (assentiment au réel jusque dans son hasard) ne se prouve pas par le seul plaisir de rire ; le rire est un indice, non une preuve."
     },
     "candidats_III": [
       {
@@ -254,42 +254,32 @@
     {
       "auteur": "Thomas Bernhard",
       "oeuvre": "Le Neveu de Wittgenstein",
-      "lieu": "Début du récit, pavillon Hermann (hôpital du Wilhelminenberg) ; sans pagination (édition numérique)",
+      "lieu": "Anecdote de Knize et retrouvailles au Wilhelminenberg ; sans pagination (édition numérique)",
       "edition": "Thomas Bernhard, Le Neveu de Wittgenstein, Gallimard, édition numérique de 2015 (traduction publiée).",
       "regime": "citation littérale française brève",
       "verification": "Passage retrouvé mot pour mot dans l’exemplaire numérique fourni par l’utilisateur (Gallimard, 2015, texte français) ; l’édition numérique ne donne pas de pagination.",
-      "fonction": "III.2 : la répétition du geste du voisin.",
-      "texte": "il cognait ma table de nuit métallique avec son urinal"
+      "fonction": "III.2 : Paul raisonne avec rigueur contre sa propre commande.",
+      "texte": "il était absurde de lui livrer deux fracs blancs, alors qu’il ne s’en était même pas fait faire un seul noir"
     },
     {
       "auteur": "Thomas Bernhard",
       "oeuvre": "Le Neveu de Wittgenstein",
-      "lieu": "Début du récit, pavillon Hermann (hôpital du Wilhelminenberg) ; sans pagination (édition numérique)",
+      "lieu": "Anecdote de Knize et retrouvailles au Wilhelminenberg ; sans pagination (édition numérique)",
       "edition": "Thomas Bernhard, Le Neveu de Wittgenstein, Gallimard, édition numérique de 2015 (traduction publiée).",
       "regime": "citation littérale française brève",
       "verification": "Passage retrouvé mot pour mot dans l’exemplaire numérique fourni par l’utilisateur (Gallimard, 2015, texte français) ; l’édition numérique ne donne pas de pagination.",
-      "fonction": "III.2 : le sermon qui se répète comme le geste qu’il condamne.",
-      "texte": "une réprimande furieuse et un exposé, répété pour la énième fois, sur la façon dont il devait manier son urinal"
+      "fonction": "III.2 : Paul juge la folie de sa commande sans s’y reconnaître.",
+      "texte": "Je ne suis quand même pas fou au point de me faire faire deux fracs blancs"
     },
     {
       "auteur": "Thomas Bernhard",
       "oeuvre": "Le Neveu de Wittgenstein",
-      "lieu": "Début du récit, pavillon Hermann (hôpital du Wilhelminenberg) ; sans pagination (édition numérique)",
+      "lieu": "Anecdote de Knize et retrouvailles au Wilhelminenberg ; sans pagination (édition numérique)",
       "edition": "Thomas Bernhard, Le Neveu de Wittgenstein, Gallimard, édition numérique de 2015 (traduction publiée).",
       "regime": "citation littérale française brève",
       "verification": "Passage retrouvé mot pour mot dans l’exemplaire numérique fourni par l’utilisateur (Gallimard, 2015, texte français) ; l’édition numérique ne donne pas de pagination.",
-      "fonction": "III.2 : le narrateur voit chez les autres la surestimation de soi.",
-      "texte": "ils surestiment absolument leurs forces dès qu’ils peuvent se lever"
-    },
-    {
-      "auteur": "Thomas Bernhard",
-      "oeuvre": "Le Neveu de Wittgenstein",
-      "lieu": "Début du récit, pavillon Hermann (hôpital du Wilhelminenberg) ; sans pagination (édition numérique)",
-      "edition": "Thomas Bernhard, Le Neveu de Wittgenstein, Gallimard, édition numérique de 2015 (traduction publiée).",
-      "regime": "citation littérale française brève",
-      "verification": "Passage retrouvé mot pour mot dans l’exemplaire numérique fourni par l’utilisateur (Gallimard, 2015, texte français) ; l’édition numérique ne donne pas de pagination.",
-      "fonction": "III.1 : rire sans oublier la mort.",
-      "texte": "dans leur style facétieux qui me forçait à rire, moi qui, à leur propre dire, n’avais plus que quelques semaines, au mieux quelques mois, à vivre"
+      "fonction": "III.2 : Paul rit de sa propre place, sans nier la maladie.",
+      "texte": "il a été pris d’un fou rire, parce que, tout à coup, il lui semblait trop drôle d’être en même temps que moi au Wilhelminenberg, toi, là où est ta place, a-t-il dit, et moi, où est la mienne"
     }
   ],
   "copy": [
@@ -360,12 +350,12 @@
       "III. RIRE DE TOUT SANS TOUT ABOLIR",
       [
         [
-          "Le rieur ne se tient pas hors de la condition qu’il juge : Freud rapporte le mot d’un condamné conduit au gibet un lundi, « La semaine commence bien ! » (L’Humour, 1927 ; traduction personnelle). L’homme ne nie pas sa mort ; il déplace son rapport à elle, et l’humour desserre ainsi l’emprise du malheur. Shaw refuse d’y voir une perte de gravité : « La vie ne cesse pas d’être drôle quand on meurt, pas plus qu’elle ne cesse d’être sérieuse quand on rit » (The Doctor’s Dilemma, 1911 ; traduction personnelle). Le rire coexiste avec le sérieux au lieu de l’abolir. Bernhard en donne un exemple : à l’hôpital, les médecins plaisantent sur l’état de leur patient « dans leur style facétieux qui me forçait à rire, moi qui, à leur propre dire, n’avais plus que quelques semaines, au mieux quelques mois, à vivre » (Le Neveu de Wittgenstein). Le narrateur rit sans oublier qu’il est condamné. Nietzsche dit ce que le rire abat : « Ce n’est pas la colère, c’est le rire qui tue » ; ce qui meurt est « l’esprit de Pesanteur », la manière grave, méticuleuse et solennelle de tenir les choses, non une personne (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Le rire fait tomber une posture ; il n’a pas à écraser quelqu’un.",
+          "Le rieur ne se tient pas hors de la condition qu’il juge : Freud rapporte le mot d’un condamné conduit au gibet un lundi, « La semaine commence bien ! » (L’Humour, 1927 ; traduction personnelle). L’homme ne nie pas sa mort ; il déplace son rapport à elle, et l’humour desserre ainsi l’emprise du malheur. Shaw refuse d’y voir une perte de gravité : « La vie ne cesse pas d’être drôle quand on meurt, pas plus qu’elle ne cesse d’être sérieuse quand on rit » (The Doctor’s Dilemma, 1911 ; traduction personnelle). Le rire coexiste avec le sérieux au lieu de l’abolir. Nietzsche dit ce que le rire abat : « Ce n’est pas la colère, c’est le rire qui tue » ; ce qui meurt est « l’esprit de Pesanteur », la manière grave, méticuleuse et solennelle de tenir les choses, non une personne (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Le rire fait tomber une posture ; il n’a pas à écraser quelqu’un.",
           "III.1 — Déplacer le rapport au malheur sans s’excepter de la condition humaine"
         ],
         [
-          "Dans Le Neveu de Wittgenstein (1982), le narrateur, hospitalisé, est réveillé la nuit par son voisin de lit : « il cognait ma table de nuit métallique avec son urinal ». Chaque fois, le voisin subit « une réprimande furieuse et un exposé, répété pour la énième fois, sur la façon dont il devait manier son urinal ». Le sermon se répète exactement comme le geste qu’il condamne : le juge devient prisonnier de la répétition qu’il reproche. Le même narrateur observe pourtant chez les autres malades ce qu’il fait lui-même : « ils surestiment absolument leurs forces dès qu’ils peuvent se lever ». Celui qui sermonne se croit plus solide qu’il n’est, et le ridicule revient vers celui qui juge. La maladie rend la scène douloureuse ; elle n’en retire pas le comique.",
-          "III.2 — Faire de la répétition un ressort qui retourne le ridicule contre le narrateur"
+          "Le Neveu de Wittgenstein en donne la scène la plus folle. Paul Wittgenstein, souvent interné, commande deux fracs blancs chez le tailleur Knize, puis lui reproche d’avoir livré ce que l’on n’aurait pas dû faire : « il était absurde de lui livrer deux fracs blancs, alors qu’il ne s’en était même pas fait faire un seul noir ». Quand les fracs sont finis, il nie les avoir commandés : « Je ne suis quand même pas fou au point de me faire faire deux fracs blancs ». La logique est impeccable, l’absurdité est la sienne : il juge la folie de la commande en témoin raisonnable. Mais ce même Paul sait rire de sa place. Quand il retrouve le narrateur à l’hôpital, « il a été pris d’un fou rire, parce que, tout à coup, il lui semblait trop drôle d’être en même temps que moi au Wilhelminenberg, toi, là où est ta place, a-t-il dit, et moi, où est la mienne ». Ce rire ne nie ni la maladie ni l’internement : il fait voir que la frontière entre le sensé et l’insensé est tracée par d’autres. Il compte donc le rieur parmi ceux dont on rit, et c’est ainsi qu’il reste juste.",
+          "III.2 — Rire de sa propre place : le fou rire de Paul"
         ],
         [
           "Reste à distinguer ce que le rire détruit. Chez Nietzsche, une posture, non une personne. Baudelaire décrit le danger inverse : « Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais ! » (De l’essence du rire, III). L’autre devient une marche pour s’élever, et le rire cesse de partager une expérience pour désigner quelqu’un. Rosset décrit un cas limite : on rit de l’orateur qui éternue au moment le plus pathétique de son discours, parce que l’éternuement fait tomber d’un coup la solennité qui prétendait l’immuniser contre le corps et l’accident (Logique du pire, p. 179). Ce rire ne vise personne, mais il ne laisse rien debout. Le critère reste donc simple : rit-on d’une prétention que chacun peut reconnaître, rieur compris, ou de quelqu’un qui ne peut plus répondre ?",
