@@ -202,16 +202,6 @@
       "fonction": "I.3 : établir que la dérision permanente abolirait le contraste qui rend le rire possible."
     },
     {
-      "auteur": "Thomas Bernhard",
-      "oeuvre": "Le Neveu de Wittgenstein",
-      "lieu": "Scène du voisin de lit et de la bouteille urinaire, p. 23 de l’édition Suhrkamp citée par Olivia Vrabl ; analyse et citation allemande contrôlées dans sa thèse, chapitre 5.2.5, pp. 111-112.",
-      "edition": "Thomas Bernhard, Wittgensteins Neffe. Eine Freundschaft, Suhrkamp, 1982 ; étude de contrôle : Olivia Vrabl, Klangliche Konstituierung des Räumlichen, thèse, Université de Vienne, 2013.",
-      "regime": "fragment allemand bref et traduction française personnelle ; récit en paraphrase",
-      "verification": "Fragment « stieß er meistens mit der Urinflasche an mein Eisennachtkästchen » relevé dans l'étude d'Olivia Vrabl, qui renvoie explicitement à Wittgensteins Neffe, p. 23. Traduction personnelle : « il heurtait le plus souvent ma petite table de nuit en fer avec la bouteille urinaire ». La page de la traduction française n'est pas affirmée.",
-      "fonction": "III.2 : faire entendre le bruit matériel et la reprise du sermon ; l'irritation se transforme en ressort comique par disproportion et auto-entretien, mais demeure dans un récit sur l'amitié, la maladie et la mort.",
-      "texte": "stieß er meistens mit der Urinflasche an mein Eisennachtkästchen"
-    },
-    {
       "texte": "Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais !",
       "auteur": "Charles Baudelaire",
       "oeuvre": "De l’essence du rire",
@@ -264,12 +254,42 @@
     {
       "auteur": "Thomas Bernhard",
       "oeuvre": "Le Neveu de Wittgenstein",
-      "lieu": "Début du récit, sortie de l’hôpital ; extrait officiel Suhrkamp (Leseprobe), sans pagination",
-      "edition": "Thomas Bernhard, Wittgensteins Neffe. Eine Freundschaft, Suhrkamp (extrait numérique de l’éditeur).",
-      "regime": "fragment allemand bref et traduction française personnelle ; récit en paraphrase",
-      "verification": "Fragment allemand bref relevé dans l’extrait gratuit publié par Suhrkamp (ISBN 9783518785102) ; pagination à confirmer sur l’exemplaire papier. Traduction personnelle : « j’avais pourtant fort surestimé mes forces ».",
-      "fonction": "III.2 : montrer que le narrateur, qui juge, commence par se tromper sur lui-même.",
-      "texte": "Ich hatte meine Kräfte aber gehörig überschätzt"
+      "lieu": "Début du récit, pavillon Hermann (hôpital du Wilhelminenberg) ; sans pagination (édition numérique)",
+      "edition": "Thomas Bernhard, Le Neveu de Wittgenstein, Gallimard, édition numérique de 2015 (traduction publiée).",
+      "regime": "citation littérale française brève",
+      "verification": "Passage retrouvé mot pour mot dans l’exemplaire numérique fourni par l’utilisateur (Gallimard, 2015, texte français) ; l’édition numérique ne donne pas de pagination.",
+      "fonction": "III.2 : la répétition du geste du voisin.",
+      "texte": "il cognait ma table de nuit métallique avec son urinal"
+    },
+    {
+      "auteur": "Thomas Bernhard",
+      "oeuvre": "Le Neveu de Wittgenstein",
+      "lieu": "Début du récit, pavillon Hermann (hôpital du Wilhelminenberg) ; sans pagination (édition numérique)",
+      "edition": "Thomas Bernhard, Le Neveu de Wittgenstein, Gallimard, édition numérique de 2015 (traduction publiée).",
+      "regime": "citation littérale française brève",
+      "verification": "Passage retrouvé mot pour mot dans l’exemplaire numérique fourni par l’utilisateur (Gallimard, 2015, texte français) ; l’édition numérique ne donne pas de pagination.",
+      "fonction": "III.2 : le sermon qui se répète comme le geste qu’il condamne.",
+      "texte": "une réprimande furieuse et un exposé, répété pour la énième fois, sur la façon dont il devait manier son urinal"
+    },
+    {
+      "auteur": "Thomas Bernhard",
+      "oeuvre": "Le Neveu de Wittgenstein",
+      "lieu": "Début du récit, pavillon Hermann (hôpital du Wilhelminenberg) ; sans pagination (édition numérique)",
+      "edition": "Thomas Bernhard, Le Neveu de Wittgenstein, Gallimard, édition numérique de 2015 (traduction publiée).",
+      "regime": "citation littérale française brève",
+      "verification": "Passage retrouvé mot pour mot dans l’exemplaire numérique fourni par l’utilisateur (Gallimard, 2015, texte français) ; l’édition numérique ne donne pas de pagination.",
+      "fonction": "III.2 : le narrateur voit chez les autres la surestimation de soi.",
+      "texte": "ils surestiment absolument leurs forces dès qu’ils peuvent se lever"
+    },
+    {
+      "auteur": "Thomas Bernhard",
+      "oeuvre": "Le Neveu de Wittgenstein",
+      "lieu": "Début du récit, pavillon Hermann (hôpital du Wilhelminenberg) ; sans pagination (édition numérique)",
+      "edition": "Thomas Bernhard, Le Neveu de Wittgenstein, Gallimard, édition numérique de 2015 (traduction publiée).",
+      "regime": "citation littérale française brève",
+      "verification": "Passage retrouvé mot pour mot dans l’exemplaire numérique fourni par l’utilisateur (Gallimard, 2015, texte français) ; l’édition numérique ne donne pas de pagination.",
+      "fonction": "III.1 : rire sans oublier la mort.",
+      "texte": "dans leur style facétieux qui me forçait à rire, moi qui, à leur propre dire, n’avais plus que quelques semaines, au mieux quelques mois, à vivre"
     }
   ],
   "copy": [
@@ -340,11 +360,11 @@
       "III. RIRE DE TOUT SANS TOUT ABOLIR",
       [
         [
-          "Le rieur ne se tient pas hors de la condition qu’il juge : Freud rapporte le mot d’un condamné conduit au gibet un lundi, « La semaine commence bien ! » (L’Humour, 1927 ; traduction personnelle). L’homme ne nie pas sa mort ; il déplace son rapport à elle, et l’humour desserre ainsi l’emprise du malheur. Shaw refuse d’y voir une perte de gravité : « La vie ne cesse pas d’être drôle quand on meurt, pas plus qu’elle ne cesse d’être sérieuse quand on rit » (The Doctor’s Dilemma, 1911 ; traduction personnelle). Le rire coexiste avec le sérieux au lieu de l’abolir. Nietzsche dit ce que le rire abat : « Ce n’est pas la colère, c’est le rire qui tue » ; ce qui meurt est « l’esprit de Pesanteur », la manière grave, méticuleuse et solennelle de tenir les choses, non une personne (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Le rire fait tomber une posture ; il n’a pas à écraser quelqu’un.",
+          "Le rieur ne se tient pas hors de la condition qu’il juge : Freud rapporte le mot d’un condamné conduit au gibet un lundi, « La semaine commence bien ! » (L’Humour, 1927 ; traduction personnelle). L’homme ne nie pas sa mort ; il déplace son rapport à elle, et l’humour desserre ainsi l’emprise du malheur. Shaw refuse d’y voir une perte de gravité : « La vie ne cesse pas d’être drôle quand on meurt, pas plus qu’elle ne cesse d’être sérieuse quand on rit » (The Doctor’s Dilemma, 1911 ; traduction personnelle). Le rire coexiste avec le sérieux au lieu de l’abolir. Bernhard en donne un exemple : à l’hôpital, les médecins plaisantent sur l’état de leur patient « dans leur style facétieux qui me forçait à rire, moi qui, à leur propre dire, n’avais plus que quelques semaines, au mieux quelques mois, à vivre » (Le Neveu de Wittgenstein). Le narrateur rit sans oublier qu’il est condamné. Nietzsche dit ce que le rire abat : « Ce n’est pas la colère, c’est le rire qui tue » ; ce qui meurt est « l’esprit de Pesanteur », la manière grave, méticuleuse et solennelle de tenir les choses, non une personne (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Le rire fait tomber une posture ; il n’a pas à écraser quelqu’un.",
           "III.1 — Déplacer le rapport au malheur sans s’excepter de la condition humaine"
         ],
         [
-          "Dans Le Neveu de Wittgenstein (1982), le narrateur est hospitalisé ; son ami Paul se trouve dans l’établissement psychiatrique voisin. Une nuit, son voisin de lit heurte sa table avec la bouteille urinaire. Bernhard écrit : « stieß er meistens mit der Urinflasche an mein Eisennachtkästchen » (« il heurtait le plus souvent ma table de nuit en fer avec la bouteille urinaire », ma traduction, p. 23 de l’édition allemande citée par Olivia Vrabl). Le narrateur lui explique comment éviter le bruit ; le voisin recommence, et le narrateur recommence ses remontrances. Le narrateur ne se ménage pas : au sortir de l’hôpital, il ne va pas plus loin que le banc devant le pavillon, et l’avoue : « Ich hatte meine Kräfte aber gehörig überschätzt » (« j’avais pourtant fort surestimé mes forces », ma traduction). Celui qui sermonne sait donc ce que c’est que de se croire plus fort qu’on n’est. Son sermon se répète exactement comme le geste qu’il condamne : le juge devient prisonnier de la répétition qu’il reproche. La maladie de Paul rend la scène douloureuse ; elle n’en retire pas le comique, et le ridicule revient vers celui qui juge.",
+          "Dans Le Neveu de Wittgenstein (1982), le narrateur, hospitalisé, est réveillé la nuit par son voisin de lit : « il cognait ma table de nuit métallique avec son urinal ». Chaque fois, le voisin subit « une réprimande furieuse et un exposé, répété pour la énième fois, sur la façon dont il devait manier son urinal ». Le sermon se répète exactement comme le geste qu’il condamne : le juge devient prisonnier de la répétition qu’il reproche. Le même narrateur observe pourtant chez les autres malades ce qu’il fait lui-même : « ils surestiment absolument leurs forces dès qu’ils peuvent se lever ». Celui qui sermonne se croit plus solide qu’il n’est, et le ridicule revient vers celui qui juge. La maladie rend la scène douloureuse ; elle n’en retire pas le comique.",
           "III.2 — Faire de la répétition un ressort qui retourne le ridicule contre le narrateur"
         ],
         [
