@@ -49,9 +49,9 @@
     "III": {
       "operation": "transformation d’une composante du présupposé (rire d’une chose, c’est lui ôter sa valeur) ; critère de frontière (le tort tient au passage de la prétention à la personne) ; distinction de portée (le rire critique conserve un critère, tandis que le rire qui dissout tout ordre met en cause l’ordre supposé).",
       "III1": "Le rire vise la prétention, non la valeur ; celui qui rit de soi garde la dignité (Freud, Nietzsche).",
-      "III2": "Le rire peut retourner le jugement contre celui qui juge : Murau et les gilets rendent visible la symétrie des obstinations.",
+      "III2": "Le rire peut retourner le jugement contre celui qui juge : Konrad et les moufles rendent visible la symétrie des obstinations.",
       "III3": "Reste un rire qui ne vise ni une personne ni une prétention déterminée. Nietzsche montre qu’il peut défaire l’esprit de pesanteur ; Rosset radicalise ce geste en décrivant un rire qui fait apparaître le hasard sous l’ordre supposé. Il faut distinguer le rire critique, qui conserve un critère, du rire qui dissout tout ordre, dont le plaisir indique une approbation sans encore se confondre avec elle.",
-      "tests": "Cas de Thalès ; cas de Murau et des gilets dans Extinction ; cas limite : le rire qui dissout tout ordre décrit par Rosset, qui met en cause l’ordre supposé plutôt qu’une personne déterminée.",
+      "tests": "Cas de Thalès ; cas de Konrad et des moufles dans La Plâtrière ; cas limite : le rire qui dissout tout ordre décrit par Rosset, qui met en cause l’ordre supposé plutôt qu’une personne déterminée.",
       "III3_operation": "distinction de portée : Nietzsche détruit l'esprit de pesanteur ; Baudelaire dévoile la supériorité imaginaire du rieur ; Rosset révèle le hasard sous l'apparence de l'ordre. Distinguer destruction d'une personne, critique d'une posture et dissolution d'un principe d'ordre."
     },
     "candidats_III": [
@@ -173,16 +173,6 @@
       "fonction": "III.3 : le rieur se croit à l’abri de la chute qu’il raille."
     },
     {
-      "auteur": "Thomas Bernhard",
-      "oeuvre": "Extinction (Auslöschung)",
-      "lieu": "Portrait de Caecilia et Amalia, p. 100 de l’édition allemande (1986)",
-      "texte": "les gilets destinés à leurs frères",
-      "verification": "Le passage est situé p. 100 de l’édition allemande ; la copie en propose une paraphrase, sans citation littérale ni pagination française supposée. L’analyse distingue le portrait à charge des sœurs et l’acharnement de Murau, dont les généralisations deviennent elles-mêmes risibles.",
-      "regime": "paraphrase du passage, sans citation littérale",
-      "edition": "Thomas Bernhard, Auslöschung, Suhrkamp, 1986 (paraphrase, sans citation littérale).",
-      "fonction": "III.2 : montrer que l’acharnement de celui qui juge devient lui-même risible."
-    },
-    {
       "texte": "Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais !",
       "auteur": "Charles Baudelaire",
       "oeuvre": "De l’essence du rire",
@@ -223,14 +213,24 @@
       "fonction": "III.1 : le rire naît du chagrin humain ; il n’y a pas de rire au paradis (lien avec la chute)."
     },
     {
-      "texte": "Um etwas begreiflich zu machen, müssen wir übertreiben",
       "auteur": "Thomas Bernhard",
-      "oeuvre": "Extinction",
-      "lieu": "Passage sur l'art d'exagérer, conversation de Murau avec Gambetti ; repère de l'édition allemande contrôlé dans les ressources Suhrkamp.",
-      "edition": "Thomas Bernhard, Auslöschung. Ein Zerfall, Suhrkamp, 1986 ; notice de contrôle : Logbuch Suhrkamp, « Wie übersetzt man Thomas Bernhard seiner Natur gemäß? Teil 4 ».",
-      "verification": "Le fragment « Um etwas begreiflich zu machen, müssen wir übertreiben » est reproduit dans le dossier éditorial de Suhrkamp avec le passage sur l'art de l'exagération. Traduction personnelle : « Pour rendre quelque chose intelligible, nous devons exagérer ». La copie paraphrase la reprise de Murau et le rire de Gambetti ; aucune pagination de l'édition française n'est donnée.",
-      "regime": "fragment allemand bref et traduction française personnelle ; résumé de la scène en paraphrase",
-      "fonction": "III.1 : montrer que celui qui théorise l'exagération en devient lui-même l'objet ; l'auto-commentaire corrige et relance le propos, de sorte que le rire naît aussi du retour de la formule sur son auteur."
+      "oeuvre": "Das Kalkwerk (La Plâtrière)",
+      "lieu": "Konrad à propos de sa Studie ; citation relevée dans la thèse de G. Fischerauer, p. III",
+      "texte": "vor die Alternative gestellt, meine Frau oder die Studie, entscheide ich mich naturgemäß für die Studie",
+      "verification": "Fragment allemand bref relevé dans la thèse de Günter Fischerauer (LMU Munich, 2022) qui cite Das Kalkwerk avec pagination ; texte à confirmer sur l’exemplaire papier. Traduction personnelle : « placé devant l’alternative, ma femme ou l’étude, je choisis naturellement l’étude ».",
+      "regime": "fragment allemand bref et traduction française personnelle",
+      "edition": "Thomas Bernhard, Das Kalkwerk, Suhrkamp (pagination citée par G. Fischerauer, « … vor die Alternative gestellt, meine Frau oder die Studie, entscheide ich »).",
+      "fonction": "III.2 : montrer que celui qui juge l’obstination d’autrui est lui-même pris dans la sienne."
+    },
+    {
+      "auteur": "Thomas Bernhard",
+      "oeuvre": "Das Kalkwerk (La Plâtrière)",
+      "lieu": "Das Kalkwerk, p. 154 (pagination citée par G. Fischerauer)",
+      "texte": "hat meine Frau nur die Fäustlinge im Kopf, die sie mir strickt, obwohl ich die Fäustlinge hasse",
+      "verification": "Fragment allemand bref relevé dans la thèse de Günter Fischerauer (LMU Munich, 2022) qui cite Das Kalkwerk avec pagination ; texte à confirmer sur l’exemplaire papier. Traduction personnelle : « ma femme n’a en tête que les moufles qu’elle me tricote, bien que je les haïsse ».",
+      "regime": "fragment allemand bref et traduction française personnelle",
+      "edition": "Thomas Bernhard, Das Kalkwerk, Suhrkamp (pagination citée par G. Fischerauer, « … vor die Alternative gestellt, meine Frau oder die Studie, entscheide ich »).",
+      "fonction": "III.2 : montrer que celui qui juge l’obstination d’autrui est lui-même pris dans la sienne."
     }
   ],
   "copy": [
@@ -305,8 +305,8 @@
           "III.1 — Déplacer le rapport au malheur sans s’en excepter"
         ],
         [
-          "Dans Extinction (1986), Thomas Bernhard fait parler Murau, qui revient à Wolfsegg après la mort de ses parents et de son frère. Il y brosse le portrait de ses sœurs, Caecilia et Amalia : elles passent l’hiver à tricoter les gilets destinés à leurs frères, dont aucun ne va à personne (p. 100 ; paraphrase). Le comique tient à l’écart entre le temps consacré et le résultat, invariablement raté. Mais Murau convertit chaque détail en preuve à charge ; son acharnement devient lui-même risible. Il le sait : « Um etwas begreiflich zu machen, müssen wir übertreiben » (« pour rendre quelque chose intelligible, nous devons exagérer », ma traduction). Murau exagère donc en connaissance de cause, et le ridicule revient vers celui qui juge.",
-          "III.2 — Extinction : le portrait à charge des sœurs et l’échec répété du tricot"
+          "Dans La Plâtrière (1970), Thomas Bernhard fait de Konrad un homme qui s’est enfermé dans une ancienne chaux pour écrire une étude capitale. Il tranche : « vor die Alternative gestellt, meine Frau oder die Studie, entscheide ich mich naturgemäß für die Studie » (« placé devant l’alternative, ma femme ou l’étude, je choisis naturellement l’étude », ma traduction). Et il reproche à sa femme son obsession : « hat meine Frau nur die Fäustlinge im Kopf, die sie mir strickt, obwohl ich die Fäustlinge hasse » (Das Kalkwerk, p. 154 ; « ma femme n’a en tête que les moufles qu’elle me tricote, bien que je les haïsse », ma traduction). Le comique tient à ce que Konrad juge la fixation de l’autre sans voir la sienne : son étude lui tient lieu de moufles. Son acharnement devient lui-même risible, et le ridicule revient vers celui qui juge.",
+          "III.2 — La Plâtrière : l’obstination de Konrad et le retour du ridicule"
         ],
         [
           "Reste à distinguer ce que le rire détruit. Chez Nietzsche, une posture : le sérieux qui donne ses valeurs pour intouchables. Chez Baudelaire, le danger est inverse : « Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais ! » (De l’essence du rire, III). Le rieur pense, sans se le dire, « moi, je ne tombe pas, moi, je marche droit » : l’autre devient une marche pour s’élever. Le rire cesse alors de partager une expérience ; il désigne quelqu’un, qui ne peut répondre qu’en riant seul contre tous. Rosset décrit un autre cas limite : le rire qui révèle le hasard sous l’ordre que nous avions projeté sur le réel (Logique du pire, p. 179). Il ne vise plus personne, mais il laisse sans appui ce qui tenait au sérieux. Le critère reste donc simple : rit-on d’une prétention que chacun peut reconnaître, rieur compris, ou de quelqu’un qui ne peut plus répondre ?",
@@ -322,7 +322,7 @@
           "Conclusion · répondre sans confondre possibilité et légitimité"
         ],
         [
-          "La scène de Cioran faisait rire de l’imprudence du Créateur ; l’exemple de Thalès montrait qu’une plaisanterie peut atteindre un sage sans détruire sa valeur. Murau rappelle, dans Extinction, que le ridicule peut revenir vers celui qui juge lorsqu’il se croit exempt de l’obstination qu’il dénonce.",
+          "La scène de Cioran faisait rire de l’imprudence du Créateur ; l’exemple de Thalès montrait qu’une plaisanterie peut atteindre un sage sans détruire sa valeur. Konrad rappelle, dans La Plâtrière, que le ridicule peut revenir vers celui qui juge lorsqu’il se croit exempt de l’obstination qu’il dénonce.",
           "Conclusion · reprendre les épreuves du raisonnement"
         ],
         [
