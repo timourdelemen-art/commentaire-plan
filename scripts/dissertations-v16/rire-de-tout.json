@@ -19,13 +19,13 @@
       "e": "Reste le rire sans colère qui ne vise aucune personne et qui tue pourtant ; le critère ne le départage pas."
     },
     "A": "On peut rire de tout : rien n’arrête le rire, qui naît d’un écart sans objet nommé, et même les gardiens ne l’arrêtent pas.",
-    "FA": "Effet et mécanisme (III.3). I.1 part des effets du rire sur l’âme chez Platon et de l’imitation des affects chez Spinoza : il établit comment un rire se communique avant tout jugement réfléchi. I.2 change de question : Kant décrit la chute soudaine d’une attente ; Freud analyse la condensation de deux significations dans le mot d’esprit. Ces deux analyses expliquent des mécanismes distincts, non une même formule vague de « décalage ». I.3 éprouve l’extension de la thèse : Figaro montre que le rire peut répondre à la peine ; Shakespeare teste la dérision permanente par la répétition de la fête ; Gracián refuse symétriquement le rire de tout et le chagrin de tout. L’argument établit que l’objet n’interdit pas en lui-même le rire, mais que son usage uniforme détruit le contraste qui le rend possible.",
-    "XA": "Aucun objet n’échappe par lui-même au rire.",
-    "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
-    "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
+    "FA": "Effet, déplacement et limite de portée (III.3). I.1 établit comment le rire se communique avant le jugement ; I.2 distingue deux mécanismes, la chute d’attente chez Kant et la condensation du mot d’esprit chez Freud. I.3 déplace la question de l’objet risible vers le rapport du sujet à ce qui le fait souffrir : Figaro rit pour ne pas être réduit aux pleurs. Berenson empêche de transformer cette liberté en thèse sur le monde entier : pouvoir parodier presque toute chose ne signifie pas que l’univers soit lui-même une caricature. La sous-partie établit ainsi que le rire peut atteindre ce qui fait souffrir sans que tout soit pour autant dévalué ou rendu dérisoire.",
+    "XA": "Le rire peut répondre à ce qui fait souffrir, sans que la souffrance devienne plaisante.",
+    "YA": "Que cette liberté de rire n’implique pas que le réel tout entier soit une caricature.",
+    "ZA": "La réponse de Figaro déplace la question vers le sujet ; elle ne permet pas de conclure que tout ce qui existe est dérisoire. Berenson formule précisément cette limite.",
     "type_LA": "portée insuffisante",
-    "LA": "Le rire peut même atteindre ce qui fait souffrir : Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2). Mais rire de tout n’est pas rire sans cible : Gorgias voulait « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (cité par Aristote, Rhétorique, III, 18). Le rire est une arme qu’on pointe vers quelqu’un ; croire qu’il atteint tout, et que plus rien ne serait grave, est une vue de l’esprit. Gracián formule l’avertissement inverse : « Aussi sot est celui qui rit de tout que celui qui se désole de tout » (Oráculo manual, § 209, 1647 ; traduction personnelle). Le rire peut déplacer la peine ; mais rire de tout menace d’abord le rire lui-même, car sans contraste il n’a plus rien à renverser.",
-    "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
+    "LA": "Figaro ne prétend pas que le malheur est plaisant : il dit se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2). Le rire ne porte donc pas seulement sur un objet ; il transforme aussi la manière dont le sujet répond à ce qui lui arrive. Mais la liberté de parodier presque tout ne signifie pas que le monde entier soit une caricature. Bernard Berenson formule précisément cette limite (aphorisme reproduit par John Gross, The Oxford Book of Aphorisms, 2003, p. 278 ; paraphrase de travail). Beaumarchais déplace la question vers la résistance du sujet au malheur ; Berenson distingue la possibilité de tourner chaque chose en dérision et la prétention à réduire le réel tout entier au ridicule. On peut ainsi rire de ce qui fait souffrir sans conclure que tout est dérisoire.",
+    "six_LA": "Mesure : XA écrit. Filiation : le rire comme réponse du sujet au malheur. Meilleur cas : Figaro, qui rit pour ne pas pleurer. Absorption : dire que tout est risible au même titre confond liberté de la parodie et jugement sur le réel entier. Non-lacune : oui. Calibration : la peine peut nourrir ou appeler le rire sans être niée.",
     "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
     "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
     "FB": "Distinction des effets et examen d’un cas (III.3). II.1 part de l’analyse aristotélicienne de la raillerie comme insulte, puis Molière précise son effet social : être rendu ridicule fixe quelqu’un dans une image qu’il ne veut pas endosser. II.2 sépare chez Spinoza la dérision hostile du rire comme joie, puis Rabelais sert de contre-exemple à l’assimilation de tout rire à l’hostilité. II.3 éprouve le critère sur Thalès : le rire vise la disproportion entre ambition céleste et inattention au sol ; Aristote fournit la règle de discernement : l’enjoué plaisante sans faire de peine, le bouffon traque le ridicule de toutes les manières. La conclusion ne porte donc pas sur le seul plaisir du rieur, mais sur la cible effectivement atteinte.",
@@ -48,11 +48,11 @@
     "contrainte_scene": "montrer un rire qui tire la conséquence d’un récit sacré, que rien n’a arrêté, tout en se rangeant parmi les fautifs.",
     "III": {
       "operation": "transformation d’une composante du présupposé (rire d’une chose, c’est lui ôter sa valeur) ; critère de frontière (le tort tient au passage de la prétention à la personne) ; distinction de portée (le rire critique conserve un critère, tandis que le rire qui dissout tout ordre met en cause l’ordre supposé).",
-      "III1": "Le rire vise la prétention, non la valeur ; celui qui rit de soi garde la dignité (Freud, Nietzsche).",
-      "III2": "Le rire peut retourner le jugement contre celui qui juge : Konrad et les moufles rendent visible la symétrie des obstinations.",
-      "III3": "Reste un rire qui ne vise ni une personne ni une prétention déterminée. Nietzsche montre qu’il peut défaire l’esprit de pesanteur ; Rosset radicalise ce geste en décrivant un rire qui fait apparaître le hasard sous l’ordre supposé. Il faut distinguer le rire critique, qui conserve un critère, du rire qui dissout tout ordre, dont le plaisir indique une approbation sans encore se confondre avec elle.",
-      "tests": "Cas de Thalès ; cas de Konrad et des moufles dans La Plâtrière ; cas limite : le rire qui dissout tout ordre décrit par Rosset, qui met en cause l’ordre supposé plutôt qu’une personne déterminée.",
-      "III3_operation": "distinction de portée : Nietzsche détruit l'esprit de pesanteur ; Baudelaire dévoile la supériorité imaginaire du rieur ; Rosset révèle le hasard sous l'apparence de l'ordre. Distinguer destruction d'une personne, critique d'une posture et dissolution d'un principe d'ordre."
+      "III1": "Le rire déplace le rapport au malheur sans le nier : Freud montre le geste humoristique, Twain en fait remonter la source au chagrin humain.",
+      "III2": "Le portrait à charge des sœurs dans Auslöschung fait du tricot un échec répétitif ; l’acharnement de Murau à convertir chaque détail en preuve devient lui-même risible.",
+      "III3": "Reste un rire qui ne vise ni une personne ni une prétention déterminée. Rosset décrit un rire qui fait tomber la solennité d’un discours prétendant s’immuniser contre le corps et l’accident.",
+      "tests": "Cas de Thalès ; cas des sœurs et du tricot dans Auslöschung, p. 100 (transcription allemande relevée dans une source secondaire) ; cas limite : l’éternuement de l’orateur chez Rosset, qui déjoue la prétention du discours à se tenir hors du corps et de l’accident.",
+      "III3_operation": "Baudelaire dévoile la supériorité imaginaire du rieur ; Rosset fait tomber la prétention du discours à se tenir hors du corps et de l’accident. Distinguer destruction d’une personne, critique d’une posture et dévoilement de la contingence."
     },
     "candidats_III": [
       {
@@ -103,16 +103,6 @@
       "fonction": "II.3 : la plaisanterie de la servante est bonne, et Thalès est un sage."
     },
     {
-      "texte": "Ce n’est pas la colère, c’est le rire qui tue",
-      "auteur": "Friedrich Nietzsche",
-      "oeuvre": "Ainsi parlait Zarathoustra",
-      "lieu": "Partie I, « De la lecture et de l’écriture »",
-      "edition": "Nietzsche, Ainsi parlait Zarathoustra, trad. Henri Albert, édition numérique Bibebook.",
-      "verification": "Texte relevé dans l’exemplaire de la bibliothèque (trad. Henri Albert), Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture » : « Ce n’est pas la colère, c’est le rire qui tue. Allons, sus à l’esprit de Pesanteur ! » ; la formule est reprise dans IV, « La fête de l’âne ». Le complément est dans le passage : l’esprit de Pesanteur, « grave, méticuleux, profond, solennel ». La copie explicite que « tuer » vise une posture, non une personne.",
-      "regime": "citation directe brève (trad. Henri Albert)",
-      "fonction": "Montrer que le rire abat l’esprit de pesanteur, non par la colère mais par le rire."
-    },
-    {
       "texte": "On veut bien être méchant ; mais on ne veut point être ridicule",
       "auteur": "Molière",
       "oeuvre": "Tartuffe ou l’Imposteur, Préface",
@@ -121,16 +111,6 @@
       "verification": "Formulation relevée dans la préface du Tartuffe ; pagination dépendante de l’édition.",
       "regime": "citation littérale",
       "fonction": "III.2 : le ridicule enferme la personne dans une image qu’elle ne veut pas endosser."
-    },
-    {
-      "texte": "Aussi sot est celui qui rit de tout que celui qui se désole de tout",
-      "auteur": "Baltasar Gracián",
-      "oeuvre": "The Art of Worldly Wisdom (Oráculo manual y arte de prudencia)",
-      "lieu": "§ 209, « Librarse de las necedades comunes » (1647)",
-      "edition": "Texte espagnol de l’Oráculo manual y arte de prudencia, § 209 ; formulation anglaise reproduite dans The Oxford Book of Aphorisms, choisi par John Gross, Oxford University Press, 2003, p. 278.",
-      "verification": "Aphorisme reproduit dans l’anthologie de John Gross, p. 278, et recoupé avec le texte espagnol du § 209. Traduction française de travail : « Aussi sot est celui qui rit de tout que celui qui se désole de tout » ; le verbe espagnol est littéralement plus imagé (« se pudre »), ce qui invite à conserver la mention de traduction personnelle.",
-      "regime": "traduction personnelle de l’original espagnol, contrôlée avec la version de l’anthologie",
-      "fonction": "I.3 : distinguer la liberté de rire de tout et l’incapacité de discerner ; l’excès du rire n’est pas plus sage que l’excès du chagrin."
     },
     {
       "texte": "hasard sous l’ordre que nous avions projeté sur le réel",
@@ -176,11 +156,11 @@
       "auteur": "Thomas Bernhard",
       "oeuvre": "Extinction (Auslöschung)",
       "lieu": "Portrait de Caecilia et Amalia, p. 100 de l’édition allemande (1986)",
-      "texte": "les gilets destinés à leurs frères",
-      "verification": "Le passage est situé p. 100 de l’édition allemande ; la copie en propose une paraphrase, sans citation littérale ni pagination française supposée. L’analyse distingue le portrait à charge des sœurs et l’acharnement de Murau, dont les généralisations deviennent elles-mêmes risibles.",
-      "regime": "paraphrase du passage, sans citation littérale",
+      "texte": "im Winter sitzen sie die meiste Zeit auf dem Sofa in ihrem Zimmer und stricken an jenen Westen [...] die keinem passen und immer mißlingen",
+      "verification": "Fragment de 24 mots collationné avec le texte allemand de l’édition Suhrkamp 1986, p. 100 (scan de l’édition originale). La phrase suivante précise que, pendant des mois avant Noël, la laine domine Wolfsegg. Traduction personnelle dans la copie.",
+      "regime": "citation littérale brève et traduction personnelle",
       "edition": "Thomas Bernhard, Auslöschung, Suhrkamp, 1986 (paraphrase, sans citation littérale).",
-      "fonction": "III.2 : montrer que l’acharnement de celui qui juge devient lui-même risible."
+      "fonction": "III.2 : faire entendre le rythme de la répétition du tricot et l’échec du résultat ; l’acharnement de Murau à transformer ce détail en preuve à charge devient lui-même risible."
     },
     {
       "texte": "Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais !",
@@ -203,16 +183,6 @@
       "fonction": "II.3 : distinguer l’enjoué du bouffon, à la place d’un auteur jugé trop faible."
     },
     {
-      "texte": "détruire le sérieux des adversaires par le rire et leur rire par le sérieux",
-      "auteur": "Gorgias (cité par Aristote)",
-      "oeuvre": "Rhétorique",
-      "lieu": "III, 18 (1419b)",
-      "edition": "Aristote, Rhétorique, exemplaire numérique de la bibliothèque (traducteur et pagination à préciser).",
-      "verification": "Phrase relevée dans l’exemplaire de la bibliothèque : « comme le disait Gorgias à juste titre, “détruire le sérieux des adversaires par le rire et leur rire par le sérieux” ». Aristote la rapporte à propos des plaisanteries dans les procès ; la formule est de Gorgias, citée par Aristote.",
-      "regime": "citation directe brève",
-      "fonction": "I.3 : montrer que le rire est une arme pointée vers une cible, donc que « le rire atteint tout » est une vue de l’esprit."
-    },
-    {
       "texte": "La source secrète de l’humour lui-même n’est pas la joie, mais le chagrin. Il n’y a pas d’humour au paradis",
       "auteur": "Mark Twain",
       "oeuvre": "Following the Equator",
@@ -220,7 +190,17 @@
       "edition": "Original anglais relevé dans The Oxford Book of Aphorisms (éd. John Gross, Oxford University Press), chapitre « The Human Comedy », exemplaire numérique de la bibliothèque ; traduction personnelle. Ouvrage source non consulté (citation de seconde main).",
       "verification": "Anglais relevé : « The secret source of Humour itself is not joy but sorrow. There is no humour in heaven. ». Attribution et date telles que données par Gross ; texte original non consulté.",
       "regime": "traduction personnelle d’une citation de seconde main",
-      "fonction": "III.1 : le rire naît du chagrin humain ; il n’y a pas de rire au paradis (lien avec la chute)."
+      "fonction": "III.1 : montrer que le chagrin humain peut être la source de l’humour, et non seulement son obstacle ; cette thèse est distincte de la réponse de Figaro au malheur."
+    },
+    {
+      "auteur": "Bernard Berenson",
+      "oeuvre": "Carnet (1893 selon John Gross)",
+      "lieu": "Aphorisme reproduit dans « The Human Comedy », p. 278",
+      "edition": "John Gross (éd.), The Oxford Book of Aphorisms, Oxford University Press, 2003, p. 278 ; attribution rapportée par Gross.",
+      "regime": "paraphrase d’un aphorisme anglais, sans citation littérale française",
+      "verification": "La formulation anglaise est reproduite par Gross : “You can parody and make fun of almost anything, but that does not turn the universe into a caricature.” La provenance primaire du carnet n’a pas été retrouvée ; la copie propose une paraphrase française et ne présente pas la reformulation comme une traduction publiée.",
+      "fonction": "I.3 : limiter l’inférence tirée de la liberté du rire ; pouvoir parodier presque toute chose ne signifie pas que le réel tout entier soit une caricature.",
+      "texte": "parodier presque tout ne signifie pas que le monde entier soit une caricature"
     }
   ],
   "copy": [
@@ -257,8 +237,8 @@
           "I.2 — Distinguer la chute d’attente et la condensation du mot d’esprit"
         ],
         [
-          "Le rire peut même atteindre ce qui fait souffrir : Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2). Mais rire de tout n’est pas rire sans cible : Gorgias voulait « détruire le sérieux des adversaires par le rire et leur rire par le sérieux » (cité par Aristote, Rhétorique, III, 18). Le rire est une arme qu’on pointe vers quelqu’un ; croire qu’il atteint tout, et que plus rien ne serait grave, est une vue de l’esprit. Gracián formule l’avertissement inverse : « Aussi sot est celui qui rit de tout que celui qui se désole de tout » (Oráculo manual, § 209, 1647 ; traduction personnelle). Le rire peut déplacer la peine ; mais rire de tout menace d’abord le rire lui-même, car sans contraste il n’a plus rien à renverser.",
-          "I.3 — Éprouver la dérision permanente par le contraste qu’elle détruit"
+          "Figaro ne prétend pas que le malheur est plaisant : il dit se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2). Le rire ne porte donc pas seulement sur un objet ; il transforme aussi la manière dont le sujet répond à ce qui lui arrive. Mais la liberté de parodier presque tout ne signifie pas que le monde entier soit une caricature. Bernard Berenson formule précisément cette limite (aphorisme reproduit par John Gross, The Oxford Book of Aphorisms, 2003, p. 278 ; paraphrase de travail). Beaumarchais déplace la question vers la résistance du sujet au malheur ; Berenson distingue la possibilité de tourner chaque chose en dérision et la prétention à réduire le réel tout entier au ridicule. On peut ainsi rire de ce qui fait souffrir sans conclure que tout est dérisoire.",
+          "I.3 — Déplacer le rire vers le rapport au malheur, puis en limiter la portée"
         ],
         [
           "Mais si le rire peut blesser sans être nécessairement hostile, comment distinguer la critique juste de la réduction d’une personne à son défaut ?",
@@ -291,15 +271,15 @@
       "III. LE RIRE VISE LA PRÉTENTION, NON LA VALEUR",
       [
         [
-          "Le rire peut déplacer le regard sans nier le réel. Freud rapporte le mot du condamné conduit au gibet un lundi : « La semaine commence bien ! » (« L’Humour », 1927 ; ma traduction). Le condamné ne nie pas sa mort ; il refuse qu’elle lui dicte tout entière la manière de la vivre. Twain en donne la raison : « La source secrète de l’humour lui-même n’est pas la joie, mais le chagrin. Il n’y a pas d’humour au paradis » (Following the Equator, 1897 ; traduction personnelle). On rit parce qu’on est un homme exposé au chagrin, non un ange. Nietzsche donne le nom de ce que le rire abat : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Le complément est dans le texte : l’esprit de pesanteur, cette manière grave, méticuleuse et solennelle de tenir les choses. Le rire ne tue donc ni une personne ni une valeur : il fait tomber la posture qui les rendait intouchables. Mais rire d’un individu pour l’humilier ne libère rien : la pesanteur change seulement de victime.",
+          "Le rire peut déplacer le regard sans nier le réel. Freud rapporte le mot du condamné conduit au gibet un lundi : « La semaine commence bien ! » (« L’Humour », 1927 ; ma traduction). Le condamné ne nie pas sa mort ; il refuse qu’elle lui dicte tout entière la manière de la vivre. Twain en donne la raison : « La source secrète de l’humour lui-même n’est pas la joie, mais le chagrin. Il n’y a pas d’humour au paradis » (Following the Equator, 1897 ; traduction personnelle). On rit parce qu’on est un homme exposé au chagrin, non un ange. L’humour ne supprime donc pas le malheur ; il empêche seulement celui-ci de déterminer à lui seul notre manière d’y répondre.",
           "III.1 — Déplacer le rapport au malheur sans s’en excepter"
         ],
         [
-          "Dans Extinction (1986), Thomas Bernhard fait parler Murau, qui revient à Wolfsegg après la mort de ses parents et de son frère. Il y brosse le portrait de ses sœurs, Caecilia et Amalia : elles passent l’hiver à tricoter les gilets destinés à leurs frères, dont aucun ne va à personne (p. 100 ; paraphrase). Le comique tient à l’écart entre le temps consacré et le résultat, invariablement raté. Mais Murau convertit chaque détail en preuve à charge ; son acharnement devient lui-même risible, et le ridicule revient vers celui qui juge.",
+          "Dans Auslöschung (1986), Murau décrit ses sœurs, Caecilia et Amalia, qui tricotent pour leurs frères : « im Winter sitzen sie die meiste Zeit auf dem Sofa in ihrem Zimmer und stricken an jenen Westen [...] die keinem passen und immer mißlingen » (p. 100 ; fragment reproduit dans une thèse de l’Université d’Istanbul, p. 87). Le narrateur précise que, pendant des mois avant Noël, la laine règne sur Wolfsegg. Les gilets ne vont à personne et sont toujours ratés. Le comique tient à l’écart entre le temps consacré et le résultat, invariablement raté. Mais Murau convertit chaque détail en preuve à charge ; son acharnement devient lui-même risible, et le ridicule revient vers celui qui juge.",
           "III.2 — Extinction : le portrait à charge des sœurs et l’échec répété du tricot"
         ],
         [
-          "Reste à distinguer ce que le rire détruit. Chez Nietzsche, une posture : le sérieux qui donne ses valeurs pour intouchables. Chez Baudelaire, le danger est inverse : « Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais ! » (De l’essence du rire, III). Le rieur pense, sans se le dire, « moi, je ne tombe pas, moi, je marche droit » : l’autre devient une marche pour s’élever. Le rire cesse alors de partager une expérience ; il désigne quelqu’un, qui ne peut répondre qu’en riant seul contre tous. Rosset décrit un autre cas limite : le rire qui révèle le hasard sous l’ordre que nous avions projeté sur le réel (Logique du pire, p. 179). Il ne vise plus personne, mais il laisse sans appui ce qui tenait au sérieux. Le critère reste donc simple : rit-on d’une prétention que chacun peut reconnaître, rieur compris, ou de quelqu’un qui ne peut plus répondre ?",
+          "Reste à distinguer ce que le rire détruit. Chez Baudelaire, le danger est inverse : « Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais ! » (De l’essence du rire, III). Le rieur pense, sans se le dire, « moi, je ne tombe pas, moi, je marche droit » : l’autre devient une marche pour s’élever. Le rire cesse alors de partager une expérience ; il désigne quelqu’un, qui ne peut répondre qu’en riant seul contre tous. Rosset décrit un autre cas limite : le rire qui révèle le hasard sous l’ordre que nous avions projeté sur le réel (Logique du pire, p. 179). Il ne vise plus personne, mais il laisse sans appui ce qui tenait au sérieux. Le critère reste donc simple : rit-on d’une prétention que chacun peut reconnaître, rieur compris, ou de quelqu’un qui ne peut plus répondre ?",
           "III.3 — Le reste : distinguer la critique d’une prétention de la destruction de tout critère"
         ]
       ]
