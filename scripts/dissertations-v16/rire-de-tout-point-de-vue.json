@@ -42,10 +42,10 @@
     "dictionnaire": "non consulté.",
     "phrase_mouvement": "I examine le surplomb individuel ; II montre que le groupe peut aussi bien imposer une norme que la renverser ; III cherche comment le rieur peut se compter lui-même parmi les êtres risibles.",
     "probleme_directeur": "Rire de tout semble exiger une distance à l’égard de chaque chose ; mais le rieur appartient au monde qu’il juge. Peut-il prendre du recul sans se donner abusivement le privilège de ne pas être risible lui-même ?",
-    "problematique": "Peut-on rire de tout sans s’excepter soi-même du ridicule ?",
-    "forme_problematique": "Double limite (A* : sans dehors, pas de comique ; B* : du côté des autres, le rire s’excepte) ; présupposé commun : le rire a besoin d’un dehors ; matrice : déplacement, avec duplication (moi et surmoi). Brouillon d’essai.",
+    "problematique": "Si le rire exige un dehors à ce dont il rit et que le rieur appartient toujours au monde qu’il regarde, d’où rit-il ?",
+    "forme_problematique": "Double limite (A* : sans dehors, pas de rire ; B* : le rieur appartient toujours au monde qu’il regarde) ; présupposé commun : le rire a besoin d’un dehors ; le mot « ridicule » est écarté (le rire ne s’y réduit pas).",
     "critere": "Sur le cas de Thalès, celui du Dieu qui prétend être seul et la distinction de Rosset, une solution devra dire d’où l’on rit de l’ensemble, conserver que d’en haut le rire s’éteint et que du côté des autres il peut s’excepter, et distinguer le rire qui détruit une prétention au nom d’un principe du rire qui détruit sans critère.",
-    "contrainte_scene": "partir des mots de la formule et y faire apparaître la double difficulté : d’en haut, on voit tout et l’on ne rit de rien ; d’en bas, on rit, mais on fait partie de ce dont on rit.",
+    "contrainte_scene": "partir des mots de la phrase et y faire apparaître la double difficulté : de la tombe, tout paraît peu sérieux et l’on peut rire de tout ; mais celui qui s’y tient y est attendu.",
     "III": {
       "operation": "Déplacement du présupposé (le dehors du rire peut être dans celui qui rit) ; duplication (moi et surmoi) ; retournement du jugement (accepter d’être ri) ; critère de portée (distinguer la destruction d’une cible au nom d’un principe de l’anéantissement sans critère).",
       "III1": "Le dehors est dans celui qui rit : le moi se regarde depuis le surmoi et relativise sa propre importance (Freud, L’Humour).",
@@ -77,7 +77,7 @@
       }
     ],
     "generateur": "figure : le critère ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B1 ; annonce N1.",
-    "scene": "Cioran, Cahiers : « On ne peut s’adonner à la métaphysique et avoir très développé le sens du ridicule. » La copie s’ouvre sur la phrase, en analyse deux mots et en tire deux difficultés.",
+    "scene": "Cioran, Cahiers : « Devant une tombe, fût-ce celle d’un ami, il est absolument impossible de penser qu’exister soit un phénomène sérieux. » La copie s’ouvre sur la phrase, en analyse trois groupes de mots et en tire la difficulté du lieu d’où l’on rit.",
     "statut": {
       "problematique": "seconde copie publiée le 23 décembre 2026 à la demande du propriétaire",
       "copie": "publiée ; à confirmer sur édition papier : Freud (traduction personnelle d’après l’anglais), Hobbes, Bernhard (traduction personnelle d’après l’anglais) ; gag de Keaton cité de mémoire"
@@ -233,24 +233,14 @@
       "fonction": "III.3 : la pesanteur fait chuter ce qui est vivant ; le rire la renverse."
     },
     {
-      "texte": "On ne peut s’adonner à la métaphysique et avoir très développé le sens du ridicule",
+      "texte": "Devant une tombe, fût-ce celle d’un ami, il est absolument impossible de penser qu’exister soit un phénomène sérieux",
       "auteur": "Emil Cioran",
       "oeuvre": "Cahiers",
-      "lieu": "aphorisme sur la métaphysique et le sens du ridicule",
+      "lieu": "aphorisme sur la tombe et le sérieux d’exister",
       "edition": "Cioran, Cahiers, Gallimard (2013), exemplaire numérique de la bibliothèque ; pagination papier à confirmer",
-      "verification": "Texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque : « On ne peut s’adonner à la métaphysique et avoir très développé le sens du ridicule. (Métaphysique et sens du ridicule sont incompatibles.) »",
+      "verification": "Texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque (Cahiers, Gallimard, 2013) : « Devant une tombe, fût-ce celle d’un ami, il est absolument impossible de penser qu’exister soit un phénomène sérieux. »",
       "regime": "citation littérale",
-      "fonction": "Introduction : le sens du ridicule et la métaphysique s’excluent, donc celui qui s’y adonne s’excepte du ridicule ou rit de tout et cesse de la pratiquer."
-    },
-    {
-      "texte": "Métaphysique et sens du ridicule sont incompatibles",
-      "auteur": "Emil Cioran",
-      "oeuvre": "Cahiers",
-      "lieu": "aphorisme sur la métaphysique et le sens du ridicule",
-      "edition": "Cioran, Cahiers, Gallimard (2013), exemplaire numérique de la bibliothèque ; pagination papier à confirmer",
-      "verification": "Texte relevé mot à mot dans l’exemplaire numérique de la bibliothèque : « On ne peut s’adonner à la métaphysique et avoir très développé le sens du ridicule. (Métaphysique et sens du ridicule sont incompatibles.) »",
-      "regime": "citation littérale",
-      "fonction": "Introduction : la parenthèse de Cioran fait de la tension une incompatibilité, donc une alternative."
+      "fonction": "Introduction : la tombe offre un dehors d’où tout paraît peu sérieux, mais celui qui s’y tient y est attendu."
     }
   ],
   "copy": [
@@ -258,23 +248,23 @@
       "INTRODUCTION",
       [
         [
-          "« On ne peut s’adonner à la métaphysique et avoir très développé le sens du ridicule », puis, entre parenthèses : « Métaphysique et sens du ridicule sont incompatibles » (Cioran, Cahiers).",
+          "« Devant une tombe, fût-ce celle d’un ami, il est absolument impossible de penser qu’exister soit un phénomène sérieux » (Cioran, Cahiers).",
           "Introduction · citer le texte"
         ],
         [
-          "« Métaphysique » : ce que l’on tient pour le plus sérieux, l’être, le premier principe, la fin. « Sens du ridicule » : il mesure l’écart entre ce que l’on dit et celui qui le dit. L’exemple n’est pas fortuit : ce qu’il y a de plus sérieux est peut-être ce qu’il y a de plus fantaisiste et de plus vain.",
-          "Introduction · analyser les mots : métaphysique, sens du ridicule"
+          "« Devant une tombe » : un lieu, d’où la vie entière se voit en bloc. « Fût-ce celle d’un ami » : la gravité est au comble, et c’est là que le sérieux cède. « Exister » : ce qui prête à rire n’est plus un défaut ni une personne, c’est tout.",
+          "Introduction · analyser les mots : devant une tombe, fût-ce celle d’un ami, exister"
         ],
         [
-          "Rire de tout, c’est donc rire aussi du plus sérieux, et de soi dès que l’on s’en réclame. Ou bien l’on rit de tout, métaphysique comprise, et l’on ne peut plus s’y adonner ; ou bien l’on s’y adonne, et l’on s’excepte du ridicule.",
-          "Introduction · dégager la portée, puis les deux difficultés"
+          "La tombe donne un dehors : de là, tout peut faire rire. Mais celui qui s’y tient n’y est pas étranger : le mort était son ami, et il y sera attendu. Rire de tout depuis la tombe, c’est rire depuis le lieu où l’on est attendu.",
+          "Introduction · faire naître la difficulté du lieu d’où l’on rit"
         ],
         [
-          "Peut-on rire de tout sans s’excepter soi-même du ridicule ?",
+          "Si le rire exige un dehors à ce dont il rit et que le rieur appartient toujours au monde qu’il regarde, d’où rit-il ?",
           "Introduction · problématique"
         ],
         [
-          "Nous examinerons le surplomb individuel, puis le groupe, qui corrige les conduites ou renverse les hiérarchies, avant de chercher comment le rieur peut devenir lui-même la cible du rire.",
+          "Nous examinerons le surplomb individuel, puis le groupe, qui corrige les conduites ou renverse les hiérarchies, avant de chercher comment le rieur peut se retrouver lui-même dans ce dont il rit.",
           "Introduction · annoncer les opérations"
         ]
       ]
@@ -350,7 +340,7 @@
           "Conclusion · reprendre les épreuves du raisonnement"
         ],
         [
-          "Rire de tout exige donc d’accepter que le rire puisse aussi nous atteindre. Peut-on prétendre tout voir sans jamais consentir à être vu comme risible ?",
+          "Rire de tout exige donc d’accepter que le rire puisse aussi nous atteindre. Y a-t-il un dehors qui ne soit pas déjà pris dans ce dont on rit ?",
           "Conclusion · formuler le reste"
         ]
       ]
