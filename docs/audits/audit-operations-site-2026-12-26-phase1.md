@@ -322,3 +322,8 @@ Le corpus contient déjà de véritables opérations philosophiques, notamment d
 3. **La citation décorative ou probatoire** : elle donne une formule à une idée déjà énoncée, sans que son originalité conceptuelle modifie le raisonnement (notamment l'hirondelle d'Aristote, le juge comme justice animée, certaines citations de définition).
 
 La priorité n'est donc pas d'ajouter des auteurs. Elle est de reprendre les commentaires faibles, de les développer à partir des mots du texte et de montrer exactement quelle conséquence ils autorisent. Les citations qui ne produisent aucune opération nouvelle doivent être supprimées ou déplacées plutôt que conservées par principe.
+
+
+### Vérification complémentaire — Platon, République VII, 527a-b
+
+La réserve sur la formule « bien ridicule et bien utilitaire » est confirmée. Les traductions françaises consultées donnent notamment « en termes ridicules et mesquins » (trad. Chambry) ou « fort ridicule et méprisable » ; une autre traduction rend l'expression par « ridicule et nécessaire ». Le grec oppose le vocabulaire pratique des géomètres (carrer, construire, ajouter) à la finalité contemplative de la géométrie, qui est la connaissance. « Utilitaire » est donc une formulation qui risque d'inverser le sens : Platon ne dit pas que leur langage est utile, mais qu'il est marqué par la pratique, alors que la science est cultivée en vue de la connaissance. La phrase de la copie doit être remplacée après collation de l'édition Flammarion effectivement utilisée. Références de comparaison : traduction Chambry, *République* VII, 527a-b ; texte grec et traduction en ligne ; édition Les Belles Lettres numérisée.
