@@ -12,19 +12,19 @@
     "trois_reponses": "Spontanée : oui, on peut rire de tout. Contraire : non, on épargne ce qui blesse pour rester partagé. Conciliation : rire de tout, mais avec tact.",
     "conciliation_1_8bis": "La distinction entre cible et manière ne suffit pas pour le rire qui ne vise personne mais accompagne la perte du goût du monde : il faut examiner ce qu’il détruit, non lui appliquer mécaniquement une règle de tact.",
     "brouillon": {
-      "a": "Oui : le rire est une force qui s’impose et se communique, et il naît d’un écart ; rien de ce qui promet n’y échappe.",
+      "a": "Oui : le rire est une force qui s’impose ; il naît d’une attente réduite à néant, et tout est attendu, le grave plus que le reste.",
       "b": "Non : rire d’une chose lui ôte son sérieux ; il faut épargner ce qui compte.",
       "c": "Il faut dire ce que le rire ôte, si ce n’est pas la valeur.",
       "d": "Le rire éprouve : ce qui tombe était une prétention, ce qui tient reste debout ; il blesse s’il fait de la personne tout entière une prétention.",
       "e": "Reste le rire sans colère qui ne vise aucune personne et qui tue pourtant ; le critère ne le départage pas."
     },
-    "A": "On peut rire de tout : rien n’arrête le rire, qui naît d’un écart sans objet nommé, et même les gardiens ne l’arrêtent pas.",
-    "FA": "Effet et mécanisme (III.3). I.1 attaque par ce qui vient d’abord à l’esprit, pris dans toute sa force : le rire éclate sans permission (Homère), Platon le censure parce qu’il le craint, et il circule comme un vertige, parent de la folie (Baudelaire) ; ce qui possède le rieur ne lui laisse pas choisir son objet. I.2 change de question : Kant décrit la chute soudaine d’une attente ; Freud analyse la condensation de deux significations dans le mot d’esprit. Ces deux analyses expliquent des mécanismes distincts, non une même formule vague de « décalage ». I.3 éprouve l’extension de la thèse : Figaro montre que le rire peut répondre à la peine ; Shakespeare teste la dérision permanente par la répétition de la fête. L’argument établit que l’objet n’interdit pas en lui-même le rire, mais que son usage uniforme détruit le contraste qui le rend possible.",
+    "A": "On peut rire de tout : tout est attendu avant d’être vu, et le rire naît de l’attente qui tombe.",
+    "FA": "Effet et mécanisme (III.3). I.1 attaque par la force du rire, ce qui vient d’abord à l’esprit : il éclate sans permission (Homère), Platon le censure parce qu’il le craint, il est parent de la folie (Baudelaire) ; ce qui possède le rieur ne lui laisse pas choisir son objet. I.2 déduit de la définition de Kant (la tension d’une attente réduite à néant) que rien n’est à l’abri, puisque tout est attendu avant d’être vu, et que la gravité expose le plus, puisqu’une attente très tendue tombe de plus haut (Cioran). I.3 pousse à la limite : Figaro rend le rire nécessaire devant le pire ; mais si le ridicule est partout (Renard), plus rien n’est attendu et le rire détruit la tension dont il vit.",
     "XA": "Aucun objet n’échappe par lui-même au rire.",
     "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
     "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
     "type_LA": "portée insuffisante",
-    "LA": "Le rire peut même atteindre ce qui fait souffrir : Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2). Mais rire de tout n’est pas rire sans cible : Renard note : « Cherchez le ridicule en toute chose et vous le trouverez. » (Journal, 1890 ; traduction personnelle d’après l’anglais). Ce que l’on trouve partout ne distingue plus rien. Le rire est une arme, et une arme veut un adversaire debout. Rire de tout menace alors le rire lui-même : sans contraste, il n’a plus rien à renverser.",
+    "LA": "Le pire est-il excepté ? Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2) : le rire n’est plus seulement possible devant le malheur, il devient nécessaire. Mais poussée à la limite, la définition se retourne. Si l’on trouve du ridicule partout, comme le conseille Renard : « Cherchez le ridicule en toute chose et vous le trouverez. » (Journal, 1890 ; traduction personnelle d’après l’anglais), plus rien n’est attendu, donc plus rien ne tombe. Le rire universel détruit la tension dont il vit.",
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
     "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
@@ -41,11 +41,11 @@
     "chemins_echoues": "Ancienne version à pairs différents (Humour, Eagleton, Critchley) : écartée, trop de références secondaires.",
     "dictionnaire": "non consulté.",
     "phrase_mouvement": "I établit la possibilité du rire et en dégage le ressort ; II éprouve la difficulté morale ou collective que cette puissance soulève ; III formule une distinction plus précise et en examine le cas limite.",
-    "probleme_directeur": "Le rire peut atteindre toute chose ; mais faut-il pour autant transformer toute chose et toute personne en cible ? Comment distinguer ce que le rire peut dévoiler de ce qu’il rabaisse ?",
-    "problematique": "Peut-on rire de tout sans faire de tout une cible ?",
-    "forme_problematique": "Question directement arrimée au sujet ; l’écart porte sur la différence entre atteindre par le rire et faire une cible de ce que l’on atteint.",
+    "probleme_directeur": "Le rire peut atteindre toute chose ; mais il n’atteint une prétention qu’en montrant celui qui la porte. Comment distinguer ce qu’il défait de ce qu’il réduit ?",
+    "problematique": "Le rire ne défait une prétention qu’en montrant celui qui la porte : comment atteindre l’une sans réduire l’autre à ce qui le dément ?",
+    "forme_problematique": "Tension entre deux propositions fondées : le rire ne vise qu’une prétention (une attente suscitée), et ne la vise qu’en montrant la personne qui la porte. L’écart porte sur la séparation possible de l’une et de l’autre.",
     "critere": "Sur la scène de Thalès et le cas limite du rire qui dissout tout ordre chez Rosset, la solution doit conserver qu’aucun objet n’échappe au rire, distinguer la critique d’une prétention de l’atteinte à la personne, et préciser ce qui se passe lorsque le rire met en cause jusqu’au critère qui permettait de juger.",
-    "contrainte_scene": "partir des mots de la citation, et y faire apparaître la double difficulté : sans « Dieu », « s’affola » ne fait pas rire (épargner ce qui est attendu, c’est ne plus rire) ; si Dieu n’est plus que cet affolement, il ne reste qu’un jardinier (abattre ce qui est attendu, c’est ne plus rire non plus).",
+    "contrainte_scene": "partir des mots de la citation et y faire apparaître la double difficulté : « Dieu se trompa » fait une objection, non un rire, il faut « s’affola » donc une figure (atteindre la prétention, c’est montrer la personne) ; cette figure est tout ce qui reste de Dieu dans la phrase (montrer la personne, c’est la réduire).",
     "III": {
       "operation": "transformation d’une composante du présupposé (rire d’une chose, c’est lui ôter sa valeur) ; critère de frontière (le tort tient au passage de la prétention à la personne) ; distinction de portée (le rire critique conserve un critère, tandis que le rire qui dissout tout ordre met en cause l’ordre supposé).",
       "III1": "Le rire éprouve la prétention de s’exempter du malheur ; celui qui rit de soi garde sa dignité (Allen, Nietzsche).",
@@ -131,26 +131,6 @@
       "verification": "texte relu en ligne sur Wikisource le 27 décembre 2026",
       "regime": "citation littérale",
       "fonction": "I.1 : le rire et la folie."
-    },
-    {
-      "texte": "s’est emparé de chaque être",
-      "auteur": "Charles Baudelaire",
-      "oeuvre": "De l’essence du rire",
-      "lieu": "section VI",
-      "edition": "Baudelaire, Curiosités esthétiques (De l’essence du rire), texte en ligne sur Wikisource ; à confirmer sur l’édition papier",
-      "verification": "texte relu en ligne sur Wikisource le 27 décembre 2026",
-      "regime": "citation littérale",
-      "fonction": "I.1 : le rire possède ceux qu’il atteint."
-    },
-    {
-      "texte": "le vertige circule dans l’air",
-      "auteur": "Charles Baudelaire",
-      "oeuvre": "De l’essence du rire",
-      "lieu": "section VI",
-      "edition": "Baudelaire, Curiosités esthétiques (De l’essence du rire), texte en ligne sur Wikisource ; à confirmer sur l’édition papier",
-      "verification": "texte relu en ligne sur Wikisource le 27 décembre 2026",
-      "regime": "citation littérale",
-      "fonction": "I.1 : la contagion du rire."
     },
     {
       "texte": "parfaitement dans la note et bien tournée",
@@ -291,6 +271,16 @@
       "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « It’s not that I’m afraid to die. I just don’t want to be there when it happens. ». Traduction personnelle. Source secondaire (anthologie) : à recouper avec l’œuvre.",
       "regime": "aphorisme complet, traduction personnelle d’après l’anglais",
       "fonction": "III.1 : il rit de la prétention d’échapper à sa propre mort."
+    },
+    {
+      "texte": "la tension d’une attente se trouve soudain réduite à néant",
+      "auteur": "Emmanuel Kant",
+      "oeuvre": "Critique de la faculté de juger",
+      "lieu": "§ 54, Ak. V, 332",
+      "edition": "Kant, Critique de la faculté de juger, trad. Alain Renaut, GF Flammarion, 2015.",
+      "verification": "Passage retrouvé dans le § 54 de l’exemplaire numérique fourni : « Le rire est un affect procédant de la manière dont la tension d’une attente se trouve soudain réduite à néant ». Pagination de la traduction Renaut à confirmer sur papier.",
+      "regime": "citation directe",
+      "fonction": "I.2 : définition dont on déduit que rien n’échappe au rire et que la gravité l’expose le plus."
     }
   ],
   "copy": [
@@ -302,27 +292,27 @@
           "Introduction · citer la scène"
         ],
         [
-          "« Enfin » : celui qui sait tout comprend en retard. « S’affola » : celui qui peut tout perd la tête pour une bouchée de fruit. « Les mérites et surtout les dangers » : l’interdit tourne à la réclame. « Grave imprudence » : la faute change de camp, et le juge reçoit le blâme.",
+          "« Enfin » : celui qu’on attendait omniscient comprend en retard. « S’affola » : celui qu’on attendait tout-puissant perd la tête pour une bouchée de fruit. « Les mérites et surtout les dangers » : l’interdit tourne à la réclame. « Grave imprudence » : la faute change de camp, et le juge reçoit le blâme. Cela s’appelle une prétention : l’attente qu’on suscite en se donnant pour tel.",
           "Introduction · analyser les mots de la citation"
         ],
         [
-          "Or « s’affola » n’est drôle qu’à côté de « Dieu ». Écrivez « le jardinier s’affola » : un homme craint pour ses fruits, personne ne rit. Ce n’est pas la hauteur qui fait rire, c’est l’attente : Dieu devait tout savoir et rester calme. Le rire a besoin d’une attente à défaire ; s’il l’épargne, il ne naît pas.",
-          "Introduction · première difficulté : épargner, c’est ne plus rire"
+          "Or ce qui fait rire n’est pas l’objection. Écrivez « Dieu se trompa » : le reproche est fait, personne ne rit. Il faut « s’affola », une figure, quelqu’un qui perd la tête. Le rire ne défait la prétention qu’en montrant celui qui la porte.",
+          "Introduction · première difficulté : atteindre la prétention, c’est montrer la personne"
         ],
         [
-          "Mais que la phrase réussisse tout à fait, qu’il ne reste de Dieu que cet affolement, et nous voilà revenus au jardinier : plus rien n’est attendu, et la chute n’amuse plus. S’il abat ce qu’il touche, le rire s’éteint avec lui.",
-          "Introduction · seconde difficulté : abattre, c’est ne plus rire non plus"
+          "Mais cette figure est tout ce qui reste de Dieu dans la phrase : en prenant la prétention, le rire a pris l’être entier, réduit à sa panique.",
+          "Introduction · seconde difficulté : montrer la personne, c’est la réduire"
         ],
         [
-          "Ce qui vaut ici de Dieu vaut de tout ce que l’on tient pour grave : rire de tout, c’est ne rien épargner ; faire de tout une cible, c’est ne rien laisser debout.",
+          "Dieu n’est ici que le plus haut des prétendants : on ne peut le toucher sans le réduire, et un homme, que le rire blesse pour de bon, y perd davantage.",
           "Introduction · généraliser et fixer les termes"
         ],
         [
-          "Peut-on rire de tout sans faire de tout une cible ?",
+          "Le rire ne défait une prétention qu’en montrant celui qui la porte : comment atteindre l’une sans réduire l’autre à ce qui le dément ?",
           "Introduction · problématique"
         ],
         [
-          "Nous verrons que rien n’est à l’abri du rire, puis que cette liberté peut blesser, avant de distinguer la prétention qu’il dévoile de la personne ou de la valeur qu’il doit laisser debout.",
+          "Nous verrons que rien n’est à l’abri du rire, puis que cette liberté réduit des personnes à leur défaut, avant de distinguer ce que le rire éprouve, une attente, de ce qu’il laisse debout.",
           "Introduction · annoncer les opérations"
         ]
       ]
@@ -331,19 +321,19 @@
       "I. LE RIRE PEUT TOUT ATTEINDRE",
       [
         [
-          "Rire de tout, on le peut, puisqu’on ne peut pas s’en empêcher : le rire éclate sans demander la permission. Chez Homère, « un rire inextinguible éclata parmi les dieux bienheureux » quand ils virent Héphaistos « s’empresser à travers la salle » : un boiteux sert à boire, et l’Olympe perd sa majesté. « Inextinguible » est le mot des incendies : ce rire ne se décide pas, il prend, et même des dieux ne l’éteignent pas. Platon le sait si bien qu’il veut rayer le vers : « si l’on se livre à un rire violent, il entraîne généralement un changement violent dans l’âme » (République, III, 388e-389a, trad. Chambry). On ne défend pas à des guerriers ce qui serait sans force. Et le feu passe de l’un à l’autre : dans la pantomime anglaise, note Baudelaire, « le vertige circule dans l’air », et le comique « s’est emparé de chaque être » (De l’essence du rire, VI). On ne possède pas ce rire, on en est possédé : il est « une des expressions les plus fréquentes et les plus nombreuses de la folie » (III). Or un fou ne choisit pas de quoi il rit : rien n’est à l’abri.",
+          "Rire de tout, on le peut, puisqu’on ne peut pas s’en empêcher : le rire éclate sans demander la permission. Chez Homère, « un rire inextinguible éclata parmi les dieux bienheureux » quand ils virent Héphaistos « s’empresser à travers la salle » : un boiteux sert à boire, et l’Olympe perd sa majesté. « Inextinguible » est le mot des incendies : ce rire ne se décide pas, il prend, et même des dieux ne l’éteignent pas. Platon le sait si bien qu’il veut rayer le vers : « si l’on se livre à un rire violent, il entraîne généralement un changement violent dans l’âme » (République, III, 388e-389a, trad. Chambry). On ne possède pas ce rire, on en est possédé : il est « une des expressions les plus fréquentes et les plus nombreuses de la folie » (Baudelaire, De l’essence du rire, III). Or un fou ne choisit pas de quoi il rit : rien n’est à l’abri.",
           "I.1 — Attaquer par la force du rire : il éclate sans permission, se communique et possède"
         ],
         [
-          "Cette force ne suffit pas à expliquer pourquoi des situations si différentes font rire. Kant situe le comique dans l’effondrement soudain d’une attente (Critique de la faculté de juger, § 54). Freud montre qu’un mot comme « famillionnaire » condense deux significations qui se contredisent : la familiarité affichée et l’inégalité qui la dément (Le Mot d’esprit, 1905). Dans les deux cas, le rire naît d’un écart qui défait l’interprétation en cours.",
-          "I.2 — Distinguer la chute d’attente et les deux sens que réunit le mot d’esprit"
+          "Cette force ne dit pas pourquoi. Kant définit le rire comme l’affect qui naît lorsque « la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54). Or on n’aborde rien sans l’attendre : le discours, le mariage, la mort, Dieu lui-même sont attendus avant d’être vus. Toute chose a donc sa chute possible, et aucun objet n’est exclu par nature. La définition dit aussi où le rire frappe le plus fort : une attente très tendue tombe de plus haut, et le grave, qui tend le plus, est le plus exposé. Cioran le prouve : on attendait Dieu au-dessus de la surprise, et une bouchée de fruit l’affole.",
+          "I.2 — Déduire de la définition de Kant que rien n’est à l’abri, et que la gravité expose le plus"
         ],
         [
-          "Le rire peut même atteindre ce qui fait souffrir : Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2). Mais rire de tout n’est pas rire sans cible : Renard note : « Cherchez le ridicule en toute chose et vous le trouverez. » (Journal, 1890 ; traduction personnelle d’après l’anglais). Ce que l’on trouve partout ne distingue plus rien. Le rire est une arme, et une arme veut un adversaire debout. Rire de tout menace alors le rire lui-même : sans contraste, il n’a plus rien à renverser.",
-          "I.3 — Éprouver la dérision permanente par le contraste qu’elle détruit"
+          "Le pire est-il excepté ? Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2) : le rire n’est plus seulement possible devant le malheur, il devient nécessaire. Mais poussée à la limite, la définition se retourne. Si l’on trouve du ridicule partout, comme le conseille Renard : « Cherchez le ridicule en toute chose et vous le trouverez. » (Journal, 1890 ; traduction personnelle d’après l’anglais), plus rien n’est attendu, donc plus rien ne tombe. Le rire universel détruit la tension dont il vit.",
+          "I.3 — Pousser à la limite : le rire de tout atteint le pire, puis se détruit lui-même"
         ],
         [
-          "Mais si le rire peut blesser sans être nécessairement hostile, comment distinguer la critique juste de la réduction d’une personne à son défaut ?",
+          "Avant de s’éteindre ainsi, le rire a pourtant blessé : comment distinguer la critique juste de la réduction d’une personne à son défaut ?",
           "Transition · ouvrir la deuxième réponse"
         ]
       ]
@@ -394,7 +384,7 @@
           "Conclusion · répondre sans confondre possibilité et légitimité"
         ],
         [
-          "Chez Cioran, « enfin » et « s’affola » font tomber l’omniscience, non le récit : Dieu y garde assez de grandeur pour que sa panique reste drôle. Thalès montrait qu’on peut rire d’un sage sans lui ôter sa valeur ; Konrad, que le ridicule revient vers celui qui juge.",
+          "Chez Cioran, la phrase ne réduit pas Dieu à sa panique : elle le laisse assez grand pour qu’on s’en amuse. Thalès montrait qu’on peut rire d’un sage sans lui ôter sa valeur ; Konrad, que le ridicule revient vers celui qui juge.",
           "Conclusion · reprendre les épreuves du raisonnement"
         ],
         [
