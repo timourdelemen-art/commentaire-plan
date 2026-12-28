@@ -28,7 +28,7 @@
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
     "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
-    "FB": "Distinction des effets et examen d’un cas (III.3). II.1 part de l’analyse aristotélicienne de la raillerie comme insulte, puis Chesterfield précise sa durée : le mépris ne se pardonne pas : être rendu ridicule fixe quelqu’un dans une image qu’il ne veut pas endosser. II.2 sépare chez Spinoza la dérision hostile du rire comme joie, puis Rabelais sert de contre-exemple à l’assimilation de tout rire à l’hostilité. II.3 éprouve le critère sur Thalès : le rire vise la disproportion entre ambition céleste et inattention au sol ; Aristote fournit la règle de discernement : l’enjoué plaisante sans faire de peine, le bouffon traque le ridicule de toutes les manières. La conclusion ne porte donc pas sur le seul plaisir du rieur, mais sur la cible effectivement atteinte.",
+    "FB": "Distinction des effets et examen d’un cas (III.3). II.1 part de l’analyse aristotélicienne de la raillerie comme insulte, puis Chesterfield précise sa durée : le mépris ne se pardonne pas : être rendu ridicule fixe quelqu’un dans une image qu’il ne veut pas endosser. II.2 sépare chez Spinoza la dérision hostile du rire comme joie, puis Valois montre un rire qui ne punit rien, contre l’assimilation de tout rire à l’hostilité. II.3 éprouve le critère sur Thalès : le rire vise la disproportion entre ambition céleste et inattention au sol ; Aristote fournit la règle de discernement : l’enjoué plaisante sans faire de peine, le bouffon traque le ridicule de toutes les manières. La conclusion ne porte donc pas sur le seul plaisir du rieur, mais sur la cible effectivement atteinte.",
     "XB": "Rire d’une chose qui compte, c’est l’insulter ; on s’interdit de l’insulter.",
     "YB": "Que cette règle laisse au rire sa liberté sans condamner Thalès.",
     "ZB": "FB applique la loi jusqu’au bout : Socrate approuve la plaisanterie sur Thalès ; le sage a besoin de rire de lui.",
@@ -228,16 +228,6 @@
       "verification": "Passage retrouvé mot pour mot dans l’exemplaire numérique allemand de la bibliothèque (paroles de Konrad rapportées par Wieser) ; traduction française personnelle ; l’édition numérique ne donne pas de pagination.",
       "regime": "fragment allemand bref et traduction française personnelle",
       "edition": "Thomas Bernhard, Das Kalkwerk, Suhrkamp (édition numérique allemande de la bibliothèque).",
-      "texte": "macht sich lächerlich, gleich, was man sagt, man macht sich lächerlich, gleich, was man liest",
-      "lieu": "Konrad, rapporté par Wieser",
-      "fonction": "III.2 : le ressassement de Konrad : tout propos est ridicule."
-    },
-    {
-      "auteur": "Thomas Bernhard",
-      "oeuvre": "Das Kalkwerk (La Plâtrière)",
-      "verification": "Passage retrouvé mot pour mot dans l’exemplaire numérique allemand de la bibliothèque (paroles de Konrad rapportées par Wieser) ; traduction française personnelle ; l’édition numérique ne donne pas de pagination.",
-      "regime": "fragment allemand bref et traduction française personnelle",
-      "edition": "Thomas Bernhard, Das Kalkwerk, Suhrkamp (édition numérique allemande de la bibliothèque).",
       "texte": "Man macht den Mund auf und eine Lächerlichkeit kommt heraus",
       "lieu": "Konrad, rapporté par Wieser",
       "fonction": "III.2 : Konrad, qui parle sans cesse, applique la règle à lui-même."
@@ -291,6 +281,16 @@
       "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « Wrongs are often forgiven, but contempt never is. Our pride remembers it for ever. » Traduction personnelle. Source secondaire (anthologie) : à recouper avec les Lettres ; page de l’anthologie à confirmer sur papier.",
       "regime": "aphorisme complet (deux phrases), traduction personnelle d’après l’anglais",
       "fonction": "II.1 : la raillerie fixe la personne dans une image que son orgueil n’oublie pas."
+    },
+    {
+      "texte": "Nous sommes toujours plus enclins à rire du non-sens que de l’esprit véritable ; car le non-sens nous est plus agréable, étant plus conforme à notre nature.",
+      "auteur": "Marguerite de Valois",
+      "oeuvre": "aphorisme, XVIe siècle (1553-1615)",
+      "lieu": "Aphorisme cité dans The Oxford Book of Aphorisms, section « The Human Comedy »",
+      "edition": "John Gross (éd.), The Oxford Book of Aphorisms, Oxford University Press ; exemplaire numérique fourni par l’utilisateur.",
+      "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « We are always more disposed to laugh at nonsense than at genuine wit; because the nonsense is more agreeable to us, being more conformable to our natures. » Attribution telle que donnée par l’anthologie ; source primaire non retrouvée (à vérifier). Traduction personnelle.",
+      "regime": "aphorisme complet, traduction personnelle d’après l’anglais",
+      "fonction": "II.2 : un rire qui ne punit rien, qui goûte la suspension du sens."
     }
   ],
   "copy": [
@@ -349,14 +349,14 @@
       ]
     ],
     [
-      "II. LE RIRE ÉPARGNE CE QUI COMPTE",
+      "II. LE RIRE BLESSE QUAND IL FIXE UNE PERSONNE",
       [
         [
           "La raillerie n’est pas un geste neutre. Aristote la décrit comme une forme d’insulte (Éthique à Nicomaque, IV, 8) ; Chesterfield en donne la durée : « Les torts sont souvent pardonnés, mais le mépris jamais. Notre orgueil s’en souvient pour toujours. » (Letters, 1748 ; traduction personnelle d’après l’anglais). Le rire peut donc blesser durablement lorsqu’il fixe quelqu’un dans une image dégradante.",
           "II.1 — Déterminer comment le ridicule fixe une personne dans son défaut"
         ],
         [
-          "Mais railler n’est pas tout le rire. Spinoza distingue la dérision, liée à la haine, du rire et du badinage, qui sont une joie lorsqu’ils ne sont pas excessifs (Éthique, IV, 45, scolie du corollaire 2). Rabelais célèbre cette joie contre le sérieux qui enferme : « Mieulx est de ris que de larmes escrire » (Gargantua, « Aux lecteurs »). Le plaisir de rire n’est donc pas une hostilité ; il ne rend pas pour autant ses effets innocents.",
+          "Mais railler n’est pas tout le rire. Spinoza distingue la dérision, liée à la haine, du rire et du badinage, qui sont une joie lorsqu’ils ne sont pas excessifs (Éthique, IV, 45, scolie du corollaire 2). Marguerite de Valois en montre l’étendue : « Nous sommes toujours plus enclins à rire du non-sens que de l’esprit véritable ; car le non-sens nous est plus agréable, étant plus conforme à notre nature. » (cité dans The Oxford Book of Aphorisms ; traduction personnelle d’après l’anglais). Ce rire ne punit rien : il goûte la suspension du sens. La dérision n’est donc qu’un rire parmi d’autres, mais le plaisir de rire ne rend pas pour autant ses effets innocents.",
           "II.2 — Séparer la joie du rire de l’hostilité de la dérision"
         ],
         [
@@ -377,7 +377,7 @@
           "III.1 — Déplacer le rapport au malheur sans s’en excepter"
         ],
         [
-          "Dans La Plâtrière, Konrad, enfermé dans une ancienne chaux pour écrire une étude, tient tout pour comique : « nichts sei komischer als alles » (« rien n’est plus comique que tout »), ce qui rend tout supportable. Il le rabâche : « macht sich lächerlich, gleich, was man sagt, man macht sich lächerlich, gleich, was man liest » (« on se rend ridicule, quoi qu’on dise, quoi qu’on lise »). Mais il parle, et le dit lui-même : « Man macht den Mund auf und eine Lächerlichkeit kommt heraus » (« on ouvre la bouche, il en sort un ridicule » ; traductions personnelles). Qui rit de tout se rend ridicule en le disant : le ridicule revient vers celui qui juge.",
+          "Dans La Plâtrière, Konrad, enfermé dans une ancienne chaux pour écrire une étude, tient tout pour comique : « nichts sei komischer als alles » (« rien n’est plus comique que tout »). Mais il parle, et se contredit : « Man macht den Mund auf und eine Lächerlichkeit kommt heraus » (« on ouvre la bouche, il en sort un ridicule » ; traductions personnelles). Qui rit de tout se rend ridicule en le disant : le ridicule revient vers celui qui juge.",
           "III.2 — La Plâtrière : Konrad, qui tient tout pour ridicule, se rend ridicule"
         ],
         [
@@ -394,7 +394,7 @@
           "Conclusion · répondre sans confondre possibilité et légitimité"
         ],
         [
-          "Chez Cioran, la phrase ne réduit pas Dieu à sa panique : elle le laisse assez grand pour qu’on s’en amuse. Thalès montrait qu’on peut rire d’un sage sans lui ôter sa valeur ; Konrad, que le ridicule revient vers celui qui juge.",
+          "Chez Cioran, la panique est un moment, non une essence : « s’affola » ne dit pas ce que Dieu est, seulement ce qu’il fit un jour. Thalès montrait qu’on peut rire d’un sage sans lui ôter sa valeur ; Konrad, que le ridicule revient vers celui qui juge.",
           "Conclusion · reprendre les épreuves du raisonnement"
         ],
         [
