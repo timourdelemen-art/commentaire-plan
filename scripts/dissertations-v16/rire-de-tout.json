@@ -19,12 +19,12 @@
       "e": "Reste le rire sans colère qui ne vise aucune personne et qui tue pourtant ; le critère ne le départage pas."
     },
     "A": "On peut rire de tout : tout est attendu avant d’être vu, et le rire naît de l’attente qui tombe.",
-    "FA": "Effet et mécanisme (III.3). I.1 attaque par la force du rire, ce qui vient d’abord à l’esprit : il éclate sans permission (Homère), Platon le censure parce qu’il le craint, il est parent de la folie (Baudelaire) ; ce qui possède le rieur ne lui laisse pas choisir son objet. I.2 déduit de la définition de Kant (la tension d’une attente réduite à néant) que rien n’est à l’abri, puisque tout est attendu avant d’être vu, et que la gravité expose le plus, puisqu’une attente très tendue tombe de plus haut (Cioran). I.3 pousse à la limite : Figaro rend le rire nécessaire devant le pire ; mais si le ridicule est partout (Renard), plus rien n’est attendu et le rire détruit la tension dont il vit.",
+    "FA": "Effet et mécanisme (III.3). I.1 attaque par la force du rire, ce qui vient d’abord à l’esprit : il éclate sans permission (Homère), Platon le censure parce qu’il le craint, il est parent de la folie (Baudelaire) ; ce qui possède le rieur ne lui laisse pas choisir son objet. I.2 déduit de la définition de Kant (la tension d’une attente réduite à néant) que rien n’est à l’abri, puisque tout est attendu avant d’être vu, et que la gravité expose le plus, puisqu’une attente très tendue tombe de plus haut (Cioran). I.3 pousse à la limite : Figaro rend le rire nécessaire devant le pire ; mais si le ridicule est partout (Renard), plus rien n’est attendu et le rire détruit la tension dont il vit ; Shaftesbury distingue tirer un rire de tout et chercher en tout ce dont on peut justement rire, ce qui ouvre la question du droit.",
     "XA": "Aucun objet n’échappe par lui-même au rire.",
     "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
     "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
     "type_LA": "portée insuffisante",
-    "LA": "Le pire est-il excepté ? Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2) : le rire n’est plus seulement possible devant le malheur, il devient nécessaire. Mais poussée à la limite, la définition se retourne. Si l’on trouve du ridicule partout, comme le conseille Renard : « Cherchez le ridicule en toute chose et vous le trouverez. » (Journal, 1890 ; traduction personnelle d’après l’anglais), plus rien n’est attendu, donc plus rien ne tombe. Le rire universel détruit la tension dont il vit.",
+    "LA": "Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2) : le rire devient nécessaire. Poussée à la limite, la définition se retourne. Si l’on cherche le ridicule partout, comme le conseille Renard : « Cherchez le ridicule en toute chose et vous le trouverez. » (Journal, 1890 ; traduction personnelle d’après l’anglais), plus rien n’est attendu, donc plus rien ne tombe. Shaftesbury sépare les deux démarches : « Il y a une grande différence entre chercher comment tirer un rire de tout, et chercher en toute chose ce dont on peut justement rire. » (Sensus Communis, 1709 ; traduction personnelle d’après l’anglais). Le rire de tout détruit la tension dont il vit ; reste à savoir ce que l’on peut « justement » viser.",
     "six_LA": "Mesure : XA écrit. Filiation : prémisse 3. Meilleur cas : Cioran 1972, Zarathoustra. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T1": "Faut-il donc épargner ce qui compte, quitte à ne plus rire de tout ?",
     "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
@@ -281,6 +281,16 @@
       "verification": "Passage retrouvé dans le § 54 de l’exemplaire numérique fourni : « Le rire est un affect procédant de la manière dont la tension d’une attente se trouve soudain réduite à néant ». Pagination de la traduction Renaut à confirmer sur papier.",
       "regime": "citation directe",
       "fonction": "I.2 : définition dont on déduit que rien n’échappe au rire et que la gravité l’expose le plus."
+    },
+    {
+      "texte": "Il y a une grande différence entre chercher comment tirer un rire de tout, et chercher en toute chose ce dont on peut justement rire.",
+      "auteur": "Lord Shaftesbury",
+      "oeuvre": "Sensus Communis: An Essay on the Freedom of Wit and Humour, 1709",
+      "lieu": "Aphorisme cité dans The Oxford Book of Aphorisms, section « The Human Comedy »",
+      "edition": "John Gross (éd.), The Oxford Book of Aphorisms, Oxford University Press ; exemplaire numérique fourni par l’utilisateur.",
+      "verification": "Original anglais retrouvé mot pour mot dans l’exemplaire fourni : « There is a great difference between seeking how to raise a laugh from everything, and seeking in everything what may justly be laughed at. » Traduction personnelle. Source secondaire (anthologie) : à recouper avec l’œuvre ; page de l’anthologie à confirmer sur papier (vers 277).",
+      "regime": "aphorisme complet, traduction personnelle d’après l’anglais",
+      "fonction": "I.3 : distinguer tirer un rire de tout et chercher en tout ce dont on peut justement rire ; charnière vers la question du droit."
     }
   ],
   "copy": [
@@ -292,7 +302,7 @@
           "Introduction · citer la scène"
         ],
         [
-          "« Enfin » : celui qu’on attendait omniscient comprend en retard. « S’affola » : celui qu’on attendait tout-puissant perd la tête pour une bouchée de fruit. « Les mérites et surtout les dangers » : l’interdit tourne à la réclame. « Grave imprudence » : la faute change de camp, et le juge reçoit le blâme. Cela s’appelle une prétention : l’attente qu’on suscite en se donnant pour tel.",
+          "« Enfin » : celui qu’on attendait omniscient comprend en retard. « S’affola » : celui qu’on attendait tout-puissant perd la tête pour une bouchée de fruit. Cela s’appelle une prétention : l’attente qu’on suscite en se donnant pour tel.",
           "Introduction · analyser les mots de la citation"
         ],
         [
@@ -321,7 +331,7 @@
       "I. LE RIRE PEUT TOUT ATTEINDRE",
       [
         [
-          "Rire de tout, on le peut, puisqu’on ne peut pas s’en empêcher : le rire éclate sans demander la permission. Chez Homère, « un rire inextinguible éclata parmi les dieux bienheureux » quand ils virent Héphaistos « s’empresser à travers la salle » : un boiteux sert à boire, et l’Olympe perd sa majesté. « Inextinguible » est le mot des incendies : ce rire ne se décide pas, il prend, et même des dieux ne l’éteignent pas. Platon le sait si bien qu’il veut rayer le vers : « si l’on se livre à un rire violent, il entraîne généralement un changement violent dans l’âme » (République, III, 388e-389a, trad. Chambry). On ne possède pas ce rire, on en est possédé : il est « une des expressions les plus fréquentes et les plus nombreuses de la folie » (Baudelaire, De l’essence du rire, III). Or un fou ne choisit pas de quoi il rit : rien n’est à l’abri.",
+          "Rire de tout, on le peut, puisqu’on ne peut pas s’en empêcher : le rire éclate sans demander la permission. Chez Homère, « un rire inextinguible éclata parmi les dieux bienheureux » quand ils virent Héphaistos « s’empresser à travers la salle » : un boiteux sert à boire, et l’Olympe perd sa majesté. « Inextinguible » est le mot des incendies : ce rire ne se décide pas. Platon le sait si bien qu’il veut rayer le vers : « si l’on se livre à un rire violent, il entraîne généralement un changement violent dans l’âme » (République, III, 388e-389a, trad. Chambry). On ne possède pas ce rire, on en est possédé : il est « une des expressions les plus fréquentes et les plus nombreuses de la folie » (Baudelaire, De l’essence du rire, III). Or un fou ne choisit pas de quoi il rit : rien n’est à l’abri.",
           "I.1 — Attaquer par la force du rire : il éclate sans permission, se communique et possède"
         ],
         [
@@ -329,7 +339,7 @@
           "I.2 — Déduire de la définition de Kant que rien n’est à l’abri, et que la gravité expose le plus"
         ],
         [
-          "Le pire est-il excepté ? Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2) : le rire n’est plus seulement possible devant le malheur, il devient nécessaire. Mais poussée à la limite, la définition se retourne. Si l’on trouve du ridicule partout, comme le conseille Renard : « Cherchez le ridicule en toute chose et vous le trouverez. » (Journal, 1890 ; traduction personnelle d’après l’anglais), plus rien n’est attendu, donc plus rien ne tombe. Le rire universel détruit la tension dont il vit.",
+          "Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2) : le rire devient nécessaire. Poussée à la limite, la définition se retourne. Si l’on cherche le ridicule partout, comme le conseille Renard : « Cherchez le ridicule en toute chose et vous le trouverez. » (Journal, 1890 ; traduction personnelle d’après l’anglais), plus rien n’est attendu, donc plus rien ne tombe. Shaftesbury sépare les deux démarches : « Il y a une grande différence entre chercher comment tirer un rire de tout, et chercher en toute chose ce dont on peut justement rire. » (Sensus Communis, 1709 ; traduction personnelle d’après l’anglais). Le rire de tout détruit la tension dont il vit ; reste à savoir ce que l’on peut « justement » viser.",
           "I.3 — Pousser à la limite : le rire de tout atteint le pire, puis se détruit lui-même"
         ],
         [
