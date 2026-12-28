@@ -24,7 +24,7 @@
     "YA": "Que tout permettre laisse au rire de quoi faire tomber.",
     "ZA": "FA ne nomme aucun objet ; mais le rire vit de ce qu’on tient pour grave (Cioran 1972) : si rien n’arrête le rire, plus rien ne reste grave.",
     "type_LA": "portée insuffisante",
-    "LA": "Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer ; Shaftesbury distingue cette liberté de la recherche de ce dont on peut justement rire. Le pouvoir de rire ne décide pas à lui seul de ce qu’il est juste de viser.",
+    "LA": "Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2) : le rire peut devenir une défense contre ce qui accable. Mais tirer un rire de toute chose n’est pas discerner ce qui mérite d’être visé. Shaftesbury distingue les deux démarches : « Il y a une grande différence entre chercher comment tirer un rire de tout, et chercher en toute chose ce dont on peut justement rire. » (Sensus Communis, 1709 ; traduction personnelle d’après l’anglais). Le pouvoir de rire conduit donc à la question de ce que le rire atteint effectivement.",
     "six_LA": "Mesure : la liberté du rire est établie, non son droit illimité. Filiation : I.1 puis I.2. Meilleur cas : la distinction de Shaftesbury. Absorption : aucune. Calibration : oui.",
     "T1": "Si le rire peut atteindre toute chose, faut-il pour autant faire de toute chose une cible ?",
     "B": "Il faut épargner ce qui compte : rire d’une chose lui ôte son sérieux, et railler, c’est insulter.",
@@ -50,7 +50,9 @@
       "operation": "Le rire éprouve les prétentions et peut retourner le jugement contre celui qui juge ; il ne réduit pas nécessairement la personne à son défaut, mais un rire sans cible peut encore ébranler notre idée de l’ordre.",
       "III1": "Allen et Nietzsche : rire de la prétention à s’excepter du malheur sans nier le malheur.",
       "III2": "Hobbes et Bernhard : la supériorité du rieur se retourne contre celui qui juge.",
-      "III3": "Baudelaire et Rosset : distinguer le rire qui humilie une personne du rire sans cible personnelle qui révèle le hasard sous l’ordre supposé."
+      "III3": "Le reste : un rire sans cible personnelle peut ébranler notre représentation de l’ordre sans humilier quelqu’un. Il échappe donc au seul critère de la cible.",
+      "tests": "Cas de Thalès ; cas de Konrad dans La Plâtrière ; cas limite de Rosset, dont le rire sans cible personnelle révèle le hasard sous l’ordre supposé. Le critère distingue l’humiliation d’une personne, mais ne suffit pas à juger ce dernier rire.",
+      "III3_operation": "Distinguer le rire qui fait d’une personne une cible et celui qui révèle le hasard sous l’ordre supposé sans viser personne."
     },
     "candidats_III": [
       {
@@ -82,12 +84,12 @@
       "copie": "version arbitrée ; traductions personnelles et références secondaires signalées ; certaines paginations et attributions restent à confirmer sur les éditions papier."
     },
     "ouvertures_de_pensee": {
-      "I": "Le rire est une force qui s’impose et se communique : rien de ce qui promet n’y échappe, mais il meurt sans rien de grave.",
-      "II": "Le rire vit d’un sérieux : on s’arrête où quelque chose compte.",
-      "III": "Le rire éprouve : ce qui tombe était une prétention, ce qui tient reste debout ; il blesse quand il fait de la personne entière une prétention ; reste un rire sans colère qui tue pourtant.",
-      "statut": "Test V1.1 : possibilité construite, justification et reste explicités."
+      "I": "Le rire surgit sans permission, mais sa spontanéité ne dit pas encore ce qui mérite d’être visé.",
+      "II": "Le rire peut blesser en fixant une personne dans son défaut ; il peut aussi exprimer une joie sans hostilité.",
+      "III": "Le rire défait une prétention, retourne le jugement contre le juge, puis rencontre un reste : le rire sans cible personnelle qui ébranle notre idée de l’ordre.",
+      "statut": "Version arbitrée : portée, critère et reste explicités."
     },
-    "III3": "Baudelaire dévoile l’orgueil du rieur qui s’imagine supérieur à celui qui tombe ; Rosset décrit un rire qui révèle le hasard sous l’ordre supposé. Le premier transforme une personne en marchepied ; le second ne vise personne, mais met en cause notre représentation du réel."
+    "III3": "Le reste est le rire sans cible personnelle décrit par Rosset : il ébranle notre représentation de l’ordre sans réduire quelqu’un à son défaut."
   },
   "citations": [
     {
@@ -271,7 +273,7 @@
       "fonction": "I.2 : montrer comment une condensation fait coexister deux significations et prépare l’effondrement de l’interprétation."
     },
     {
-      "texte": "sudden glory",
+      "texte": "gloire soudaine",
       "auteur": "Thomas Hobbes",
       "oeuvre": "Leviathan",
       "lieu": "chapitre VI",
@@ -302,7 +304,7 @@
           "Introduction · seconde difficulté"
         ],
         [
-          "Cette difficulté se retrouve chaque fois que le rire atteint une chose ou une personne : dévoile-t-il un aspect risible, ou transforme-t-il tout ce qu’il touche en cible ?",
+          "Cette difficulté se retrouve chaque fois que le rire atteint une chose ou une personne : il dévoile un aspect risible, mais risque aussi de transformer tout ce qu’il touche en cible.",
           "Introduction · généraliser"
         ],
         [
@@ -327,7 +329,7 @@
           "I.2 — Distinguer l’attente qui s’effondre et le mot d’esprit qui condense deux sens"
         ],
         [
-          "Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2) : le rire peut devenir une défense contre ce qui accable. Mais tirer un rire de toute chose n’est pas discerner ce qui mérite d’être visé. Shaftesbury distingue les deux démarches : « Il y a une grande différence entre chercher comment tirer un rire de tout, et chercher en toute chose ce dont on peut justement rire » (Sensus Communis, 1709 ; traduction personnelle d’après l’anglais). Le pouvoir de rire conduit donc à la question de ce que le rire atteint effectivement.",
+          "Figaro affirme se hâter de rire de tout pour ne pas être contraint d’en pleurer (Beaumarchais, Le Barbier de Séville, I, 2) : le rire peut devenir une défense contre ce qui accable. Mais tirer un rire de toute chose n’est pas discerner ce qui mérite d’être visé. Shaftesbury distingue les deux démarches : « Il y a une grande différence entre chercher comment tirer un rire de tout, et chercher en toute chose ce dont on peut justement rire. » (Sensus Communis, 1709 ; traduction personnelle d’après l’anglais). Le pouvoir de rire conduit donc à la question de ce que le rire atteint effectivement.",
           "I.3 — Distinguer rire de tout et chercher en toute chose ce qui mérite le rire"
         ],
         [
@@ -344,7 +346,7 @@
           "II.1 — Déterminer comment le ridicule fixe une personne dans son défaut"
         ],
         [
-          "Mais railler n’est pas tout le rire. Spinoza distingue la dérision, liée à la haine, du rire et du badinage, qui expriment une joie lorsqu’ils ne sont pas excessifs (Éthique, IV, 45, scolie du corollaire 2). Marguerite de Valois remarque que nous rions souvent davantage du non-sens que de l’esprit véritable, parce qu’il nous est plus familier (aphorisme cité dans The Oxford Book of Aphorisms ; traduction personnelle d’après l’anglais). Ce rire goûte une suspension du sens plutôt qu’il ne punit une personne. La dérision n’est qu’une forme du rire ; le plaisir éprouvé ne suffit pas à rendre ses effets innocents.",
+          "Mais railler n’est pas tout le rire. Spinoza distingue la dérision, liée à la haine, du rire et du badinage, qui expriment une joie lorsqu’ils ne sont pas excessifs (Éthique, IV, 45, scolie du corollaire 2). Marguerite de Valois remarque : « Nous sommes toujours plus enclins à rire du non-sens que de l’esprit véritable ; car le non-sens nous est plus agréable, étant plus conforme à notre nature. » (aphorisme cité dans The Oxford Book of Aphorisms ; traduction personnelle d’après l’anglais). Ce rire goûte une suspension du sens plutôt qu’il ne punit une personne. La dérision n’est qu’une forme du rire ; le plaisir éprouvé ne suffit pas à rendre ses effets innocents.",
           "II.2 — Séparer la joie du rire de l’hostilité de la dérision"
         ],
         [
@@ -361,7 +363,7 @@
       "III. LE RIRE ÉPROUVE : CE QUI TOMBE ÉTAIT UNE PRÉTENTION",
       [
         [
-          "Woody Allen écrit : « Ce n’est pas que j’aie peur de mourir. Je ne veux simplement pas être là quand ça arrivera » (Getting Even, 1971 ; traduction personnelle). La plaisanterie ne nie pas la mort : elle démasque la prétention à ne pas être présent lorsqu’elle surviendra. Nietzsche donne le nom de ce que le rire peut abattre : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Il ne s’agit pas de tuer une personne, mais l’esprit de pesanteur, la solennité qui se croyait à l’abri de toute contestation. Le rire atteint une prétention sans abolir le malheur.",
+          "Woody Allen écrit : « Ce n’est pas que j’aie peur de mourir. Je ne veux simplement pas être là quand ça arrivera. » (Getting Even, 1971 ; traduction personnelle). La plaisanterie ne nie pas la mort : elle démasque la prétention à ne pas être présent lorsqu’elle surviendra. Nietzsche donne le nom de ce que le rire peut abattre : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Il ne s’agit pas de tuer une personne, mais l’esprit de pesanteur, la solennité qui se croyait à l’abri de toute contestation. Le rire atteint une prétention sans abolir le malheur.",
           "III.1 — Défaire la prétention à s’excepter du malheur sans nier le malheur"
         ],
         [
@@ -369,8 +371,8 @@
           "III.2 — Retourner le jugement contre celui qui prétend rire de tout"
         ],
         [
-          "Reste un rire qui atteint autrui pour s’élever : « Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais ! » (Baudelaire, De l’essence du rire, III). Le rieur se dit : « moi, je ne tombe pas ; moi, je marche droit » ; l’autre devient le marchepied de sa certitude. Mais Rosset décrit un rire qui ne vise aucune personne : il révèle le hasard sous l’ordre que nous avions projeté sur le réel (Logique du pire, p. 179). Le critère de la cible ne suffit donc plus : ce rire n’humilie personne en particulier, mais ébranle l’idée d’un ordre qui nous protégerait. Le rire ne se laisse pas toujours ramener à une cible.",
-          "III.3 — Distinguer la cible humiliée du rire qui ébranle notre idée de l’ordre"
+          "Reste un rire qui atteint autrui pour s’élever : « Le rire vient de l’idée de sa propre supériorité. Idée satanique s’il en fut jamais ! » (Baudelaire, De l’essence du rire, III). Le rieur se dit : « moi, je ne tombe pas ; moi, je marche droit » ; l’autre devient le marchepied de sa certitude. Mais Rosset décrit un rire qui ne vise aucune personne : il révèle le hasard sous l’ordre que nous avions projeté sur le réel (Logique du pire, p. 179). Le reste apparaît ici : le critère de la cible ne suffit plus : ce rire n’humilie personne en particulier, mais ébranle l’idée d’un ordre qui nous protégerait. Le rire ne se laisse pas toujours ramener à une cible.",
+          "III.3 — Dégager le critère, puis le reste : un rire sans cible qui lui échappe"
         ]
       ]
     ],
@@ -386,7 +388,7 @@
           "Conclusion · reprendre les épreuves du raisonnement"
         ],
         [
-          "Reste pourtant le rire de Rosset, qui ne prend personne pour cible et ébranle malgré tout l’ordre projeté sur le réel. Rire de tout ne signifie donc pas tout réduire à ce qui fait rire.",
+          "Mais au nom de quoi juger un rire qui ne vise personne et ébranle pourtant notre idée de l’ordre ?",
           "Conclusion · formuler le reste"
         ]
       ]
