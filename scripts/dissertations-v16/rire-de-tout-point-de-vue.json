@@ -33,9 +33,9 @@
     "YB": "Que l’usage du groupe, ou la hauteur du cercle des sages, soit un dehors.",
     "ZB": "Le cercle des sages se conduit comme une petite foule (Chesterton).",
     "type_LB": "portée insuffisante",
-    "LB": "Reste le philosophe qui rit des rois du haut de la terre entière : sort-il du groupe ? Chesterton conteste que les meilleurs, réunis, soient plus sages que la foule : « Il n’y a pas de sages en petit nombre. Toute aristocratie qui ait jamais existé s’est conduite, en tous points essentiels, exactement comme une petite foule. » (Heretics, 1905 ; traduction personnelle). Le petit cercle qui rit de la foule garde donc ses réflexes de foule : mêmes rires de connivence. La hauteur est un groupe de plus, que la servante thrace, d’un autre groupe, renverse.",
+    "LB": "Reste le philosophe qui rit des rois du haut de la terre entière : sort-il du groupe ? Chesterton conteste que les meilleurs, réunis, soient plus sages que la foule : « Il n’y a pas de sages en petit nombre. Toute aristocratie qui ait jamais existé s’est conduite, en tous points essentiels, exactement comme une petite foule. » (Heretics, 1905 ; traduction personnelle). Le petit cercle qui rit de la foule garde ses réflexes de foule. La hauteur est un groupe de plus, que la servante thrace, d’un autre groupe, renverse.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : les plèthres et Nietzsche. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
-    "T2": "Si aucun groupe n’est un dehors, le rieur peut-il au moins compter son propre repère parmi ce dont on rit ?",
+    "T2": "Si aucun groupe n’est un dehors, le rieur peut-il compter son propre repère parmi ce dont on rit ?",
     "epreuves": "1. Contre-exemple : le monde comme comédie, vu par qui n’y jouerait pas de rôle, place que personne n’occupe. 2. Meilleur cas : le philosophe de Platon qui rit des rois et tombe dans le puits. 3. Cas limite : le bouffon qui rit de tout (Aristote). 4. Retour : le cercle des sages est une petite foule (Chesterton) ; Socrate accepte la plaisanterie de la servante. 5. Distinction finale : Nietzsche et Chesterton, le rire qui tue la gravité, qu’on se donne d’abord à soi.",
     "soupcon_aporie": "indice examiné : le rire a besoin d’un dehors, et l’ensemble n’en a pas ; maintenu ; la partie III déplace le présupposé : le dehors est dans celui qui rit (Freud, surmoi et moi).",
     "chemins_echoues": "Seconde copie publiée (force du rire, prétention contre valeur) : conservée à part ; première version de cette copie (point de vue partiel) : le mot « dehors » est plus précis que « point de vue qui ne voit pas tout », qui mêlait partialité et extériorité.",
@@ -213,16 +213,6 @@
       "fonction": "I.1 : le philosophe rit réellement des louanges des puissants."
     },
     {
-      "texte": "dix mille plèthres de terre",
-      "auteur": "Platon",
-      "oeuvre": "Théétète",
-      "lieu": "174e",
-      "edition": "exemplaire numérique de la bibliothèque (Œuvres complètes) ; édition et traducteur à préciser",
-      "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque (174e) : « Et dix mille plèthres de terre ou encore plus… ».",
-      "regime": "citation directe",
-      "fonction": "I.1 : un domaine énorme qui paraît minuscule d’en haut."
-    },
-    {
       "texte": "lui qui a l’habitude de porter son regard sur la terre entière",
       "auteur": "Platon",
       "oeuvre": "Théétète",
@@ -343,7 +333,7 @@
       "fonction": "III.3 : Satan tombe par gravité, comme Thalès dans son puits."
     },
     {
-      "texte": "le rire n’a pas de plus grand ennemi que l’émotion",
+      "texte": "Le rire n’a pas de plus grand ennemi que l’émotion",
       "auteur": "Henri Bergson",
       "oeuvre": "Le Rire",
       "lieu": "chap. I, § I",
@@ -351,6 +341,16 @@
       "verification": "Phrase retrouvée en ligne (Wikisource, chap. I, section I : « Le rire n’a pas de plus grand ennemi que l’émotion. »), non dans la bibliothèque fournie ; à confirmer sur l’exemplaire papier.",
       "regime": "citation littérale",
       "fonction": "I.1 : l’émotion s’oppose au rire, donc rire suppose la distance."
+    },
+    {
+      "texte": "quelque chose comme une anesthésie momentanée du cœur",
+      "auteur": "Henri Bergson",
+      "oeuvre": "Le Rire",
+      "lieu": "chap. I, § I",
+      "edition": "Bergson, Le Rire, Félix Alcan (texte relevé sur Wikisource, préface de 1924) ; à confirmer sur l’édition papier",
+      "verification": "Phrase retrouvée en ligne (Wikisource, chap. I, section I : « Le comique exige donc enfin, pour produire tout son effet, quelque chose comme une anesthésie momentanée du cœur. »), non dans la bibliothèque fournie ; à confirmer sur l’exemplaire papier.",
+      "regime": "citation littérale",
+      "fonction": "I.1 : le rire exige que le cœur ne soit pas pris."
     }
   ],
   "copy": [
@@ -383,7 +383,7 @@
       "I. LE RIRE SUPPOSE UNE DISTANCE, QUI N’EST PAS UNE HAUTEUR MAIS UN REPÈRE",
       [
         [
-          "On ne rit pas de ce qui nous prend aux tripes : « le rire n’a pas de plus grand ennemi que l’émotion », écrit Bergson (Le Rire, I). Rire suppose donc de se tenir à distance, et la plus sûre paraît la hauteur : plus on monte, moins on est touché. Chez Platon, le philosophe, « lui qui a l’habitude de porter son regard sur la terre entière », entend louer un roi : c’est l’éloge d’un « porcher » ; vante-t-on « dix mille plèthres de terre », c’est « toute petite ». Socrate note qu’« il est manifeste qu’il n’affecte pas d’en rire, mais qu’il en rit réellement » (Théétète, 174d-e). Le roi n’a pas changé : l’échelle, si. Hobbes nomme ce plaisir « gloire soudaine » (Léviathan, I, VI ; traduction personnelle). D’en haut, comme d’un dehors, tout prête à rire.",
+          "Un passant glisse et tombe : on rit. Que ce soit notre enfant, le rire s’éteint : la chute n’a pas changé, nous sommes pris. « Le rire n’a pas de plus grand ennemi que l’émotion », écrit Bergson ; il exige « quelque chose comme une anesthésie momentanée du cœur » (Le Rire, I). Rire suppose donc de se tenir à distance, et la plus sûre paraît la hauteur : plus on monte, moins on est touché. Chez Platon, le philosophe, « lui qui a l’habitude de porter son regard sur la terre entière », entend louer un roi : c’est l’éloge d’un « porcher ». Socrate note qu’« il est manifeste qu’il n’affecte pas d’en rire, mais qu’il en rit réellement » (Théétète, 174d). Le roi n’a pas changé : l’échelle, si. Hobbes nomme ce plaisir « gloire soudaine » (Léviathan, I, VI ; traduction personnelle). D’en haut, comme d’un dehors, tout prête à rire.",
           "I.1 — Attaquer par la hauteur : plus on monte, plus tout rapetisse, donc tout prête à rire"
         ],
         [
@@ -408,15 +408,15 @@
           "II.1 — Comparer le groupe qui fait passer son usage pour naturel et le carnaval qui le met à nu"
         ],
         [
-          "Il suffit de changer de côté pour que la norme change de camp. Dans les Lettres persanes, Rica, un Persan à Paris, voit au spectacle, en habit persan, « cent lorgnettes dressées contre [sa] figure » ; vêtu à la française, il passe inaperçu, jusqu’à ce qu’on apprenne qui il est : « Comment peut-on être Persan ? » (Lettre XXX). Cette question suppose qu’on tient sa manière d’être pour la seule naturelle. Mais c’est un Persan qui raconte : de son côté, la naïveté est parisienne, et l’usage du groupe n’est qu’un usage parmi d’autres.",
+          "Il suffit de changer de côté pour que la norme change de camp. Dans les Lettres persanes, Rica, un Persan à Paris, voit au spectacle, en habit persan, « cent lorgnettes dressées contre [sa] figure » ; vêtu à la française, il passe inaperçu, jusqu’à ce qu’on apprenne qui il est : « Comment peut-on être Persan ? » (Lettre XXX). Cette question suppose qu’on tient sa manière d’être pour la seule naturelle ; mais c’est un Persan qui raconte, et pour lui la naïveté est parisienne.",
           "II.2 — Changer de côté : vue d’ailleurs, la norme du groupe n’est plus qu’un usage"
         ],
         [
-          "Reste le philosophe qui rit des rois du haut de la terre entière : sort-il du groupe ? Chesterton conteste que les meilleurs, réunis, soient plus sages que la foule : « Il n’y a pas de sages en petit nombre. Toute aristocratie qui ait jamais existé s’est conduite, en tous points essentiels, exactement comme une petite foule. » (Heretics, 1905 ; traduction personnelle). Le petit cercle qui rit de la foule garde donc ses réflexes de foule : mêmes rires de connivence. La hauteur est un groupe de plus, que la servante thrace, d’un autre groupe, renverse.",
+          "Reste le philosophe qui rit des rois du haut de la terre entière : sort-il du groupe ? Chesterton conteste que les meilleurs, réunis, soient plus sages que la foule : « Il n’y a pas de sages en petit nombre. Toute aristocratie qui ait jamais existé s’est conduite, en tous points essentiels, exactement comme une petite foule. » (Heretics, 1905 ; traduction personnelle). Le petit cercle qui rit de la foule garde ses réflexes de foule. La hauteur est un groupe de plus, que la servante thrace, d’un autre groupe, renverse.",
           "II.3 — Retourner l’épreuve contre le rieur d’en haut : le cercle des sages est une petite foule"
         ],
         [
-          "Si aucun groupe n’est un dehors, le rieur peut-il au moins compter son propre repère parmi ce dont on rit ?",
+          "Si aucun groupe n’est un dehors, le rieur peut-il compter son propre repère parmi ce dont on rit ?",
           "Transition · ouvrir la troisième réponse"
         ]
       ]
