@@ -33,7 +33,7 @@
     "YB": "Que l’usage du groupe, ou la hauteur du cercle des sages, soit un dehors.",
     "ZB": "Le cercle des sages se conduit comme une petite foule (Chesterton).",
     "type_LB": "portée insuffisante",
-    "LB": "Reste le philosophe qui rit des rois du haut de la terre entière : sort-il du groupe ? Chesterton conteste que les meilleurs, réunis, soient plus sages que la foule : « Il n’y a pas de sages en petit nombre. Toute aristocratie qui ait jamais existé s’est conduite, en tous points essentiels, exactement comme une petite foule. » (Heretics, 1905 ; traduction personnelle). Le petit cercle qui rit de la foule garde ses réflexes de foule. La hauteur est un groupe de plus, que la servante thrace, d’un autre groupe, renverse.",
+    "LB": "Reste le philosophe qui rit des rois du haut de la terre entière : sort-il du groupe ? Chesterton conteste que les meilleurs, réunis, soient plus sages que la foule : « Il n’y a pas de sages en petit nombre. Toute aristocratie qui ait jamais existé s’est conduite, en tous points essentiels, exactement comme une petite foule. » (Heretics, 1905 ; traduction personnelle). Le petit cercle qui rit de la foule garde ses réflexes de foule. La hauteur est un groupe de plus, que la servante thrace, d’un autre groupe, renverse. Or un dehors serait un lieu que nul ne peut voir d’ailleurs : la servante voit le philosophe, le Persan le Parisien. Aucun de ces lieux n’en est un.",
     "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : les plèthres et Nietzsche. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
     "T2": "Si aucun groupe n’est un dehors, le rieur peut-il compter son propre repère parmi ce dont on rit ?",
     "epreuves": "1. Contre-exemple : le monde comme comédie, vu par qui n’y jouerait pas de rôle, place que personne n’occupe. 2. Meilleur cas : le philosophe de Platon qui rit des rois et tombe dans le puits. 3. Cas limite : le bouffon qui rit de tout (Aristote). 4. Retour : le cercle des sages est une petite foule (Chesterton) ; Socrate accepte la plaisanterie de la servante. 5. Distinction finale : Nietzsche et Chesterton, le rire qui tue la gravité, qu’on se donne d’abord à soi.",
@@ -41,11 +41,11 @@
     "chemins_echoues": "Seconde copie publiée (force du rire, prétention contre valeur) : conservée à part ; première version de cette copie (point de vue partiel) : le mot « dehors » est plus précis que « point de vue qui ne voit pas tout », qui mêlait partialité et extériorité.",
     "dictionnaire": "non consulté.",
     "phrase_mouvement": "I montre que le rire exige un repère, non une hauteur (Platon, Hobbes, Kant, Aristote) ; II que le groupe fixe ce repère et le fait passer pour un dehors, qu’un autre côté ramène à un usage (Bergson, Bakhtine, Montesquieu, Chesterton) ; III que le rieur doit compter son propre repère parmi ce dont on rit (Shakespeare, Socrate, Nietzsche, Chesterton).",
-    "probleme_directeur": "Rire d’une chose suppose une distance ; le rieur fait partie du monde qu’il regarde. À quelles conditions cette distance est-elle autre chose que la prétention d’un dehors ?",
-    "problematique": "Rire d’une chose suppose de s’en tenir à distance, mais le rieur fait toujours partie du monde qu’il regarde : à quelles conditions cette distance est-elle autre chose que la prétention d’être dehors ?",
+    "probleme_directeur": "Rire d’une chose suppose une distance ; personne ne se tient hors du monde. À quelles conditions cette distance peut-elle s’étendre à tout sans devenir la prétention d’un dehors ?",
+    "problematique": "Rire d’une chose suppose de s’en tenir à distance, mais personne ne se tient hors du monde : à quelles conditions cette distance peut-elle s’étendre à tout sans devenir la prétention d’être dehors ?",
     "forme_problematique": "Tension entre deux propositions fondées : (1) sans repère, aucune attente ne s’effondre, donc pas de rire ; (2) le repère appartient au monde regardé et peut tomber à son tour. « Tout » est pris en deux sens : chaque chose (distributif), l’ensemble (collectif) ; le second, depuis un dehors, est impossible ; en s’y comptant (Diderot), il reste possible. Le mot « distance » désigne l’écart produit par le rire ; « dehors », la prétention d’une position hors du monde.",
     "critere": "Sur le cas de Thalès, une solution devra dire d’où l’on rit sans dehors, distinguer le repère choisi selon ce qui convient du repère que le groupe fait passer pour naturel, et distinguer le rire qui détruit une prétention du rire qui détruit sans critère.",
-    "contrainte_scene": "analyser les mots de Diderot dans les termes du sujet, chaque mot donnant une étape : « comédie » = on rit depuis la salle, à distance ; « ce monde » = tout, donc une salle hors du monde ; « si l’on n’y jouait pas un rôle » = cette salle n’existe pas, nous sommes sur scène ; « belle » = perfection réservée au pur spectateur. Paradoxe : Diderot joue et rit pourtant ; sa distance n’est pas celle du spectateur parfait (recul sur une chose en s’appuyant sur une autre) ; qui l’oublie prend le rôle du spectateur, d’où la problématique.",
+    "contrainte_scene": "analyser les mots de Diderot dans les termes du sujet, chaque mot donnant une étape : « comédie » = on rit depuis la salle, à distance ; « ce monde » = tout, donc une salle hors du monde ; « si l’on n’y jouait pas un rôle » = cette salle n’existe pas, nous sommes sur scène ; Paradoxe : Diderot joue et rit pourtant ; sa distance n’est pas celle du spectateur parfait (recul sur une chose en s’appuyant sur une autre) ; qui l’oublie prend le rôle du spectateur, d’où la problématique.",
     "III": {
       "operation": "Contre-exemple au dehors (le masque) ; retournement du repère (accepter qu’il tombe) ; critère de portée.",
       "III1": "Un dehors tombe par un autre repère, non par plus de hauteur : les dames de Shakespeare savent qu’on les regarde, les seigneurs masqués l’ignorent.",
@@ -366,11 +366,11 @@
           "Introduction · analyser les mots : comédie, ce monde, si l’on n’y jouait pas un rôle"
         ],
         [
-          "Voilà la difficulté. Si rire de tout exigeait d’être hors de tout, Diderot ne pourrait pas rire, puisqu’il joue. Or il rit : sa phrase fait du monde une comédie. Il rit donc sans dehors, à distance seulement. ",
+          "Voilà la difficulté. Si rire de tout exigeait d’être hors de tout, Diderot ne pourrait pas rire, puisqu’il joue. Or il rit : sa phrase fait du monde une comédie. Il rit donc du tout sans dehors, à distance seulement. ",
           "Introduction · faire naître la difficulté du lieu d’où l’on rit"
         ],
         [
-          "Rire d’une chose suppose de s’en tenir à distance, mais le rieur fait toujours partie du monde qu’il regarde : à quelles conditions cette distance est-elle autre chose que la prétention d’être dehors ?",
+          "Rire d’une chose suppose de s’en tenir à distance, mais personne ne se tient hors du monde : à quelles conditions cette distance peut-elle s’étendre à tout sans devenir la prétention d’être dehors ?",
           "Introduction · problématique"
         ],
         [
@@ -383,7 +383,7 @@
       "I. LE RIRE SUPPOSE UNE DISTANCE, QUI N’EST PAS UNE HAUTEUR MAIS UN REPÈRE",
       [
         [
-          "Un passant tombe : on rit ; que ce soit notre enfant, le rire s’éteint. La chute n’a pas changé : nous sommes pris. « Le rire n’a pas de plus grand ennemi que l’émotion », écrit Bergson ; il exige « quelque chose comme une anesthésie momentanée du cœur » (Le Rire, I). Rire suppose donc de se tenir à distance, et la plus grande distance est celle de la hauteur : de là-haut, rien ne touche. Platon montre ce que cette distance fait aux choses : le philosophe, « lui qui a l’habitude de porter son regard sur la terre entière », entend louer un roi et n’y voit que l’éloge d’un « porcher » : « il en rit réellement » (Théétète, 174d). Le roi n’a pas changé : seule l’échelle a changé, et la grandeur a fondu. Hobbes dit pourquoi cela plaît : le rire est une « gloire soudaine », celle de se sentir plus grand que ce qu’on rapetisse (Léviathan, I, VI ; traduction personnelle). Il suffirait donc de monter assez haut pour rire de tout : d’assez haut, tout est petit.",
+          "Un passant tombe : on rit ; que ce soit notre enfant, le rire s’éteint. La chute n’a pas changé : nous sommes pris. « Le rire n’a pas de plus grand ennemi que l’émotion », écrit Bergson ; il exige « quelque chose comme une anesthésie momentanée du cœur » (Le Rire, I). Rire de quelqu’un suppose donc de se tenir à distance, et la plus grande distance est celle de la hauteur : de là-haut, rien ne touche. Platon montre ce que cette distance fait aux choses : le philosophe, « lui qui a l’habitude de porter son regard sur la terre entière », entend louer un roi et n’y voit que l’éloge d’un « porcher » : « il en rit réellement » (Théétète, 174d). Le roi n’a pas changé : seule l’échelle a changé, et la grandeur a fondu. Hobbes dit pourquoi cela plaît : le rire est une « gloire soudaine », celle de se sentir plus grand que ce qu’on rapetisse (Léviathan, I, VI ; traduction personnelle). Il suffirait donc de monter assez haut pour rire de tout : d’assez haut, tout est petit.",
           "I.1 — Attaquer par la hauteur : plus on monte, plus tout rapetisse, donc tout prête à rire"
         ],
         [
@@ -412,7 +412,7 @@
           "II.2 — Changer de côté : vue d’ailleurs, la norme du groupe n’est plus qu’un usage"
         ],
         [
-          "Reste le philosophe qui rit des rois du haut de la terre entière : sort-il du groupe ? Chesterton conteste que les meilleurs, réunis, soient plus sages que la foule : « Il n’y a pas de sages en petit nombre. Toute aristocratie qui ait jamais existé s’est conduite, en tous points essentiels, exactement comme une petite foule. » (Heretics, 1905 ; traduction personnelle). Le petit cercle qui rit de la foule garde ses réflexes de foule. La hauteur est un groupe de plus, que la servante thrace, d’un autre groupe, renverse.",
+          "Reste le philosophe qui rit des rois du haut de la terre entière : sort-il du groupe ? Chesterton conteste que les meilleurs, réunis, soient plus sages que la foule : « Il n’y a pas de sages en petit nombre. Toute aristocratie qui ait jamais existé s’est conduite, en tous points essentiels, exactement comme une petite foule. » (Heretics, 1905 ; traduction personnelle). Le petit cercle qui rit de la foule garde ses réflexes de foule. La hauteur est un groupe de plus, que la servante thrace, d’un autre groupe, renverse. Or un dehors serait un lieu que nul ne peut voir d’ailleurs : la servante voit le philosophe, le Persan le Parisien. Aucun de ces lieux n’en est un.",
           "II.3 — Retourner l’épreuve contre le rieur d’en haut : le cercle des sages est une petite foule"
         ],
         [
@@ -433,7 +433,7 @@
           "III.2 — Retourner le jugement sur celui qui juge"
         ],
         [
-          "Que doit détruire le rire pour être juste ? Zarathoustra rencontre son diable, l’esprit de Pesanteur, « grave, méticuleux, profond, solennel », et sait comment le tuer : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Le rire vise donc la gravité qu’on se donne, non l’homme ni l’enjeu. Chesterton dit d’où vient ce poids : « Les anges peuvent voler parce qu’ils peuvent se prendre à la légère. » Satan, lui, « tomba par la force de la gravité » (Orthodoxy, 1908 ; traductions personnelles). Le poids est celui qu’on met sur soi : le rieur d’en haut, qui se prend au sérieux, tombe comme Thalès dans son puits. Le critère est donc celui de Thalès : le rieur accepte-t-il qu’on rie de lui ?",
+          "Que doit détruire le rire pour être juste ? Zarathoustra rencontre son diable, l’esprit de Pesanteur, « grave, méticuleux, profond, solennel », et sait comment le tuer : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Le rire vise donc la gravité qu’on se donne, non l’homme ni l’enjeu. Chesterton dit d’où vient ce poids : « Les anges peuvent voler parce qu’ils peuvent se prendre à la légère. » Satan, lui, « tomba par la force de la gravité » (Orthodoxy, 1908 ; traductions personnelles). Le poids est celui qu’on met sur soi : se prendre au sérieux, c’est se croire dehors, et le rieur d’en haut tombe comme Thalès dans son puits. Le critère est donc celui de Thalès : le rieur accepte-t-il qu’on rie de lui ?",
           "III.3 — Le reste : établir le critère, le rire doit détruire le poids qu’on se donne, et d’abord celui du rieur"
         ]
       ]
@@ -442,7 +442,7 @@
       "CONCLUSION",
       [
         [
-          "On peut rire de tout, mais non depuis un dehors, car personne n’en occupe un : de chaque chose depuis un repère, de l’ensemble en s’y comptant, comme Diderot. Cette distance reste alors une opération juste, non une prétention, à deux conditions : que le rieur compte son repère parmi ce dont on rit, c’est-à-dire accepte qu’on lui oppose le sien, ce que les seigneurs n’ont pas fait, et qu’il vise une posture et non un homme. ",
+          "On peut rire de tout, mais non depuis un dehors, car personne n’en occupe un : de chaque chose depuis un repère, de l’ensemble en s’y comptant, comme Diderot. Cette distance reste alors une opération juste, non une prétention, à une condition : que le rieur compte son repère parmi ce dont on rit, c’est-à-dire accepte qu’on lui oppose le sien, ce que les seigneurs n’ont pas fait. Son rire vise alors une posture, non un homme. ",
           "Conclusion · répondre à la question"
         ],
         [
