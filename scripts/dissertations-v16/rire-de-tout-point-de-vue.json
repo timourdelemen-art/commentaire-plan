@@ -45,7 +45,7 @@
     "problematique": "Rire d’une chose suppose de s’en tenir à distance, mais personne ne se tient hors du monde : à quelles conditions cette distance peut-elle s’étendre à tout sans devenir la prétention d’être dehors ?",
     "forme_problematique": "Tension entre deux propositions fondées : (1) sans repère, aucune attente ne s’effondre, donc pas de rire ; (2) le repère appartient au monde regardé et peut tomber à son tour. « Tout » est pris en deux sens : chaque chose (distributif), l’ensemble (collectif) ; le second, depuis un dehors, est impossible ; en s’y comptant (Diderot), il reste possible. Le mot « distance » désigne l’écart produit par le rire ; « dehors », la prétention d’une position hors du monde.",
     "critere": "Sur le cas de Thalès, une solution devra dire d’où l’on rit sans dehors, distinguer le repère choisi selon ce qui convient du repère que le groupe fait passer pour naturel, et distinguer le rire qui détruit une prétention du rire qui détruit sans critère.",
-    "contrainte_scene": "analyser les mots de Diderot dans les termes du sujet, chaque mot donnant une étape : « comédie » = on rit depuis la salle, à distance ; « ce monde-ci » = tout, donc une salle hors du monde ; « si l’on n’y faisait pas un rôle » = cette salle n’existe pas, nous sommes sur scène ; « qu’en petit » = la distance se prend en hauteur (le point d’où tout paraît petit n’existe que dans l’imagination) ; Paradoxe : Diderot joue et rit pourtant ; sa distance n’est pas celle du spectateur parfait (recul sur une chose en s’appuyant sur une autre) ; qui l’oublie prend le rôle du spectateur, d’où la problématique.",
+    "contrainte_scene": "analyser les mots de Diderot dans les termes du sujet, chaque mot donnant une étape : « comédie » = on rit depuis la salle, à distance ; « ce monde-ci » = tout, donc une salle hors du monde ; « si l’on n’y faisait pas un rôle » = cette salle n’existe pas, nous sommes sur scène ; « qu’en petit » = la distance se prend en hauteur (le « serait » avoue que ce recul n’existe pas) ; Paradoxe : Diderot joue et rit pourtant ; sa distance n’est pas celle du spectateur parfait (recul sur une chose en s’appuyant sur une autre) ; qui l’oublie prend le rôle du spectateur, d’où la problématique.",
     "III": {
       "operation": "Contre-exemple au dehors (le masque) ; retournement du repère (accepter qu’il tombe) ; critère de portée.",
       "III1": "Un dehors tombe par un autre repère, non par plus de hauteur : les dames de Shakespeare savent qu’on les regarde, les seigneurs masqués l’ignorent.",
@@ -343,14 +343,24 @@
       "fonction": "III.1 : un jeu n’est défait que par un autre jeu, non par plus de hauteur."
     },
     {
-      "texte": "Je ne veux voir les scènes de la vie qu’en petit, afin que celles qui ont un caractère d’atrocité soient réduites à un pouce d’espace et à des acteurs d’une demi-ligne de hauteur",
+      "texte": "Je ne veux voir les scènes de la vie qu’en petit",
       "auteur": "Denis Diderot",
       "oeuvre": "Lettres à Sophie Volland",
       "lieu": "Aphorisme cité dans The Oxford Book of Aphorisms (sans date)",
       "edition": "Diderot, Lettres à Mademoiselle Volland, Projet Gutenberg n° 50605 (édition numérique) ; édition de référence à préciser.",
-      "verification": "Suite de la même phrase, relevée en ligne par morceaux (Projet Gutenberg n° 50605, lettre précédant la LXVII, 1762) : « Je ne veux voir les scènes de la vie qu’en petit, afin que celles qui ont un caractère d’atrocité soient réduites à un pouce d’espace et à des acteurs d’une demi-ligne de hauteur ». Ponctuation et fin de phrase à confirmer sur édition papier.",
+      "verification": "Suite de la même phrase, relevée en ligne par morceaux (Projet Gutenberg n° 50605, lettre précédant la LXVII, 1762) : « Je ne veux voir les scènes de la vie qu’en petit, afin que… ». Ponctuation et fin de phrase à confirmer sur édition papier.",
       "regime": "citation brève, texte français original",
-      "fonction": "Introduction et I.1 : Diderot rit en rapetissant le monde, par la hauteur d’un point de l’espace imaginé."
+      "fonction": "Introduction : Diderot veut voir la vie « en petit », c’est-à-dire de loin."
+    },
+    {
+      "texte": "réduites à un pouce d’espace et à des acteurs d’une demi-ligne de hauteur",
+      "auteur": "Denis Diderot",
+      "oeuvre": "Lettres à Sophie Volland",
+      "lieu": "Aphorisme cité dans The Oxford Book of Aphorisms (sans date)",
+      "edition": "Diderot, Lettres à Mademoiselle Volland, Projet Gutenberg n° 50605 (édition numérique) ; édition de référence à préciser.",
+      "verification": "Suite de la même phrase, relevée en ligne par morceaux (Projet Gutenberg n° 50605, lettre précédant la LXVII, 1762) : « …afin que celles qui ont un caractère d’atrocité soient réduites à un pouce d’espace et à des acteurs d’une demi-ligne de hauteur ». Ponctuation et fin de phrase à confirmer sur édition papier.",
+      "regime": "citation brève, texte français original",
+      "fonction": "I.1 : Diderot rit en rapetissant le monde, depuis un point de l’espace imaginé (télescope)."
     }
   ],
   "copy": [
@@ -358,7 +368,7 @@
       "INTRODUCTION",
       [
         [
-          "« Oh ! que ce monde-ci serait une bonne comédie, si l’on n’y faisait pas un rôle ; […] Je ne veux voir les scènes de la vie qu’en petit, afin que celles qui ont un caractère d’atrocité soient réduites à un pouce d’espace et à des acteurs d’une demi-ligne de hauteur […] » (Diderot, Lettres à Sophie Volland, 1762). ",
+          "« Oh ! que ce monde-ci serait une bonne comédie, si l’on n’y faisait pas un rôle ; […] Je ne veux voir les scènes de la vie qu’en petit […] » (Diderot, Lettres à Sophie Volland, 1762). ",
           "Introduction · citer le texte"
         ],
         [
@@ -366,7 +376,7 @@
           "Introduction · analyser les mots : comédie, ce monde-ci, si l’on n’y faisait pas un rôle, qu’en petit"
         ],
         [
-          "Voilà la difficulté. Diderot joue, lui aussi : le point d’où tout paraît petit n’existe que dans son imagination. Or il rit : sa phrase fait du monde une comédie. Il rit donc du tout sans dehors réel, à distance seulement. ",
+          "Voilà la difficulté. Diderot joue, lui aussi : son « serait » avoue que le recul qu’il veut n’existe pas. Or il rit : sa phrase fait du monde une comédie. Il rit donc du tout sans dehors réel, à distance seulement. ",
           "Introduction · faire naître la difficulté du lieu d’où l’on rit"
         ],
         [
@@ -383,7 +393,7 @@
       "I. LE RIRE SUPPOSE UNE DISTANCE, QUI N’EST PAS UNE HAUTEUR MAIS UN REPÈRE",
       [
         [
-          "Le rire s’éloigne : Diderot ne veut voir les scènes de la vie « qu’en petit », pour que l’atrocité tienne dans « un pouce d’espace ». « Le rire n’a pas de plus grand ennemi que l’émotion », écrit Bergson ; il exige « quelque chose comme une anesthésie momentanée du cœur » (Le Rire, I). Rire de quelqu’un suppose donc de se tenir à distance, et la plus grande distance est celle de la hauteur : de là-haut, rien ne touche. Platon montre ce que cette distance fait aux choses : le philosophe, « lui qui a l’habitude de porter son regard sur la terre entière », entend louer un roi et n’y voit que l’éloge d’un « porcher » : « il en rit réellement » (Théétète, 174d). Le roi n’a pas changé : seule l’échelle a changé, et la grandeur a fondu. Il suffirait donc de monter assez haut pour rire de tout : d’assez haut, tout est petit.",
+          "Le rire s’éloigne : Diderot voudrait voir les scènes atroces « réduites à un pouce d’espace et à des acteurs d’une demi-ligne de hauteur », depuis un point de l’espace, au télescope. « Le rire n’a pas de plus grand ennemi que l’émotion », écrit Bergson ; il exige « quelque chose comme une anesthésie momentanée du cœur » (Le Rire, I). Rire de quelqu’un suppose donc de se tenir à distance, et la plus grande distance est celle de la hauteur : de là-haut, rien ne touche. Platon montre ce que cette distance fait aux choses : le philosophe, « lui qui a l’habitude de porter son regard sur la terre entière », entend louer un roi et n’y voit que l’éloge d’un « porcher » : « il en rit réellement » (Théétète, 174d). Le roi n’a pas changé : seule l’échelle a changé, et la grandeur a fondu. Il suffirait donc de monter assez haut pour rire de tout : d’assez haut, tout est petit.",
           "I.1 — Attaquer par la hauteur : plus on monte, plus tout rapetisse, donc tout prête à rire"
         ],
         [
