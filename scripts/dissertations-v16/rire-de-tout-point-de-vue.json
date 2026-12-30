@@ -40,7 +40,7 @@
     "soupcon_aporie": "indice examiné : le rire a besoin d’un dehors, et l’ensemble n’en a pas ; maintenu ; la partie III déplace le présupposé : le dehors se défait quand le rieur retourne sur lui le regard d’en haut (Nietzsche) et compte son repère parmi ce dont on rit (Socrate, Thalès).",
     "chemins_echoues": "Seconde copie publiée (force du rire, prétention contre valeur) : conservée à part ; première version de cette copie (point de vue partiel) : le mot « dehors » est plus précis que « point de vue qui ne voit pas tout », qui mêlait partialité et extériorité.",
     "dictionnaire": "non consulté.",
-    "phrase_mouvement": "I montre que le rire exige un repère, non une hauteur (Diderot, Bergson, Platon, Kant, Aristote) ; II que le groupe fixe ce repère et le fait passer pour un dehors, qu’un autre côté ramène à un usage (Bergson, Montesquieu, Chesterton) ; III que le rieur doit compter son propre repère parmi ce dont on rit (Shaftesbury, Aristote, Socrate, Cervantes, Nietzsche, Chesterton, Rosset).",
+    "phrase_mouvement": "I montre que le rire exige un repère, non une hauteur (Diderot, Bergson, Platon, Kant, Aristote) ; II que le groupe fixe ce repère et le fait passer pour un dehors, qu’un autre côté ramène à un usage (Bergson, Platon, Montesquieu, Chesterton) ; III que le rieur doit compter son propre repère parmi ce dont on rit (Shaftesbury, Aristote, Socrate, Cervantes, Nietzsche, Chesterton, Rosset).",
     "probleme_directeur": "Rire d’une chose suppose une distance ; personne ne se tient hors du monde. À quelles conditions cette distance peut-elle s’étendre à tout sans devenir la prétention d’un dehors ?",
     "problematique": "Rire d’une chose suppose de s’en tenir à distance, mais personne ne se tient hors du monde : à quelles conditions cette distance peut-elle s’étendre à tout sans devenir la prétention d’être dehors ?",
     "forme_problematique": "Tension entre deux propositions fondées : (1) sans repère, aucune attente ne s’effondre, donc pas de rire ; (2) le repère appartient au monde regardé et peut tomber à son tour. « Tout » est pris en deux sens : chaque chose (distributif), l’ensemble (collectif) ; le second, depuis un dehors, est impossible ; en s’y comptant (Diderot), il reste possible. Le mot « distance » désigne l’écart produit par le rire ; « dehors », la prétention d’une position hors du monde.",
@@ -371,6 +371,16 @@
       "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque (le texte porte « L’ engloutissement », espace typographique). Rosset décrit l’ironie comme rire qui détruit « au nom d’un certain sens » et l’humour comme rire dont rien ne justifie la destruction.",
       "regime": "citation directe",
       "fonction": "III.3 : le reste : un rire sans raison, que le critère du rieur qui accepte qu’on rie de lui ne juge pas."
+    },
+    {
+      "texte": "aux yeux des Grecs certaines choses paraissaient honteuses et ridicules qui le sont encore aujourd’hui aux yeux de la majorité des Barbares",
+      "auteur": "Platon",
+      "oeuvre": "La République",
+      "lieu": "V, 452c (Stephanus) ; propos de Socrate à Glaucon",
+      "edition": "exemplaire numérique de la bibliothèque (Œuvres complètes de Platon) ; traducteur et édition à préciser",
+      "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque. Le texte porte « il n’y pas si longtemps qu’aux yeux des Grecs… » ; la copie cite à partir de « aux yeux des Grecs ». Pagination à confirmer sur papier.",
+      "regime": "citation directe",
+      "fonction": "II.1 : le ridicule varie avec le groupe et avec le temps (second terme du binôme avec Bergson)."
     }
   ],
   "copy": [
@@ -403,11 +413,11 @@
       "I. LE RIRE SUPPOSE UNE DISTANCE, QUI N’EST PAS UNE HAUTEUR MAIS UN REPÈRE",
       [
         [
-          "Le rire s’éloigne : Diderot voudrait voir les scènes atroces « réduites à un pouce d’espace et à des acteurs d’une demi-ligne de hauteur », depuis un point de l’espace, au télescope. « Le rire n’a pas de plus grand ennemi que l’émotion », écrit Bergson ; il exige « quelque chose comme une anesthésie momentanée du cœur » (Le Rire, I). Rire de quelqu’un suppose donc de se tenir à distance, et la plus grande distance est celle de la hauteur : de là-haut, rien ne touche. Platon montre ce qu’elle fait aux choses : le philosophe, « lui qui a l’habitude de porter son regard sur la terre entière », entend louer un roi et n’y voit que l’éloge d’un « porcher » : « il en rit réellement » (Théétète, 174d). Il suffirait donc de monter assez haut pour rire de tout : d’assez haut, tout est petit.",
+          "Le rire s’éloigne : Diderot voudrait voir les scènes atroces « réduites à un pouce d’espace et à des acteurs d’une demi-ligne de hauteur »,. « Le rire n’a pas de plus grand ennemi que l’émotion », écrit Bergson ; il exige « quelque chose comme une anesthésie momentanée du cœur » (Le Rire, I). Rire de quelqu’un suppose donc de se tenir à distance, et la plus grande distance est celle de la hauteur : de là-haut, rien ne touche. Platon montre ce qu’elle fait aux choses : le philosophe, « lui qui a l’habitude de porter son regard sur la terre entière », entend louer un roi et n’y voit que l’éloge d’un « porcher » : « il en rit réellement » (Théétète, 174d). Il suffirait donc de monter assez haut pour rire de tout : d’assez haut, tout est petit.",
           "I.1 — Attaquer par la hauteur : plus on monte, plus tout rapetisse, donc tout prête à rire"
         ],
         [
-          "Mais la hauteur n’est pas ce qui fait rire, et Kant permet de le voir. Le rire, dit-il, naît lorsque « la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54) : il faut une attente, et de quoi la réduire à néant. Or le philosophe de Platon est lui-même comique : Thalès, les yeux au ciel, tombe dans un puits, et une servante thrace plaisante : « dans son ardeur à savoir ce qu’il y a dans le ciel, il ignorait ce qu’il y avait devant lui, même à ses pieds » (Théétète, 174a). L’attente est celle d’un savant qui sait tout ; ce qui la réduit à néant, c’est un puits. Rire rapproche ainsi deux choses qui ne s’attendaient pas. La servante rit d’en bas : il lui faut seulement de quoi comparer, que nous appelons un repère, ici le sol. (Lecture nôtre, non de Kant.)",
+          "Mais la hauteur n’est pas ce qui fait rire, et Kant permet de le voir. Le rire, dit-il, naît lorsque « la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54) : il faut une attente, et de quoi la réduire à néant. Or le philosophe est comique : Thalès, les yeux au ciel, tombe dans un puits, et une servante thrace plaisante : « dans son ardeur à savoir ce qu’il y a dans le ciel, il ignorait ce qu’il y avait devant lui, même à ses pieds » (Théétète, 174a). L’attente est celle d’un savant qui sait tout ; ce qui la réduit à néant, c’est un puits. Rire rapproche ainsi deux choses qui ne s’attendaient pas. La servante rit d’en bas : il lui faut seulement de quoi comparer, que nous appelons un repère, ici le sol. (Lecture nôtre, non de Kant.)",
           "I.2 — Déduire de la définition de Kant que le rire exige un repère, non une hauteur"
         ],
         [
@@ -424,11 +434,11 @@
       "II. LE GROUPE FIXE CE REPÈRE ET LE FAIT PASSER POUR UN DEHORS ; UN AUTRE CÔTÉ LE RAMÈNE À UN USAGE",
       [
         [
-          "« On ne goûterait pas le comique si l’on se sentait isolé », écrit Bergson, car « notre rire est toujours le rire d’un groupe », « une espèce de geste social » qui rappelle à l’ordre celui qui s’écarte (Le Rire, I). Quand tous rient du même écart, l’usage du groupe paraît naturel, comme venu d’un dehors.",
+          "« On ne goûterait pas le comique si l’on se sentait isolé », écrit Bergson, car « notre rire est toujours le rire d’un groupe », « une espèce de geste social » qui rappelle à l’ordre celui qui s’écarte (Le Rire, I). Platon : le ridicule varie avec le groupe et le temps : « aux yeux des Grecs certaines choses paraissaient honteuses et ridicules qui le sont encore aujourd’hui aux yeux de la majorité des Barbares » (République, V, 452c). Quand tous rient du même écart, l’usage du groupe paraît naturel, comme venu d’un dehors.",
           "II.1 — Montrer que le groupe fait passer son usage pour naturel"
         ],
         [
-          "Il suffit de changer de côté pour que la norme change de camp. Dans les Lettres persanes, Rica, un Persan à Paris, voit au spectacle, en habit persan, « cent lorgnettes dressées contre [sa] figure » ; vêtu à la française, il passe inaperçu, jusqu’à ce qu’on apprenne qui il est : « Comment peut-on être Persan ? » (Lettre XXX). Cette question suppose qu’on tient sa manière d’être pour la seule naturelle ; mais c’est un Persan qui raconte, et pour lui la naïveté est parisienne.",
+          "Il suffit de changer de côté pour que la norme change de camp. Dans les Lettres persanes, Rica, un Persan à Paris, voit au spectacle, en habit persan, « cent lorgnettes dressées contre [sa] figure » ; vêtu à la française, il passe inaperçu, jusqu’à ce qu’on le sache : « Comment peut-on être Persan ? » (Lettre XXX). Cette question suppose qu’on tient sa manière d’être pour la seule naturelle ; mais c’est un Persan qui raconte, et pour lui la naïveté est parisienne.",
           "II.2 — Changer de côté : vue d’ailleurs, la norme du groupe n’est plus qu’un usage"
         ],
         [
@@ -445,15 +455,15 @@
       "III. LE RIEUR DOIT COMPTER SON PROPRE REPÈRE PARMI CE DONT ON RIT",
       [
         [
-          "« Rire de tout » s’entend de chaque chose, ou de l’ensemble où l’on se tient. Shaftesbury trace la ligne : « Il y a une grande différence entre chercher comment faire rire de tout, et chercher en tout ce dont on peut justement rire. » (Sensus Communis, 1709 ; traduction personnelle d’après l’anglais). Le premier cherche un rire, le second une raison ; mais où prendre cette raison ? Aristote répond : « L’ironie est plus propre à l’homme libre que la bouffonnerie. Car dans l’ironie, on plaisante sur soi-même, dans la bouffonnerie sur autrui. » (Rhétorique, III, 18, 1419b). Le bouffon reste au-dessus de ce qu’il raille ; l’ironiste se compte dans le tout où il cherche.",
+          "« Rire de tout » s’entend de chaque chose, ou de l’ensemble où l’on se tient. Shaftesbury trace la ligne : « Il y a une grande différence entre chercher comment faire rire de tout, et chercher en tout ce dont on peut justement rire. » (Sensus Communis, 1709 ; traduction personnelle d’après l’anglais). Le premier cherche un rire, le second une raison. Où la prendre ? Aristote répond : « L’ironie est plus propre à l’homme libre que la bouffonnerie. Car dans l’ironie, on plaisante sur soi-même, dans la bouffonnerie sur autrui. » (Rhétorique, III, 18, 1419b). Le bouffon reste au-dessus de ce qu’il raille ; l’ironiste se compte dans le tout où il cherche.",
           "III.1 — Distinguer chercher un rire en tout et chercher en tout ce qui prête à rire : la raison se trouve d’abord en soi"
         ],
         [
-          "Le philosophe de Platon ne se fâche pas d’être la cible. Socrate ajoute : « la même plaisanterie continue d’être bonne, pour tous ceux qui passent leur vie dans la quête du savoir » (Théétète, 174a-b). Il se range lui-même parmi les risibles : celui qui rit d’en haut accepte qu’on rie de lui d’en bas. Cervantes dit ce qui arrive à qui s’y refuse : « Chaque jour produit quelque merveille nouvelle ; les plaisanteries tournent au sérieux, et ceux qui comptaient rire des autres se découvrent ri eux-mêmes. » (Don Quichotte, 1605-1615 ; traduction personnelle d’après l’anglais). ",
+          "Socrate trouve la plaisanterie bonne : « la même plaisanterie continue d’être bonne, pour tous ceux qui passent leur vie dans la quête du savoir » (Théétète, 174a-b). Il se range lui-même parmi les risibles : celui qui rit d’en haut accepte qu’on rie de lui d’en bas. Cervantes dit ce qui arrive à qui s’y refuse : « Chaque jour produit quelque merveille nouvelle ; les plaisanteries tournent au sérieux, et ceux qui comptaient rire des autres se découvrent ri eux-mêmes. » (Don Quichotte, 1605-1615 ; traduction personnelle d’après l’anglais). ",
           "III.2 — Retourner le jugement sur celui qui juge : accepter la plaisanterie, sinon elle revient"
         ],
         [
-          "Que doit détruire le rire pour être juste ? Nietzsche donne le nom du poids, l’esprit de Pesanteur, et l’arme pour le tuer : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Le rire vise donc la gravité qu’on se donne, non l’homme ni l’enjeu. Chesterton : « Les anges peuvent voler parce qu’ils peuvent se prendre à la légère. » Satan, lui, « tomba par la force de la gravité » (Orthodoxy, 1908 ; traductions personnelles). Se prendre au sérieux, c’est se croire dehors, et le rieur d’en haut tombe comme Thalès dans son puits. Le critère est donc celui de Thalès : le rieur accepte-t-il qu’on rie de lui ? Reste un rire qui ne dit pas au nom de quoi. Rosset écrit : « L’engloutissement de l’humour s’oppose ainsi au démantèlement de l’ironie. » (Logique du pire, IV, 4) : l’ironiste détruit au nom d’un sens, l’humoriste ne se justifie pas. Du rire du Titanic, il dit : « Il n’est pas contre-signifiant, mais insignifiant. »",
+          "Que doit détruire le rire pour être juste ? Nietzsche donne le nom du poids, l’esprit de Pesanteur, et l’arme pour le tuer : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Le rire vise donc la gravité qu’on se donne, non l’homme ni l’enjeu. Chesterton : « Les anges peuvent voler parce qu’ils peuvent se prendre à la légère. » Satan, lui, « tomba par la force de la gravité » (Orthodoxy, 1908 ; traductions personnelles). Se prendre au sérieux, c’est se croire dehors, et le rieur d’en haut tombe comme Thalès. Le critère est donc celui de Thalès : le rieur accepte-t-il qu’on rie de lui ? Reste un rire qui ne dit pas au nom de quoi. Rosset écrit : « L’engloutissement de l’humour s’oppose ainsi au démantèlement de l’ironie. » (Logique du pire, IV, 4) : l’ironiste détruit au nom d’un sens, l’humoriste ne se justifie pas. Du Titanic, il dit : « Il n’est pas contre-signifiant, mais insignifiant. »",
           "III.3 — Le reste : établir le critère, le rire doit détruire le poids qu’on se donne, et d’abord celui du rieur"
         ]
       ]
@@ -462,7 +472,7 @@
       "CONCLUSION",
       [
         [
-          "On peut rire de tout, mais non depuis un dehors, car personne n’en occupe un : de chaque chose depuis un repère, de l’ensemble en s’y comptant, comme Diderot. Cette distance reste juste, non une prétention, à une condition : que le rieur compte son repère parmi ce dont on rit, c’est-à-dire accepte qu’on lui oppose le sien, ce que les seigneurs n’ont pas fait. Son rire vise alors une posture, non un homme. ",
+          "On peut rire de tout, mais non depuis un dehors, car personne n’en occupe un : de chaque chose depuis un repère, de l’ensemble en s’y comptant, comme Diderot. Cette distance reste juste, non une prétention, à une condition : que le rieur compte son repère parmi ce dont on rit, c’est-à-dire accepte qu’on lui oppose le sien. Son rire vise alors une posture, non un homme. ",
           "Conclusion · répondre à la question"
         ],
         [
