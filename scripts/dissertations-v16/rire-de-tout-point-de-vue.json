@@ -303,16 +303,6 @@
       "fonction": "III.2 : qui refuse la plaisanterie la voit revenir ; complète Socrate, qui l’accepte."
     },
     {
-      "texte": "L’engloutissement de l’humour s’oppose ainsi au démantèlement de l’ironie.",
-      "auteur": "Clément Rosset",
-      "oeuvre": "Logique du pire",
-      "lieu": "IV, 4, « Le rire exterminateur » (pagination à confirmer)",
-      "edition": "exemplaire numérique de la bibliothèque ; édition à préciser",
-      "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque (le texte porte « L’ engloutissement », espace typographique). Rosset décrit l’ironie comme rire qui détruit « au nom d’un certain sens » et l’humour comme rire dont rien ne justifie la destruction.",
-      "regime": "citation directe",
-      "fonction": "III.3 : le reste : un rire sans raison, que le critère du rieur qui accepte qu’on rie de lui ne juge pas."
-    },
-    {
       "texte": "aux yeux des Grecs certaines choses paraissaient honteuses et ridicules qui le sont encore aujourd’hui aux yeux de la majorité des Barbares",
       "auteur": "Platon",
       "oeuvre": "La République",
@@ -351,6 +341,26 @@
       "verification": "Suite de la même phrase, relevée en ligne par morceaux (Projet Gutenberg n° 50605, lettre précédant la LXVII, 1762) : « …afin que celles qui ont un caractère d’atrocité soient réduites à un pouce d’espace et à des acteurs d’une demi-ligne de hauteur ». Ponctuation et fin de phrase à confirmer sur édition papier.",
       "regime": "citation brève, texte français original",
       "fonction": "I.1 : Diderot rit en rapetissant le monde, depuis un point de l’espace imaginé (télescope)."
+    },
+    {
+      "texte": "Détruire ceci, détruire cela, est l’œuvre de l’ironiste, au lieu que détruire en général, sans attention particulière prêtée à ce qui est détruit, est le plaisir habituel de l’humoriste.",
+      "auteur": "Clément Rosset",
+      "oeuvre": "Logique du pire",
+      "lieu": "IV, 4, « Le rire exterminateur » (pagination à confirmer)",
+      "edition": "exemplaire numérique de la bibliothèque ; édition à préciser",
+      "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque (chapitre IV, 4).",
+      "regime": "citation directe",
+      "fonction": "III.3 : l’ironiste détruit une chose précise, l’humoriste détruit en général."
+    },
+    {
+      "texte": "Si la définition classique de l’« intellectuel » est de ne pas savoir créer, son malheur est peut-être d’abord de ne pas savoir détruire.",
+      "auteur": "Clément Rosset",
+      "oeuvre": "Logique du pire",
+      "lieu": "IV, 4, « Le rire exterminateur » (pagination à confirmer)",
+      "edition": "exemplaire numérique de la bibliothèque ; édition à préciser",
+      "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque (chapitre IV, 4). Guillemets internes « intellectuel » dans le texte source.",
+      "regime": "citation directe",
+      "fonction": "III.3 : retour à Thalès : l’intellectuel ne sait pas détruire."
     }
   ],
   "copy": [
@@ -433,7 +443,7 @@
           "III.2 — Retourner le jugement sur celui qui juge : accepter la plaisanterie, sinon elle revient"
         ],
         [
-          "Que doit détruire le rire pour être juste ? Nietzsche nomme le poids, l’esprit de Pesanteur, et l’arme : « Ce n’est pas la colère, c’est le rire qui tue » (Zarathoustra, I, « De la lecture et de l’écriture »). Le rire vise la gravité qu’on se donne, non l’homme. Chesterton : « Les anges peuvent voler parce qu’ils peuvent se prendre à la légère. » (Orthodoxy ; traduction personnelle). Le critère est celui de Thalès : le rieur accepte-t-il qu’on rie de lui ? Reste un rire qui ne dit pas au nom de quoi. Rosset : « L’engloutissement de l’humour s’oppose ainsi au démantèlement de l’ironie. » (Logique du pire, IV, 4) : l’ironiste détruit au nom d’un sens, l’humoriste ne se justifie pas. ",
+          "Que doit détruire le rire pour être juste ? Nietzsche nomme le poids, l’esprit de Pesanteur, et l’arme : « Ce n’est pas la colère, c’est le rire qui tue » (Zarathoustra, I, « De la lecture et de l’écriture »). Le rire vise la gravité qu’on se donne, non l’homme. Chesterton : « Les anges peuvent voler parce qu’ils peuvent se prendre à la légère. » (Orthodoxy ; traduction personnelle). Le critère est celui de Thalès : le rieur accepte-t-il qu’on rie de lui ? Reste un rire qui ne dit pas au nom de quoi. Rosset : « Détruire ceci, détruire cela, est l’œuvre de l’ironiste, au lieu que détruire en général, sans attention particulière prêtée à ce qui est détruit, est le plaisir habituel de l’humoriste. » (Logique du pire, IV, 4) L’ironiste laisse voir son repère : on sait ce qu’il défend, donc de quoi rire de lui. L’humoriste n’en laisse aucun : on ne peut rien lui opposer. Et le philosophe ? « Si la définition classique de l’« intellectuel » est de ne pas savoir créer, son malheur est peut-être d’abord de ne pas savoir détruire. » Thalès tombe dans son puits sans avoir rien détruit. ",
           "III.3 — Le reste : établir le critère, le rire doit détruire le poids qu’on se donne, et d’abord celui du rieur"
         ]
       ]
