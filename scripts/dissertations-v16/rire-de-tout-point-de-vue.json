@@ -38,7 +38,7 @@
     "T2": "Si aucun groupe n’est un dehors, le rieur peut-il compter son propre repère parmi ce dont on rit ?",
     "epreuves": "1. Contre-exemple : rire de la mort le jour de la mort de Socrate, vue de dehors, place que personne n’occupe. 2. Meilleur cas : le philosophe de Platon qui rit des rois et tombe dans le puits. 3. Cas limite : le bouffon qui rit de tout (Aristote). 4. Retour : le cercle des sages est une petite foule (Chesterton) ; Socrate accepte la plaisanterie de la servante. 5. Distinction finale : Nietzsche et Chesterton, le rire qui tue la gravité, qu’on se donne d’abord à soi ; Socrate devant la mort (Phédon), qui plaisante du poison sans railler le geôlier.",
     "soupcon_aporie": "indice examiné : le rire a besoin d’un dehors, et l’ensemble n’en a pas ; maintenu ; la partie III déplace le présupposé : le dehors se défait quand le rieur retourne sur lui le regard d’en haut (Nietzsche) et compte son repère parmi ce dont on rit (Socrate, Thalès).",
-    "chemins_echoues": "Seconde copie publiée (force du rire, prétention contre valeur) : conservée à part ; première version de cette copie (point de vue partiel) : le mot « dehors » est plus précis que « point de vue qui ne voit pas tout », qui mêlait partialité et extériorité.",
+    "chemins_echoues": "Seconde copie publiée (force du rire, prétention contre valeur) : conservée à part ; première version de cette copie (point de vue partiel) : le mot « dehors » est plus précis que « point de vue qui ne voit pas tout », qui mêlait partialité et extériorité. Ouverture par Diderot (Lettres à Sophie Volland, « Oh ! que ce monde-ci serait une bonne comédie, si l’on n’y faisait pas un rôle… »), abandonnée le 30 décembre 2026 au profit du Phédon (64a-b) ; version complète dans le commit 902d3b1. Son analyse, à réemployer en variante : « Comédie » : on rit depuis la salle. « Ce monde-ci » : non une scène, mais tout ; rire de tout supposerait de se tenir hors de tout. « Si l’on n’y faisait pas un rôle » : mais nous sommes sur la scène. « Qu’en petit » : pour rire, il faut s’éloigner jusqu’à rapetisser les acteurs, c’est-à-dire monter. Diderot joue, lui aussi : son « serait » avoue que le recul qu’il veut n’existe pas ; or il rit, et sa phrase fait du monde une comédie ; il rit donc du tout sans dehors réel, à distance seulement.",
     "dictionnaire": "non consulté.",
     "phrase_mouvement": "I montre que le rire exige un repère, non une hauteur (Diderot, Bergson, Platon, Kant, Aristote) ; II que le groupe fixe ce repère et le fait passer pour un dehors, qu’un autre côté ramène à un usage (Bergson, Platon, Montesquieu, Chesterton) ; III que le rieur doit compter son propre repère parmi ce dont on rit (Shaftesbury, Aristote, Socrate, Cervantes, Nietzsche, Chesterton, Platon (Phédon), Rosset).",
     "probleme_directeur": "Rire d’une chose suppose une distance ; personne ne se tient hors du monde. À quelles conditions cette distance peut-elle s’étendre à tout sans devenir la prétention d’un dehors ?",
@@ -77,10 +77,10 @@
       }
     ],
     "generateur": "figure : le critère ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible ; branches B1 ; annonce N1.",
-    "scene": "Platon, Phédon, 64a-b : « […] jusqu’à maintenant je n’en avais pas précisément envie, et pourtant tu as réussi à me faire rire ! » (Simmias à Socrate, le jour du poison ; exemplaire numérique de la bibliothèque, édition et traducteur à préciser). La copie s’ouvre sur la phrase, en analyse trois groupes de mots et en tire la double impasse : rire de la mort suppose de la regarder de dehors, et nul n’y est ; ne pas rire serait renoncer à tout.",
+    "scene": "Platon, Phédon, 64a-b : Socrate dit que ceux qui s’appliquent à la philosophie « ne s’occupent de rien d’autre que de mourir et d’être morts » ; Simmias se met à rire : « […] jusqu’à maintenant je n’en avais pas précisément envie, et pourtant tu as réussi à me faire rire ! » (exemplaire numérique de la bibliothèque, édition et traducteur à préciser). La copie s’ouvre sur ces deux phrases, en analyse les mots et en tire la double impasse : rire de la mort suppose de la regarder de dehors, et nul n’y est ; ne pas rire serait renoncer à tout.",
     "statut": {
       "problematique": "seconde copie publiée le 23 décembre 2026 à la demande du propriétaire",
-      "copie": "publiée ; à confirmer sur édition papier : Shaftesbury et Cervantes (recueil, traduction personnelle d’après l’anglais ; originaux à confirmer) ; Aristote, Rhétorique III, 18 (édition à préciser) ; aphorisme de Chesterton : traduction personnelle d’après The Oxford Book of Aphorisms (John Gross), anthologie à recouper avec les œuvres ; Diderot : texte français retrouvé en ligne, à confirmer sur papier ; Platon, Phédon 63e-64b et 116c-d : exemplaire numérique de la bibliothèque, édition et traducteur à préciser ; gag de Keaton cité de mémoire"
+      "copie": "publiée ; à confirmer sur édition papier : Shaftesbury et Cervantes (recueil, traduction personnelle d’après l’anglais ; originaux à confirmer) ; Aristote, Rhétorique III, 18 (édition à préciser) ; aphorisme de Chesterton : traduction personnelle d’après The Oxford Book of Aphorisms (John Gross), anthologie à recouper avec les œuvres ; Diderot : texte français retrouvé en ligne, à confirmer sur papier ; Platon, Phédon 63e et 64a-b : exemplaire numérique de la bibliothèque, édition et traducteur à préciser ; gag de Keaton cité de mémoire"
     },
     "ouvertures_de_pensee": {
       "I": "Rire exige un repère, non un dehors.",
@@ -340,7 +340,7 @@
       "edition": "exemplaire numérique de la bibliothèque (Œuvres complètes) ; édition et traducteur à préciser",
       "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque (le repère [64b] intercalé après « dit-il » a été omis ; la phrase commence après « Par Zeus, Socrate, dit-il, »).",
       "regime": "citation directe",
-      "fonction": "Introduction : le rire arraché le jour de la mort de Socrate, sur la mort même."
+      "fonction": "Introduction : le rire arraché à Simmias, le jour de la mort de Socrate, par une phrase sur les philosophes."
     },
     {
       "texte": "ne diraient là que la vérité",
@@ -363,16 +363,6 @@
       "fonction": "III.3 : Socrate plaisante du poison, sans railler le geôlier."
     },
     {
-      "texte": "avec quelle générosité il me pleure !",
-      "auteur": "Platon",
-      "oeuvre": "Phédon",
-      "lieu": "116d (Socrate, à propos du serviteur des Onze)",
-      "edition": "exemplaire numérique de la bibliothèque (Œuvres complètes) ; édition et traducteur à préciser",
-      "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque.",
-      "regime": "citation directe",
-      "fonction": "III.3 : Socrate loue celui qui lui apporte le poison."
-    },
-    {
       "texte": "c’est exactement le sort que les philosophes méritent !",
       "auteur": "Platon",
       "oeuvre": "Phédon",
@@ -381,6 +371,26 @@
       "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque (fin de la phrase : « …tout à fait conscience que c’est exactement le sort que les philosophes méritent ! »).",
       "regime": "citation directe",
       "fonction": "Introduction : la plaisanterie des gens contre les philosophes, qui ne seraient bons qu’à mourir (pendant de la servante thrace)."
+    },
+    {
+      "texte": "les scènes de la vie qu’en petit",
+      "auteur": "Denis Diderot",
+      "oeuvre": "Lettres à Sophie Volland",
+      "lieu": "Aphorisme cité dans The Oxford Book of Aphorisms (sans date)",
+      "edition": "Diderot, Lettres à Mademoiselle Volland, Projet Gutenberg n° 50605 (édition numérique) ; édition de référence à préciser.",
+      "verification": "Début de la phrase « Je ne veux voir les scènes de la vie qu’en petit, afin que… » (Projet Gutenberg n° 50605, lettre précédant la LXVII, 1762) ; extrait repris sans le début. Ponctuation et fin de phrase à confirmer sur édition papier.",
+      "regime": "citation brève, texte français original",
+      "fonction": "I.1 : Diderot veut voir la vie « en petit », c’est-à-dire de loin."
+    },
+    {
+      "texte": "ne s’occupent de rien d’autre que de mourir et d’être morts",
+      "auteur": "Platon",
+      "oeuvre": "Phédon",
+      "lieu": "64a (propos de Socrate)",
+      "edition": "exemplaire numérique de la bibliothèque (Œuvres complètes) ; édition et traducteur à préciser",
+      "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque (fin de la phrase : « …que tous ceux qui s’appliquent à la philosophie et s’y appliquent droitement ne s’occupent de rien d’autre que de mourir et d’être morts. »).",
+      "regime": "citation directe",
+      "fonction": "Introduction : ce que dit Socrate, et qui fait rire Simmias."
     }
   ],
   "copy": [
@@ -388,11 +398,11 @@
       "INTRODUCTION",
       [
         [
-          "« […] jusqu’à maintenant je n’en avais pas précisément envie, et pourtant tu as réussi à me faire rire ! » (Platon, Phédon, 64a-b). ",
+          "« […] ne s’occupent de rien d’autre que de mourir et d’être morts. » Simmias se met à rire : « […] jusqu’à maintenant je n’en avais pas précisément envie, et pourtant tu as réussi à me faire rire ! » (Platon, Phédon, 64a-b). ",
           "Introduction · citer le texte"
         ],
         [
-          "« Je n’en avais pas envie » : Simmias parle le jour où Socrate doit boire le poison. « Tu as réussi » : le rire s’obtient d’un autre, comme un exploit. « Me faire rire » : Simmias le subit. Socrate vient de dire que les philosophes ne s’occupent que de mourir : on rit de la mort, de la sienne. ",
+          "« Je n’en avais pas envie » : Simmias parle le jour où Socrate doit boire le poison. « Tu as réussi » : le rire s’obtient d’un autre, comme un exploit. « Me faire rire » : Simmias le subit. Socrate parlait des philosophes : on rit donc de la mort, de la sienne. ",
           "Introduction · analyser les mots : n’en avais pas envie, tu as réussi, me faire rire, de la mort"
         ],
         [
@@ -413,11 +423,11 @@
       "I. LE RIRE SUPPOSE UNE DISTANCE, QUI N’EST PAS UNE HAUTEUR MAIS UN REPÈRE",
       [
         [
-          "Le rire s’éloigne : Diderot voudrait voir les scènes atroces « réduites à un pouce d’espace et à des acteurs d’une demi-ligne de hauteur ». Le rire, écrit Bergson, exige « quelque chose comme une anesthésie momentanée du cœur » (Le Rire, I). Rire de quelqu’un suppose de se tenir à distance, et la plus grande est la hauteur : de là-haut, rien ne touche. Platon montre ce qu’elle fait aux choses : le philosophe, « lui qui a l’habitude de porter son regard sur la terre entière », entend louer un roi et n’y voit que l’éloge d’un « porcher » : « il en rit réellement » (Théétète, 174d). Il suffirait donc de monter assez haut pour rire de tout : d’assez haut, tout est petit.",
+          "On ne rit que de ce dont on est à l’écart : Diderot, à Sophie Volland, ne veut voir « les scènes de la vie qu’en petit », les atroces « réduites à un pouce d’espace et à des acteurs d’une demi-ligne de hauteur ». Le rire, écrit Bergson, exige « quelque chose comme une anesthésie momentanée du cœur » (Le Rire, I). Le plus grand écart est la hauteur : de là-haut, rien ne touche. Platon le montre : le philosophe, « lui qui a l’habitude de porter son regard sur la terre entière », entend louer un roi et n’y voit que l’éloge d’un « porcher » : « il en rit réellement » (Théétète, 174d). Il suffirait de monter assez haut pour rire de tout : d’assez haut, tout est petit.",
           "I.1 — Attaquer par la hauteur : plus on monte, plus tout rapetisse, donc tout prête à rire"
         ],
         [
-          "Mais la hauteur n’est pas ce qui fait rire, et Kant permet de le voir. Le rire, dit-il, naît lorsque « la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54) : il faut une attente, et de quoi la réduire à néant. Or le philosophe est comique : Thalès, les yeux au ciel, tombe dans un puits, et une servante thrace plaisante : « dans son ardeur à savoir ce qu’il y a dans le ciel, il ignorait ce qu’il y avait devant lui, même à ses pieds » (Théétète, 174a). L’attente est celle d’un savant qui sait tout ; ce qui la réduit à néant, c’est un puits. Rire rapproche ainsi deux choses qui ne s’attendaient pas. La servante rit d’en bas : il lui faut seulement de quoi comparer, que nous appelons un repère, ici le sol. (Lecture nôtre, non de Kant.)",
+          "Mais la hauteur n’est pas ce qui fait rire, et Kant permet de le voir. Le rire, dit-il, naît lorsque « la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54) : il faut une attente, et de quoi la réduire à néant. Or le philosophe est comique : Thalès, les yeux au ciel, tombe dans un puits, et une servante thrace plaisante : « dans son ardeur à savoir ce qu’il y a dans le ciel, il ignorait ce qu’il y avait devant lui, même à ses pieds » (Théétète, 174a). L’attente est celle d’un savant qui sait tout ; ce qui la réduit à néant, c’est un puits. Rire rapproche deux choses qui ne s’attendaient pas. La servante rit d’en bas : il lui faut seulement de quoi comparer, que nous appelons un repère, ici le sol. (Lecture nôtre, non de Kant.)",
           "I.2 — Déduire de la définition de Kant que le rire exige un repère, non une hauteur"
         ],
         [
@@ -463,7 +473,7 @@
           "III.2 — Retourner le jugement sur celui qui juge : accepter la plaisanterie, sinon elle revient"
         ],
         [
-          "Que doit détruire le rire pour être juste ? Nietzsche nomme le poids, l’esprit de Pesanteur, et l’arme : « Ce n’est pas la colère, c’est le rire qui tue » (Zarathoustra, I, « De la lecture et de l’écriture »). Le rire vise la gravité qu’on se donne, non l’homme. Chesterton : « Les anges peuvent voler parce qu’ils peuvent se prendre à la légère. » (Orthodoxy ; traduction personnelle). Le critère est donc celui de Thalès : le rieur accepte-t-il qu’on rie de lui ? Socrate l’accepte devant la mort : ces gens « ne diraient là que la vérité » (Phédon, 64b), mais sans savoir en quel sens. Il plaisante du poison à préparer « deux et même trois fois » (63e), puis loue celui qui l’apporte : « avec quelle générosité il me pleure ! » (116d). Son rire ne sauve pas de la mort : il lui retire son sérieux, sans railler personne. Reste que ce rire se justifie par ce sens. Rosset : « L’engloutissement de l’humour s’oppose ainsi au démantèlement de l’ironie. » (Logique du pire, IV, 4) : l’ironiste détruit au nom d’un sens, l’humoriste ne se justifie pas. ",
+          "Que doit détruire le rire pour être juste ? Nietzsche nomme le poids, l’esprit de Pesanteur, et l’arme : « Ce n’est pas la colère, c’est le rire qui tue » (Zarathoustra, I, « De la lecture et de l’écriture »). Le rire vise la gravité qu’on se donne, non l’homme. Chesterton : « Les anges peuvent voler parce qu’ils peuvent se prendre à la légère. » (Orthodoxy ; traduction personnelle). Le critère est donc celui de Thalès : le rieur accepte-t-il qu’on rie de lui ? Socrate l’accepte devant la mort : ces gens « ne diraient là que la vérité » (Phédon, 64b), mais sans savoir en quel sens. Il plaisante du poison à préparer « deux et même trois fois » (63e). Son rire ne sauve pas de la mort : il lui retire son sérieux. Reste que ce rire se justifie par ce sens. Rosset : « L’engloutissement de l’humour s’oppose ainsi au démantèlement de l’ironie. » (Logique du pire, IV, 4) : l’ironiste détruit au nom d’un sens, l’humoriste ne se justifie pas. ",
           "III.3 — Le reste : établir le critère, le rire doit détruire le poids qu’on se donne, et d’abord celui du rieur"
         ]
       ]
