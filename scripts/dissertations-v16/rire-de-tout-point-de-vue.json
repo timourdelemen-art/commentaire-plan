@@ -313,26 +313,6 @@
       "fonction": "I.1 : le rire exige que le cœur ne soit pas pris."
     },
     {
-      "auteur": "William Shakespeare",
-      "oeuvre": "Peines d’amour perdues (Love’s Labour’s Lost), acte V, scène 2",
-      "lieu": "Acte V, scène 2 : les seigneurs déguisés en Moscovites, les dames masquées",
-      "edition": "Texte anglais relu en ligne (édition du MIT, shakespeare.mit.edu) ; The Oxford Book of Aphorisms donne aussi le vers « sport by sport o’erthrown ».",
-      "regime": "citation brève, traduction personnelle d’après l’anglais",
-      "texte": "Nous sommes découverts ; ils vont maintenant se moquer de nous tout net",
-      "verification": "Réplique de Ferdinand, roi de Navarre : « We are descried; they’ll mock us now downright. » Relevée par lecture en ligne (résumé et citation), à confirmer sur une édition papier. Traduction personnelle.",
-      "fonction": "III.1 : le roi comprend que son dehors (le déguisement) est tombé, parce que les dames savaient."
-    },
-    {
-      "auteur": "William Shakespeare",
-      "oeuvre": "Peines d’amour perdues (Love’s Labour’s Lost), acte V, scène 2",
-      "lieu": "Acte V, scène 2 : les seigneurs déguisés en Moscovites, les dames masquées",
-      "edition": "Texte anglais relu en ligne (édition du MIT, shakespeare.mit.edu) ; The Oxford Book of Aphorisms donne aussi le vers « sport by sport o’erthrown ».",
-      "regime": "citation brève, traduction personnelle d’après l’anglais",
-      "texte": "Il n’est pas de jeu comme le jeu renversé par le jeu",
-      "verification": "Réplique de la Princesse : « There’s no such sport as sport by sport o’erthrown. » Relevée en ligne (édition du MIT) et dans The Oxford Book of Aphorisms ; traduction personnelle (« sport » : jeu, divertissement), à confirmer sur édition papier.",
-      "fonction": "III.1 : un jeu n’est défait que par un autre jeu, non par plus de hauteur."
-    },
-    {
       "texte": "Je ne veux voir les scènes de la vie qu’en petit",
       "auteur": "Denis Diderot",
       "oeuvre": "Lettres à Sophie Volland",
@@ -361,6 +341,16 @@
       "verification": "Relu mot à mot dans le fichier de la bibliothèque (la phrase : « Il n’est pas contre-signifiant, mais insignifiant. », à propos du rire exterminateur). Pagination à confirmer sur édition papier.",
       "regime": "citation brève, texte français original",
       "fonction": "III.3, reste : un rire sans repère ni raison, qui ne contredit pas le sens mais l’ignore ; la conclusion en tire sa question."
+    },
+    {
+      "texte": "Rien ne vaut le jeu qu’un autre jeu renverse : / faire leur jeu le nôtre, et le nôtre à nous seules. / Nous resterons, moquant le jeu qu’ils ont conçu, / et eux, bien moqués, s’en iront, tout honteux.",
+      "auteur": "William Shakespeare",
+      "oeuvre": "Peines d’amour perdues (Love’s Labour’s Lost), acte V, scène 2",
+      "lieu": "Acte V, scène 2 : la Princesse, Boyet et les dames, avant la venue des seigneurs déguisés en Moscovites",
+      "edition": "Texte anglais relu en ligne (americanliterature.com, d’après une édition du domaine public ; ponctuation variable selon les éditions) ; The Oxford Book of Aphorisms donne aussi le premier vers.",
+      "verification": "Original relu : « There’s no such sport as sport by sport o’erthrown, / To make theirs ours, and ours none but our own; / So shall we stay, mocking intended game, / And they well mock’d depart away with shame. » (la Princesse, après « The rest will ne’er come in, if he be out »). Traduction personnelle. Circonstances (Boyet prévient les dames, elles se masquent, la Princesse échange sa faveur avec Rosaline) relues en paraphrase, non vers à vers ; à confirmer sur édition papier.",
+      "regime": "citation brève, traduction personnelle d’après l’anglais",
+      "fonction": "III.1 : un dehors tombe par un jeu plus juste (reprendre le repère de l’autre), non par plus de hauteur ; on se moque d’un projet, non d’un homme."
     }
   ],
   "copy": [
@@ -414,7 +404,7 @@
       "II. LE GROUPE FIXE CE REPÈRE ET LE FAIT PASSER POUR UN DEHORS ; UN AUTRE CÔTÉ LE RAMÈNE À UN USAGE",
       [
         [
-          "« On ne goûterait pas le comique si l’on se sentait isolé », écrit Bergson, car « notre rire est toujours le rire d’un groupe », « une espèce de geste social » qui rappelle à l’ordre celui qui s’écarte (Le Rire, I). Quand tous rient du même écart, l’usage du groupe paraît naturel, comme venu d’un dehors. Le carnaval médiéval, que décrit Bakhtine, fait l’inverse : on y couronne un roi pour rire, puis on le détrône, et le rire carnavalesque atteint jusqu’aux rieurs : la norme y redevient un usage.",
+          "« On ne goûterait pas le comique si l’on se sentait isolé », écrit Bergson, car « notre rire est toujours le rire d’un groupe », « une espèce de geste social » qui rappelle à l’ordre celui qui s’écarte (Le Rire, I). Quand tous rient du même écart, l’usage du groupe paraît naturel, comme venu d’un dehors. Le carnaval médiéval, que décrit Bakhtine, fait l’inverse : on y couronne un roi pour rire, et le rire carnavalesque atteint jusqu’aux rieurs : la norme y redevient un usage.",
           "II.1 — Comparer le groupe qui fait passer son usage pour naturel et le carnaval qui le met à nu"
         ],
         [
@@ -435,7 +425,7 @@
       "III. LE RIEUR DOIT COMPTER SON PROPRE REPÈRE PARMI CE DONT ON RIT",
       [
         [
-          "Les seigneurs de Shakespeare arrivent masqués, en Moscovites, pour courtiser sans être reconnus : ils voient sans être vus, c’est un dehors. Mais Boyet a prévenu les dames : elles se masquent, et la Princesse échange sa faveur avec Rosaline, si bien que le roi et Biron courtisent chacun la mauvaise. Elles ne sont pas montées plus haut : elles savent ce que les seigneurs ignorent, qu’on les regarde. « Nous sommes découverts ; ils vont maintenant se moquer de nous tout net », dit le roi ; et la Princesse : « Il n’est pas de jeu comme le jeu renversé par le jeu » (Peines d’amour perdues, V, 2 ; traductions personnelles). Un dehors tombe quand on apprend qu’on était regardé, non quand on est regardé de plus haut. ",
+          "Un dehors ne tombe pas par plus de hauteur, mais par un jeu plus juste. Les seigneurs de Shakespeare viennent masqués, voir sans être vus. Prévenue, la Princesse masque ses dames et dit : « Rien ne vaut le jeu qu’un autre jeu renverse : / faire leur jeu le nôtre, et le nôtre à nous seules. / Nous resterons, moquant le jeu qu’ils ont conçu, / et eux, bien moqués, s’en iront, tout honteux. » (Peines d’amour perdues, V, 2 ; traduction personnelle). « Renversé » : on retourne un jeu sans le surplomber. « Faire leur jeu le nôtre » : la Princesse reprend le repère des seigneurs sans monter. « Le jeu qu’ils ont conçu » : on se moque d’un projet, voir sans être vus, non des hommes. « Honteux » : leur peine est d’apprendre qu’on les regardait, sans mal. ",
           "III.1 — Faire tomber un dehors par un autre repère, non par plus de hauteur"
         ],
         [
@@ -443,7 +433,7 @@
           "III.2 — Retourner le jugement sur celui qui juge"
         ],
         [
-          "Que doit détruire le rire pour être juste ? Nietzsche donne le nom du poids, l’esprit de Pesanteur, et l’arme pour le tuer : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Le rire vise donc la gravité qu’on se donne, non l’homme ni l’enjeu. Chesterton dit d’où vient ce poids : « Les anges peuvent voler parce qu’ils peuvent se prendre à la légère. » Satan, lui, « tomba par la force de la gravité » (Orthodoxy, 1908 ; traductions personnelles). Ce poids, on le met sur soi : se prendre au sérieux, c’est se croire dehors, et le rieur d’en haut tombe comme Thalès dans son puits. Le critère est donc celui de Thalès : le rieur accepte-t-il qu’on rie de lui ? Reste un rire sans raison : Rosset dit du rire du Titanic : « Il n’est pas contre-signifiant, mais insignifiant. » (Logique du pire, IV, 4).",
+          "Que doit détruire le rire pour être juste ? Nietzsche donne le nom du poids, l’esprit de Pesanteur, et l’arme pour le tuer : « Ce n’est pas la colère, c’est le rire qui tue » (Ainsi parlait Zarathoustra, I, « De la lecture et de l’écriture »). Le rire vise donc la gravité qu’on se donne, non l’homme ni l’enjeu. Chesterton : « Les anges peuvent voler parce qu’ils peuvent se prendre à la légère. » Satan, lui, « tomba par la force de la gravité » (Orthodoxy, 1908 ; traductions personnelles). Se prendre au sérieux, c’est se croire dehors, et le rieur d’en haut tombe comme Thalès dans son puits. Le critère est donc celui de Thalès : le rieur accepte-t-il qu’on rie de lui ? Reste un rire sans raison : Rosset dit du rire du Titanic : « Il n’est pas contre-signifiant, mais insignifiant. » (Logique du pire, IV, 4).",
           "III.3 — Le reste : établir le critère, le rire doit détruire le poids qu’on se donne, et d’abord celui du rieur"
         ]
       ]
