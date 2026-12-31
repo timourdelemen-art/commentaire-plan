@@ -38,9 +38,9 @@
     "T2": "Si aucun groupe n’est un dehors, le rieur peut-il compter son propre repère parmi ce dont on rit ?",
     "epreuves": "1. Contre-exemple : rire de la mort le jour de la mort de Socrate, vue de dehors, place que personne n’occupe. 2. Meilleur cas : le philosophe de Platon qui rit des rois et tombe dans le puits. 3. Cas limite : le bouffon qui rit de tout (Aristote). 4. Retour : le cercle des sages est une petite foule (Chesterton) ; Socrate accepte la plaisanterie de la servante. 5. Distinction finale : Nietzsche et Chesterton, le rire qui tue la gravité, qu’on se donne d’abord à soi ; Socrate devant la mort (Phédon), qui plaisante du poison sans railler le geôlier.",
     "soupcon_aporie": "indice examiné : le rire a besoin d’un dehors, et l’ensemble n’en a pas ; maintenu ; la partie III déplace le présupposé : le dehors se défait quand le rieur retourne sur lui le regard d’en haut (Nietzsche) et compte son repère parmi ce dont on rit (Socrate, Thalès).",
-    "chemins_echoues": "Seconde copie publiée (force du rire, prétention contre valeur) : conservée à part ; première version de cette copie (point de vue partiel) : le mot « dehors » est plus précis que « point de vue qui ne voit pas tout », qui mêlait partialité et extériorité. Ouverture par Diderot (Lettres à Sophie Volland, « Oh ! que ce monde-ci serait une bonne comédie, si l’on n’y faisait pas un rôle… »), abandonnée le 30 décembre 2026 au profit du Phédon (64a-b) ; version complète dans le commit 902d3b1. Son analyse, à réemployer en variante : « Comédie » : on rit depuis la salle. « Ce monde-ci » : non une scène, mais tout ; rire de tout supposerait de se tenir hors de tout. « Si l’on n’y faisait pas un rôle » : mais nous sommes sur la scène. « Qu’en petit » : pour rire, il faut s’éloigner jusqu’à rapetisser les acteurs, c’est-à-dire monter. Diderot joue, lui aussi : son « serait » avoue que le recul qu’il veut n’existe pas ; or il rit, et sa phrase fait du monde une comédie ; il rit donc du tout sans dehors réel, à distance seulement. | Ouverture par un récit du Phédon (63d-64b : poison « deux et même trois fois », « ne s’occupent de rien d’autre que de mourir et d’être morts », rire de Simmias, plaisanterie des gens), abandonnée le 30/12 au soir : plus longue, analyse plus construite, passage à la problématique moins direct que Diderot ; texte au commit 3c9ebce. Le Phédon, essayé ensuite en III.3 (Socrate accepte la plaisanterie des gens), a été retiré : il encombrait la fin, qui doit aller à Rosset.",
+    "chemins_echoues": "Seconde copie publiée (force du rire, prétention contre valeur) : conservée à part ; première version de cette copie (point de vue partiel) : le mot « dehors » est plus précis que « point de vue qui ne voit pas tout », qui mêlait partialité et extériorité. Ouverture par Diderot (Lettres à Sophie Volland, « Oh ! que ce monde-ci serait une bonne comédie, si l’on n’y faisait pas un rôle… »), abandonnée le 30 décembre 2026 au profit du Phédon (64a-b) ; version complète dans le commit 902d3b1. Son analyse, à réemployer en variante : « Comédie » : on rit depuis la salle. « Ce monde-ci » : non une scène, mais tout ; rire de tout supposerait de se tenir hors de tout. « Si l’on n’y faisait pas un rôle » : mais nous sommes sur la scène. « Qu’en petit » : pour rire, il faut s’éloigner jusqu’à rapetisser les acteurs, c’est-à-dire monter. Diderot joue, lui aussi : son « serait » avoue que le recul qu’il veut n’existe pas ; or il rit, et sa phrase fait du monde une comédie ; il rit donc du tout sans dehors réel, à distance seulement. | Ouverture par un récit du Phédon (63d-64b : poison « deux et même trois fois », « ne s’occupent de rien d’autre que de mourir et d’être morts », rire de Simmias, plaisanterie des gens), abandonnée le 30/12 au soir : plus longue, analyse plus construite, passage à la problématique moins direct que Diderot ; texte au commit 3c9ebce. Le Phédon, essayé ensuite en III.3 (Socrate accepte la plaisanterie des gens), a été retiré : il encombrait la fin, qui doit aller à Rosset. | III.3 : essais successifs sur Rosset (Titanic et mot de l’évêque de Drôle de drame ; phrase sur l’« intellectuel » qui ne sait pas détruire ; « instance stable qui surnage ») : écartés le 31/12 au profit du binôme Rosset / Tchoang-tzeu ; textes aux commits eca8971 et 7f241a3 de la PR 483.",
     "dictionnaire": "non consulté.",
-    "phrase_mouvement": "I montre que le rire exige un repère, non une hauteur (Bergson, Platon, Kant, Aristote) ; II que le groupe fixe ce repère et le fait passer pour un dehors, qu’un autre côté ramène à un usage (Bergson, Platon, Montesquieu, Chesterton) ; III que le rieur doit compter son propre repère parmi ce dont on rit (Shaftesbury, Aristote, Socrate, Cervantes, Nietzsche, Chesterton, Platon (Phédon), Rosset).",
+    "phrase_mouvement": "I montre que le rire exige un repère, non une hauteur (Bergson, Platon, Kant, Aristote) ; II que le groupe fixe ce repère et le fait passer pour un dehors, qu’un autre côté ramène à un usage (Bergson, Platon, Montesquieu, Chesterton) ; III que le rieur doit compter son propre repère parmi ce dont on rit (Shaftesbury, Aristote, Socrate, Cervantes, Nietzsche, Chesterton, Rosset, Tchoang-tzeu).",
     "probleme_directeur": "Rire d’une chose suppose une distance ; personne ne se tient hors du monde. À quelles conditions cette distance peut-elle s’étendre à tout sans devenir la prétention d’un dehors ?",
     "problematique": "Rire d’une chose suppose de s’en tenir à distance, mais personne ne se tient hors du monde : à quelles conditions cette distance peut-elle s’étendre à tout sans devenir la prétention d’être dehors ?",
     "forme_problematique": "Tension entre deux propositions fondées : (1) sans repère, aucune attente ne s’effondre, donc pas de rire ; (2) le repère appartient au monde regardé et peut tomber à son tour. « Tout » est pris en deux sens : chaque chose (distributif), l’ensemble (collectif) ; le second, depuis un dehors, est impossible ; en s’y comptant (Diderot), il reste possible. Le mot « distance » désigne l’écart produit par le rire ; « dehors », la prétention d’une position hors du monde.",
@@ -303,16 +303,6 @@
       "fonction": "III.2 : qui refuse la plaisanterie la voit revenir ; complète Socrate, qui l’accepte."
     },
     {
-      "texte": "L’engloutissement de l’humour s’oppose ainsi au démantèlement de l’ironie.",
-      "auteur": "Clément Rosset",
-      "oeuvre": "Logique du pire",
-      "lieu": "IV, 4, « Le rire exterminateur » (pagination à confirmer)",
-      "edition": "exemplaire numérique de la bibliothèque ; édition à préciser",
-      "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque (le texte porte « L’ engloutissement », espace typographique). Rosset décrit l’ironie comme rire qui détruit « au nom d’un certain sens » et l’humour comme rire dont rien ne justifie la destruction.",
-      "regime": "citation directe",
-      "fonction": "III.3 : le reste : un rire sans raison, que le critère du rieur qui accepte qu’on rie de lui ne juge pas."
-    },
-    {
       "texte": "aux yeux des Grecs certaines choses paraissaient honteuses et ridicules qui le sont encore aujourd’hui aux yeux de la majorité des Barbares",
       "auteur": "Platon",
       "oeuvre": "La République",
@@ -351,6 +341,26 @@
       "verification": "Suite de la même phrase, relevée en ligne par morceaux (Projet Gutenberg n° 50605, lettre précédant la LXVII, 1762) : « …afin que celles qui ont un caractère d’atrocité soient réduites à un pouce d’espace et à des acteurs d’une demi-ligne de hauteur ». Ponctuation et fin de phrase à confirmer sur édition papier.",
       "regime": "citation brève, texte français original",
       "fonction": "I.1 : Diderot rit en rapetissant le monde, depuis un point de l’espace imaginé (télescope)."
+    },
+    {
+      "texte": "Détruire ceci, détruire cela, est l’œuvre de l’ironiste, au lieu que détruire en général, sans attention particulière prêtée à ce qui est détruit, est le plaisir habituel de l’humoriste.",
+      "auteur": "Clément Rosset",
+      "oeuvre": "Logique du pire",
+      "lieu": "IV, 4, « Le rire exterminateur » (pagination à confirmer)",
+      "edition": "exemplaire numérique de la bibliothèque ; édition à préciser",
+      "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque (chapitre IV, 4).",
+      "regime": "citation directe",
+      "fonction": "III.3 : l’humoriste détruit en général, et y trouve un plaisir ; ouvre sur Tchoang-tzeu."
+    },
+    {
+      "texte": "Les quatre se regardèrent en souriant ; et, acceptant tacitement ces conditions, devinrent amis aussitôt.",
+      "auteur": "Tchoang-tzeu (Zhuangzi), trad. Herbert A. Giles",
+      "oeuvre": "Chuang Tzŭ: Mystic, Moralist, and Social Reformer (1889), chapitre VI",
+      "lieu": "chap. VI, histoire des quatre amis (Tzŭ Ssŭ, Tzŭ Yü, Tzŭ Li, Tzŭ Lai)",
+      "edition": "Herbert A. Giles, Chuang Tzŭ: Mystic, Moralist, and Social Reformer, 1889 (domaine public ; Project Gutenberg n° 59709) ; pagination à confirmer.",
+      "verification": "Phrase anglaise relevée deux fois dans le texte de Gutenberg : « The four looked at each other and smiled; and tacitly accepting the conditions, became friends forthwith. » Condition : « Whosoever can make Inaction the head, Life the backbone, and Death the tail, of his existence […] that man shall be admitted to friendship with us. » Traduction française personnelle d’après l’anglais. Wieger (Les Pères du système taoïste, 1913) traduit : « les quatre hommes rirent tous ensemble et devinrent amis intimes » ; Giles traduit le rire des amis de Sang-hu par « laughed ». Texte chinois et Legge non consultés (site refusant l’accès).",
+      "regime": "traduction personnelle d’après l’anglais",
+      "fonction": "III.3 : un rire sans cible, devant la mort, qui rapproche au lieu de détruire ; pendant, dans une autre tradition, du rire de Rosset ; les traducteurs hésitent entre « sourire » et « rire »."
     }
   ],
   "copy": [
@@ -374,7 +384,7 @@
           "Introduction · problématique"
         ],
         [
-          "Nous verrons que cette distance paraît venir d’une hauteur, alors qu’elle vient d’un repère, c’est-à-dire d’un point d’appui ; que le groupe fixe ce repère ; que le rieur doit le compter parmi ce dont on rit. ",
+          "Nous verrons que cette distance paraît venir d’une hauteur, alors qu’elle vient d’un repère ; que le groupe fixe ce repère ; que le rieur doit le compter parmi ce dont on rit. ",
           "Introduction · annoncer les opérations"
         ]
       ]
@@ -425,7 +435,7 @@
       "III. LE RIEUR DOIT COMPTER SON PROPRE REPÈRE PARMI CE DONT ON RIT",
       [
         [
-          "« Rire de tout » s’entend de chaque chose, ou de l’ensemble où l’on se tient. Shaftesbury trace la ligne : « Il y a une grande différence entre chercher comment faire rire de tout, et chercher en tout ce dont on peut justement rire. » (Sensus Communis, 1709 ; traduction personnelle d’après l’anglais). Le premier cherche un rire, le second une raison. Aristote répond : « L’ironie est plus propre à l’homme libre que la bouffonnerie. Car dans l’ironie, on plaisante sur soi-même, dans la bouffonnerie sur autrui. » (Rhétorique, III, 18, 1419b). Le bouffon reste au-dessus de ce qu’il raille ; l’ironiste se compte dans le tout où il cherche.",
+          "« Rire de tout » s’entend de chaque chose, ou de l’ensemble où l’on se tient. Shaftesbury : « Il y a une grande différence entre chercher comment faire rire de tout, et chercher en tout ce dont on peut justement rire. » (Sensus Communis, 1709 ; traduction personnelle d’après l’anglais). Le premier cherche un rire, le second une raison. Aristote répond : « L’ironie est plus propre à l’homme libre que la bouffonnerie. Car dans l’ironie, on plaisante sur soi-même, dans la bouffonnerie sur autrui. » (Rhétorique, III, 18, 1419b). Le bouffon reste au-dessus de ce qu’il raille ; l’ironiste se compte dans le tout où il cherche.",
           "III.1 — Distinguer chercher un rire en tout et chercher en tout ce qui prête à rire : la raison se trouve d’abord en soi"
         ],
         [
@@ -433,7 +443,7 @@
           "III.2 — Retourner le jugement sur celui qui juge : accepter la plaisanterie, sinon elle revient"
         ],
         [
-          "Que doit détruire le rire pour être juste ? Nietzsche nomme le poids, l’esprit de Pesanteur, et l’arme : « Ce n’est pas la colère, c’est le rire qui tue » (Zarathoustra, I, « De la lecture et de l’écriture »). Le rire vise la gravité qu’on se donne, non l’homme. Chesterton : « Les anges peuvent voler parce qu’ils peuvent se prendre à la légère. » (Orthodoxy ; traduction personnelle). Le critère est celui de Thalès : le rieur accepte-t-il qu’on rie de lui ? Reste un rire qui ne dit pas au nom de quoi. Rosset : « L’engloutissement de l’humour s’oppose ainsi au démantèlement de l’ironie. » (Logique du pire, IV, 4) : l’ironiste détruit au nom d’un sens, l’humoriste ne se justifie pas. ",
+          "Que doit détruire le rire pour être juste ? Nietzsche nomme l’esprit de Pesanteur et l’arme : « Ce n’est pas la colère, c’est le rire qui tue » (Zarathoustra, I, « De la lecture et de l’écriture »). Le rire vise la gravité qu’on se donne, non l’homme. Chesterton : « Les anges peuvent voler parce qu’ils peuvent se prendre à la légère. » (Orthodoxy ; traduction personnelle). Le critère est celui de Thalès : le rieur accepte-t-il qu’on rie de lui ? Reste un rire qui ne dit pas au nom de quoi. Rosset : « Détruire ceci, détruire cela, est l’œuvre de l’ironiste, au lieu que détruire en général, sans attention particulière prêtée à ce qui est détruit, est le plaisir habituel de l’humoriste. » (Logique du pire, IV, 4) Un plaisir : on le comprend chez Tchoang-tzeu. Quatre amis ne reçoivent pour ami que celui qui tient la vie et la mort pour un seul corps : « Les quatre se regardèrent en souriant ; et, acceptant tacitement ces conditions, devinrent amis aussitôt. » (chap. VI, trad. Giles, d’après l’anglais ; Wieger écrit : « rirent tous ensemble »). Ce rire sans éclat ne vise personne : il rapproche, et dissout la frontière entre vivre et mourir. Notre critère, qu’on rie de soi, n’y prend plus. ",
           "III.3 — Le reste : établir le critère, le rire doit détruire le poids qu’on se donne, et d’abord celui du rieur"
         ]
       ]
