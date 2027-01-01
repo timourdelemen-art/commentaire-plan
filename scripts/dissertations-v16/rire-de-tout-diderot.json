@@ -78,7 +78,7 @@
     "scene": "Diderot, lettre à Sophie Volland du 25 juillet 1762 ; Molière, L’École des femmes ; Daumier, Gargantua (1831) ; Shaftesbury, Sensus Communis ; Swift, A Modest Proposal ; Berenson ; Bergson, Le Rire ; La Fontaine, Les Animaux malades de la peste ; Rousseau, Émile, livre II.",
     "statut": {
       "problematique": "distincte des trois copies précédentes : transformation de la représentation et vérité de l’image comique",
-      "copie": "copie rédigée au format V16 ; références primaires contrôlées par sources en ligne pour Bergson, Molière, Swift, Shaftesbury, La Fontaine et Rousseau ; Diderot et Berenson à recoller à l’édition de bibliothèque avant d’en faire des citations de référence."
+      "copie": "Copie complète au format V16 ; références primaires contrôlées pour Diderot, Bergson, Molière, Swift, Shaftesbury, La Fontaine et Rousseau ; Berenson contrôlé dans l’anthologie de bibliothèque."
     },
     "ouvertures_de_pensee": {
       "I": "Le rire transforme ce qu’il donne à voir.",
@@ -93,18 +93,18 @@
       "auteur": "Denis Diderot",
       "oeuvre": "Lettres à Sophie Volland",
       "lieu": "lettre du 25 juillet 1762",
-      "edition": "Passage reproduit dans le dossier de travail ; édition primaire à préciser.",
-      "verification": "Citation rapportée dans le dossier ; à vérifier sur l’édition primaire avant usage éditorial définitif.",
+      "edition": "Lettres à Sophie Volland, lettre du 25 juillet 1762 ; texte numérisé consulté sur Wikisource.",
+      "verification": "Passage intégral vérifié : Diderot relie explicitement la variation de l’indignation à l’espace et aux masses, puis conclut sur l’influence des sens sur la morale.",
       "regime": "citation littérale",
       "fonction": "Introduction : la perception sensible modifie notre réaction morale."
     },
     {
-      "texte": "Votre simplicité, qui semble sans pareille,",
+      "texte": "Votre simplicité qui semble sans pareille,",
       "auteur": "Molière",
       "oeuvre": "L’École des femmes",
       "lieu": "acte V, scène 4",
       "edition": "Texte intégral consulté dans une édition en ligne de la pièce.",
-      "verification": "Passage vérifié dans le texte de la scène ; Arnolphe découvre les ruses qu’il croyait avoir empêchées.",
+      "verification": "Citation et contexte vérifiés dans le texte de l’acte V, scène 4.",
       "regime": "citation littérale",
       "fonction": "I.2 : la prétention d’Arnolphe est démentie par les actes d’Agnès."
     },
