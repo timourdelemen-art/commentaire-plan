@@ -1,0 +1,289 @@
+{
+  "id": "rire-de-tout-diderot",
+  "subject": "Peut-on rire de tout ?",
+  "notion": "Le devoir",
+  "page": "philosophie-dissertation-rire-de-tout-diderot.html",
+  "origine": "Quatrième copie · ouverture par Diderot · 1er janvier 2027.",
+  "titre_variante": "Le rire et la vérité de ce qu’il transforme",
+  "fiche": {
+    "operateur": "Possibilité et justesse : le rire peut-il atteindre toute chose sans substituer à ce qu’elle est l’image qui la rend risible ?",
+    "sens": "Rire : rendre risible par une représentation ; tout : aucun objet n’est soustrait par principe ; déformer : transformer au point de fausser ce que l’image prétend montrer.",
+    "verrou": "Oui : le rire ne reproduit pas, il sélectionne et transforme ; cette opération peut rendre visible un rapport réel. Non : l’efficacité comique ne prouve ni la justesse de l’image ni la justesse de son interprétation. Glissements interdits : de faire rire à avoir raison ; d’un aspect vrai à une représentation totale.",
+    "trois_reponses": "Spontanée : toute chose peut être rendue risible par un déplacement du regard. Contraire : l’image comique sélectionne et peut falsifier son objet. Dépassement : une transformation peut être fidèle à une relation réelle, mais elle ne garantit ni la totalité du portrait ni la réception juste.",
+    "conciliation_1_8bis": "La transformation n’est ni automatiquement mensonge ni automatiquement révélation : il faut vérifier ce qu’elle conserve de son objet, puis distinguer ce qu’elle montre de ce que le spectateur en comprend.",
+    "brouillon": {
+      "a": "Oui : déplacer le regard, dévoiler une contradiction ou grossir un trait peut rendre risible ce qui ne l’était pas.",
+      "b": "Non : l’image comique choisit ce qu’elle montre et peut faire passer un trait pour la chose entière.",
+      "c": "Il faut établir à quelle condition une transformation demeure fidèle à ce qu’elle transforme.",
+      "d": "Elle révèle lorsqu’elle amplifie une relation déjà présente au lieu de fabriquer arbitrairement son objet.",
+      "e": "Reste le risque qu’une représentation juste soit reçue à rebours, ou qu’une réalité ne comporte aucun aspect qu’on puisse isoler sans la trahir."
+    },
+    "A": "Le rire rend toute chose risible en transformant la manière dont elle apparaît.",
+    "FA": "I fait voir trois opérations de transformation : changer l’échelle avec Diderot, dévoiler une contradiction avec Molière, grossir un rapport avec Daumier. II soumet cette efficacité à trois épreuves : distinguer le risible du justement risible avec Shaftesbury, pousser une logique avec Swift, refuser de confondre caricature et totalité avec Berenson. III établit qu’une représentation peut être fidèle sans copier, en donne le critère avec Bergson, puis examine avec La Fontaine et Rousseau l’écart entre ce qu’une fable montre et ce que son lecteur en apprend.",
+    "XA": "Le rire ne découvre pas seulement un objet déjà risible : il le rend visible sous une certaine forme.",
+    "YA": "Que la transformation du regard soit déjà une déformation injuste.",
+    "ZA": "Diderot montre que changer l’échelle change l’effet sensible et moral d’une scène, sans changer l’événement.",
+    "type_LA": "risque de réduction",
+    "LA": "Grossir un trait rend enfin visible un rapport diffus. Dans la lithographie Gargantua (1831), Daumier représente le roi en géant qui engloutit les ressources apportées par le peuple. La disproportion entre le souverain et les minuscules figures qui l’alimentent transforme le prélèvement politique en dévoration. La caricature ne reproduit pas une opération fiscale : elle lui donne une forme sensible et rend perceptible l’inégalité entre celui qui reçoit et ceux qui fournissent. Mais cette puissance tient à une sélection : la dévoration occupe toute l’image, d’autres aspects du gouvernement disparaissent. Le trait grossi devient alors toute la chose : l’image qui rend visible un rapport risque aussi de faire oublier ce qu’elle ne montre pas.",
+    "six_LA": "Mesure : le procédé de grossissement est établi. Filiation : le risque naît de la sélection. Meilleur cas : Daumier. Absorption : non, la caricature n’est pas encore jugée fausse. Non-lacune : oui, le rapport réel reste identifiable. Calibration : oui.",
+    "T1": "Si le rire fait apparaître un trait en le grossissant, comment distinguer ce qu’il découvre de ce qu’il invente ?",
+    "B": "Faire rire d’une chose ne prouve pas que l’image soit juste, ni que cette chose mérite d’être tournée en ridicule.",
+    "FB": "II.1 Shaftesbury distingue provoquer le rire et chercher ce qui peut justement être ri. II.2 Swift pousse le calcul économique jusqu’à une proposition monstrueuse : l’ironie expose la violence d’une logique, sans que le malaise soit confondu avec le rire. II.3 Berenson rappelle qu’une possibilité de caricaturer presque tout ne transforme pas le monde en caricature.",
+    "XB": "La réussite comique n’est pas un critère suffisant de vérité.",
+    "YB": "Qu’un trait réel suffise à représenter justement son objet.",
+    "ZB": "Une image peut être exacte sur un aspect et trompeuse si elle prétend résumer l’ensemble.",
+    "type_LB": "portée insuffisante",
+    "LB": "Même un trait réel ne suffit pas à représenter une chose entière. Berenson écrit : « You can parody and make fun of almost anything, but that does not turn the universe into a caricature. » Pouvoir parodier presque tout ne signifie pas que le monde soit lui-même une caricature. Daumier rend visible une relation de prélèvement et d’inégalité ; il ne démontre pas que toute la réalité politique se réduise à elle. Il faut distinguer deux questions : le trait représenté existe-t-il, et suffit-il à définir ce dont on rit ? La première ne règle pas la seconde. Même lorsqu’elle part d’un trait réel, l’image comique ne donne jamais à elle seule la mesure de toute la chose.",
+    "six_LB": "Mesure : l’image est rapportée à un trait réel. Filiation : Shaftesbury pose la justesse, Berenson la portée. Meilleur cas : caricature politique. Absorption : non, la vérité partielle est conservée. Non-lacune : oui, la prétention totalisante est écartée. Calibration : oui.",
+    "T2": "Si le rire transforme son objet sans nécessairement le falsifier, à quelle condition sa transformation peut-elle être vraie ?",
+    "epreuves": "1. Diderot : le changement d’échelle modifie la sensibilité sans modifier l’événement. 2. Molière : le rire révèle une contradiction interne au projet d’Arnolphe. 3. Daumier : l’amplification conserve une relation politique identifiable. 4. Swift : l’absurde révèle une logique, mais son effet peut être l’indignation plutôt que le rire. 5. Rousseau : la réception peut retourner la leçon visée.",
+    "soupcon_aporie": "La tension entre transformation et fidélité est maintenue : la troisième partie ne réhabilite pas toute déformation, elle distingue la transformation qui conserve une relation de celle qui invente ou totalise.",
+    "phrase_mouvement": "I : le rire transforme l’apparence. II : son efficacité ne garantit pas sa justesse. III : une transformation peut révéler une relation réelle, mais ni l’épuiser ni contrôler sa réception.",
+    "probleme_directeur": "Comment une représentation comique qui transforme son objet peut-elle encore lui être fidèle, et jusqu’où cette vérité peut-elle porter ?",
+    "problematique": "Peut-on rire de tout sans déformer ce dont on rit, alors que c’est souvent en le transformant que le rire le rend visible ?",
+    "forme_problematique": "Tension entre deux propositions : le rire rend les choses visibles en les transformant ; cette transformation peut sélectionner ou grossir au point de fausser ce qu’elle montre. Il faut distinguer transformation révélatrice, déformation arbitraire et prétention à la totalité.",
+    "critere": "La transformation est révélatrice lorsqu’elle amplifie une relation déjà présente dans l’objet, sans en inverser le sens ; elle devient trompeuse lorsqu’elle invente ce rapport ou fait passer l’aspect retenu pour la totalité.",
+    "contrainte_scene": "L’ouverture de Diderot ne porte pas directement sur le rire : elle montre que l’échelle sensible modifie notre réaction morale. La copie doit faire le passage vers le rire sans lui attribuer cette théorie.",
+    "III": {
+      "operation": "Établir la fidélité possible d’une représentation transformée, puis limiter la portée et l’effet de sa vérité.",
+      "III1": "Une représentation ne copie pas son objet : elle sélectionne des traits et des rapports. Cette sélection n’est pas en elle-même une falsification ; elle le devient si elle invente le rapport ou le donne pour la totalité.",
+      "III2": "Bergson : la caricature révèle lorsque l’exagération rend manifeste une tendance déjà en germe. Le critère porte sur la relation conservée, non sur la ressemblance photographique.",
+      "III3": "La Fontaine construit une scène qui révèle une injustice ; Rousseau montre que les lecteurs peuvent en tirer une leçon contraire. Reste l’écart entre vérité représentée et effet de lecture.",
+      "tests": "Daumier : la dévoration figure une relation de prélèvement politique ; Berenson empêche d’en faire le portrait total du régime. Swift : la logique est poussée, mais la satire peut indigner plus qu’elle ne fait rire. Rousseau : une représentation critique peut enseigner la raillerie au lieu du discernement."
+    },
+    "candidats_III": [
+      {
+        "id": "retenue",
+        "operation": "Fidélité par la relation",
+        "proposition": "Une transformation est révélatrice lorsqu’elle conserve et amplifie une relation réelle, même si elle modifie l’apparence.",
+        "verdict": "retenue",
+        "raison": "Elle explique comment la transformation peut être fidèle sans être une copie, et ouvre sur la limite de la vérité partielle."
+      },
+      {
+        "id": "niveau",
+        "operation": "Vérité partielle",
+        "proposition": "Une caricature peut dire vrai d’un aspect sans représenter le tout.",
+        "verdict": "dominée",
+        "raison": "Juste mais insuffisant : cela ne distingue pas une sélection pertinente d’une déformation arbitraire."
+      },
+      {
+        "id": "reception",
+        "operation": "Effet sur le spectateur",
+        "proposition": "La vérité d’une image dépend aussi de ce que son public en comprend.",
+        "verdict": "écartée",
+        "raison": "Indispensable en III.3, mais ne répond pas à elle seule à la question de la fidélité de la transformation."
+      }
+    ],
+    "generateur": "Progression démonstrative : faire apparaître, éprouver la justesse, déterminer la portée.",
+    "scene": "Diderot, lettre à Sophie Volland du 25 juillet 1762 ; Molière, L’École des femmes ; Daumier, Gargantua (1831) ; Shaftesbury, Sensus Communis ; Swift, A Modest Proposal ; Berenson ; Bergson, Le Rire ; La Fontaine, Les Animaux malades de la peste ; Rousseau, Émile, livre II.",
+    "statut": {
+      "problematique": "distincte des trois copies précédentes : transformation de la représentation et vérité de l’image comique",
+      "copie": "Copie complète au format V16 ; références primaires contrôlées pour Diderot, Bergson, Molière, Swift, Shaftesbury, La Fontaine et Rousseau ; Berenson contrôlé dans l’anthologie de bibliothèque."
+    },
+    "ouvertures_de_pensee": {
+      "I": "Le rire transforme ce qu’il donne à voir.",
+      "II": "Faire rire ne suffit pas à dire vrai.",
+      "III": "La transformation peut révéler, sans épuiser ni maîtriser son objet.",
+      "statut": "Le reste est la réception imprévisible et la réalité qui ne se laisse pas isoler sans perte."
+    }
+  },
+  "citations": [
+    {
+      "texte": "combien nos sens influent sur notre morale !",
+      "auteur": "Denis Diderot",
+      "oeuvre": "Lettres à Sophie Volland",
+      "lieu": "lettre du 25 juillet 1762",
+      "edition": "Lettres à Sophie Volland, lettre du 25 juillet 1762 ; texte numérisé consulté sur Wikisource.",
+      "verification": "Passage intégral vérifié : Diderot relie explicitement la variation de l’indignation à l’espace et aux masses, puis conclut sur l’influence des sens sur la morale.",
+      "regime": "citation littérale",
+      "fonction": "Introduction : la perception sensible modifie notre réaction morale."
+    },
+    {
+      "texte": "Votre simplicité qui semble sans pareille,",
+      "auteur": "Molière",
+      "oeuvre": "L’École des femmes",
+      "lieu": "acte V, scène 4",
+      "edition": "Texte intégral consulté dans une édition en ligne de la pièce.",
+      "verification": "Citation et contexte vérifiés dans le texte de l’acte V, scène 4.",
+      "regime": "citation littérale",
+      "fonction": "I.2 : la prétention d’Arnolphe est démentie par les actes d’Agnès."
+    },
+    {
+      "texte": "Gargantua",
+      "auteur": "Honoré Daumier",
+      "oeuvre": "Gargantua",
+      "lieu": "lithographie publiée dans La Caricature, 16 décembre 1831",
+      "edition": "BnF, épreuve sur blanc du dépôt légal ; notice Histoire par l’image.",
+      "verification": "Titre, date, technique et contexte politique contrôlés dans la notice de l’œuvre.",
+      "regime": "titre d’œuvre",
+      "fonction": "I.3 : la disproportion visuelle grossit la relation entre pouvoir et prélèvement."
+    },
+    {
+      "texte": "There is a great difference between seeking how to raise a Laugh from every thing; and seeking, in every thing, what justly may be laugh'd at.",
+      "auteur": "Anthony Ashley Cooper, comte de Shaftesbury",
+      "oeuvre": "Sensus Communis: An Essay on the Freedom of Wit and Humour",
+      "lieu": "part IV, section I",
+      "edition": "Texte anglais consulté dans English Philosophical Texts Online.",
+      "verification": "Formulation vérifiée dans le texte anglais ; traduction expliquée dans la copie.",
+      "regime": "citation littérale en anglais",
+      "fonction": "II.1 : distinguer la capacité de faire rire et la justesse de ce dont on rit."
+    },
+    {
+      "texte": "a fair, cheap and easy method",
+      "auteur": "Jonathan Swift",
+      "oeuvre": "A Modest Proposal",
+      "lieu": "1729, paragraphe initial",
+      "edition": "Texte de 1729 consulté dans l’édition numérique de University of Virginia et CELT, University College Cork.",
+      "verification": "Fragment exact du texte anglais ; la voix est celle du narrateur satirique, non une proposition de Swift à prendre au premier degré.",
+      "regime": "citation littérale en anglais",
+      "fonction": "II.2 : le langage du calcul économique prépare la proposition absurde."
+    },
+    {
+      "texte": "You can parody and make fun of almost anything, but that does not turn the universe into a caricature.",
+      "auteur": "Bernard Berenson",
+      "oeuvre": "Carnets (dans The Oxford Book of Aphorisms)",
+      "lieu": "p. 278 de l’édition imprimée citée dans le dossier de bibliothèque",
+      "edition": "John Gross (éd.), The Oxford Book of Aphorisms, Oxford University Press, 2003.",
+      "verification": "Citation relevée dans l’exemplaire numérique de la bibliothèque ; traduction française non citée comme originale.",
+      "regime": "citation littérale en anglais",
+      "fonction": "II.3 : empêcher qu’un aspect caricaturé soit pris pour la totalité."
+    },
+    {
+      "texte": "il y a des caricatures plus ressemblantes que des portraits",
+      "auteur": "Henri Bergson",
+      "oeuvre": "Le Rire",
+      "lieu": "chapitre I, analyse de la caricature",
+      "edition": "Texte numérisé de Le Rire, édition Félix Alcan consultée sur Wikisource.",
+      "verification": "Passage vérifié sur la page numérisée validée ; le développement précise que l’exagération est un moyen de rendre visibles des contorsions en germe.",
+      "regime": "citation littérale",
+      "fonction": "III.2 : définir la caricature révélatrice par la tendance réelle qu’elle prolonge."
+    },
+    {
+      "texte": "Selon que vous serez puissant ou misérable, les jugements de cour vous rendront blanc ou noir.",
+      "auteur": "Jean de La Fontaine",
+      "oeuvre": "Les Animaux malades de la peste",
+      "lieu": "Fables, livre VII, fable 1 (1678)",
+      "edition": "Texte de l’édition originale numérisée, Wikisource.",
+      "verification": "Texte contrôlé dans l’édition de 1678 ; la scène du conseil et le jugement de l’âne sont présents dans le texte.",
+      "regime": "citation littérale",
+      "fonction": "III.3 : la fable rend visible une justice qui varie selon la puissance."
+    },
+    {
+      "texte": "elle lui apprend à railler dans ses refus",
+      "auteur": "Jean-Jacques Rousseau",
+      "oeuvre": "Émile ou De l’éducation",
+      "lieu": "livre II, critique de la réception des fables",
+      "edition": "Texte numérisé de la Collection complète des œuvres, Wikisource ; extrait également présent dans le manuel Hachette de la bibliothèque.",
+      "verification": "Passage vérifié : Rousseau observe que les enfants admirent le renard et choisissent la fourmi, contrairement à la leçon attendue.",
+      "regime": "citation littérale",
+      "fonction": "III.3 : montrer que l’effet d’une représentation peut contredire l’intention de son auteur."
+    }
+  ],
+  "copy": [
+    [
+      "INTRODUCTION",
+      [
+        [
+          "Diderot imagine que l’on puisse regarder les scènes humaines « en petit ». Réduites à des proportions infimes, les atrocités perdraient une part de leur pouvoir de nous horrifier. Les événements n’auraient pourtant pas changé : seule leur échelle sensible serait transformée. Diderot remarque ainsi « combien nos sens influent sur notre morale ! » (Lettre à Sophie Volland, 25 juillet 1762).",
+          "Introduction · ouvrir sur le changement d’échelle et sa portée morale"
+        ],
+        [
+          "Le rire peut lui aussi naître d’une transformation du regard : il rend risible ce qui, sous une autre apparence, nous aurait accablés. Mais ce déplacement fait ressortir certains traits et en efface d’autres. L’image comique ne reproduit pas son objet ; elle le présente sous une forme dont il faut éprouver la justesse.",
+          "Introduction · rapprocher rire et transformation sans les confondre"
+        ],
+        [
+          "On répond d’abord que oui : rien n’échappe au rire, puisqu’un changement de perspective, une contradiction ou un détail grossi peuvent rendre presque toute chose risible. Mais ce qui fait rire ne définit pas nécessairement justement la chose.",
+          "Introduction · première réponse et sa difficulté"
+        ],
+        [
+          "On répond ensuite que non : en sélectionnant ce qui prête à rire, l’image risque de substituer un défaut à la réalité entière. Pourtant, si toute transformation était falsification, aucune caricature ne pourrait révéler quoi que ce soit.",
+          "Introduction · réponse contraire et difficulté qu’elle rencontre"
+        ],
+        [
+          "Peut-on rire de tout sans déformer ce dont on rit, alors que c’est souvent en le transformant que le rire le rend visible ?",
+          "Introduction · problématique"
+        ],
+        [
+          "Nous verrons comment le rire transforme l’apparence ; pourquoi son efficacité ne garantit pas la justesse de l’image ; enfin, à quelle condition une représentation transformée peut révéler une relation réelle sans épuiser son objet.",
+          "Introduction · annonce du mouvement"
+        ]
+      ]
+    ],
+    [
+      "I. Le rire transforme l’apparence des choses",
+      [
+        [
+          "Changer l’échelle, c’est changer ce qui apparaît. Diderot imagine les scènes humaines réduites à des dimensions minuscules : leur horreur s’atténuerait avec les proportions sous lesquelles nous les percevons. Il ne propose pas une théorie du rire, mais révèle que notre réaction dépend de la forme sensible des événements. Le rire peut exploiter ce déplacement : ce qui nous accablait devient parfois risible sous un autre cadrage. Diderot en montre aussi le prix : réduire l’échelle peut réduire notre indignation. Rendre risible, c’est donc transformer à la fois l’apparence et la réaction qu’elle suscite.",
+          "I.1 — Changer l’échelle pour modifier la perception d’une réalité"
+        ],
+        [
+          "Faire apparaître une contradiction transforme autrement l’apparence. Dans L’École des femmes, Arnolphe croit préserver Agnès de l’amour en l’élevant dans l’ignorance ; ses précautions le conduisent pourtant à devenir le confident d’Horace, son rival. Le rire naît du retournement de son projet contre lui-même. Lorsqu’il découvre qu’Agnès sait donner des rendez-vous, il lui lance : « Votre simplicité qui semble sans pareille, » (acte V, scène 4). La formule révèle l’écart entre l’image qu’il s’était faite d’elle et ce qu’elle est devenue. La comédie rend visible une contradiction que le personnage ne pouvait reconnaître tant qu’il prenait son calcul pour la réalité.",
+          "I.2 — Faire apparaître le décalage entre une prétention et ce que les actes révèlent"
+        ],
+        [
+          "Grossir un trait rend enfin visible un rapport diffus. Dans la lithographie Gargantua (1831), Daumier représente le roi en géant qui engloutit les ressources apportées par le peuple. La disproportion entre le souverain et les minuscules figures qui l’alimentent transforme le prélèvement politique en dévoration. La caricature ne reproduit pas une opération fiscale : elle lui donne une forme sensible et rend perceptible l’inégalité entre celui qui reçoit et ceux qui fournissent. Mais cette puissance tient à une sélection : la dévoration occupe toute l’image, d’autres aspects du gouvernement disparaissent. Le trait grossi devient alors toute la chose : l’image qui rend visible un rapport risque aussi de faire oublier ce qu’elle ne montre pas.",
+          "I.3 — Grossir un trait pour rendre une relation visible"
+        ],
+        [
+          "Si le rire fait apparaître un trait en le grossissant, comment distinguer ce qu’il découvre de ce qu’il invente ?",
+          "Transition · ouvrir la deuxième partie"
+        ]
+      ]
+    ],
+    [
+      "II. Une image comique n’est pas juste parce qu’elle fait rire",
+      [
+        [
+          "La réussite d’une plaisanterie ne suffit pas à établir sa justesse. Shaftesbury distingue « There is a great difference between seeking how to raise a Laugh from every thing; and seeking, in every thing, what justly may be laugh'd at. » (Sensus Communis, IV, I). Il ne s’agit pas seulement de savoir si l’on peut faire rire de chaque chose, mais si l’on a trouvé en elle quelque chose qui mérite justement le rire. Une image peut être frappante, répétée ou cruelle sans être pertinente. Le sujet demande donc davantage qu’une liberté de fait : rire de tout n’est pas encore savoir rire justement de tout.",
+          "II.1 — Distinguer ce que l’on peut rendre risible de ce qui mérite de l’être"
+        ],
+        [
+          "Pousser une logique jusqu’à l’absurde peut révéler ce qu’elle contient déjà. Dans A Modest Proposal (1729), Swift prête à son narrateur une solution économique à la pauvreté irlandaise : faire des enfants des pauvres une marchandise. Le ton froid du calcul et la formule « a fair, cheap and easy method » préparent cette proposition monstrueuse. La fiction conduit à l’horreur une manière de parler des pauvres comme d’un poids et d’un coût. Il faut toutefois distinguer satire et simple plaisanterie : le lecteur peut être indigné plutôt que rire. Swift montre qu’une transformation dévoile parfois une violence réelle, non que toute violence devienne risible.",
+          "II.2 — Pousser une logique réelle jusqu’à l’absurde pour en révéler la violence"
+        ],
+        [
+          "Même un trait réel ne suffit pas à représenter une chose entière. Berenson écrit : « You can parody and make fun of almost anything, but that does not turn the universe into a caricature. » Pouvoir parodier presque tout ne signifie pas que le monde soit lui-même une caricature. Daumier rend visible une relation de prélèvement et d’inégalité ; il ne démontre pas que toute la réalité politique se réduise à elle. Il faut distinguer deux questions : le trait représenté existe-t-il, et suffit-il à définir ce dont on rit ? La première ne règle pas la seconde. Même lorsqu’elle part d’un trait réel, l’image comique ne donne jamais à elle seule la mesure de toute la chose.",
+          "II.3 — Examiner ce qu’une représentation comique laisse de côté"
+        ],
+        [
+          "Si le rire transforme son objet sans nécessairement le falsifier, à quelle condition sa transformation peut-elle être vraie ?",
+          "Transition · ouvrir la troisième partie"
+        ]
+      ]
+    ],
+    [
+      "III. Le rire peut révéler le réel en le transformant",
+      [
+        [
+          "Il serait trop simple d’opposer la copie fidèle à l’image déformée. Une représentation ne reproduit jamais tout : elle choisit un angle et retient certains rapports. Ce choix n’est pas encore un mensonge. Une carte ne ressemble pas à un territoire, mais rend lisibles ses distances ; de même, une image comique peut modifier l’apparence pour rendre sensible une relation. Elle doit toutefois conserver quelque chose de son objet, et non lui substituer une propriété inventée. Il ne suffit donc ni d’exiger une ressemblance exacte ni d’excuser toute exagération : il faut demander ce que la transformation prolonge réellement.",
+          "III.1 — Distinguer la transformation de la falsification"
+        ],
+        [
+          "Bergson fournit un critère à propos de la caricature : « il y a des caricatures plus ressemblantes que des portraits » (Le Rire, chap. I). L’exagération n’est pas comique par elle-même. Elle révèle lorsqu’elle rend manifeste une tendance que le visage laissait deviner, comme si le dessinateur prolongeait une contorsion en train de se former. On peut ainsi être infidèle à l’apparence immédiate et fidèle au mouvement qu’elle annonce. Le rire ne dit pas vrai parce qu’il exagère ; il peut dire vrai lorsque l’exagération fait apparaître ce que l’habitude empêchait de voir. La transformation reste révélatrice si l’on retrouve dans la chose le rapport qu’elle a rendu visible.",
+          "III.2 — Distinguer l’exagération qui révèle de celle qui invente"
+        ],
+        [
+          "Cette fidélité ne garantit ni une représentation complète ni une réception juste. Dans Les Animaux malades de la peste, La Fontaine réduit les rapports de pouvoir à un procès : le lion avoue avoir dévoré des moutons et un berger, mais le renard l’excuse ; l’âne est condamné pour avoir brouté l’herbe d’un pré. La chute — « Selon que vous serez puissant ou misérable, les jugements de cour vous rendront blanc ou noir. » — rend visible une injustice. Rousseau montre pourtant, dans Émile, que les enfants reçoivent parfois les fables à rebours : ils se moquent du corbeau, mais admirent le renard ; la fourmi, écrit-il, « elle lui apprend à railler dans ses refus ». Une représentation peut donc dévoiler un vice sans garantir que le lecteur le condamne. Reste l’écart entre ce qu’elle donne à voir et ce que le spectateur choisit d’en apprendre.",
+          "III.3 — Distinguer ce que le rire montre de ce qu’il fait comprendre : le reste de la réception"
+        ]
+      ]
+    ],
+    [
+      "CONCLUSION",
+      [
+        [
+          "On peut rire de tout si l’on entend qu’aucune chose n’est à l’abri d’une transformation comique. Mais cette possibilité ne rend pas toutes les images justes. Le rire révèle lorsqu’il grossit une relation réelle au lieu de fabriquer un défaut, et lorsqu’il ne fait pas passer un aspect pour la totalité de son objet.",
+          "Conclusion · répondre avec une condition"
+        ],
+        [
+          "Diderot montre que l’échelle change notre réaction sans changer l’événement. Molière et Daumier font apparaître une contradiction ou une disproportion ; Shaftesbury rappelle que faire rire n’est pas rire justement ; Bergson explique comment l’exagération peut prolonger une tendance. La Fontaine et Rousseau ajoutent que la vérité d’une représentation ne commande pas sa réception. Le rire peut donc transformer sans trahir, à condition de rester fidèle à ce qu’il amplifie et de reconnaître ce qu’il laisse de côté.",
+          "Conclusion · reprendre les épreuves et les auteurs"
+        ],
+        [
+          "Mais si une réalité ne peut être séparée de ce qui la fait souffrir, que pourrait encore en montrer une image comique sans la trahir ?",
+          "Conclusion · formuler le reste"
+        ]
+      ]
+    ]
+  ]
+}
