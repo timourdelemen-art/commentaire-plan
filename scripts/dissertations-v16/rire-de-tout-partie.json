@@ -1,0 +1,301 @@
+{
+  "id": "rire-de-tout-partie",
+  "subject": "Peut-on rire de tout ?",
+  "notion": "Le devoir",
+  "page": "philosophie-dissertation-rire-de-tout-partie.html",
+  "origine": "Quatrième copie · 1er janvier 2027.",
+  "fiche": {
+    "operateur": "possibilité (« peut-on ») : le rire peut-il atteindre n’importe quoi (le fait), et ce qu’il atteint est-il encore la chose (le droit) ? Conservée dans « quand le rire l’étend à tout ».",
+    "sens": "rire : effet d’une image qui retient d’une chose une partie sans douleur (Aristote) ; il suppose que le cœur ne soit pas pris (Bergson). tout : chaque chose (distributif), non l’ensemble (collectif). image : ce que le rire montre, qui n’est pas la chose mais une partie figurée.",
+    "verrou": "Oui : établir que chaque chose a son ridicule, donc que le rire peut les atteindre toutes. Non : établir que ce qu’il atteint est une partie figurée, non la chose. Glissements interdits : de « partie » à « fausseté » ; de « rire de chaque chose » à « rire de l’ensemble » ; de « exagérer » à « mentir ».",
+    "trois_reponses": "Spontanée : oui, le rire révèle en tout son ridicule. Contraire : non, il déforme en ne gardant qu’une partie. Conciliation : il peut dire vrai d’une partie reconnue comme telle.",
+    "conciliation_1_8bis": "La conciliation ne traite pas le malheur sans partie inoffensive : l’épreuve du retrait de l’exagération suppose qu’on puisse retirer l’exagération sans retirer la douleur.",
+    "brouillon": {
+      "a": "Oui : le ridicule est modeste (erreur ou laideur sans souffrance) ; tout en a un peu, le rire n’a qu’à chercher.",
+      "b": "Non : le rire ne garde qu’une partie, sans la douleur, choisie par qui regarde ; l’image n’est plus la chose.",
+      "c": "Il faut dire ce qui distingue une partie juste d’une partie falsifiée.",
+      "d": "Retirer l’exagération : si la disproportion demeure dans la chose, l’image est juste ; exagérer n’est pas toujours mentir.",
+      "e": "Reste le malheur sans partie inoffensive : l’épreuve ne dit rien quand toute l’image est douleur."
+    },
+    "A": "On peut rire de tout : le ridicule est modeste, et tout en porte un peu.",
+    "FA": "Attaque par la portée, confirmation par un second témoin, généralisation éprouvée sur la limite. I.1 : Renard promet de trouver le ridicule en tout ; Aristote le définit comme une erreur ou une laideur sans souffrance, donc partout présente. I.2 : Platon (Philèbe) en fait l’ignorance de soi du faible, que presque tous partagent. I.3 : étendu à ce qui fait souffrir (Chaplin), le rire doit retrancher la souffrance.",
+    "XA": "Rien n’échappe au rire, parce que tout porte un peu d’erreur ou de laideur.",
+    "YA": "Que ce rire soit un rire de la chose entière.",
+    "ZA": "La machine de Chaplin : le rire naît en laissant de côté ce que l’ouvrier endure.",
+    "type_LA": "portée insuffisante",
+    "LA": "Étendons la définition à ce qui fait souffrir, puisque l’on prétend rire de tout. Dans Les Temps modernes (1936), Chaplin montre une machine censée nourrir l’ouvrier sans qu’il interrompe son travail ; elle s’emballe et lui jette la nourriture au visage. Le rire naît, et la chose dont on rit est pourtant une cadence qui épuise. Pour faire rire, il a fallu retenir l’absurde de la machine et laisser de côté ce que l’ouvrier endure : c’est ce qu’Aristote exigeait en écartant « souffrance » et « mort ». Le rire atteint donc tout, mais chaque fois par le morceau qui ne fait pas souffrir.",
+    "six_LA": "Mesure : XA écrit. Filiation : prémisse 2. Meilleur cas : Chaplin. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
+    "T1": "Si le rire ne prend dans chaque chose que ce qui ne fait pas souffrir, ce qu’il montre est-il encore la chose ?",
+    "B": "Le rire déforme : il ne retient qu’une partie, sans la douleur, choisie selon ce qui ne peut pas répondre.",
+    "FB": "II.1 : Berenson, parodier chaque chose ne fait pas de l’univers une caricature : le rire est un rire de parties. II.2 : Aristote (le masque sans souffrance) et Bergson (anesthésie momentanée du cœur) : la souffrance est retranchée, condition du rire. II.3 : la promesse de Renard retournée ; Platon : le même défaut est ridicule chez le faible, détestable chez le fort ; le ridicule tient aussi à la sécurité du regardeur.",
+    "XB": "Le rire ne garde qu’une partie de la chose, et choisit ce qui ne peut pas répondre.",
+    "YB": "Que le rire révèle la chose.",
+    "ZB": "Le même défaut est ridicule chez le faible et détestable chez le fort (Platon).",
+    "type_LB": "portée insuffisante",
+    "LB": "La promesse de I se retourne : « Cherchez le ridicule en tout et vous le trouverez », mais on trouve ce qu’on cherche, y compris là où il n’est pas. Le Philèbe l’établit. Le même défaut y est ridicule chez le faible, et chez le fort il devient autre chose : « La déraison est en effet laide et détestable chez les forts, car elle fait du tort à leur entourage. » Le défaut n’a pas changé ; ce qui a changé, c’est ce qu’on risque à en rire. Le ridicule n’est donc pas dans la chose seule : il tient aussi à la sécurité de celui qui la regarde. Un rire qui trouve du ridicule partout a peut-être cherché seulement chez ceux qui ne peuvent pas répondre.",
+    "six_LB": "Mesure : XB écrit. Filiation : prémisse 1. Meilleur cas : le masque comique. Absorption : aucune. Non-lacune : oui. Calibration : oui.",
+    "T2": "Si le rire ne montre qu’une partie, choisie par celui qui regarde, à quelle condition cette partie reste-t-elle celle de la chose ?",
+    "epreuves": "1. Contre-exemple : le malheur sans partie inoffensive (toute l’image est douleur). 2. Meilleur cas : la machine à nourrir de Chaplin (le retrait de l’exagération laisse la cadence). 3. Cas limite : le défaut du fort, que personne ne rit de rire (Platon). 4. Retour : Aristote, « une partie du laid ». 5. Distinction finale : exagérer n’est pas mentir (Chamfort).",
+    "soupcon_aporie": "indice examiné : le rire révèle et déforme à la fois ; maintenu ; la partie III distingue la partie juste (rapportable à la chose, épreuve du retrait de l’exagération) de la partie falsifiée.",
+    "chemins_echoues": "Dossier « quatrième piste » (PR n° 455) : ouverture par la scène de Chaplin sans citation (écartée : l’ouverture doit être une citation analysée) ; problématique « Peut-on rire de tout sans déformer ce dont on rit… » (écartée : elle reprend la question du sujet) ; auteurs proposés non retenus : Molière, Pascal, Cioran (refusés par le propriétaire), Kant, Freud, Swift, Gogol, Nietzsche, Bergson (hors II.2), Daumier, Cervantès.",
+    "dictionnaire": "non consulté.",
+    "phrase_mouvement": "I montre que rien n’échappe au rire, parce que le ridicule est modeste (Renard, Aristote, Platon, Chaplin) ; II que ce qu’il garde n’est qu’une partie, sans la douleur, et choisie selon ce qui ne peut pas répondre (Berenson, Aristote, Bergson, Platon) ; III que cette partie dit vrai si elle reste rapportable à la chose, ce que l’épreuve du retrait de l’exagération vérifie (Chamfort, Platon, Chaplin).",
+    "probleme_directeur": "Rire d’une chose suppose de n’en retenir qu’une partie et de la figurer. À quelles conditions cette image reste-t-elle celle de la chose quand le rire l’étend à tout ?",
+    "problematique": "Rire d’une chose suppose de n’en retenir qu’une partie et de la figurer : à quelles conditions cette image reste-t-elle celle de la chose quand le rire l’étend à tout ?",
+    "forme_problematique": "Tension entre deux propositions fondées : (1) on ne rit que de la chose (le ridicule est dans son erreur ou sa laideur) ; (2) on n’en rit qu’en la figurant par une partie, sans sa douleur. « Tout » est pris au sens distributif (chaque chose).",
+    "critere": "Une solution devra dire ce qui distingue une partie juste d’une partie falsifiée, sur le cas de Chaplin, et dire ce qu’elle fait du malheur sans partie inoffensive.",
+    "contrainte_scene": "analyser les mots d’Aristote dans les termes du sujet : « représentation » = le rire porte sur une image ; « inférieurs » = l’image est faite de défauts ; « une partie du laid » = le rire choisit un morceau. Double impasse : si le rire révèle, il ne montre qu’une image ; s’il déforme, il ne touche qu’un masque et ne rit de rien.",
+    "III": {
+      "operation": "Réunir ce qu’on séparait (grossir et révéler) ; critère : le retrait de l’exagération ; reste : le malheur sans partie inoffensive.",
+      "III1": "Retenir une partie n’est pas falsifier ; donner la partie pour le tout l’est ; la question devient : reconnaître une image rapportable à sa chose.",
+      "III2": "Chamfort : exagérer peut être ce que la chose est déjà (Platon : les hommes se croient plus grands qu’ils ne sont) ; épreuve du retrait de l’exagération.",
+      "III3": "On peut rire de tout, d’une partie reconnue, si elle reste dans la chose et n’a pas été choisie parce qu’elle ne répond pas ; reste : le malheur sans partie inoffensive.",
+      "tests": "Cas de Chaplin (la cadence reste quand on retire la machine folle) ; cas du malheur entier (le test ne dit rien) ; cas du fort (Platon)."
+    },
+    "candidats_III": [
+      {
+        "id": "retenue",
+        "operation": "Réunir ce qu’on séparait",
+        "proposition": "Grossir et révéler ne s’opposent pas quand le grossissement porte sur une disproportion déjà présente.",
+        "verdict": "retenue",
+        "raison": "Conserve les deux réponses, fournit un critère (retrait de l’exagération) et désigne le reste."
+      },
+      {
+        "id": "niveau",
+        "operation": "Changer de niveau",
+        "proposition": "La vérité d’un aspect n’est pas celle de la totalité.",
+        "verdict": "dominée",
+        "raison": "Clair, mais justifie toute caricature comme vérité partielle."
+      },
+      {
+        "id": "renverser",
+        "operation": "Renverser le rapport",
+        "proposition": "Ce qu’on trouve risible révèle les attentes de celui qui regarde.",
+        "verdict": "écartée",
+        "raison": "Trop proche du terrain de la copie sur le point de vue."
+      }
+    ],
+    "generateur": "figure : le critère ; registre opératoire : dialectique ; registre de lecture : démonstratif à ordre visible.",
+    "scene": "Aristote, Poétique, 5 (1449a) : « La comédie, nous l’avons déjà dit, est la représentation d’hommes inférieurs […] le ridicule n’est qu’une partie du laid. » Scène de Chaplin (Les Temps modernes, 1936, machine à nourrir l’ouvrier) employée en I.3, II.2 et III.2 comme cas d’épreuve, non comme ouverture.",
+    "statut": {
+      "problematique": "quatrième copie, rédigée le 1er janvier 2027 à partir du dossier exploratoire de ChatGPT (PR n° 455), dont elle ne reprend ni la scène d’ouverture ni les auteurs proposés (Molière, Pascal, Cioran)",
+      "copie": "à confirmer : description de la scène de Chaplin (à vérifier sur le film, non visionné) ; Aristote, Poétique 5, Platon, Philèbe 48e-49c (exemplaire numérique de la bibliothèque, traducteur à préciser) ; Bergson, Le Rire (Wikisource) ; Renard, Berenson, Chamfort (The Oxford Book of Aphorisms, traduction personnelle d’après l’anglais, originaux français non consultés)"
+    },
+    "ouvertures_de_pensee": {
+      "I": "Rien n’échappe au rire.",
+      "II": "Le rire ne garde qu’une partie.",
+      "III": "Une partie reconnue dit vrai si elle reste dans la chose.",
+      "statut": "À éprouver : le malheur sans partie inoffensive."
+    }
+  },
+  "citations": [
+    {
+      "texte": "La comédie, nous l’avons déjà dit, est la représentation d’hommes inférieurs : inférieurs non pas en un sens qui impliquerait tous les vices – le ridicule n’est qu’une partie du laid.",
+      "auteur": "Aristote",
+      "oeuvre": "Poétique",
+      "lieu": "chap. 5, 1449a",
+      "edition": "exemplaire numérique de la bibliothèque (Œuvres complètes) ; édition et traducteur à préciser",
+      "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque ; le repère de ligne intercalé a été omis.",
+      "regime": "citation directe",
+      "fonction": "Introduction : la scène d’ouverture, analysée mot à mot."
+    },
+    {
+      "texte": "une certaine erreur ou une laideur qui n’entraîne ni souffrance ni mort",
+      "auteur": "Aristote",
+      "oeuvre": "Poétique",
+      "lieu": "chap. 5, 1449a",
+      "edition": "exemplaire numérique de la bibliothèque (Œuvres complètes) ; édition et traducteur à préciser",
+      "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque ; le repère de ligne « [35] » intercalé a été omis.",
+      "regime": "citation directe",
+      "fonction": "I.1 : le ridicule est modeste (erreur ou laideur sans souffrance)."
+    },
+    {
+      "texte": "un objet laid et difforme, mais qui n’exprime aucune souffrance",
+      "auteur": "Aristote",
+      "oeuvre": "Poétique",
+      "lieu": "chap. 5, 1449a",
+      "edition": "exemplaire numérique de la bibliothèque (Œuvres complètes) ; édition et traducteur à préciser",
+      "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque.",
+      "regime": "citation directe",
+      "fonction": "II.2 : le masque comique a retranché la souffrance."
+    },
+    {
+      "texte": "Cherchez le ridicule en tout et vous le trouverez",
+      "auteur": "Jules Renard",
+      "oeuvre": "Journal, 1890 (dans The Oxford Book of Aphorisms)",
+      "lieu": "section « The Human Comedy »",
+      "edition": "The Oxford Book of Aphorisms, éd. John Gross, Oxford University Press, 1983 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
+      "verification": "Phrase anglaise relevée mot à mot dans le recueil : « Look for the ridiculous in everything and you will find it. » Traduction personnelle d’après l’anglais ; original français non consulté.",
+      "regime": "traduction personnelle d’après l’anglais",
+      "fonction": "I.1 : l’attaque (tout prête à rire) ; II.3 : la promesse retournée."
+    },
+    {
+      "texte": "nous devons ranger l’ignorance du faible parmi les choses dont le rang et la nature sont ridicules",
+      "auteur": "Platon",
+      "oeuvre": "Philèbe",
+      "lieu": "49c",
+      "edition": "exemplaire numérique de la bibliothèque (Œuvres complètes) ; édition et traducteur à préciser",
+      "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque (la phrase commence par « En revanche, »).",
+      "regime": "citation directe",
+      "fonction": "I.2 : le ridicule est l’ignorance de soi chez le faible."
+    },
+    {
+      "texte": "se croient plus grands et plus beaux qu’ils ne le sont",
+      "auteur": "Platon",
+      "oeuvre": "Philèbe",
+      "lieu": "48e",
+      "edition": "exemplaire numérique de la bibliothèque (Œuvres complètes) ; édition et traducteur à préciser",
+      "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque.",
+      "regime": "citation directe (fragment)",
+      "fonction": "III.2 : les hommes exagèrent déjà ce qu’ils sont."
+    },
+    {
+      "texte": "La déraison est en effet laide et détestable chez les forts, car elle fait du tort à leur entourage",
+      "auteur": "Platon",
+      "oeuvre": "Philèbe",
+      "lieu": "49c",
+      "edition": "exemplaire numérique de la bibliothèque (Œuvres complètes) ; édition et traducteur à préciser",
+      "verification": "Relevé mot à mot dans l’exemplaire de la bibliothèque ; la phrase se poursuit (« que ce soit par elle-même ou par le moyen de ses images »).",
+      "regime": "citation directe (début de phrase)",
+      "fonction": "II.3 : le même défaut est ridicule chez le faible et détestable chez le fort."
+    },
+    {
+      "texte": "quelque chose comme une anesthésie momentanée du cœur",
+      "auteur": "Henri Bergson",
+      "oeuvre": "Le Rire",
+      "lieu": "chap. I, § I",
+      "edition": "Bergson, Le Rire, Félix Alcan (texte relevé sur Wikisource, préface de 1924) ; à confirmer sur l’édition papier",
+      "verification": "Phrase retrouvée en ligne (Wikisource, chap. I, section I : « Le comique exige donc enfin, pour produire tout son effet, quelque chose comme une anesthésie momentanée du cœur. »), non dans la bibliothèque fournie ; à confirmer sur l’exemplaire papier.",
+      "regime": "citation littérale",
+      "fonction": "II.2 : le rire exige que le cœur ne soit pas pris."
+    },
+    {
+      "texte": "On peut parodier presque tout et s’en moquer, mais cela ne fait pas de l’univers une caricature",
+      "auteur": "Bernard Berenson",
+      "oeuvre": "carnet, 1893 (dans The Oxford Book of Aphorisms)",
+      "lieu": "section « The Human Comedy »",
+      "edition": "The Oxford Book of Aphorisms, éd. John Gross, Oxford University Press, 1983 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
+      "verification": "Phrase anglaise relevée mot à mot dans le recueil : « You can parody and make fun of almost anything, but that does not turn the universe into a caricature. » Traduction personnelle d’après l’anglais.",
+      "regime": "traduction personnelle d’après l’anglais",
+      "fonction": "II.1 : parodier chaque chose ne fait pas de l’ensemble une caricature."
+    },
+    {
+      "texte": "Toutes les passions exagèrent : ce n’est que parce qu’elles exagèrent qu’elles sont des passions",
+      "auteur": "Chamfort",
+      "oeuvre": "Maximes et pensées, 1805 (dans The Oxford Book of Aphorisms)",
+      "lieu": "section « Fears, Hopes, Passions »",
+      "edition": "The Oxford Book of Aphorisms, éd. John Gross, Oxford University Press, 1983 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
+      "verification": "Phrase anglaise relevée mot à mot dans le recueil : « All passions exaggerate: it is only because they exaggerate that they are passions. » Traduction personnelle d’après l’anglais ; original français non consulté.",
+      "regime": "traduction personnelle d’après l’anglais",
+      "fonction": "III.2 : exagérer n’est pas toujours mentir."
+    }
+  ],
+  "copy": [
+    [
+      "INTRODUCTION",
+      [
+        [
+          "« La comédie, nous l’avons déjà dit, est la représentation d’hommes inférieurs : inférieurs non pas en un sens qui impliquerait tous les vices – le ridicule n’est qu’une partie du laid. » (Aristote, Poétique, 5)",
+          "Introduction · citer la scène"
+        ],
+        [
+          "Trois mots suffisent à l’analyser. « Représentation » : la comédie ne reproduit pas, elle figure, et nous rions d’une image. « Inférieurs » : cette image est faite de défauts. « Une partie » : le ridicule n’est qu’un morceau du laid, et le laid qu’un morceau de ce qui est. Le rire choisit donc dans chaque chose un morceau, et le donne en image.",
+          "Introduction · analyser les mots : représentation, inférieurs, une partie"
+        ],
+        [
+          "On répond d’abord que oui : chaque chose a son erreur ou sa laideur, et le rire n’a qu’à les montrer. Mais ce qu’il montre est une image : rire de tout serait alors rire de toutes les images qu’il en fait, non de toutes les choses.",
+          "Introduction · première réponse et son impasse"
+        ],
+        [
+          "On répond ensuite que non : une image n’est pas la chose, et celui qui en rit prend une partie pour le tout. Mais si ce rire ne touche jamais qu’un masque, ce n’est de rien qu’il rit, et la question de rire de tout ne se pose même plus.",
+          "Introduction · seconde réponse et son impasse"
+        ],
+        [
+          "Rire d’une chose suppose de n’en retenir qu’une partie et de la figurer : à quelles conditions cette image reste-t-elle celle de la chose quand le rire l’étend à tout ?",
+          "Introduction · problématique"
+        ],
+        [
+          "Le rire retient en tout son ridicule et l’y trouve partout ; mais la partie qu’il retient n’est plus la chose, car il en retranche ce qui fait souffrir ; elle peut pourtant rester la sienne, si l’on sait la retirer de l’image.",
+          "Introduction · annonce du mouvement"
+        ]
+      ]
+    ],
+    [
+      "I. Le rire révèle en tout ce qu’il a de ridicule",
+      [
+        [
+          "Ce qui vient d’abord à l’esprit, c’est que rien n’y échappe : un enterrement, un examen, un roi, notre propre nez. « Cherchez le ridicule en tout et vous le trouverez », note Jules Renard (Journal, 1890 ; traduction personnelle d’après l’anglais). La promesse est tenue parce que le ridicule est modeste : il n’est pas le mal, mais, dit Aristote, « une certaine erreur ou une laideur qui n’entraîne ni souffrance ni mort » (Poétique, 5). Or il n’est rien qui n’ait son erreur ou sa laideur, si petite soit-elle. Le rire n’a donc qu’à chercher.",
+          "I.1 — Attaquer par la portée : ce qui vient d’abord à l’esprit, c’est que rien n’échappe au rire"
+        ],
+        [
+          "Un second témoin dit la même chose par un autre chemin. Dans le Philèbe, Socrate fait du ridicule une ignorance de soi : on se croit plus riche, plus beau, plus vertueux qu’on ne l’est, et les plus nombreux se trompent sur leur vertu. Quand cette illusion est celle d’un faible, elle ne fait de tort à personne : « nous devons ranger l’ignorance du faible parmi les choses dont le rang et la nature sont ridicules » (Philèbe, 49c). Si presque chacun s’ignore ainsi, presque chacun porte de quoi faire rire, et ce n’est pas le rire qui l’y met : il l’y trouve.",
+          "I.2 — Confirmer par un second témoin : le ridicule est l’ignorance de soi, que presque tous partagent"
+        ],
+        [
+          "Étendons la définition à ce qui fait souffrir, puisque l’on prétend rire de tout. Dans Les Temps modernes (1936), Chaplin montre une machine censée nourrir l’ouvrier sans qu’il interrompe son travail ; elle s’emballe et lui jette la nourriture au visage. Le rire naît, et la chose dont on rit est pourtant une cadence qui épuise. Pour faire rire, il a fallu retenir l’absurde de la machine et laisser de côté ce que l’ouvrier endure : c’est ce qu’Aristote exigeait en écartant « souffrance » et « mort ». Le rire atteint donc tout, mais chaque fois par le morceau qui ne fait pas souffrir.",
+          "I.3 — Généraliser pour éprouver la limite : faire rire de ce qui fait souffrir oblige à retrancher la souffrance"
+        ],
+        [
+          "Si le rire ne prend dans chaque chose que ce qui ne fait pas souffrir, ce qu’il montre est-il encore la chose ?",
+          "Transition · ouvrir la deuxième réponse"
+        ]
+      ]
+    ],
+    [
+      "II. Le rire déforme en ne gardant qu’une partie",
+      [
+        [
+          "Parodier chaque chose ne dit pas ce qu’est l’ensemble des choses. « On peut parodier presque tout et s’en moquer, mais cela ne fait pas de l’univers une caricature », écrit Bernard Berenson (carnet, 1893 ; traduction personnelle d’après l’anglais). Chaque morceau passe au rire sans que l’univers devienne risible, parce que le rire ne garde de chaque chose que la partie qui s’y prête, celle qu’Aristote avait délimitée. Le rire de tout est un rire de parties, multiplié ; il n’est jamais un rire du tout.",
+          "II.1 — Distinguer chaque chose et l’ensemble : un morceau parodié ne fait pas de l’ensemble une parodie"
+        ],
+        [
+          "Voyons ce que l’image retranche. Le masque de comédie, dit Aristote, est « un objet laid et difforme, mais qui n’exprime aucune souffrance » (Poétique, 5) : le visage y reste, la douleur n’y est plus. Bergson en donne la condition : le comique exige « quelque chose comme une anesthésie momentanée du cœur » (Le Rire, I). Ce n’est pas un accident du rire, c’en est le ressort : pour que l’image fasse rire, il faut avoir cessé de sentir ce que la chose fait sentir. L’ouvrier de Chaplin, vu par le rire, n’a plus de fatigue. Le rire ne l’a pas inventé, il l’a mis entre parenthèses, et ce qui manque à l’image est justement ce qui comptait le plus.",
+          "II.2 — Chercher ce que l’image retranche : pour rire, on met la souffrance à l’écart"
+        ],
+        [
+          "La promesse de I se retourne : « Cherchez le ridicule en tout et vous le trouverez », mais on trouve ce qu’on cherche, y compris là où il n’est pas. Le Philèbe l’établit. Le même défaut y est ridicule chez le faible, et chez le fort il devient autre chose : « La déraison est en effet laide et détestable chez les forts, car elle fait du tort à leur entourage. » Le défaut n’a pas changé ; ce qui a changé, c’est ce qu’on risque à en rire. Le ridicule n’est donc pas dans la chose seule : il tient aussi à la sécurité de celui qui la regarde. Un rire qui trouve du ridicule partout a peut-être cherché seulement chez ceux qui ne peuvent pas répondre.",
+          "II.3 — Retourner la promesse contre elle-même : qui cherche le ridicule ne trouve que ce qui ne peut pas répondre"
+        ],
+        [
+          "Si le rire ne montre qu’une partie, choisie par celui qui regarde, à quelle condition cette partie reste-t-elle celle de la chose ?",
+          "Transition · ouvrir la troisième réponse"
+        ]
+      ]
+    ],
+    [
+      "III. Le rire dit vrai d’une partie reconnue pour telle",
+      [
+        [
+          "Reprenons. Le rire ne retient de chaque chose qu’une partie (Aristote), sans la douleur (Bergson), et choisie selon ce que la force du regardé permet (Platon). Cela suffit-il à dire qu’il déforme ? Tout dessin retient une partie, et un plan n’est pas un territoire. Ce qui falsifie n’est pas le morceau, c’est le morceau donné pour l’ensemble ; et ce qui rend un morceau juste, c’est qu’il reste rapportable à la chose dont il est le morceau. La question devient : comment reconnaître une image qui reste rapportable à sa chose ?",
+          "III.1 — Revenir au problème : retenir une partie n’est pas falsifier, la donner pour le tout l’est"
+        ],
+        [
+          "Le rire grossit, et l’on séparait grossir de révéler. Chamfort les réunit : « Toutes les passions exagèrent : ce n’est que parce qu’elles exagèrent qu’elles sont des passions. » (Maximes et pensées, 1805 ; traduction personnelle d’après l’anglais). L’exagération n’est pas toujours un mensonge ajouté à la chose : elle peut être la chose même. Socrate dit de beaucoup d’hommes qu’ils « se croient plus grands et plus beaux qu’ils ne le sont » (Philèbe, 48e) : ils exagèrent déjà. Quand le rire grossit ce grossissement, il ne fabrique rien, il le rend visible. D’où l’épreuve : retirez du rire son exagération ; si la disproportion demeure dans la chose, l’image était juste, comme la cadence dans la machine de Chaplin ; si elle disparaît, l’image l’avait inventée.",
+          "III.2 — Réunir ce qu’on séparait : grossir et révéler ne s’opposent pas quand le grossissement porte sur une disproportion déjà présente"
+        ],
+        [
+          "On peut donc rire de tout, à trois conditions : n’en retenir qu’une partie et le savoir (Berenson) ; que cette partie reste dans la chose quand on retire l’exagération (Chamfort) ; que le rire n’ait pas choisi la chose parce qu’elle ne peut pas répondre (Platon). Celui de Chaplin passe l’épreuve : ce qu’il grossit est dans la cadence, non dans le visage de l’ouvrier. Reste le malheur qui n’a pas de partie inoffensive : quand toute l’image est douleur, il n’y a plus de morceau à retenir, et l’épreuve ne dit rien, car retirer l’exagération serait retirer la douleur elle-même.",
+          "III.3 — Stabiliser la réponse et nommer le reste : le rire de tout est un rire d’une partie reconnue, et le reste est le malheur entier"
+        ]
+      ]
+    ],
+    [
+      "CONCLUSION",
+      [
+        [
+          "On peut rire de tout, mais toujours d’une partie de tout, et à condition que cette partie reste celle de la chose.",
+          "Conclusion · répondre à la question"
+        ],
+        [
+          "Dès la définition, le ridicule n’était qu’une partie du laid. Renard promettait de le trouver partout ; Platon montrait que cette facilité tient parfois à la faiblesse de celui qu’on regarde ; Berenson rappelait qu’aucun rire ne fait de l’univers une caricature ; Chamfort, que grossir n’est pas toujours mentir. Le masque de la comédie reçoit ainsi sa réponse : une image peut rester vraie si l’on sait ce qu’elle a retranché.",
+          "Conclusion · revenir à la scène et aux épreuves"
+        ],
+        [
+          "Mais si toute la chose est douleur, que reste-t-il à retenir, et de quoi le rire peut-il encore être l’image ?",
+          "Conclusion · formuler le reste"
+        ]
+      ]
+    ]
+  ],
+  "titre_variante": "Ce que le rire retient"
+}
