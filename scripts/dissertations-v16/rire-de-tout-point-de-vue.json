@@ -40,18 +40,18 @@
     "soupcon_aporie": "indice examiné : le rire a besoin d’un dehors, et l’ensemble n’en a pas ; maintenu ; la partie III déplace le présupposé : le dehors se défait quand le rieur retourne sur lui le regard d’en haut (Diderot, qui joue et rit) et compte son repère parmi ce dont on rit (Socrate, Thalès).",
     "chemins_echoues": "Seconde copie publiée (force du rire, prétention contre valeur) : conservée à part ; première version de cette copie (point de vue partiel) : le mot « dehors » est plus précis que « point de vue qui ne voit pas tout », qui mêlait partialité et extériorité. Ouverture par Diderot (Lettres à Sophie Volland, « Oh ! que ce monde-ci serait une bonne comédie, si l’on n’y faisait pas un rôle… »), abandonnée le 30 décembre 2026 au profit du Phédon (64a-b) ; version complète dans le commit 902d3b1. Son analyse, à réemployer en variante : « Comédie » : on rit depuis la salle. « Ce monde-ci » : non une scène, mais tout ; rire de tout supposerait de se tenir hors de tout. « Si l’on n’y faisait pas un rôle » : mais nous sommes sur la scène. « Qu’en petit » : pour rire, il faut s’éloigner jusqu’à rapetisser les acteurs, c’est-à-dire monter. Diderot joue, lui aussi : son « serait » avoue que le recul qu’il veut n’existe pas ; or il rit, et sa phrase fait du monde une comédie ; il rit donc du tout sans dehors réel, à distance seulement. | Ouverture par un récit du Phédon (63d-64b : poison « deux et même trois fois », « ne s’occupent de rien d’autre que de mourir et d’être morts », rire de Simmias, plaisanterie des gens), abandonnée le 30/12 au soir : plus longue, analyse plus construite, passage à la problématique moins direct que Diderot ; texte au commit 3c9ebce. Le Phédon, essayé ensuite en III.3 (Socrate accepte la plaisanterie des gens), a été retiré : il encombrait la fin, qui doit aller à Rosset. | III.3 : essais successifs sur Rosset (Titanic et mot de l’évêque de Drôle de drame ; phrase sur l’« intellectuel » qui ne sait pas détruire ; « instance stable qui surnage ») : écartés le 31/12 au profit du binôme Rosset / Tchoang-tzeu ; textes aux commits eca8971 et 7f241a3 de la PR 483. | Variante de Wieger pour les quatre amis : « les quatre hommes rirent tous ensemble et devinrent amis intimes » (Giles : « smiled »), retirée de la copie pour économiser des mots, signalée dans le registre. | Tchouang-tseu d’après Giles (traduction personnelle d’après l’anglais) puis texte de la Pléiade (Liou Kia-hway), préféré car français publié et vérifiable ; Giles et Wieger gardés dans la vérification du registre. Passages à exploiter encore (relevés dans la Pléiade) : Lao-tseu XLI « Lorsqu’un esprit inférieur entend le Tao, il en rit aux éclats. S’il n’en riait pas le Tao ne serait plus le Tao. » ; Tchouang-tseu II « en perdant l’objet de son bonheur, il garde encore son rire » ; Tchouang-tseu XXII (Chen-nong qui laisse tomber sa canne et éclate de rire à la mort de son maître) ; Tchouang-tseu VI (Tseu-yu : « s’il transforme mon bras gauche en un coq, je chanterai pour annoncer l’aube »). Version Nietzsche en III.3 (« Ce n’est pas la colère, c’est le rire qui tue », Zarathoustra I, « De la lecture et de l’écriture ») : retirée pour la caille, Jong-tseu et Lie-tseu (Pléiade, chap. I) qui accomplissent mieux « conserver, transformer, éclairer, nommer le reste » ; la citation et son registre sont dans l’historique de la PR #484. Non retenus : le crâne (XVIII, ne rit pas) et le Comte du fleuve (XVII). Version caille / Jong-tseu / Lie-tseu (Tchouang-tseu I, Pléiade) en entrée de III.3 : retirée à la demande du propriétaire (« la caille m’énerve ») ; elle redisait II.3 (la hauteur n’est pas un dehors) sans rien conserver. Texte de la caille : « Où va cet oiseau ? Je m’élève dans les airs sans dépasser une toise, je descends et volette parmi les armoises. Cela est aussi pour moi le but du vol. » (chap. I) ; Jong-tseu : « il n’a rien établi » ; Lie-tseu : « il dépend encore de quelque chose ». III.3, fin : version des quatre amis (« Celui qui considère le néant comme sa tête […] celui-là est notre ami. » ; « Les quatre hommes se regardèrent en riant, tombèrent d’accord et furent amis. ») puis Tseu-lai mourant (« Bénie soit ma vie et du fait même, bénie soit ma mort ! ») : retirée, jugée pas assez claire ni percutante par le propriétaire ; remplacée par Tseu-yu devenu difforme (chap. VI). III.3, fin : Tseu-yu devenu difforme (« S’il plaît au créateur de transformer mon bras gauche en un coq […] je m’attellerai. », chap. VI) remplacé par la tortue dans la boue (chap. XVII), choix du propriétaire. Autres passages relevés et non retenus : le fondeur et le métal qui veut devenir une épée célèbre (VI), les singes « Trois le matin » (II), les poissons de la Hao (XVII). III.3, fin : la tortue dans la boue (Tchouang-tseu XVII : « Dites-moi si cette tortue aurait préféré vivre en traînant sa queue dans la boue ? » ; « Allez-vous-en ! dit Tchouang-tseu, je préfère moi aussi traîner ma queue dans la boue. ») remplacée, à la demande du propriétaire, par le papillon de Tchouang-tseu (II) et sa transformation par Queneau dans Les Fleurs bleues (I). Autres scènes des Fleurs bleues relevées : le duc, chez les clercs, rêve d’une péniche et invente « sieste », « mouchoir », « péniche » (chap. IV environ) ; Cidrolin : « Oh, en rêve, les chevaux qui parlent, c’est tout à fait courant ». Passe « opérations didactiques » (1er janvier 2027) : Cervantes (« Chaque jour produit quelque merveille nouvelle ; les plaisanteries tournent au sérieux, et ceux qui comptaient rire des autres se découvrent ri eux-mêmes. », Don Quichotte) retiré de III.2 pour faire place à l’explication du retournement ; Diderot « réduites à un pouce d’espace et à des acteurs d’une demi-ligne de hauteur » retiré de I.1 (redite de l’introduction). Passe du 1er janvier 2027 (III.3) : papillon de Tchouang-tseu (chap. II, trad. Liou Kia-hway : « Il ne sut plus si c’était Tcheou rêvant qu’il était un papillon, ou un papillon rêvant qu’il était Tcheou. ») et Queneau (Les Fleurs bleues, chap. I : « D’ailleurs, c’est bien ça les rêves ; jamais de ma vie je ne suis monté à cheval. ») retirés : jugés peu clairs pour un lecteur qui ne connaît pas le reste ; remplacés d’abord par le Dhammapada (« Comment pourrait-il y avoir du rire, comment pourrait-il y avoir du plaisir, quand le monde entier est en flammes ? », écarté : le lien avec l’humoriste n’était pas clair), puis par Bierce et Santayana (« Pourquoi les choses ne seraient-elles pas en grande partie absurdes, vaines et passagères ? Elles le sont, et nous aussi, et elles et nous allons très bien ensemble. », écarté : le rieur s’y compte dans ce dont il rit, ce qui brouille le test), puis par Aymé (« La vie finit toujours mal », traduction personnelle d’après l’anglais, Les Oiseaux de lune, 1955 ; écarté au profit d’une phrase qui atteint aussi le rire), puis par Bierce (« Mode : despote que les sages ridiculisent et auquel ils obéissent. », écarté : exemple jugé faible par le propriétaire), enfin par Halifax et Cioran, exemples d’aphorismes ironique et humoristique. Passe finale de III.3 : Cioran « Le sens du ridicule rend malaisé le moindre acte » (Cahiers, 1957-1972) écarté au profit de l’enchaînement des moqueries ; Rosset (« Détruire ceci, détruire cela, est l’œuvre de l’ironiste, au lieu que détruire en général, sans attention particulière prêtée à ce qui est détruit, est le plaisir habituel de l’humoriste. », Logique du pire, IV, 4) retiré comme citation, gardé comme paraphrase, faute de place. Dernière passe de III.3 : Halifax (« When knaves complain of one another as if they were honest men, they ought to be laughed at as if they were fools. », Moral thoughts and reflections) et Cioran (Cahiers 1957-1972 : « Se mettre en question, soi et le monde, et se moquer de l’un et de l’autre. Puis, se moquer de la moquerie, et ainsi de suite. ») écartés par le propriétaire ; remplacés par Swift et Renard. Renard (« Cherchez le ridicule en tout et vous le trouverez. », Journal, 1890) essayé puis écarté par le propriétaire ; remplacé par Aymé. Aymé (« La vie finit toujours mal. », Les Oiseaux de lune, 1955) écarté au profit de Pope, qui rejoint la définition de Kant (I.2).",
     "dictionnaire": "non consulté.",
-    "phrase_mouvement": "I montre que le rire exige un repère, non une hauteur (Bergson, Platon, Kant, Aristote) ; II que le groupe fixe ce repère et le fait passer pour un dehors, qu’un autre côté ramène à un usage (Bergson, Platon, Montesquieu, Chesterton) ; III que le rieur doit compter son propre repère parmi ce dont on rit (Shaftesbury, Aristote, Socrate, Diderot, Chesterton, Rosset, Swift, Pope).",
+    "phrase_mouvement": "I établit que le rire exige un repère ; II montre que le groupe fait passer son usage pour un dehors ; III interroge l’ordre présupposé par le rire, le retourne contre lui-même et envisage un humour qui ne le remplace par aucun autre.",
     "probleme_directeur": "Rire d’une chose suppose une distance ; personne ne se tient hors du monde. À quelles conditions cette distance peut-elle s’étendre à tout sans devenir la prétention d’un dehors ?",
     "problematique": "Rire d’une chose suppose de s’en tenir à distance, mais personne ne se tient hors du monde : à quelles conditions cette distance peut-elle s’étendre à tout sans devenir la prétention d’être dehors ?",
     "forme_problematique": "Tension entre deux propositions fondées : (1) sans repère, aucune attente ne s’effondre, donc pas de rire ; (2) le repère appartient au monde regardé et peut tomber à son tour. « Tout » est pris en deux sens : chaque chose (distributif), l’ensemble (collectif) ; le second, depuis un dehors, est impossible ; en s’y comptant (Diderot), il reste possible. Le mot « distance » désigne l’écart produit par le rire ; « dehors », la prétention d’une position hors du monde.",
-    "critere": "Sur le cas de Thalès, une solution devra dire d’où l’on rit sans dehors, distinguer le repère choisi selon ce qui convient du repère que le groupe fait passer pour naturel, et distinguer le rire qui détruit une prétention du rire qui détruit sans critère. Condition de III.3 : le rieur nomme son repère et consent à le voir tomber.",
+    "critere": "La troisième partie doit montrer pourquoi le rire qui dénonce un désordre dépend encore d’un ordre, puis comment cet ordre peut être mis en cause sans être remplacé par une nouvelle norme. Le rire tragique de Rosset ne vaut pas autorisation de se moquer de toute souffrance.",
     "contrainte_scene": "analyser les mots de Diderot dans les termes du sujet, chaque mot donnant une étape : « comédie » = on rit depuis la salle, à distance ; « ce monde-ci » = tout, donc une salle hors du monde ; « si l’on n’y faisait pas un rôle » = cette salle n’existe pas, nous sommes sur scène ; « qu’en petit » = la distance se prend en hauteur (le « serait » avoue que ce recul n’existe pas) ; Paradoxe : Diderot joue et rit pourtant ; sa distance n’est pas celle du spectateur parfait (recul sur une chose en s’appuyant sur une autre) ; qui l’oublie prend le rôle du spectateur, d’où la problématique.",
     "III": {
-      "operation": "Distinction du possible et du juste (chercher un rire en tout / chercher en tout ce qui prête à rire) ; raison de rire cherchée en soi ; retournement du repère (accepter qu’il tombe) ; critère de portée.",
-      "III1": "Reprendre le sujet (« tout » a deux sens) ; distinguer chercher un rire en tout et chercher en tout ce dont on peut justement rire (Shaftesbury) ; inférer que la raison se cherche d’abord en soi ; critère chez Aristote : l’ironie plaisante sur soi, la bouffonnerie sur autrui ; conclusion : le bouffon rit d’en haut, l’ironiste commence par se ranger parmi les risibles, seul ce rire cherche une raison.",
-      "III2": "Renverser le rapport : le philosophe de I, qui riait d’en haut, devient le ri ; sa défense (« elle ne voit pas ce que je vois ») ne vaut que pour lui et chacun peut la retourner ; Socrate la refuse : la règle est réciproque, le repère se compte parmi les risibles ; personne n’a le dernier mot : rire de tout, c’est rire de tous, le rieur compris.",
-      "tests": "Cas de Thalès ; cas d’Aristote (Rhétorique III, 18) : le rieur qui plaisante sur soi, non sur autrui ; retour à la scène de Diderot : il joue et rit, son « serait » avoue que le recul n’existe pas ; distinction de Rosset entre rire qui détruit au nom d’un principe et rire qui détruit « en général » ; cas de l’ironiste (Swift : « on grimpe dans la même posture qu’on rampe ») qui passe le test et de l’humoriste (Pope : « Bienheureux celui qui n’attend rien, car il ne sera jamais déçu ») qui ne le passe pas ; suppression de III.1 (le critère de III.2 perd son dehors) ; suppression de III.2 (III.3 perd son critère). Test de III.3 : nommer son repère et consentir à le voir tomber.",
-      "III3": "Conserver : le repère de I sans le dehors de II (Diderot). Transformer : la distance tient à la légèreté (Chesterton). Répondre au problème : la distance s’étend à tout à une condition, nommer son repère et consentir à le voir tomber (Swift la remplit : la hauteur, où le rieur se range). Reste : le rire qui détruit « en général » (Rosset, humoriste) et l’attente d’avance (Pope), que la condition n’atteint pas."
+      "operation": "Passer du repère de jugement à l’ordre qu’il présuppose ; montrer que le rire ordinaire dépend de cet ordre ; renverser l’explication en faisant apparaître l’ordre comme une projection sur le hasard ; tirer la conséquence d’un humour qui détruit sans reconstruire.",
+      "III1": "Remonter du rire à sa condition : une attente et l’ordre présupposé qui la rend possible (Kant, Rosset).",
+      "III2": "Renverser l’explication : l’accident ne perturbe peut-être pas un ordre réel ; l’ordre apparent peut être plaqué sur la contingence (Bergson, Rosset).",
+      "III3": "Généraliser la destruction sans reconstruire : l’humour ne remplace pas un ordre par un autre ; Pope formule la suppression de l’attente (Rosset, Pope).",
+      "tests": "III.1 : l’attente kantienne suppose un ordre ; Rosset précise que le risible est second par rapport à l’intuition d’un ordre ou d’un sens. III.2 : l’éternuement de l’orateur permet de retourner Bergson ; le discours solennel peut être mécanique, l’accident manifester le hasard. III.3 : distinguer la destruction ciblée de l’ironie et la destruction générale de l’humour ; Pope donne une formule-limite de l’attente supprimée. Ne pas confondre rire et approbation morale d’une catastrophe."
     },
     "candidats_III": [
       {
@@ -402,79 +402,23 @@
       ]
     ],
     [
-      "III. LE RIEUR DOIT COMPTER SON PROPRE REPÈRE PARMI CE DONT ON RIT",
+      "III. LE RIRE PEUT-IL METTRE EN CAUSE L’ORDRE DONT IL DÉPEND ?",
       [
         [
-          "« Rire de tout » : de chaque chose, ou de l’ensemble où l’on se tient.",
-          "III.1 — Revenir au problème · reprendre le sujet : « tout » a deux sens"
+          "Pour rire d’un événement, il faut qu’il déjoue une attente. Kant décrit ce mécanisme : le rire naît lorsque « la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54). Mais une attente suppose déjà un ordre : l’orateur qui éternue au moment le plus solennel nous fait rire parce que nous attendions que son discours se poursuive sans accroc. Rosset remarque ainsi que « le risible sera ici toujours second par rapport à l’intuition première d’un certain ordre, ou d’un certain sens » (Logique du pire, IV, 4). Même en riant de l’absurde, nous pouvons donc confirmer l’ordre auquel il semble déroger.",
+          "III.1 — Remonter du rire à sa condition : il dépend encore d’un ordre présupposé"
         ],
         [
-          "« Il y a une grande différence entre chercher comment faire rire de tout, et chercher en tout ce dont on peut justement rire. » (Shaftesbury, Sensus Communis, 1709 ; traduction personnelle d’après l’anglais).",
-          "III.1 — Revenir au problème · distinguer le possible et le juste"
+          "Mais pourquoi prendre l’éternuement pour une perturbation du discours, plutôt que le discours pour une mise en scène de la grandeur au milieu d’événements contingents ? Bergson explique le comique par « du mécanique plaqué sur du vivant » (Le Rire, I). Rosset retourne la formule : dans cette scène, le discours solennel peut être la mécanique, tandis que l’éternuement révèle le hasard. Ce n’est plus l’accident qui dérange un ordre véritable ; c’est l’ordre que nous avions imaginé qui recouvre la contingence. Le rire ne sanctionne alors plus seulement ce qui ne se passe pas comme prévu : il fait vaciller l’idée même que les choses devaient se passer ainsi.",
+          "III.2 — Renverser l’explication : l’ordre apparent peut être plaqué sur le hasard"
         ],
         [
-          "Le premier cherche un rire, le second une raison ; or une raison se cherche d’un point de vue, d’abord du sien.",
-          "III.1 — Revenir au problème · inférer : la raison se cherche d’abord en soi"
+          "Que reste-t-il si l’on ne rétablit aucun ordre ? Rosset distingue l’ironie, qui détruit ceci ou cela, de l’humour, qui détruit « en général, sans attention particulière prêtée à ce qui est détruit » (Logique du pire, IV, 4). Cet humour ne remplace pas une norme par une autre. La formule de Pope en donne une expression radicale : « Bienheureux celui qui n’attend rien, car il ne sera jamais déçu » (lettre, 1727 ; traduction personnelle d’après l’anglais). Elle supprime l’attente plutôt que de chercher à la satisfaire. On pourrait dire qu’elle ajoute du hasard au hasard : à l’imprévu qui survient, elle refuse d’ajouter après coup une nécessité. Cela ne signifie pas que toute souffrance serait risible ou qu’une catastrophe devrait être approuvée ; cela signifie que le rire peut cesser d’exiger du réel qu’il justifie nos attentes.",
+          "III.3 — Tirer la conséquence : un humour qui détruit sans reconstruire"
         ],
         [
-          "Aristote dit de quel côté : « L’ironie est plus propre à l’homme libre que la bouffonnerie. Car dans l’ironie, on plaisante sur soi-même, dans la bouffonnerie sur autrui. » (Rhétorique, III, 18, 1419b).",
-          "III.1 — Revenir au problème · trouver le critère chez Aristote : plaisanter sur soi"
-        ],
-        [
-          "Le bouffon rit d’en haut ; l’ironiste commence par se ranger parmi les risibles : seul ce rire-là cherche une raison.",
-          "III.1 — Revenir au problème · conclure : seul le rieur qui se range parmi les risibles cherche une raison"
-        ],
-        [
-          "Retournons le rapport : le rieur de I devient le ri.",
-          "III.2 — Renverser le rapport · nommer l’opération : renverser le rapport"
-        ],
-        [
-          "Le philosophe riait des rois du haut de la terre entière ; la servante rit de lui depuis le sol.",
-          "III.2 — Renverser le rapport · échanger les places du rieur et du ri"
-        ],
-        [
-          "Il pourrait répondre qu’elle ne voit pas ce qu’il voit ; mais alors son rire n’a d’autre règle que lui.",
-          "III.2 — Renverser le rapport · écarter la défense : une règle qui ne vaut que pour soi n’en est pas une"
-        ],
-        [
-          "Socrate la refuse : « la même plaisanterie continue d’être bonne, pour tous ceux qui passent leur vie dans la quête du savoir » (Théétète, 174a-b).",
-          "III.2 — Renverser le rapport · montrer le retournement accepté (Platon)"
-        ],
-        [
-          "La règle vaut pour tous, donc pour lui : celui qui rit d’en haut accepte qu’on rie de lui d’en bas.",
-          "III.2 — Renverser le rapport · conclure : la règle est réciproque, le repère se compte parmi les risibles"
-        ],
-        [
-          "Personne n’a le dernier mot : rire de tout, c’est rire de tous, le rieur compris.",
-          "III.2 — Renverser le rapport · tirer le gain : personne n’a le dernier mot du rire, donc rire de tout vaut pour tous"
-        ],
-        [
-          "Que reste-t-il de la distance, si le rieur est risible lui aussi ?",
-          "III.3 — Stabiliser la réponse · poser la question de la stabilisation"
-        ],
-        [
-          "Il reste un repère, un endroit d’où l’on rit, non une hauteur. Diderot rit du monde entier, et son « serait » avoue qu’il est sur la scène.",
-          "III.3 — Stabiliser la réponse · conserver : le repère de I, sans la hauteur (retour à Diderot)"
-        ],
-        [
-          "Se prendre à la légère, c’est consentir que son repère tombe : « Les anges peuvent voler parce qu’ils peuvent se prendre à la légère. » (Chesterton, Orthodoxy ; traduction personnelle).",
-          "III.3 — Stabiliser la réponse · transformer : la distance devient une légèreté"
-        ],
-        [
-          "La distance peut donc s’étendre à tout, à une condition : que le rieur nomme son repère et consente à le voir tomber.",
-          "III.3 — Stabiliser la réponse · répondre au problème : la condition"
-        ],
-        [
-          "Swift la remplit : « L’ambition pousse souvent les hommes aux plus basses besognes : on grimpe dans la même posture qu’on rampe. » (Thoughts on Various Subjects, 1711 ; traduction personnelle d’après l’anglais) Le repère nommé est la hauteur, et « on » grimpe aussi : le rieur s’y range.",
-          "III.3 — Stabiliser la réponse · vérifier la condition sur un cas"
-        ],
-        [
-          "Reste le rire qui échappe à cette condition, celui que Rosset appelle humoriste et qui détruit « en général » (Logique du pire, IV, 4) : « Bienheureux celui qui n’attend rien, car il ne sera jamais déçu. » (Pope, lettre, 1727 ; traduction personnelle d’après l’anglais)",
-          "III.3 — Stabiliser la réponse · nommer le reste : le rire sans attente"
-        ],
-        [
-          "La phrase détruit l’attente avant qu’on la déçoive, et avec elle la chute où Kant voyait le rire : plus de repère à faire tomber. La condition ne l’atteint pas, et rien ne dit au nom de quoi le juger.",
-          "III.3 — Stabiliser la réponse · montrer pourquoi la condition ne l’atteint pas ; le reste"
+          "Si le rire peut ainsi renoncer à l’ordre qui lui servait de mesure, peut-il encore prétendre juger de tout ?",
+          "Transition · ouvrir la conclusion et maintenir la distinction entre portée du rire et droit de se moquer"
         ]
       ]
     ],
@@ -482,15 +426,15 @@
       "CONCLUSION",
       [
         [
-          "On peut rire de tout, mais non depuis un dehors, car personne n’en occupe un : de chaque chose depuis un repère, de l’ensemble en s’y comptant, comme Socrate. Cette distance reste juste, non une prétention, à une condition : que le rieur nomme son repère et consente à le voir tomber. Son rire vise alors une posture, non un homme. ",
+          "On peut rire de tout, mais non depuis un dehors : personne n’en occupe un. Le rire ordinaire prend appui sur un repère et sur l’ordre qu’il présuppose ; l’humour de Rosset pousse plus loin le soupçon en mettant cet ordre lui-même en cause. Il ne s’ensuit pas que toute souffrance soit une cible légitime : la possibilité métaphysique d’accueillir le hasard ne supprime pas la question morale de ce dont on rit.",
           "Conclusion · répondre à la question"
         ],
         [
-          "Le philosophe de Platon tombe dans le puits ; le groupe de Bergson prend son usage pour la nature, et le Persan de Montesquieu le lui rend.",
+          "Le philosophe de Platon tombe dans le puits ; le groupe de Bergson prend son usage pour la nature ; l’orateur de Rosset découvre que sa solennité n’était peut-être qu’une mise en scène.",
           "Conclusion · reprendre les épreuves du raisonnement"
         ],
         [
-          "Mais si un rire peut se passer de repère, au nom de quoi juger qu’un rire est juste ?",
+          "Mais si le rire n’a plus besoin d’un ordre pour se définir, qu’est-ce qui distingue encore l’humour tragique de la simple cruauté ?",
           "Conclusion · formuler le reste"
         ]
       ]
