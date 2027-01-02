@@ -40,18 +40,18 @@
     "soupcon_aporie": "Un soupçon a été envisagé à partir de la tension entre le besoin d'un repère et l'absence de dehors ; il n'est pas établi par le module V16. La copie reste donc en régime ordinaire : on mobilise III.7a, et non les matrices A/B réservées à une aporie démontrée.",
     "chemins_echoues": "Seconde copie publiée (force du rire, prétention contre valeur) : conservée à part ; première version de cette copie (point de vue partiel) : le mot « dehors » est plus précis que « point de vue qui ne voit pas tout », qui mêlait partialité et extériorité. Ouverture par Diderot (Lettres à Sophie Volland, « Oh ! que ce monde-ci serait une bonne comédie, si l’on n’y faisait pas un rôle… »), abandonnée le 30 décembre 2026 au profit du Phédon (64a-b) ; version complète dans le commit 902d3b1. Son analyse, à réemployer en variante : « Comédie » : on rit depuis la salle. « Ce monde-ci » : non une scène, mais tout ; rire de tout supposerait de se tenir hors de tout. « Si l’on n’y faisait pas un rôle » : mais nous sommes sur la scène. « Qu’en petit » : pour rire, il faut s’éloigner jusqu’à rapetisser les acteurs, c’est-à-dire monter. Diderot joue, lui aussi : son « serait » avoue que le recul qu’il veut n’existe pas ; or il rit, et sa phrase fait du monde une comédie ; il rit donc du tout sans dehors réel, à distance seulement. | Ouverture par un récit du Phédon (63d-64b : poison « deux et même trois fois », « ne s’occupent de rien d’autre que de mourir et d’être morts », rire de Simmias, plaisanterie des gens), abandonnée le 30/12 au soir : plus longue, analyse plus construite, passage à la problématique moins direct que Diderot ; texte au commit 3c9ebce. Le Phédon, essayé ensuite en III.3 (Socrate accepte la plaisanterie des gens), a été retiré : il encombrait la fin, qui doit aller à Rosset. | III.3 : essais successifs sur Rosset (Titanic et mot de l’évêque de Drôle de drame ; phrase sur l’« intellectuel » qui ne sait pas détruire ; « instance stable qui surnage ») : écartés le 31/12 au profit du binôme Rosset / Tchoang-tzeu ; textes aux commits eca8971 et 7f241a3 de la PR 483. | Variante de Wieger pour les quatre amis : « les quatre hommes rirent tous ensemble et devinrent amis intimes » (Giles : « smiled »), retirée de la copie pour économiser des mots, signalée dans le registre. | Tchouang-tseu d’après Giles (traduction personnelle d’après l’anglais) puis texte de la Pléiade (Liou Kia-hway), préféré car français publié et vérifiable ; Giles et Wieger gardés dans la vérification du registre. Passages à exploiter encore (relevés dans la Pléiade) : Lao-tseu XLI « Lorsqu’un esprit inférieur entend le Tao, il en rit aux éclats. S’il n’en riait pas le Tao ne serait plus le Tao. » ; Tchouang-tseu II « en perdant l’objet de son bonheur, il garde encore son rire » ; Tchouang-tseu XXII (Chen-nong qui laisse tomber sa canne et éclate de rire à la mort de son maître) ; Tchouang-tseu VI (Tseu-yu : « s’il transforme mon bras gauche en un coq, je chanterai pour annoncer l’aube »). Version Nietzsche en III.3 (« Ce n’est pas la colère, c’est le rire qui tue », Zarathoustra I, « De la lecture et de l’écriture ») : retirée pour la caille, Jong-tseu et Lie-tseu (Pléiade, chap. I) qui accomplissent mieux « conserver, transformer, éclairer, nommer le reste » ; la citation et son registre sont dans l’historique de la PR #484. Non retenus : le crâne (XVIII, ne rit pas) et le Comte du fleuve (XVII). Version caille / Jong-tseu / Lie-tseu (Tchouang-tseu I, Pléiade) en entrée de III.3 : retirée à la demande du propriétaire (« la caille m’énerve ») ; elle redisait II.3 (la hauteur n’est pas un dehors) sans rien conserver. Texte de la caille : « Où va cet oiseau ? Je m’élève dans les airs sans dépasser une toise, je descends et volette parmi les armoises. Cela est aussi pour moi le but du vol. » (chap. I) ; Jong-tseu : « il n’a rien établi » ; Lie-tseu : « il dépend encore de quelque chose ». III.3, fin : version des quatre amis (« Celui qui considère le néant comme sa tête […] celui-là est notre ami. » ; « Les quatre hommes se regardèrent en riant, tombèrent d’accord et furent amis. ») puis Tseu-lai mourant (« Bénie soit ma vie et du fait même, bénie soit ma mort ! ») : retirée, jugée pas assez claire ni percutante par le propriétaire ; remplacée par Tseu-yu devenu difforme (chap. VI). III.3, fin : Tseu-yu devenu difforme (« S’il plaît au créateur de transformer mon bras gauche en un coq […] je m’attellerai. », chap. VI) remplacé par la tortue dans la boue (chap. XVII), choix du propriétaire. Autres passages relevés et non retenus : le fondeur et le métal qui veut devenir une épée célèbre (VI), les singes « Trois le matin » (II), les poissons de la Hao (XVII). III.3, fin : la tortue dans la boue (Tchouang-tseu XVII : « Dites-moi si cette tortue aurait préféré vivre en traînant sa queue dans la boue ? » ; « Allez-vous-en ! dit Tchouang-tseu, je préfère moi aussi traîner ma queue dans la boue. ») remplacée, à la demande du propriétaire, par le papillon de Tchouang-tseu (II) et sa transformation par Queneau dans Les Fleurs bleues (I). Autres scènes des Fleurs bleues relevées : le duc, chez les clercs, rêve d’une péniche et invente « sieste », « mouchoir », « péniche » (chap. IV environ) ; Cidrolin : « Oh, en rêve, les chevaux qui parlent, c’est tout à fait courant ». Passe « opérations didactiques » (1er janvier 2027) : Cervantes (« Chaque jour produit quelque merveille nouvelle ; les plaisanteries tournent au sérieux, et ceux qui comptaient rire des autres se découvrent ri eux-mêmes. », Don Quichotte) retiré de III.2 pour faire place à l’explication du retournement ; Diderot « réduites à un pouce d’espace et à des acteurs d’une demi-ligne de hauteur » retiré de I.1 (redite de l’introduction). Passe du 1er janvier 2027 (III.3) : papillon de Tchouang-tseu (chap. II, trad. Liou Kia-hway : « Il ne sut plus si c’était Tcheou rêvant qu’il était un papillon, ou un papillon rêvant qu’il était Tcheou. ») et Queneau (Les Fleurs bleues, chap. I : « D’ailleurs, c’est bien ça les rêves ; jamais de ma vie je ne suis monté à cheval. ») retirés : jugés peu clairs pour un lecteur qui ne connaît pas le reste ; remplacés d’abord par le Dhammapada (« Comment pourrait-il y avoir du rire, comment pourrait-il y avoir du plaisir, quand le monde entier est en flammes ? », écarté : le lien avec l’humoriste n’était pas clair), puis par Bierce et Santayana (« Pourquoi les choses ne seraient-elles pas en grande partie absurdes, vaines et passagères ? Elles le sont, et nous aussi, et elles et nous allons très bien ensemble. », écarté : le rieur s’y compte dans ce dont il rit, ce qui brouille le test), puis par Aymé (« La vie finit toujours mal », traduction personnelle d’après l’anglais, Les Oiseaux de lune, 1955 ; écarté au profit d’une phrase qui atteint aussi le rire), puis par Bierce (« Mode : despote que les sages ridiculisent et auquel ils obéissent. », écarté : exemple jugé faible par le propriétaire), enfin par Halifax et Cioran, exemples d’aphorismes ironique et humoristique. Passe finale de III.3 : Cioran « Le sens du ridicule rend malaisé le moindre acte » (Cahiers, 1957-1972) écarté au profit de l’enchaînement des moqueries ; Rosset (« Détruire ceci, détruire cela, est l’œuvre de l’ironiste, au lieu que détruire en général, sans attention particulière prêtée à ce qui est détruit, est le plaisir habituel de l’humoriste. », Logique du pire, IV, 4) retiré comme citation, gardé comme paraphrase, faute de place. Dernière passe de III.3 : Halifax (« When knaves complain of one another as if they were honest men, they ought to be laughed at as if they were fools. », Moral thoughts and reflections) et Cioran (Cahiers 1957-1972 : « Se mettre en question, soi et le monde, et se moquer de l’un et de l’autre. Puis, se moquer de la moquerie, et ainsi de suite. ») écartés par le propriétaire ; remplacés par Swift et Renard. Renard (« Cherchez le ridicule en tout et vous le trouverez. », Journal, 1890) essayé puis écarté par le propriétaire ; remplacé par Aymé. Aymé (« La vie finit toujours mal. », Les Oiseaux de lune, 1955) écarté au profit de Pope, qui rejoint la définition de Kant (I.2).",
     "dictionnaire": "non consulté.",
-    "phrase_mouvement": "I établit que le rire exige un repère ; II montre que le groupe fixe ce repère et le fait passer pour un dehors ; III retourne la mesure sur le rieur, interroge l’ordre qu’elle présuppose, puis distingue la critique d’une prétention de l’humour qui renonce à exiger un ordre du réel.",
+    "phrase_mouvement": "I établit que le rire exige un repère ; II montre que le groupe fixe ce repère et le fait passer pour un dehors ; III retourne la mesure sur le rieur, interroge l'ordre qu'elle présuppose, puis distingue le rire qui fait éprouver le hasard de l'approbation philosophique de l'existence.",
     "probleme_directeur": "Rire d’une chose suppose une distance ; personne ne se tient hors du monde. À quelles conditions cette distance peut-elle s’étendre à tout sans devenir la prétention d’un dehors ?",
     "problematique": "Rire d’une chose suppose de s’en tenir à distance, mais personne ne se tient hors du monde : à quelles conditions cette distance peut-elle s’étendre à tout sans devenir la prétention d’être dehors ?",
     "forme_problematique": "Tension entre deux propositions fondées : (1) sans repère, aucune attente ne s’effondre, donc pas de rire ; (2) le repère appartient au monde regardé et peut tomber à son tour. « Tout » est pris en deux sens : chaque chose (distributif), l’ensemble (collectif) ; le second, depuis un dehors, est impossible ; en s’y comptant (Diderot), il reste possible. Le mot « distance » désigne l’écart produit par le rire ; « dehors », la prétention d’une position hors du monde.",
-    "critere": "La III doit résoudre D : montrer comment le rieur peut compter son propre point de vue parmi ce dont il rit, sans supprimer la distance nécessaire au rire. Elle doit ensuite conserver XA et XB tout en interrogeant le statut de l'ordre que le repère semble présupposer, puis distinguer l'humour métaphysique de la dérision. Ne pas confondre absence de dehors et absence d'ordre, ni accueil du hasard et approbation morale de toute souffrance.",
+    "critere": "La III doit résoudre D : montrer comment le rieur peut compter son propre point de vue parmi ce dont il rit, sans supprimer la distance nécessaire au rire. Elle conserve XA et XB tout en interrogeant le statut de l'ordre que le repère semble présupposer ; enfin, elle distingue l'expérience du hasard dans le rire de l'approbation philosophique de l'existence. Ne pas confondre absence de dehors et absence d'ordre, ni rire approbateur et approbation elle-même.",
     "contrainte_scene": "analyser les mots de Diderot dans les termes du sujet, chaque mot donnant une étape : « comédie » = on rit depuis la salle, à distance ; « ce monde-ci » = tout, donc une salle hors du monde ; « si l’on n’y faisait pas un rôle » = cette salle n’existe pas, nous sommes sur scène ; « qu’en petit » = la distance se prend en hauteur (le « serait » avoue que ce recul n’existe pas) ; Paradoxe : Diderot joue et rit pourtant ; sa distance n’est pas celle du spectateur parfait (recul sur une chose en s’appuyant sur une autre) ; qui l’oublie prend le rôle du spectateur, d’où la problématique.",
     "III": {
-      "operation": "Inverser le sens de la dépendance et décentrer le point de vue ; transformer le présupposé de l'ordre ; établir la distinction entre ironie et humour.",
+      "operation": "Inverser le sens de la dépendance et décentrer le point de vue ; transformer le présupposé de l’ordre ; distinguer le signe de ce qu’il annonce.",
       "III1": "III.7a — sens d'une dépendance : décider qui est la mesure de qui. Shaftesbury exige que la raillerie s'applique aussi aux opinions du rieur ; Montaigne rappelle que nul n'échappe à la condition humaine. Le point de vue n'est pas extérieur : la mesure revient sur celui qui l'emploie.",
       "III2": "III.7a — transformation d'un présupposé commun : le repère nécessaire au rire n'établit pas que le monde possède l'ordre qu'on lui prête. Bergson et Rosset travaillent le même exemple ; l'éternuement révèle que le sérieux peut être la mécanique et l'accident le hasard.",
-      "III3": "III.7a — principe de distinction : l'ironie détruit une cible déterminée ; l'humour met en cause le besoin d'ordre lui-même. Spinoza permet de distinguer la joie du rire de la dérision haineuse ; le rire approbateur n'est pas approbation morale.",
-      "tests": "III.1 : l'opération répond directement à T2 ; le rieur accepte que la règle qu'il applique lui revienne. III.2 : l'acquis de I (repère) et celui de II (repère social) sont conservés ; seul leur statut change, car ils ne prouvent pas un ordre objectif du monde. III.3 : le hasard n'est pas érigé en nouvelle norme et l'accueil métaphysique n'est pas confondu avec la cruauté."
+      "III3": "III.7a — distinction : le rire approbateur n’est pas l’approbation elle-même. Rosset montre que le rire fait éprouver le hasard comme vérité de ce qui existe, mais qu’il n’est que l’indice d’un acquiescement possible, non l’approbation philosophique de l’existence.",
+      "tests": "III.1 : l'opération répond directement à T2 ; le rieur accepte que la règle qu'il applique lui revienne. III.2 : l'acquis de I (repère) et celui de II (repère social) sont conservés ; seul leur statut change, car ils ne prouvent pas un ordre objectif du monde. III.3 : le rire qui fait éprouver le hasard est distingué de l'approbation philosophique de l'existence ; il n'est ni transformé en doctrine ni confondu avec une permission morale."
     },
     "candidats_III": [
       {
@@ -59,7 +59,7 @@
         "operation": "Inverser le sens de la dépendance et décentrer le point de vue",
         "proposition": "Le rieur ne mesure pas le monde depuis un dehors : la règle qu'il applique doit aussi pouvoir le juger. Shaftesbury et Montaigne rendent cette réciprocité démontrable.",
         "verdict": "retenue",
-        "raison": "C'est l'opération qui répond au D réellement laissé par T2 ; elle conserve la distance de I et le repère social de II, sans faire du rieur un spectateur extérieur."
+        "raison": "C'est l'opération qui répond au D réellement laissé par T2 ; elle conserve la distance de I et le repère social de II, sans faire du rieur un spectateur extérieur. La fin de III précise ensuite la portée du rire métaphysique sans en faire une doctrine."
       },
       {
         "id": "critere_frontiere",
@@ -307,16 +307,6 @@
       "fonction": "III.2 : inversion de la formule bergsonienne ; le final peut être surimposé au hasard."
     },
     {
-      "texte": "le rire, comme aussi la plaisanterie, est une pure joie",
-      "auteur": "Baruch Spinoza",
-      "oeuvre": "Éthique",
-      "lieu": "IV, proposition 45, scolie du corollaire II",
-      "edition": "Traduction française à harmoniser avec l’édition retenue pour le site ; texte vérifié dans la traduction Saisset/Appuhn en ligne.",
-      "verification": "Formule relevée dans le scolie qui distingue le rire de la dérision, rattachée aux affects de haine.",
-      "regime": "citation directe",
-      "fonction": "III.3 : distinguer la joie du rire de la dérision haineuse."
-    },
-    {
       "texte": "nos propres opinions aussi librement que celles des autres",
       "auteur": "Anthony Ashley Cooper, comte de Shaftesbury",
       "oeuvre": "Sensus communis, an essay on the freedom of wit and humour",
@@ -337,26 +327,6 @@
       "fonction": "III.1 : aucun rieur n'est extérieur à la condition humaine qu'il juge."
     },
     {
-      "texte": "Détruire ceci, détruire cela, est l’œuvre de l’ironiste",
-      "auteur": "Clément Rosset",
-      "oeuvre": "Logique du pire",
-      "lieu": "IV, « Pratique du pire », p. 175",
-      "edition": "PUF, Quadrige ; exemplaire numérique fourni dans la bibliothèque.",
-      "verification": "Le passage oppose la destruction ciblée de l'ironiste à la destruction générale de l'humoriste.",
-      "regime": "citation directe (fragment)",
-      "fonction": "III.3 : distinguer l'ironie qui vise une cible de l'humour qui met en cause l'ordre lui-même."
-    },
-    {
-      "texte": "sans attention particulière prêtée à ce qui est détruit",
-      "auteur": "Clément Rosset",
-      "oeuvre": "Logique du pire",
-      "lieu": "IV, « Pratique du pire », p. 175",
-      "edition": "PUF, Quadrige ; exemplaire numérique fourni dans la bibliothèque.",
-      "verification": "Formule relevée dans le même passage sur la différence de degré entre ironie et humour.",
-      "regime": "citation directe (fragment)",
-      "fonction": "III.3 : caractériser l'humour comme destruction sans cible déterminée."
-    },
-    {
       "texte": "une distance incommensurable sépare le rire approbateur de l’approbation elle-même",
       "auteur": "Clément Rosset",
       "oeuvre": "Logique du pire",
@@ -364,7 +334,17 @@
       "edition": "PUF, Quadrige ; exemplaire numérique fourni dans la bibliothèque.",
       "verification": "Passage relevé p. 179 : le rire est signe ou indice d'approbation, mais ne se confond pas avec l'approbation elle-même.",
       "regime": "citation directe",
-      "fonction": "III.3 : éviter de confondre rire métaphysique et approbation morale de tout ce qui arrive."
+      "fonction": "III.3 : distinguer le rire approbateur de l’approbation philosophique elle-même ; le premier n'en est que l'indice."
+    },
+    {
+      "texte": "la victoire du chaos sur l’apparence de l’ordre",
+      "auteur": "Clément Rosset",
+      "oeuvre": "Logique du pire",
+      "lieu": "IV, « Pratique du pire », section 4, p. 179",
+      "edition": "PUF, Quadrige ; exemplaire numérique fourni dans la bibliothèque.",
+      "verification": "Formule relevée dans l’exemplaire numérique fourni, p. 179 ; Rosset la présente comme la signification ultime du rire exterminateur.",
+      "regime": "citation directe",
+      "fonction": "III.3 : caractériser ce que le rire exterminateur fait éprouver : le hasard comme vérité de ce qui existe."
     }
   ],
   "copy": [
@@ -447,8 +427,8 @@
           "III.2 — Transformer le présupposé de l’ordre : le sérieux peut recouvrir le hasard"
         ],
         [
-          "Il faut enfin distinguer le rire qui détruit une prétention de celui qui met en cause notre besoin même d’un ordre. Rosset écrit : « Détruire ceci, détruire cela, est l’œuvre de l’ironiste », tandis que l’humoriste détruit « en général, sans attention particulière prêtée à ce qui est détruit » (Logique du pire, IV, 4, p. 175). L’humour ne remplace donc pas une norme par une autre : il cesse d’exiger que le réel justifie nos attentes. Spinoza rappelle pourtant que « le rire, comme aussi la plaisanterie, est une pure joie » (Éthique, IV, prop. 45, scolie du corollaire II), et distingue cette joie de la dérision liée à la haine. Le rire qui accueille le hasard ne vaut pas approbation morale de tout ce qui arrive : chez Rosset, une distance incommensurable sépare le rire approbateur de l’approbation elle-même. Ajouter du hasard au hasard, ce n’est donc pas célébrer la souffrance d’autrui ; c’est renoncer à transformer chaque accident en faute du réel.",
-          "III.3 — Distinguer l’ironie de l’humour : le reste n’est pas une permission de railler"
+          "Rosset appelle le rire exterminateur « la victoire du chaos sur l’apparence de l’ordre » (Logique du pire, IV, 4, p. 179) : le rire fait éprouver le hasard comme vérité de ce qui existe. Mais il refuse d’en faire une doctrine : « une distance incommensurable sépare le rire approbateur de l’approbation elle-même ». Il faut distinguer le signe de ce qu’il annonce : le plaisir du rire témoigne qu’un acquiescement au hasard est possible, sans constituer encore l’approbation philosophique de l’existence. Le rire ouvre ainsi une expérience ; il ne tient pas lieu de pensée tragique.",
+          "III.3 — Distinguer le signe de ce qu’il annonce : le rire n’est pas encore l’approbation de l’existence"
         ]
       ]
     ],
@@ -456,7 +436,7 @@
       "CONCLUSION",
       [
         [
-          "On peut rire du monde sans s’en exclure, à condition de ne pas s’accorder l’immunité que l’on refuse aux autres. Shaftesbury et Montaigne rendent le rire réciproque ; Rosset pousse plus loin l’épreuve : le sérieux qui prétend imposer l’ordre peut n’être qu’une mécanique plaquée sur le hasard. L’humour peut alors rire non seulement d’une prétention, mais de notre besoin même que tout ait une raison. Spinoza rappelle que cette joie ne se confond pas avec la dérision.",
+          "On peut rire du monde sans s’en exclure, à condition de ne pas s’accorder l’immunité que l’on refuse aux autres. Shaftesbury et Montaigne rendent le rire réciproque ; Rosset montre que le sérieux qui prétend imposer l’ordre peut n’être qu’une mécanique plaquée sur le hasard. Mais le rire qui fait éprouver cette contingence n’est encore que le signe d’un possible acquiescement : il ne réalise pas à lui seul l’approbation de l’existence.",
           "Conclusion · répondre à la question"
         ],
         [
@@ -464,7 +444,7 @@
           "Conclusion · reprendre les épreuves du raisonnement"
         ],
         [
-          "Reste à savoir si ce rire qui n’exige plus du monde qu’il soit en ordre peut accueillir le hasard sans devenir indifférent à ceux qui en subissent les effets ?",
+          "Reste à savoir comment passer du rire qui entrevoit cette approbation à une manière d’accueillir pleinement l’existence.",
           "Conclusion · formuler le reste"
         ]
       ]
