@@ -40,18 +40,18 @@
     "soupcon_aporie": "indice examiné : le rire a besoin d’un dehors, et l’ensemble n’en a pas ; maintenu ; la partie III déplace le présupposé : le dehors se défait quand le rieur retourne sur lui le regard d’en haut (Diderot, qui joue et rit) et compte son repère parmi ce dont on rit (Socrate, Thalès).",
     "chemins_echoues": "Seconde copie publiée (force du rire, prétention contre valeur) : conservée à part ; première version de cette copie (point de vue partiel) : le mot « dehors » est plus précis que « point de vue qui ne voit pas tout », qui mêlait partialité et extériorité. Ouverture par Diderot (Lettres à Sophie Volland, « Oh ! que ce monde-ci serait une bonne comédie, si l’on n’y faisait pas un rôle… »), abandonnée le 30 décembre 2026 au profit du Phédon (64a-b) ; version complète dans le commit 902d3b1. Son analyse, à réemployer en variante : « Comédie » : on rit depuis la salle. « Ce monde-ci » : non une scène, mais tout ; rire de tout supposerait de se tenir hors de tout. « Si l’on n’y faisait pas un rôle » : mais nous sommes sur la scène. « Qu’en petit » : pour rire, il faut s’éloigner jusqu’à rapetisser les acteurs, c’est-à-dire monter. Diderot joue, lui aussi : son « serait » avoue que le recul qu’il veut n’existe pas ; or il rit, et sa phrase fait du monde une comédie ; il rit donc du tout sans dehors réel, à distance seulement. | Ouverture par un récit du Phédon (63d-64b : poison « deux et même trois fois », « ne s’occupent de rien d’autre que de mourir et d’être morts », rire de Simmias, plaisanterie des gens), abandonnée le 30/12 au soir : plus longue, analyse plus construite, passage à la problématique moins direct que Diderot ; texte au commit 3c9ebce. Le Phédon, essayé ensuite en III.3 (Socrate accepte la plaisanterie des gens), a été retiré : il encombrait la fin, qui doit aller à Rosset. | III.3 : essais successifs sur Rosset (Titanic et mot de l’évêque de Drôle de drame ; phrase sur l’« intellectuel » qui ne sait pas détruire ; « instance stable qui surnage ») : écartés le 31/12 au profit du binôme Rosset / Tchoang-tzeu ; textes aux commits eca8971 et 7f241a3 de la PR 483. | Variante de Wieger pour les quatre amis : « les quatre hommes rirent tous ensemble et devinrent amis intimes » (Giles : « smiled »), retirée de la copie pour économiser des mots, signalée dans le registre. | Tchouang-tseu d’après Giles (traduction personnelle d’après l’anglais) puis texte de la Pléiade (Liou Kia-hway), préféré car français publié et vérifiable ; Giles et Wieger gardés dans la vérification du registre. Passages à exploiter encore (relevés dans la Pléiade) : Lao-tseu XLI « Lorsqu’un esprit inférieur entend le Tao, il en rit aux éclats. S’il n’en riait pas le Tao ne serait plus le Tao. » ; Tchouang-tseu II « en perdant l’objet de son bonheur, il garde encore son rire » ; Tchouang-tseu XXII (Chen-nong qui laisse tomber sa canne et éclate de rire à la mort de son maître) ; Tchouang-tseu VI (Tseu-yu : « s’il transforme mon bras gauche en un coq, je chanterai pour annoncer l’aube »). Version Nietzsche en III.3 (« Ce n’est pas la colère, c’est le rire qui tue », Zarathoustra I, « De la lecture et de l’écriture ») : retirée pour la caille, Jong-tseu et Lie-tseu (Pléiade, chap. I) qui accomplissent mieux « conserver, transformer, éclairer, nommer le reste » ; la citation et son registre sont dans l’historique de la PR #484. Non retenus : le crâne (XVIII, ne rit pas) et le Comte du fleuve (XVII). Version caille / Jong-tseu / Lie-tseu (Tchouang-tseu I, Pléiade) en entrée de III.3 : retirée à la demande du propriétaire (« la caille m’énerve ») ; elle redisait II.3 (la hauteur n’est pas un dehors) sans rien conserver. Texte de la caille : « Où va cet oiseau ? Je m’élève dans les airs sans dépasser une toise, je descends et volette parmi les armoises. Cela est aussi pour moi le but du vol. » (chap. I) ; Jong-tseu : « il n’a rien établi » ; Lie-tseu : « il dépend encore de quelque chose ». III.3, fin : version des quatre amis (« Celui qui considère le néant comme sa tête […] celui-là est notre ami. » ; « Les quatre hommes se regardèrent en riant, tombèrent d’accord et furent amis. ») puis Tseu-lai mourant (« Bénie soit ma vie et du fait même, bénie soit ma mort ! ») : retirée, jugée pas assez claire ni percutante par le propriétaire ; remplacée par Tseu-yu devenu difforme (chap. VI). III.3, fin : Tseu-yu devenu difforme (« S’il plaît au créateur de transformer mon bras gauche en un coq […] je m’attellerai. », chap. VI) remplacé par la tortue dans la boue (chap. XVII), choix du propriétaire. Autres passages relevés et non retenus : le fondeur et le métal qui veut devenir une épée célèbre (VI), les singes « Trois le matin » (II), les poissons de la Hao (XVII). III.3, fin : la tortue dans la boue (Tchouang-tseu XVII : « Dites-moi si cette tortue aurait préféré vivre en traînant sa queue dans la boue ? » ; « Allez-vous-en ! dit Tchouang-tseu, je préfère moi aussi traîner ma queue dans la boue. ») remplacée, à la demande du propriétaire, par le papillon de Tchouang-tseu (II) et sa transformation par Queneau dans Les Fleurs bleues (I). Autres scènes des Fleurs bleues relevées : le duc, chez les clercs, rêve d’une péniche et invente « sieste », « mouchoir », « péniche » (chap. IV environ) ; Cidrolin : « Oh, en rêve, les chevaux qui parlent, c’est tout à fait courant ». Passe « opérations didactiques » (1er janvier 2027) : Cervantes (« Chaque jour produit quelque merveille nouvelle ; les plaisanteries tournent au sérieux, et ceux qui comptaient rire des autres se découvrent ri eux-mêmes. », Don Quichotte) retiré de III.2 pour faire place à l’explication du retournement ; Diderot « réduites à un pouce d’espace et à des acteurs d’une demi-ligne de hauteur » retiré de I.1 (redite de l’introduction). Passe du 1er janvier 2027 (III.3) : papillon de Tchouang-tseu (chap. II, trad. Liou Kia-hway : « Il ne sut plus si c’était Tcheou rêvant qu’il était un papillon, ou un papillon rêvant qu’il était Tcheou. ») et Queneau (Les Fleurs bleues, chap. I : « D’ailleurs, c’est bien ça les rêves ; jamais de ma vie je ne suis monté à cheval. ») retirés : jugés peu clairs pour un lecteur qui ne connaît pas le reste ; remplacés d’abord par le Dhammapada (« Comment pourrait-il y avoir du rire, comment pourrait-il y avoir du plaisir, quand le monde entier est en flammes ? », écarté : le lien avec l’humoriste n’était pas clair), puis par Bierce et Santayana (« Pourquoi les choses ne seraient-elles pas en grande partie absurdes, vaines et passagères ? Elles le sont, et nous aussi, et elles et nous allons très bien ensemble. », écarté : le rieur s’y compte dans ce dont il rit, ce qui brouille le test), puis par Aymé (« La vie finit toujours mal », traduction personnelle d’après l’anglais, Les Oiseaux de lune, 1955 ; écarté au profit d’une phrase qui atteint aussi le rire), puis par Bierce (« Mode : despote que les sages ridiculisent et auquel ils obéissent. », écarté : exemple jugé faible par le propriétaire), enfin par Halifax et Cioran, exemples d’aphorismes ironique et humoristique. Passe finale de III.3 : Cioran « Le sens du ridicule rend malaisé le moindre acte » (Cahiers, 1957-1972) écarté au profit de l’enchaînement des moqueries ; Rosset (« Détruire ceci, détruire cela, est l’œuvre de l’ironiste, au lieu que détruire en général, sans attention particulière prêtée à ce qui est détruit, est le plaisir habituel de l’humoriste. », Logique du pire, IV, 4) retiré comme citation, gardé comme paraphrase, faute de place. Dernière passe de III.3 : Halifax (« When knaves complain of one another as if they were honest men, they ought to be laughed at as if they were fools. », Moral thoughts and reflections) et Cioran (Cahiers 1957-1972 : « Se mettre en question, soi et le monde, et se moquer de l’un et de l’autre. Puis, se moquer de la moquerie, et ainsi de suite. ») écartés par le propriétaire ; remplacés par Swift et Renard. Renard (« Cherchez le ridicule en tout et vous le trouverez. », Journal, 1890) essayé puis écarté par le propriétaire ; remplacé par Aymé. Aymé (« La vie finit toujours mal. », Les Oiseaux de lune, 1955) écarté au profit de Pope, qui rejoint la définition de Kant (I.2).",
     "dictionnaire": "non consulté.",
-    "phrase_mouvement": "I établit que le rire exige un repère ; II montre que le groupe fait passer son usage pour un dehors ; III interroge l’ordre présupposé par le rire, le retourne contre lui-même et envisage un humour qui ne le remplace par aucun autre.",
+    "phrase_mouvement": "I établit que le rire exige un repère ; II montre que le groupe fait passer son usage pour un dehors ; III distingue l’habitude de la nécessité, renverse la lecture du comique et sépare la joie du rire de la dérision.",
     "probleme_directeur": "Rire d’une chose suppose une distance ; personne ne se tient hors du monde. À quelles conditions cette distance peut-elle s’étendre à tout sans devenir la prétention d’un dehors ?",
     "problematique": "Rire d’une chose suppose de s’en tenir à distance, mais personne ne se tient hors du monde : à quelles conditions cette distance peut-elle s’étendre à tout sans devenir la prétention d’être dehors ?",
     "forme_problematique": "Tension entre deux propositions fondées : (1) sans repère, aucune attente ne s’effondre, donc pas de rire ; (2) le repère appartient au monde regardé et peut tomber à son tour. « Tout » est pris en deux sens : chaque chose (distributif), l’ensemble (collectif) ; le second, depuis un dehors, est impossible ; en s’y comptant (Diderot), il reste possible. Le mot « distance » désigne l’écart produit par le rire ; « dehors », la prétention d’une position hors du monde.",
-    "critere": "La troisième partie doit montrer pourquoi le rire qui dénonce un désordre dépend encore d’un ordre, puis comment cet ordre peut être mis en cause sans être remplacé par une nouvelle norme. Le rire tragique de Rosset ne vaut pas autorisation de se moquer de toute souffrance.",
+    "critere": "La troisième partie doit distinguer l'attente produite par l'habitude d'un ordre nécessaire (Hume/Spinoza), puis renverser la lecture bergsonienne du comique avec Rosset, enfin distinguer l'accueil du hasard de la dérision d'autrui (Spinoza/Rosset). Le rire qui accueille la contingence ne vaut ni preuve métaphysique que tout est hasard ni autorisation morale de rire de toute souffrance.",
     "contrainte_scene": "analyser les mots de Diderot dans les termes du sujet, chaque mot donnant une étape : « comédie » = on rit depuis la salle, à distance ; « ce monde-ci » = tout, donc une salle hors du monde ; « si l’on n’y faisait pas un rôle » = cette salle n’existe pas, nous sommes sur scène ; « qu’en petit » = la distance se prend en hauteur (le « serait » avoue que ce recul n’existe pas) ; Paradoxe : Diderot joue et rit pourtant ; sa distance n’est pas celle du spectateur parfait (recul sur une chose en s’appuyant sur une autre) ; qui l’oublie prend le rôle du spectateur, d’où la problématique.",
     "III": {
-      "operation": "Passer du repère de jugement à l’ordre qu’il présuppose ; montrer que le rire ordinaire dépend de cet ordre ; renverser l’explication en faisant apparaître l’ordre comme une projection sur le hasard ; tirer la conséquence d’un humour qui détruit sans reconstruire.",
-      "III1": "Remonter du rire à sa condition : une attente et l’ordre présupposé qui la rend possible (Kant).",
-      "III2": "Renverser l’explication : l’accident ne perturbe peut-être pas un ordre réel ; l’ordre apparent peut être plaqué sur la contingence (Bergson, Rosset).",
-      "III3": "Généraliser la destruction sans reconstruire : l’humour ne remplace pas un ordre par un autre ; Pope formule la suppression de l’attente (Rosset, Pope).",
-      "tests": "III.1 : l’attente kantienne suppose un ordre ; l’éternuement de l’orateur rend visible la règle tacite à laquelle l’événement est mesuré. III.2 : Rosset retourne Bergson ; le discours solennel peut être mécanique, l’accident manifester le hasard. III.3 : distinguer la destruction ciblée de l’ironie et la destruction générale de l’humour ; Pope donne une formule-limite de l’attente supprimée. Ne pas confondre rire et approbation morale d’une catastrophe."
+      "operation": "Distinguer l'habitude de la nécessité ; renverser le rapport du vivant et du mécanique ; distinguer la joie du rire de la dérision.",
+      "III1": "Distinguer l'habitude de la nécessité : Hume montre que l'attente naît de la répétition ; Spinoza rappelle que notre ignorance de l'ordre des causes ne prouve pas l'absence de nécessité.",
+      "III2": "Renverser le rapport du vivant et du mécanique : Bergson explique le comique par le mécanique plaqué sur le vivant ; Rosset retourne la formule avec l'orateur qui éternue.",
+      "III3": "Distinguer la joie de la dérision : Spinoza sépare le rire de la moquerie haineuse ; Rosset distingue le rire approbateur de l'approbation philosophique.",
+      "tests": "III.1 : l'habitude explique l'attente chez Hume ; Spinoza empêche d'en conclure trop vite que le monde est sans ordre. III.2 : l'éternuement de l'orateur révèle que le discours solennel peut être la mécanique et l'accident le hasard. III.3 : le rire joyeux n'est pas la dérision ; accueillir la contingence n'est pas prendre plaisir à l'impuissance d'autrui."
     },
     "candidats_III": [
       {
@@ -88,8 +88,8 @@
       "III": "Le rieur compte son repère parmi ce dont on rit ; il faut encore savoir ce que le rire détruit et au nom de quoi.",
       "statut": "Test V1.1 : possibilité construite, justification et reste explicités."
     },
-    "III3": "Reste : l’autodérision ne suffit pas ; il faut juger ce que le rire détruit et au nom de quoi.",
-    "audit_I2_I3": "I.2 : Spinoza opère une distinction affective (dérision-haine / rire-joie) ; Schopenhauer déplace le lieu du comique de la personne visée vers le décalage entre perception intuitive et concept abstrait. I.3 : Aristote distingue deux usages sociaux de la plaisanterie selon leur mesure et leur convenance. Ne pas leur attribuer la thèse que toute recherche du rire abolit nécessairement la surprise : elle n'est pas établie par ces passages."
+    "III3": "Reste : distinguer la joie qui accueille ce qui arrive de la dérision qui prend autrui pour cible ; le rire approbateur ne vaut pas approbation morale de tout événement.",
+    "audit_I2_I3": "I.2 : Kant et la servante thrace établissent que le rire suppose une attente déçue et un repère ; ne pas réutiliser cette démonstration en III.1. I.3 : Aristote distingue deux usages sociaux de la plaisanterie selon leur mesure et leur convenance. III.3 : Spinoza distingue la dérision haineuse du rire comme joie ; Rosset distingue le rire approbateur de l'approbation elle-même."
   },
   "citations": [
     {
@@ -273,14 +273,64 @@
       "fonction": "Introduction : Diderot veut voir la vie « en petit », c’est-à-dire de loin."
     },
     {
-      "texte": "Bienheureux celui qui n’attend rien, car il ne sera jamais déçu",
-      "auteur": "Alexander Pope",
-      "oeuvre": "lettre, 1727 (dans The Oxford Book of Aphorisms)",
-      "lieu": "section « Fears, Hopes, Passions »",
-      "edition": "The Oxford Book of Aphorisms, éd. John Gross, Oxford University Press, 1983 (exemplaire numérique de la bibliothèque) ; pagination papier à confirmer",
-      "verification": "Phrase anglaise relevée mot à mot dans le recueil : « Blessed is he who expects nothing, for he shall never be disappointed. » Traduction personnelle d’après l’anglais ; destinataire et original à confirmer.",
-      "regime": "traduction personnelle d’après l’anglais",
-      "fonction": "III.3 : exemple d’aphorisme humoristique (détruit l’attente d’avance, donc la chute que Kant voyait dans le rire)."
+      "texte": "nous sommes déterminés par l’accoutumance seule à attendre l’un de l’apparition de l’autre",
+      "auteur": "David Hume",
+      "oeuvre": "Enquête sur l’entendement humain",
+      "lieu": "Section V, première partie",
+      "edition": "Traduction française de Philippe Folliot, 2002 (édition numérique de la collection Les classiques des sciences sociales) ; à confronter à l’édition GF retenue pour le site.",
+      "verification": "Phrase retrouvée dans la traduction française de la section V, première partie ; la formulation exacte dépend de la traduction.",
+      "regime": "citation directe",
+      "fonction": "III.1 : la répétition produit l’attente ; elle ne révèle pas à elle seule une nécessité dans les choses."
+    },
+    {
+      "texte": "l’ordre des causes nous est caché",
+      "auteur": "Baruch Spinoza",
+      "oeuvre": "Éthique",
+      "lieu": "I, proposition 33, scolie I",
+      "edition": "Traduction d’Émile Saisset ou d’Appuhn à harmoniser avec l’édition choisie pour le site.",
+      "verification": "Passage confirmé dans le scolie I de la proposition 33 : nous appelons contingente une chose lorsque l’ordre des causes nous échappe.",
+      "regime": "citation directe (fragment)",
+      "fonction": "III.1 : objection à l’inférence qui ferait de notre ignorance une preuve de l’absence d’ordre."
+    },
+    {
+      "texte": "du mécanique plaqué sur du vivant",
+      "auteur": "Henri Bergson",
+      "oeuvre": "Le Rire",
+      "lieu": "Chapitre I",
+      "edition": "Le Rire, chapitre I ; édition à harmoniser avec la référence bibliographique retenue dans le site.",
+      "verification": "Formule vérifiée dans Le Rire ; reprise et renversée par Rosset dans Logique du pire, IV, 4.",
+      "regime": "citation directe",
+      "fonction": "III.2 : formule dont Rosset inverse les termes."
+    },
+    {
+      "texte": "du vivant plaqué sur du mécanique",
+      "auteur": "Clément Rosset",
+      "oeuvre": "Logique du pire",
+      "lieu": "IV, « Pratique du pire », section 4, p. 179",
+      "edition": "PUF, Quadrige, édition numérique fournie dans la bibliothèque.",
+      "verification": "Formule relevée dans l’exemplaire numérique fourni, p. 179.",
+      "regime": "citation directe",
+      "fonction": "III.2 : inversion de la formule bergsonienne ; le final peut être surimposé au hasard."
+    },
+    {
+      "texte": "le rire, comme aussi la plaisanterie, est une pure joie",
+      "auteur": "Baruch Spinoza",
+      "oeuvre": "Éthique",
+      "lieu": "IV, proposition 45, scolie du corollaire II",
+      "edition": "Traduction française à harmoniser avec l’édition retenue pour le site ; texte vérifié dans la traduction Saisset/Appuhn en ligne.",
+      "verification": "Formule relevée dans le scolie qui distingue le rire de la dérision, rattachée aux affects de haine.",
+      "regime": "citation directe",
+      "fonction": "III.3 : distinguer la joie du rire de la dérision haineuse."
+    },
+    {
+      "texte": "une distance incommensurable sépare le rire approbateur de l’approbation elle-même",
+      "auteur": "Clément Rosset",
+      "oeuvre": "Logique du pire",
+      "lieu": "IV, « Pratique du pire », section 4, p. 179",
+      "edition": "PUF, Quadrige, édition numérique fournie dans la bibliothèque.",
+      "verification": "Passage relevé dans l’exemplaire numérique fourni, p. 179.",
+      "regime": "citation directe",
+      "fonction": "III.3 : le rire qui accueille le hasard ne constitue pas à lui seul une approbation morale de tout ce qui arrive."
     }
   ],
   "copy": [
@@ -355,16 +405,16 @@
       "III. LE RIRE PEUT-IL METTRE EN CAUSE L’ORDRE DONT IL DÉPEND ?",
       [
         [
-          "La définition de Kant, déjà rencontrée, permet de remonter du rire à sa condition : il faut une attente déçue. Or attendre, c’est déjà supposer une certaine régularité. Le rire de la servante devant la chute de Thalès le montre : elle attend d’un savant qu’il sache au moins où il met les pieds ; le puits dément cette attente. Le rire qui sanctionne l’imprévu confirme ainsi la règle à laquelle il mesure l’événement.",
-          "III.1 — Remonter du rire à sa condition : l’attente suppose déjà un ordre"
+          "Il faut distinguer l’habitude qui nous fait attendre de la nécessité que nous prêtons au monde. Hume montre que la répétition forme une habitude : après la conjonction constante de deux événements, « nous sommes déterminés par l’accoutumance seule à attendre l’un de l’apparition de l’autre » (Enquête sur l’entendement humain, V, I). Spinoza objecte que le hasard n’est peut-être que le nom de notre ignorance : « l’ordre des causes nous est caché » (Éthique, I, prop. 33, scolie I). Hume interdit de prendre notre attente pour une nécessité connue ; Spinoza, de prendre notre ignorance pour une absence de nécessité. Le rire révèle donc l’écart entre l’événement et notre attente, mais ne décide pas encore si cet écart appartient au monde ou à notre regard.",
+          "III.1 — Distinguer l’habitude de la nécessité : une attente ne prouve pas l’ordre du monde"
         ],
         [
-          "Mais pourquoi prendre l’éternuement pour une perturbation du discours, plutôt que le discours pour une mise en scène de la grandeur au milieu d’événements contingents ? Bergson explique le comique par « du mécanique plaqué sur du vivant » (Le Rire, I). Rosset retourne la formule : dans cette scène, le discours solennel peut être la mécanique, tandis que l’éternuement révèle le hasard. Ce n’est plus l’accident qui dérange un ordre véritable ; c’est l’ordre que nous avions imaginé qui recouvre la contingence. Le rire ne sanctionne alors plus seulement ce qui ne se passe pas comme prévu : il fait vaciller l’idée même que les choses devaient se passer ainsi.",
-          "III.2 — Renverser l’explication : l’ordre apparent peut être plaqué sur le hasard"
+          "Il faut renverser le rapport du vivant et du mécanique. Bergson explique le comique par « du mécanique plaqué sur du vivant » (Le Rire, I). Rosset reprend son exemple de l’orateur qui éternue au moment le plus pathétique de son discours : mais si le sermon solennel répète une forme réglée, il est peut-être le mécanique ; l’éternuement involontaire fait irruption du côté du hasard. Rosset propose alors l’inversion : « du vivant plaqué sur du mécanique » (Logique du pire, IV, 4). Nous ne rions plus seulement d’un événement qui dérange un ordre ; nous découvrons que notre idée d’un discours vivant et majestueux recouvrait peut-être une mécanique. Le rire ne prouve pas que tout soit hasard : il rend sensible, un instant, la fragilité de l’ordre que nous prêtions à la scène.",
+          "III.2 — Renverser le rapport du vivant et du mécanique : l’accident révèle la mécanique du sérieux"
         ],
         [
-          "Que reste-t-il si l’on ne rétablit aucun ordre ? Rosset distingue l’ironie, qui détruit ceci ou cela, de l’humour, qui détruit « en général, sans attention particulière prêtée à ce qui est détruit » (Logique du pire, IV, 4). Cet humour ne remplace pas une norme par une autre. La formule de Pope en donne une expression radicale : « Bienheureux celui qui n’attend rien, car il ne sera jamais déçu » (lettre, 1727 ; traduction personnelle d’après l’anglais). Elle supprime l’attente plutôt que de chercher à la satisfaire. On pourrait dire qu’elle ajoute du hasard au hasard : à l’imprévu qui survient, elle refuse d’ajouter après coup une nécessité. Cela ne signifie pas que toute souffrance serait risible ou qu’une catastrophe devrait être approuvée ; cela signifie que le rire peut cesser d’exiger du réel qu’il justifie nos attentes.",
-          "III.3 — Tirer la conséquence : le reste, un humour qui détruit sans reconstruire"
+          "Il faut distinguer la joie du rire de la dérision qui prend autrui pour cible. Spinoza affirme que « le rire, comme aussi la plaisanterie, est une pure joie » (Éthique, IV, prop. 45, scolie du corollaire II), tandis qu’il range la dérision parmi les affects liés à la haine. Rosset apporte une autre distinction : le rire qui accueille le hasard peut en être le signe approbateur, sans se confondre pour autant avec l’approbation philosophique de tout ce qui arrive (Logique du pire, IV, 4). Ces deux analyses empêchent de confondre l’accueil de la contingence avec le plaisir pris à l’impuissance d’autrui. Le rire plus profond n’est donc ni une règle qui autoriserait à rire de tout, ni une cruauté déguisée : il peut accueillir ce qui arrive sans faire de la souffrance d’une personne l’objet de sa joie.",
+          "III.3 — Distinguer la joie de la dérision : accueillir le hasard n’est pas se réjouir du malheur d’autrui"
         ]
       ]
     ],
@@ -372,7 +422,7 @@
       "CONCLUSION",
       [
         [
-          "On peut rire de tout, mais non depuis un dehors : personne n’en occupe un. Le rire ordinaire prend appui sur un repère et sur l’ordre qu’il présuppose ; l’humour de Rosset pousse plus loin le soupçon en mettant cet ordre lui-même en cause. Il ne s’ensuit pas que toute souffrance soit une cible légitime : la possibilité métaphysique d’accueillir le hasard ne supprime pas la question morale de ce dont on rit.",
+          "On peut rire de tout, mais non depuis un dehors : personne n’en occupe un. Le rire ordinaire prend appui sur un repère ; Hume et Spinoza montrent que ce repère ne suffit pas à décider de l’ordre du monde. Avec Rosset, le renversement de Bergson fait entrevoir un rire qui accueille le hasard. Mais Spinoza oblige à distinguer ce rire de la dérision : accueillir ce qui arrive n’est pas se réjouir de l’impuissance d’autrui.",
           "Conclusion · répondre à la question"
         ],
         [
@@ -380,7 +430,7 @@
           "Conclusion · reprendre les épreuves du raisonnement"
         ],
         [
-          "Mais si l’humour ne se définit plus seulement par l’écart à un ordre, qu’est-ce qui le distingue encore de la simple cruauté ?",
+          "Reste à savoir comment reconnaître, dans un rire concret, la joie qui accueille le réel de la dérision qui rabaisse autrui.",
           "Conclusion · formuler le reste"
         ]
       ]
