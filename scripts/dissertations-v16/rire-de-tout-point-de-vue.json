@@ -254,7 +254,7 @@
       "edition": "Bergson, Le Rire, Félix Alcan (texte relevé sur Wikisource, préface de 1924) ; à confirmer sur l’édition papier",
       "verification": "Phrase retrouvée en ligne (Wikisource, chap. I, section I : « Le comique exige donc enfin, pour produire tout son effet, quelque chose comme une anesthésie momentanée du cœur. »), non dans la bibliothèque fournie ; à confirmer sur l’exemplaire papier.",
       "regime": "citation littérale",
-      "fonction": "I.1 : le rire exige que le cœur ne soit pas pris."
+      "fonction": "I.2 : la suspension momentanée de l’émotion rend possible le détachement comique."
     },
     {
       "texte": "aux yeux des Grecs certaines choses paraissaient honteuses et ridicules qui le sont encore aujourd’hui aux yeux de la majorité des Barbares",
@@ -365,6 +365,16 @@
       "verification": "Passage relevé dans l’exemplaire numérique fourni, p. 135, dans l’analyse du clinamen chez Lucrèce.",
       "regime": "citation directe",
       "fonction": "III.2 : établir explicitement la portée universelle du hasard chez Rosset."
+    },
+    {
+      "texte": "n’est pas résigné, il est rebelle",
+      "auteur": "Sigmund Freud",
+      "oeuvre": "L’Humour",
+      "lieu": "1927",
+      "edition": "Traduction française à harmoniser avec l’édition retenue pour la copie.",
+      "verification": "La formule et l’exemple du condamné conduit à la potence sont repris dans le brouillon de correction ; la formulation exacte doit être contrôlée sur l’édition française choisie avant publication définitive.",
+      "regime": "citation directe, vérification éditoriale à terminer",
+      "fonction": "I.2 : Freud radicalise la distance en montrant l’humour comme défense du moi contre la souffrance."
     }
   ],
   "copy": [
@@ -397,16 +407,16 @@
       "I. LE RIRE SUPPOSE UNE DISTANCE, QUI N’EST PAS UNE HAUTEUR MAIS UN REPÈRE",
       [
         [
-          "On ne rit que de ce dont on est à l’écart : le rire, écrit Bergson, exige « quelque chose comme une anesthésie momentanée du cœur » (Le Rire, I). Le plus grand écart est la hauteur : de là-haut, rien ne touche. Platon le montre : le philosophe, « lui qui a l’habitude de porter son regard sur la terre entière », entend louer un roi et n’y voit que l’éloge d’un « porcher » : « il en rit réellement » (Théétète, 174d). Il suffirait de monter assez haut pour rire de tout : d’assez haut, tout est petit. ",
-          "I.1 — Attaquer par la hauteur : plus on monte, plus tout rapetisse, donc tout prête à rire"
+          "On ne rit que de ce dont on est à l’écart. Le plus grand écart semble être la hauteur : de là-haut, rien ne touche. Platon le montre : le philosophe, « lui qui a l’habitude de porter son regard sur la terre entière », entend louer un roi et n’y voit que l’éloge d’un « porcher » : « il en rit réellement » (Théétète, 174d). Il suffirait donc de monter assez haut pour rire de tout : d’assez haut, tout est petit. La distance paraît d’abord être une position supérieure d’où les affaires humaines perdent leur importance.",
+          "I.1 — Affirmer la distance comme condition du regard comique : la hauteur semble permettre de rire de tout"
         ],
         [
-          "Mais la hauteur n’est pas ce qui fait rire, et Kant permet de le voir. Le rire, dit-il, naît lorsque « la tension d’une attente se trouve soudain réduite à néant » (Critique de la faculté de juger, § 54) : il faut une attente, et de quoi la réduire à néant. Or le philosophe est comique : Thalès, les yeux au ciel, tombe dans un puits, et une servante thrace plaisante : « dans son ardeur à savoir ce qu’il y a dans le ciel, il ignorait ce qu’il y avait devant lui, même à ses pieds » (Théétète, 174a). L’attente est celle d’un savant qui sait tout ; ce qui la réduit à néant, c’est un puits. La servante rit d’en bas : il lui faut seulement de quoi comparer, que nous appelons un repère, ici le sol.",
-          "I.2 — Déduire de la définition de Kant que le rire exige un repère, non une hauteur"
+          "Il faut préciser ce que cette distance exige de nous. Pour qu’une situation nous apparaisse comique, il ne suffit pas de la regarder autrement : il faut parfois que cesse, au moins momentanément, l’émotion qui nous liait à elle. Bergson l’explique lorsqu’il écrit que « le comique exige […] quelque chose comme une anesthésie momentanée du cœur » (Le Rire, chapitre I). L’exemple des danseurs est éclairant : si nous bouchons nos oreilles pour ne plus entendre la musique qui accompagne leurs mouvements, ils peuvent soudain nous paraître ridicules. Ce n’est pas leur mouvement qui a changé, mais le sentiment qui nous le faisait percevoir autrement. La distance comique naît ainsi d’une suspension de l’émotion.\n\nMais cette suspension peut aller plus loin qu’une simple indifférence. Dans « L’Humour » (1927), Freud examine le cas d’un condamné conduit à l’exécution qui accueille son sort par une remarque enjouée sur le commencement de sa semaine. La situation n’a rien perdu de sa gravité ; pourtant, le sujet refuse de lui abandonner toute sa puissance. Freud écrit que l’humour « n’est pas résigné, il est rebelle » : le moi refuse de se laisser contraindre à souffrir et transforme les circonstances pénibles en occasion de plaisir. L’humour ne consiste donc pas seulement à prendre du recul devant ce qui nous atteint ; il permet de résister à l’emprise de la réalité sur nous.\n\nLa distance comique peut ainsi être une défense : nous nous détachons de ce qui nous affecte, non parce que cela aurait cessé de compter, mais pour ne pas lui laisser le dernier mot.",
+          "I.2 — Fonder et radicaliser la distance : de la suspension de l’émotion chez Bergson à la défense contre la souffrance chez Freud"
         ],
         [
-          "La bonne distance se tient entre deux défauts. Le bouffon, « traquant le ridicule de toutes les manières », rit comme s’il était toujours assez haut : « ni lui-même ni les autres ne sont épargnés s’il peut faire rire ». Le rustre ne « profère pas le moindre mot pour rire » : il ne prend de recul sur rien. L’enjoué, entre les deux, ne dit que ce qui « convient » (Aristote, Éthique à Nicomaque, IV, 8, 1128a). La distance juste n’est donc pas une hauteur, mais un repère à choisir selon ce qu’on a devant soi.",
-          "I.3 — Mesurer la distance entre deux défauts : le bouffon qui s’éloigne de tout, le rustre qui ne s’éloigne de rien"
+          "Cette distance ne nous installe pourtant pas dans une position d’où nous pourrions tout regarder sans jamais être atteints. L’anecdote rapportée dans le Théétète le montre avec une ironie remarquable : Thalès, absorbé par la contemplation des astres, tombe dans un puits ; une servante thrace se moque de lui parce qu’il veut connaître le ciel sans voir ce qui se trouve à ses pieds. Celui qui semblait regarder le monde d’en haut devient lui-même un spectacle pour celle qui le regarde d’en bas. Son éloignement lui permettait de relativiser les affaires humaines ; il lui faisait aussi perdre contact avec la situation immédiate dans laquelle il se trouvait.\n\nLe renversement est décisif : le philosophe n’est pas seulement celui qui rit du monde ; il peut devenir celui dont le monde rit. La distance qui rendait possible son rire ne le protège donc pas de tout retour du rire sur lui-même.\n\nLe rire peut ainsi suspendre notre implication dans une situation, voire nous aider à résister à ce qui nous fait souffrir. Mais il ne nous donne pas pour autant une position extérieure et définitive. Celui qui rit appartient encore à la scène qu’il regarde. Il faut donc examiner comment le rire trouve ses repères dans un monde où personne ne peut prétendre occuper seul la place du spectateur.",
+          "I.3 — Manifester la limite de la distance : le spectateur peut à son tour devenir spectacle"
         ],
         [
           "Si le repère se choisit selon ce qui « convient », qui décide de ce qui convient ?",
